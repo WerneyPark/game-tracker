@@ -29,6 +29,21 @@ const coverFromCell = (v) => {
 
 const isHidden = (v) => String(v ?? "").trim().toUpperCase() === "TRUE";
 
+// A planilha guarda datas como número de série do Sheets (ex.: 46370).
+// Converte para ISO (2026-12-14); texto já em ISO passa direto.
+const dateOnly = (v) => {
+  const s = String(v ?? "").trim();
+  if (!s) return null;
+  if (/^\d{4}-\d{2}-\d{2}/.test(s)) return s.slice(0, 10);
+  const serial = Number(s);
+  if (Number.isFinite(serial) && serial > 20000 && serial < 80000) {
+    return new Date(Date.UTC(1899, 11, 30) + serial * 86400000)
+      .toISOString()
+      .slice(0, 10);
+  }
+  return s;
+};
+
 // Transforma header+body da planilha no objeto público. Função pura para
 // poder testar sem Google nem PSN.
 export function buildExport(header, body, generatedAt = new Date().toISOString()) {
@@ -63,8 +78,8 @@ export function buildExport(header, body, generatedAt = new Date().toISOString()
       trophiesTotal: defined ? Number(defined[2]) : null,
       hoursPlayed: num(at(row, "Played")),
       rating: num(at(row, "Rating")),
-      firstPlayed: String(at(row, "First played") || "").trim() || null,
-      lastPlayed: String(at(row, "Last played") || "").trim() || null,
+      firstPlayed: dateOnly(at(row, "First played")),
+      lastPlayed: dateOnly(at(row, "Last played")),
     });
   }
 
