@@ -7,6 +7,11 @@ import {
   getPurchasedGames,
   makeUniversalSearch,
   getProfileFromUserName,
+  getProfileFromAccountId,
+  getUserTrophyProfileSummary,
+  getTitleTrophyGroups,
+  getTitleTrophies,
+  getUserTrophiesEarnedForTitle,
 } from "psn-api";
 import {
   TITLE_BRIDGE_ENABLED,
@@ -129,6 +134,8 @@ export async function pullTrophyTitles(auth, accountId = "me") {
         trophies: t.earnedTrophies || null,
         definedTrophies: t.definedTrophies || null,
         npComm: t.npCommunicationId || "",
+        npServiceName: t.npServiceName || "",
+        lastUpdatedDateTime: t.lastUpdatedDateTime || "",
         // Games hidden on the PSN profile itself.
         hidden: t.hiddenFlag === true,
       });
@@ -395,4 +402,202 @@ export async function enrichPurchased(auth, games, accountId = "me") {
   } catch (e) {
     console.warn("Purchased-games pull skipped:", e.message);
   }
+}
+
+export function mapTrophyRareLabel(code) {
+  switch (Number(code)) {
+    case 0:
+      return "Ultra Raro";
+    case 1:
+      return "Muito Raro";
+    case 2:
+      return "Raro";
+    case 3:
+      return "Comum";
+    default:
+      return "Indefinido";
+  }
+}
+
+function pickAvatarUrl(avatars) {
+  if (!Array.isArray(avatars) || avatars.length === 0) return null;
+  const order = { xl: 4, l: 3, m: 2, s: 1 };
+  const sorted = [...avatars].sort(
+    (a, b) => (order[String(b?.size || "").toLowerCase()] || 0) - (order[String(a?.size || "").toLowerCase()] || 0)
+  );
+  return sorted[0]?.url || null;
+}
+
+export async function pullProfileSummary(auth, accountId = "me", onlineId = "") {
+  const token = { accessToken: auth.accessToken };
+  const summary = await getUserTrophyProfileSummary(token, accountId);
+
+  let avatarUrl = null;
+  let aboutMe = null;
+  let isPlus = null;
+  let resolvedOnlineId = (onlineId || "").trim() || null;
+
+  try {
+    const profileResp =
+      resolvedOnlineId && resolvedOnlineId.toLowerCase() !== "me"
+        ? await getProfileFromUserName(token, resolvedOnlineId)
+        : accountId !== "me"
+          ? await getProfileFromAccountId(token, accountId)
+          : null;
+
+    const prof = profileResp?.profile || profileResp;
+    if (prof) {
+      resolvedOnlineId = prof.onlineId || resolvedOnlineId;
+      avatarUrl = pickAvatarUrl(prof.avatars || prof.avatarUrls);
+      aboutMe = prof.aboutMe || null;
+      if (typeof prof.plus === "number") isPlus = prof.plus > 0;
+      else if (typeof prof.isPlus === "boolean") isPlus = prof.isPlus;
+    }
+  } catch (e) {
+    console.warn("Profile metadata lookup skipped:", e.message);
+  }
+
+  return {
+    onlineId: resolvedOnlineId,
+    avatarUrl,
+    aboutMe,
+    isPlus,
+    trophyLevel: summary?.trophyLevel ?? null,
+    progress: summary?.progress ?? null,
+    tier: summary?.tier ?? null,
+    earnedTrophies: summary?.earnedTrophies || null,
+  };
+}
+
+function serviceOrderForGame({ npServiceName, platform }) {
+  if (npServiceName === "trophy2") return ["trophy2", "trophy"];
+  if (npServiceName === "trophy") return ["trophy", "trophy2"];
+  const plat = String(platform || "").toUpperCase();
+  const ps5Only = plat.includes("PS5") && !plat.includes("PS4") && !plat.includes("PS3") && !plat.includes("VITA");
+  return ps5Only ? ["trophy2", "trophy"] : ["trophy", "trophy2"];
+}
+
+function zeroCounts() {
+  return { bronze: 0, silver: 0, gold: 0, platinum: 0 };
+}
+
+function countByType(trophies, onlyEarned = false) {
+  const counts = zeroCounts();
+  for (const t of trophies) {
+    if (onlyEarned && !t.earned) continue;
+    const key = String(t.type || "bronze").toLowerCase();
+    if (key in counts) counts[key] += 1;
+  }
+  return counts;
+}
+
+export async function pullGameTrophies(
+  auth,
+  accountId = "me",
+  npCommunicationId,
+  { npServiceName = "", platform = "" } = {}
+) {
+  const token = { accessToken: auth.accessToken };
+  const services = serviceOrderForGame({ npServiceName, platform });
+  let lastError = null;
+
+  for (const service of services) {
+    try {
+      const groupsResp = await getTitleTrophyGroups(token, npCommunicationId, {
+        npServiceName: service,
+      });
+      const rawGroups = groupsResp?.trophyGroups || [];
+      const groupIds = rawGroups.length
+        ? rawGroups.map((g) => g.trophyGroupId).filter(Boolean)
+        : ["default"];
+
+      const defsById = new Map();
+      for (const gid of groupIds) {
+        const defsResp = await getTitleTrophies(token, npCommunicationId, gid, {
+          npServiceName: service,
+        });
+        for (const t of defsResp?.trophies || []) {
+          defsById.set(t.trophyId, { ...t, trophyGroupId: gid });
+        }
+      }
+
+      const earnedResp = await getUserTrophiesEarnedForTitle(
+        token,
+        accountId,
+        npCommunicationId,
+        "all",
+        { npServiceName: service }
+      );
+      const earnedById = new Map(
+        (earnedResp?.trophies || []).map((t) => [t.trophyId, t])
+      );
+
+      const groupMetaById = new Map(rawGroups.map((g) => [g.trophyGroupId, g]));
+      const groups = groupIds.map((gid) => {
+        const meta = groupMetaById.get(gid) || {};
+        const groupDefs = [...defsById.values()].filter((t) => t.trophyGroupId === gid);
+        const trophies = groupDefs.map((def) => {
+          const user = earnedById.get(def.trophyId) || {};
+          const rarityCode = user.trophyRare ?? def.trophyRare ?? null;
+          const rarityPercentRaw = user.trophyEarnedRate ?? def.trophyEarnedRate ?? null;
+          const rarityPercent =
+            rarityPercentRaw !== null && rarityPercentRaw !== undefined
+              ? Number(rarityPercentRaw)
+              : null;
+
+          const targetRaw = def.trophyProgressTargetValue ?? user.trophyProgressTargetValue ?? null;
+          const currentRaw = user.progress ?? null;
+          const rateRaw = user.progressRate ?? null;
+
+          return {
+            id: def.trophyId,
+            type: String(def.trophyType || "bronze").toLowerCase(),
+            name: def.trophyName || `Troféu #${def.trophyId}`,
+            detail: def.trophyDetail || "",
+            iconUrl: def.trophyIconUrl || null,
+            hidden: Boolean(user.trophyHidden ?? def.trophyHidden),
+            earned: Boolean(user.earned),
+            earnedDateTime: user.earnedDateTime || null,
+            rarity: {
+              code: rarityCode !== null && rarityCode !== undefined ? Number(rarityCode) : null,
+              label: mapTrophyRareLabel(rarityCode),
+              percent: Number.isFinite(rarityPercent) ? rarityPercent : null,
+            },
+            progress: {
+              current: currentRaw !== null && currentRaw !== undefined ? Number(currentRaw) : null,
+              target: targetRaw !== null && targetRaw !== undefined ? Number(targetRaw) : null,
+              rate: rateRaw !== null && rateRaw !== undefined ? Number(rateRaw) : null,
+            },
+          };
+        });
+
+        return {
+          id: gid,
+          name: meta.trophyGroupName || (gid === "default" ? "Jogo Base" : gid),
+          detail: meta.trophyGroupDetail || "",
+          iconUrl: meta.trophyGroupIconUrl || groupsResp?.trophyTitleIconUrl || null,
+          definedTrophies: meta.definedTrophies || countByType(trophies, false),
+          earnedTrophies: countByType(trophies, true),
+          trophies,
+        };
+      });
+
+      const allTrophies = groups.flatMap((g) => g.trophies);
+      return {
+        generatedAt: new Date().toISOString(),
+        npCommunicationId,
+        npServiceName: service,
+        titleName: groupsResp?.trophyTitleName || "",
+        platform: groupsResp?.trophyTitlePlatform || platform || "",
+        iconUrl: groupsResp?.trophyTitleIconUrl || null,
+        definedTrophies: groupsResp?.definedTrophies || countByType(allTrophies, false),
+        earnedTrophies: countByType(allTrophies, true),
+        groups,
+      };
+    } catch (err) {
+      lastError = err;
+    }
+  }
+
+  throw lastError || new Error(`Could not fetch trophies for ${npCommunicationId}`);
 }
