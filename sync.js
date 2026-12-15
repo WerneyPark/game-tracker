@@ -22,6 +22,7 @@ import {
 } from "./src/psn.js";
 import {
   buildGamesExport,
+  buildHighlightsExport,
   buildProfileExport,
   earnedSignature,
   isGameHidden,
@@ -60,9 +61,11 @@ async function main() {
   const manifestPath = join(PUBLIC_DIR, "trophies-manifest.json");
   const gamesPath = join(PUBLIC_DIR, "games.json");
   const profilePath = join(PUBLIC_DIR, "profile.json");
+  const highlightsPath = join(PUBLIC_DIR, "highlights.json");
 
   await mkdir(trophiesDir, { recursive: true });
 
+  const prevProfile = await readJsonOptional(profilePath, null);
   const rawOverrides = await readJsonOptional(OVERRIDES_PATH, { hidden: [], playing: [] });
   const overrides = normalizeOverrides(rawOverrides);
 
@@ -166,13 +169,30 @@ async function main() {
   });
   await writeFile(gamesPath, JSON.stringify(gamesExport, null, 2) + "\n", "utf8");
 
-  const profileExport = buildProfileExport(psnProfile, gamesExport, now);
+  const profileExport = buildProfileExport(psnProfile, gamesExport, now, prevProfile);
   await writeFile(profilePath, JSON.stringify(profileExport, null, 2) + "\n", "utf8");
+
+  const gamesById = new Map(
+    gamesExport.games
+      .filter((g) => g.npCommunicationId)
+      .map((g) => [g.npCommunicationId, g])
+  );
+  const trophyDetailsList = [];
+  for (const npComm of availableTrophyFiles) {
+    if (!gamesById.has(npComm)) continue;
+    const detail = await readJsonOptional(join(trophiesDir, `${npComm}.json`), null);
+    if (detail) trophyDetailsList.push(detail);
+  }
+  const highlightsExport = buildHighlightsExport(trophyDetailsList, gamesById, {
+    generatedAt: now,
+    totalGamesCount: gamesExport.totals.games,
+  });
+  await writeFile(highlightsPath, JSON.stringify(highlightsExport, null, 2) + "\n", "utf8");
 
   console.log(
     `Exported public JSONs: ${gamesExport.totals.games} games, ` +
       `${gamesExport.totals.platinums} platinums, level ${profileExport.trophyLevel ?? "?"}, ` +
-      `${syncedCount} trophy file(s) updated.`
+      `${syncedCount} trophy file(s) updated, ${highlightsExport.totalEarnedIndexed} trophies indexed.`
   );
 }
 

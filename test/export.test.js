@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {
   buildGamesExport,
+  buildHighlightsExport,
   buildProfileExport,
   isGameHidden,
   normalizeOverrides,
@@ -235,4 +236,94 @@ test("isRateLimitError and syncTrophyBatch protect against 429 and request budge
   assert.equal(result.stoppedReason, "rate_limit");
   assert.equal(result.syncedCount, 1);
   assert.deepEqual(saved, ["NPWR00001_00"]);
+});
+
+test("buildProfileExport computes lastDelta and preserves it when no new trophies earned", () => {
+  const prev = {
+    generatedAt: "2026-12-14T00:00:00.000Z",
+    trophies: { platinum: 172, gold: 1278, silver: 2093, bronze: 5665, total: 9208 },
+    lastDelta: null,
+  };
+  const current = buildProfileExport(
+    {
+      onlineId: "WerneyPark",
+      trophyLevel: 516,
+      earnedTrophies: { platinum: 173, gold: 1279, silver: 2095, bronze: 5665 },
+    },
+    { totals: { games: 553, hoursPlayed: 11095, psn100: 21 } },
+    "2026-12-15T00:00:00.000Z",
+    prev
+  );
+  assert.deepEqual(current.lastDelta, {
+    trophies: 4,
+    platinums: 1,
+    since: "2026-12-14T00:00:00.000Z",
+    at: "2026-12-15T00:00:00.000Z",
+  });
+
+  const unchanged = buildProfileExport(
+    {
+      onlineId: "WerneyPark",
+      trophyLevel: 516,
+      earnedTrophies: { platinum: 173, gold: 1279, silver: 2095, bronze: 5665 },
+    },
+    { totals: { games: 553, hoursPlayed: 11095, psn100: 21 } },
+    "2026-12-16T00:00:00.000Z",
+    current
+  );
+  assert.deepEqual(unchanged.lastDelta, current.lastDelta);
+});
+
+test("buildHighlightsExport extracts rarest, recent, and chronological milestones", () => {
+  const gamesById = new Map([
+    [
+      "NPWR43915_00",
+      { id: "NPWR43915_00", name: "Echoes of Aincrad", platform: "PS5", cover: "https://ex/c.png" },
+    ],
+  ]);
+  const details = [
+    {
+      npCommunicationId: "NPWR43915_00",
+      platform: "PS5",
+      groups: [
+        {
+          id: "default",
+          trophies: [
+            {
+              id: 1,
+              type: "bronze",
+              name: "First Step",
+              detail: "Start",
+              earned: true,
+              earnedDateTime: "2026-07-10T01:01:00Z",
+              rarity: { label: "Comum", percent: 90.0 },
+            },
+            {
+              id: 0,
+              type: "platinum",
+              name: "Nameless Hero",
+              detail: "All",
+              earned: true,
+              earnedDateTime: "2026-07-16T15:54:00Z",
+              rarity: { label: "Ultra Raro", percent: 2.5 },
+            },
+          ],
+        },
+      ],
+    },
+  ];
+
+  const h = buildHighlightsExport(details, gamesById, {
+    generatedAt: "2026-12-15T00:00:00.000Z",
+    totalGamesCount: 553,
+  });
+
+  assert.equal(h.syncedGamesCount, 1);
+  assert.equal(h.totalEarnedIndexed, 2);
+  assert.equal(h.rarestTrophies[0].name, "Nameless Hero");
+  assert.equal(h.recentTrophies[0].name, "Nameless Hero");
+  assert.deepEqual(
+    h.milestones.map((m) => m.label),
+    ["1º Troféu", "1ª Platina"]
+  );
 });

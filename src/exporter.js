@@ -198,7 +198,8 @@ export function buildGamesExport(
 export function buildProfileExport(
   psnProfile,
   gamesExport,
-  generatedAt = new Date().toISOString()
+  generatedAt = new Date().toISOString(),
+  prevProfile = null
 ) {
   const earned = psnProfile?.earnedTrophies || {};
   const trophies = {
@@ -213,6 +214,28 @@ export function buildProfileExport(
     trophies.gold * 90 +
     trophies.silver * 30 +
     trophies.bronze * 15;
+
+  let lastDelta = prevProfile?.lastDelta || null;
+  if (prevProfile?.trophies) {
+    const prevTotal =
+      Number(prevProfile.trophies.total) ||
+      Number(prevProfile.trophies.platinum || 0) +
+        Number(prevProfile.trophies.gold || 0) +
+        Number(prevProfile.trophies.silver || 0) +
+        Number(prevProfile.trophies.bronze || 0);
+    const prevPlat = Number(prevProfile.trophies.platinum || 0);
+    const deltaTrophies = Math.max(0, trophies.total - prevTotal);
+    const deltaPlatinums = Math.max(0, trophies.platinum - prevPlat);
+
+    if (deltaTrophies > 0 || deltaPlatinums > 0) {
+      lastDelta = {
+        trophies: deltaTrophies,
+        platinums: deltaPlatinums,
+        since: prevProfile.generatedAt || null,
+        at: generatedAt,
+      };
+    }
+  }
 
   return {
     generatedAt,
@@ -230,6 +253,108 @@ export function buildProfileExport(
       hoursPlayed: gamesExport?.totals?.hoursPlayed ?? 0,
       psn100: gamesExport?.totals?.psn100 ?? 0,
     },
+    lastDelta,
+  };
+}
+
+const TROPHY_MILESTONE_TARGETS = [1, 100, 500, 1000, 2500, 5000, 7500, 10000];
+const PLATINUM_MILESTONE_TARGETS = [1, 10, 25, 50, 75, 100, 150, 200];
+
+export function buildHighlightsExport(
+  trophyDetailsList,
+  gamesById,
+  { generatedAt = new Date().toISOString(), totalGamesCount = 0 } = {}
+) {
+  const earnedEntries = [];
+
+  for (const detail of trophyDetailsList) {
+    if (!detail?.npCommunicationId || !Array.isArray(detail.groups)) continue;
+    const gameMeta = gamesById.get(detail.npCommunicationId);
+    if (!gameMeta) continue;
+
+    for (const group of detail.groups) {
+      for (const t of group.trophies || []) {
+        if (!t?.earned) continue;
+        const earnedMs = t.earnedDateTime ? Date.parse(t.earnedDateTime) : Number.NaN;
+        earnedEntries.push({
+          trophyId: t.id,
+          type: String(t.type || "bronze").toLowerCase(),
+          name: t.name || "",
+          detail: t.detail || "",
+          iconUrl: t.iconUrl || null,
+          earnedDateTime: t.earnedDateTime || null,
+          earnedMs: Number.isNaN(earnedMs) ? null : earnedMs,
+          rarityPercent:
+            t.rarity?.percent !== null && t.rarity?.percent !== undefined
+              ? Number(t.rarity.percent)
+              : null,
+          rarityLabel: t.rarity?.label || null,
+          gameId: gameMeta.id,
+          gameName: gameMeta.name,
+          platform: gameMeta.platform || detail.platform || null,
+          gameCover: gameMeta.cover || detail.iconUrl || null,
+        });
+      }
+    }
+  }
+
+  const rarestTrophies = [...earnedEntries]
+    .filter((e) => e.rarityPercent !== null && Number.isFinite(e.rarityPercent))
+    .sort((a, b) => {
+      if (a.rarityPercent !== b.rarityPercent) return a.rarityPercent - b.rarityPercent;
+      return (b.earnedMs ?? 0) - (a.earnedMs ?? 0);
+    })
+    .slice(0, 10)
+    .map(({ earnedMs, ...rest }) => rest);
+
+  const recentTrophies = [...earnedEntries]
+    .filter((e) => e.earnedMs !== null)
+    .sort((a, b) => b.earnedMs - a.earnedMs)
+    .slice(0, 12)
+    .map(({ earnedMs, ...rest }) => rest);
+
+  const chronological = [...earnedEntries]
+    .filter((e) => e.earnedMs !== null)
+    .sort((a, b) => a.earnedMs - b.earnedMs);
+
+  const milestones = [];
+  for (const target of TROPHY_MILESTONE_TARGETS) {
+    const item = chronological[target - 1];
+    if (!item) break;
+    const { earnedMs, ...clean } = item;
+    milestones.push({
+      kind: "trophy",
+      index: target,
+      label: target === 1 ? "1º Troféu" : `Troféu #${target.toLocaleString("pt-BR")}`,
+      ...clean,
+    });
+  }
+
+  const platinumsChrono = chronological.filter((e) => e.type === "platinum");
+  for (const target of PLATINUM_MILESTONE_TARGETS) {
+    const item = platinumsChrono[target - 1];
+    if (!item) break;
+    const { earnedMs, ...clean } = item;
+    milestones.push({
+      kind: "platinum",
+      index: target,
+      label: target === 1 ? "1ª Platina" : `Platina #${target}`,
+      ...clean,
+    });
+  }
+
+  milestones.sort((a, b) =>
+    String(a.earnedDateTime || "").localeCompare(String(b.earnedDateTime || ""))
+  );
+
+  return {
+    generatedAt,
+    syncedGamesCount: trophyDetailsList.length,
+    totalGamesCount,
+    totalEarnedIndexed: earnedEntries.length,
+    rarestTrophies,
+    recentTrophies,
+    milestones,
   };
 }
 
