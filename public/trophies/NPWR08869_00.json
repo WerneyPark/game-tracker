@@ -1,0 +1,662 @@
+{
+  "generatedAt": "2026-12-15T02:29:22.622Z",
+  "npCommunicationId": "NPWR08869_00",
+  "npServiceName": "trophy",
+  "titleName": "Mighty No. 9",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/63704F9F14BBF841B5B458A412364EFD6DDBEFFA.PNG",
+  "definedTrophies": {
+    "bronze": 16,
+    "silver": 9,
+    "gold": 5,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 0,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Mighty No. 9",
+      "detail": "Mighty No. 9 Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/63704F9F14BBF841B5B458A412364EFD6DDBEFFA.PNG",
+      "definedTrophies": {
+        "bronze": 16,
+        "silver": 9,
+        "gold": 5,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Trophy Master ",
+          "detail": "Get 'em all.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/5A5C12EAB8E1DAE9360FBC79788DF378529601E7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Super Fighting Robot",
+          "detail": "Complete the game on NORMAL difficulty.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/0AFB2872EE6537B297DBFF2544BFA4AF1543313E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Super Hardcore Fighting Robot",
+          "detail": "Complete the game on HARD difficulty.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/3DB68F1FAD39BFBC3D1623306F58980276251968.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "gold",
+          "name": "Super Turbo Hyper Fighting Robot",
+          "detail": "Complete the game on HYPER difficulty.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/AC68BC6551FACE30E47B003B52F45E654C648DEA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "gold",
+          "name": "Legendary Peacekeeper",
+          "detail": "Complete the game without restarting on HARD difficulty.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/31A13CA0D7EB4888AFF7FB293F3AECDA05560556.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Mighty Sprinter",
+          "detail": "Complete every SPRINTER! technical bonus.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/58F4273C96B0BF356B2A53FF8F56F1914D688111.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "Mighty Amazing",
+          "detail": "Complete every AMAZING! technical bonus.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/DD45E9F00D21D157893EA62693EA696A929A1C99.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "Mighty Survivor",
+          "detail": "Complete every QUICK CLEAR! And NICE CLEAR! technical bonus.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/8EA5149F955637376B82824993E0DA69F8B7D9A3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "Cleared Story (Fast)",
+          "detail": "Complete the game within 120 minutes.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/65C7F438FB77674C308753121AB0E006DE3EE80F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "gold",
+          "name": "Cleared Story (Super Fast)",
+          "detail": "Complete the game within 60 minutes.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/1DBA8E952C60FDAFB791BC17AD7B5B8533E06614.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "FINE PLAY! (Opening Boss)",
+          "detail": "Achieve all FINE PLAY! technical bonuses in the Opening Stage boss battle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/15A84D2BCB16CA8E08D543DD4180D2E432FC45B4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "FINE PLAY! (Mighty No. 1)",
+          "detail": "Achieve all FINE PLAY! technical bonuses in the Mighty No. 1 boss battle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/DD37B1EE957BF3D45545EDFFA613999FE2D7C5C8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "FINE PLAY! (Mighty No. 2)",
+          "detail": "Achieve all FINE PLAY! technical bonuses in the Mighty No. 2 boss battle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/734E1A36F308D3C2E2ABEBFB6748ABE5B1F95D9B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "FINE PLAY! (Mighty No. 3)",
+          "detail": "Achieve all FINE PLAY! technical bonuses in the Mighty No. 3 boss battle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/720D64CD11DF0D87C7E94EFD757357CA924773AD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "FINE PLAY! (Mighty No. 4)",
+          "detail": "Achieve all FINE PLAY! technical bonuses in the Mighty No. 4 boss battle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/7B0A1C6E6FD7E228811814FE635D7F704DD765AC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "FINE PLAY! (Mighty No. 5)",
+          "detail": "Achieve all FINE PLAY! technical bonuses in the Mighty No. 5 boss battle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/78DB19B1BEA7F8772A89B86D9A9DC99567CFAAD1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "FINE PLAY! (Mighty No. 6)",
+          "detail": "Achieve all FINE PLAY! technical bonuses in the Mighty No. 6 boss battle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/1BB88ACC838F343B33D6CBA17CD185DA389F49DB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "FINE PLAY! (Mighty No. 7)",
+          "detail": "Achieve all FINE PLAY! technical bonuses in the Mighty No. 7 boss battle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/238B87B38BD54A0C612D9A3341F887A025DD3A5C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "FINE PLAY! (Mighty No. 8)",
+          "detail": "Achieve all FINE PLAY! technical bonuses in the Mighty No. 8 boss battle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/3F337E4918DD2E0F9FD981962687A22D2656F974.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "FINE PLAY! (Prison Boss)",
+          "detail": "Achieve all FINE PLAY! technical bonuses in the Prison boss battle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/4BCAF4E64ABB519F63B3A30F59D4C29A97187BDA.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "FINE PLAY! (Robot Factory Boss)",
+          "detail": "Achieve all FINE PLAY! technical bonuses in the Robot Factory boss battle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/02D7BF486598C9A334555EBA70CA4C6749D8E178.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "FINE PLAY! (Last Boss)",
+          "detail": "Achieve all FINE PLAY! technical bonuses in the Last Stage boss battle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/A26971F6BA4A2904684B2E3B4F81FE5719582BFE.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "50 Combo!!!!!",
+          "detail": "Get 50 100% Absorption combos in a row.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/59C21ACE266C19C467CACD8A4F9FD2754375496D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "Maximum Result",
+          "detail": "Achieve an S rank result.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/4CBD596C1ADDDDFE8C92757D1BE29E5367479EF2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "Absorptionist",
+          "detail": "Achieve an A rank or higher and 100% Xel absorption rate result.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/8F6632CE4095C76BC6C4A721F8AAF795430E60D1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Mighty Collector",
+          "detail": "Score 10,000 points in total.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/6F369F6143D4FE7102F80CD69D26FA569555E39D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 56.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Mighty Hoarder",
+          "detail": "Score 100,000 points in total.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/329813687C2A0262D7A45194CE37280EE5B04806.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Mighty Millionaire",
+          "detail": "Score 1,000,000 points in total.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/3C645678883F4B75DD3EA8C11BB10E6EB0E32743.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "gold",
+          "name": "Brave the Gauntlet",
+          "detail": "Complete all themes in single-player Challenge Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/1BDB744761C0B376FCB75612EA42B1738F751CFB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "Boss Rush Mode Cleared",
+          "detail": "Complete Boss Rush Mode for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/99FC570CCD358FF0164F40234035116571AA360A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "gold",
+          "name": "Super Boss Killer",
+          "detail": "Complete Boss Rush Mode in less than 20 minutes.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08869_00_00062388B678667F0F5E4E286D1863173613AE7B5E/7DC73D085D687FEF9915D68D4528DFA33A5716A8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

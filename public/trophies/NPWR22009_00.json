@@ -1,0 +1,542 @@
+{
+  "generatedAt": "2026-12-15T02:29:04.052Z",
+  "npCommunicationId": "NPWR22009_00",
+  "npServiceName": "trophy",
+  "titleName": "Stray",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22009_00_005ACAB985A074B7CACA86D6017927613C768B4ABF/6A247B7255EF865DAEA44F8CA5CDBCAEC61DB6B8.PNG",
+  "definedTrophies": {
+    "bronze": 8,
+    "silver": 9,
+    "gold": 7,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 1,
+    "silver": 2,
+    "gold": 1,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Stray",
+      "detail": "Trophies for Stray",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22009_00_005ACAB985A074B7CACA86D6017927613C768B4ABF/6A247B7255EF865DAEA44F8CA5CDBCAEC61DB6B8.PNG",
+      "definedTrophies": {
+        "bronze": 8,
+        "silver": 9,
+        "gold": 7,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 2,
+        "gold": 1,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "All Done",
+          "detail": "Unlocked all trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22009_00_005ACAB985A074B7CACA86D6017927613C768B4ABF/2DDEA5BB9152D6AA6675EA39D8A055994348B66C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "silver",
+          "name": "A Little Chatty",
+          "detail": "Meow 100 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22009_00_005ACAB985A074B7CACA86D6017927613C768B4ABF/04BF66FCEAE615A2164DFC868EE1299D03E218F8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2022-07-23T12:29:32Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 57.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Cat-a-Pult",
+          "detail": "Jump 500 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22009_00_005ACAB985A074B7CACA86D6017927613C768B4ABF/125AAF0914B64B1CD8615B82E9BD6693C40D073F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 50.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "Productive Day",
+          "detail": "Sleep for more than one hour.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22009_00_005ACAB985A074B7CACA86D6017927613C768B4ABF/59331EB779C97123E6249DF893262F046246FE4C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Boom Chat Kalaka",
+          "detail": "Dunk the basketball.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22009_00_005ACAB985A074B7CACA86D6017927613C768B4ABF/07D398BCC9C28C2E134CF6E626972B0791EF0205.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "gold",
+          "name": "Can't Cat-ch Me",
+          "detail": "Complete the first Zurk pursuit without being caught.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22009_00_005ACAB985A074B7CACA86D6017927613C768B4ABF/2862930D8E12FA4142D61952F55B3161E8BE52AE.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2022-07-23T12:24:51Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "Sneakitty",
+          "detail": "Go through Midtown without being detected by the Sentinels.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22009_00_005ACAB985A074B7CACA86D6017927613C768B4ABF/F41B56F203B9E6274F070B97B4CF91A6AF34D0AC.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "No More Lives",
+          "detail": "Die 9 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22009_00_005ACAB985A074B7CACA86D6017927613C768B4ABF/4937754D3EE52175AE85BABECE700FDFE3910DC3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Scratch",
+          "detail": "Scratch the vinyl in the club.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22009_00_005ACAB985A074B7CACA86D6017927613C768B4ABF/90D1ED16D1CCF1D5B0AD63DC96C9C2E19E92A578.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "gold",
+          "name": "Pacifist",
+          "detail": "Complete the Sewers without killing any Zurks.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22009_00_005ACAB985A074B7CACA86D6017927613C768B4ABF/B76CCB0C20F9AEBB3D73B9CDE4A54D01215048C7.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "gold",
+          "name": "I am Speed",
+          "detail": "Complete the game in less than 2 hours.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22009_00_005ACAB985A074B7CACA86D6017927613C768B4ABF/1F532C4311C0AFBBFBB95E3624FA0C15771A0BF1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Missed Jump",
+          "detail": "Fall inside the city.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22009_00_005ACAB985A074B7CACA86D6017927613C768B4ABF/B1536DC2F85D5C1B01B4F1A83ACA3E2AFB443C56.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2022-07-23T12:08:26Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Not Alone",
+          "detail": "Meet B-12.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22009_00_005ACAB985A074B7CACA86D6017927613C768B4ABF/C8587F924C6E7678CAE97AC46B0F4EF41979C970.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2022-07-23T12:52:02Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 71.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Cat Got Your Tongue?",
+          "detail": "Have B-12 translate a robot.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22009_00_005ACAB985A074B7CACA86D6017927613C768B4ABF/2C073357DD7C801664CDB33335735ABB6148A4D4.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 64.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "gold",
+          "name": "Catwalk",
+          "detail": "Reach Midtown.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22009_00_005ACAB985A074B7CACA86D6017927613C768B4ABF/4E9FA24ED4BDB31380DF26ED839B82852A36E39F.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "Al-Cat-Raz",
+          "detail": "Go to jail.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22009_00_005ACAB985A074B7CACA86D6017927613C768B4ABF/2719CD319B1A9D11BB006468AED768102241D7BA.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "gold",
+          "name": "Eye Opener",
+          "detail": "Complete the game and open the city.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22009_00_005ACAB985A074B7CACA86D6017927613C768B4ABF/B6F753EB48C2A7247B5DAA274C3E5BA821AE4172.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "Meowlody",
+          "detail": "Bring all the music sheets to Morusque.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22009_00_005ACAB985A074B7CACA86D6017927613C768B4ABF/3E326D754968365A239DCC7DC82C954A4CED8D04.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Curiosity Killed the Cat",
+          "detail": "Wear the paper bag.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22009_00_005ACAB985A074B7CACA86D6017927613C768B4ABF/421AAC51353F6E9E237275729E20DBBF684836F6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Cat-a-strophe",
+          "detail": "Try to play mahjong with the robots.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22009_00_005ACAB985A074B7CACA86D6017927613C768B4ABF/4D92A106869B0F96505EDB0F82F5300B23996032.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "Cat's best friend",
+          "detail": "Nuzzle up against 5 robots.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22009_00_005ACAB985A074B7CACA86D6017927613C768B4ABF/CF9B14434ACC43E0E115CD77928FB3A778B73581.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "gold",
+          "name": "I Remember!",
+          "detail": "Gather all B-12 memories.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22009_00_005ACAB985A074B7CACA86D6017927613C768B4ABF/C73F1C01FD01297CE636747266E051DD9B3F75BF.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Télé à chat",
+          "detail": "Browse through all of the TV channels.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22009_00_005ACAB985A074B7CACA86D6017927613C768B4ABF/FBC53CB8EBD8B383AE4BB0804E68919E6A83845A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "gold",
+          "name": "Badges",
+          "detail": "Collect all badges.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22009_00_005ACAB985A074B7CACA86D6017927613C768B4ABF/CEE8F604FB6DAC012A862C56EF0C91A4D8D8B18B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "Territory",
+          "detail": "Scratch in every chapter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22009_00_005ACAB985A074B7CACA86D6017927613C768B4ABF/D8BF9F4D0E035CAD0433F4FB43B3ACECE6186C28.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

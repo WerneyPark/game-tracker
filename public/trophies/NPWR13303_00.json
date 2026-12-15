@@ -1,0 +1,762 @@
+{
+  "generatedAt": "2026-12-15T02:28:41.634Z",
+  "npCommunicationId": "NPWR13303_00",
+  "npServiceName": "trophy",
+  "titleName": "DRAGON BALL FighterZ",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/9C5B5BA05A8645EC48172B8A7274DA7AB11C3A91.PNG",
+  "definedTrophies": {
+    "bronze": 20,
+    "silver": 10,
+    "gold": 5,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 1,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "DRAGON BALL FighterZ",
+      "detail": "DRAGON BALL FighterZ",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/9C5B5BA05A8645EC48172B8A7274DA7AB11C3A91.PNG",
+      "definedTrophies": {
+        "bronze": 20,
+        "silver": 10,
+        "gold": 5,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Trophy Triumphant",
+          "detail": "Acquire all trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/F1AD80DF537135FF40BC0BA6B8E7EE7A4ED04F02.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Snake Way Sensei",
+          "detail": "Arcade - Complete the Snake Way Course.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/C0F6A5EC7762135AEB5F0FD1BB73C4E5E81BD61D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Extreme Gravity Guru",
+          "detail": "Arcade - Complete the Extreme Gravity Spaceship Course.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/42799BEEC677544DD85509B234EBFACD1EDF77A8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Hyperbolic Heavyweight",
+          "detail": "Arcade - Complete the Hyperbolic Time Chamber Course.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/5D71AFB8859DB359BDEA201500E828BE47737D48.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "gold",
+          "name": "Care to Become the next God of Destruction?",
+          "detail": "Arcade - Complete a course with an S Rank.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/F530C193427FAAB8D783C1037925CBD55D91C3C3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "I am Goku, the Legendary Super Saiyan!",
+          "detail": "Story - Complete the Super Warrior Arc.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/07BABBDF25E5819B24F9DAD07D2562A3546C4BE5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "Ho ho ho... What an Unexpected Thrill",
+          "detail": "Story - Complete the Enemy Warrior Arc.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/83FC9D3E8D2BC8D2E94EDB6F7B4DC0BB50277E27.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "My Appetite...Is Insatiable...!",
+          "detail": "Story - Complete the Android 21 Arc.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/50BA676D9702B631C3BDC50514D3C760A472EAE2.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Link Level 20",
+          "detail": "Story - Raise Link Level to 20.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/E5643FF90D16D97411364C23E3B7790D7BFFE6B8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "gold",
+          "name": "Link Level 40",
+          "detail": "Story - Raise Link Level to 40.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/2623BAF8BBFDB08DE1850BE91F1995645752BFCF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Bye-Bye Buu",
+          "detail": "Story - Defeat Clone Kid Buu.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/883BAC525D0B77BC0FE1836FC8A3248E65D10846.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Conversationalist",
+          "detail": "Story - Trigger a special conversation sequence.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/9CE7D201AA0A328E8FFF328625878B2572D172F9.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2023-02-20T00:32:27Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "To Test Myself, I Too Will Fight",
+          "detail": "Local Battle - Play a match.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/AB80B7F916847D39B0566262B19B3A18E3471AEC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Ladies and Gents, We Have a Winner!",
+          "detail": "Tournament - Emerge as champion.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/7A3E0BD164E100EB65B824C0982F4C0D49F4FBBB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Battle-Ready",
+          "detail": "Practice - Complete all battle tutorials.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/54346526E7B7F9297F7DEFDB9CEF9A6C233BFC68.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Practice Makes Perfect",
+          "detail": "Practice - Perform a combo that deals 5000 or more damage in Training Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/9B78D010FFF2CC33D56E56D7FA6860006DC24F27.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Don't Underestimate Earth!",
+          "detail": "Practice - Complete 30 Different Combo Challenges.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/15F8E30314D0CCD307E5B2EB3B28D1A9E64AF8B2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "The Power to Go Beyond the Super Saiyan!",
+          "detail": "Practice - Complete 100 Different Combo Challenges.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/588AAAC6C25C65FA3657872AA9DFA0C3CB6B2CB3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "gold",
+          "name": "Before Creation Comes Destruction...",
+          "detail": "Practice - Complete 200 Different Combo Challenges.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/30637147DB61C8223074D6DA93CD1ABD1CB086DA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Goku Isn't the Only Super Saiyan...",
+          "detail": "World Match - Play a Ranked Match.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/61D706E847157F1840D153B507A3D50CE35633D3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "You Can't Win This...",
+          "detail": "World Match - Play 10 Ranked Matches.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/588B7DB58BE4B0F47735C3C93428833BC1F51561.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "This Pain Will Make Me Stronger!",
+          "detail": "World Match - Play 20 Ranked Matches.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/2CFEBB7D78E445D45B751B1FC891AF761AC83E04.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "gold",
+          "name": "My Power Level is 530,000",
+          "detail": "World Match - Acquire 530,000 BP.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/8BAC436DA274C3AB73B1B9C2488072BD1F62EC40.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Casual Combatant",
+          "detail": "World Match - Play 10 Casual Matches.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/7CA7B5C0FB4A1CFEC3C0D256F1988D2BF68CE0B6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Arena Enthusiast",
+          "detail": "Arena Match - Play a match.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/1C19061DAB99181CBAC051F13A1D229659E2A7A6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "Arena Expert",
+          "detail": "Arena Match - Play 10 matches.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/E3B71C223DCE55960FCDF1BBF57A9FDC83DF80C3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Just Looking",
+          "detail": "Arena Match - Observe a match.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/D01FDFD75D0893E7530DCE9479F6671A61E14ABB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "It's Play Time!",
+          "detail": "World Match - Play a Casual Match.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/E35C385BBB56EA4C1FA4B3980AE4A8F7AB4367CF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "Lemme Play Too!",
+          "detail": "World Match - Play 20 Casual Matches.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/AE15E8469758720E8685D6F28BA95D4D8E6D4656.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Stamp of Approval",
+          "detail": "Replay - Use a Z Stamp while watching a Replay Channel.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/D545EB2A7225DE8B0CEC7A09B5B2476A3BBE33BA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "Deep Pockets",
+          "detail": "Acquire 5,000,000 Zeni throughout the course of playing.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/474BA11DE07C064397627A1D2986BCF2ADBE251E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "silver",
+          "name": "Arena Aficionado",
+          "detail": "Arena Match - Play 20 matches.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/171B1621CE8B72A41FFB1163615D787EC36CC8E1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "gold",
+          "name": "Set for Life",
+          "detail": "Acquire 20,000,000 Zeni throughout the course of playing.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/65FB58EB0463B34AFE2A2D61C64F4CB41A5FD468.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Millionaire",
+          "detail": "Acquire 1,000,000 Zeni throughout the course of playing.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/D291BC4D6586769F503389C489867E14183BDFC8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Yo, I'm Goku!",
+          "detail": "Complete a quest tutorial.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/F723548E6F804DD51FD845845E6B8873F09476DA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 64.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "silver",
+          "name": "Farewell, Tien...",
+          "detail": "Complete seven or more quest tutorials.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/C91D532A768E1A769822022D3B07969C20EC14A3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

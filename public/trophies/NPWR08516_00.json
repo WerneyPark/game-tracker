@@ -1,0 +1,1942 @@
+{
+  "generatedAt": "2026-12-15T02:28:51.586Z",
+  "npCommunicationId": "NPWR08516_00",
+  "npServiceName": "trophy",
+  "titleName": "Overwatch",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/0F7A155F3C419377AD2EF1FB4947B6A43617900E.PNG",
+  "definedTrophies": {
+    "bronze": 85,
+    "silver": 5,
+    "gold": 1,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 1,
+    "silver": 2,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Overwatch",
+      "detail": "Overwatch",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/0F7A155F3C419377AD2EF1FB4947B6A43617900E.PNG",
+      "definedTrophies": {
+        "bronze": 53,
+        "silver": 5,
+        "gold": 1,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 2,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Overwatch Platinum Trophy",
+          "detail": "Collect all other Overwatch trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/7F2F9E07EF07ED365018CA740488302F7132D8FD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "The Friend Zone",
+          "detail": "Play a Quick or Competitive Play game in a group with a friend.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/25BDC6FA424CC05ACFDBD8FE63B6851C0A19C3E8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "gold",
+          "name": "Centenary",
+          "detail": "Win 100 games in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/E54F43466164FDB2D2D694657DF0DE1C6F69FCFB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Level 10",
+          "detail": "Earn 10 battle pass tiers.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/2B8A67E9967DF124AB1FD84F0FAB95E5082DEBF4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 52.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Level 25",
+          "detail": "Earn 25 battle pass tiers.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/6FC1089D79F02E6054FE3B89C66FA5EDB194C376.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Level 50",
+          "detail": "Earn 50 battle pass tiers.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/CDD52270E05503AF260EC9155F0958A1D6594691.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "The Path Is Closed",
+          "detail": "Destroy 3 of Symmetra's Teleporters in a single Quick or Competitive Play game.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/B44484048D55510B4F53CEC79F479DE3D5D73E11.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Survival Expert",
+          "detail": "Use health packs to heal 900 health in a single life in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/32DDF6BACB6017CF35190C4E4C22B505AB9FBA14.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Decorated",
+          "detail": "Complete 50 challenges.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/8B52C4693FAB3336089DCD078476C0A9D9D22ABE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2022-10-09T01:00:50Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 60.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Blackjack",
+          "detail": "Earn 21 endorsements.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/B283E01D1D466FCBF089C5D581B74FAEE96DA96B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Decked Out",
+          "detail": "Collect 50 unlocks for a single hero.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/D68AA80ADA2FA8DC88423B5C2001325CE0A4C09D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Die Die Die... Die",
+          "detail": "Kill 4 enemies with a single use of Reaper's Death Blossom in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/FE5281F54942D9E78DCC30A89EF6C1FA6AE0AA64.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Slice and Dice",
+          "detail": "Kill 4 enemies with a single use of Genji's Dragonblade in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/D971FEA28C5427CDF65D562F908491172A9FED5B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Their Own Worst Enemy",
+          "detail": "Kill 2 enemies with a single use of Genji's Deflection in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/63429B43DDFF7C727D6D54B33B6856EE44A075F7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Waste Not, Want Not",
+          "detail": "Get 3 solo kills with a single clip of Reaper's shotguns in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/4D443C0D4DBB769EA205DFC58C2F85A1CE76F5EC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Gotcha",
+          "detail": "Kill an enemy that is hindered by Flashbang with a headshot as Cassidy in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/9DFEB73E34CBAD53FD49EF66EF283A65D141890E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "It's High Noon",
+          "detail": "Get 4 killing blows with a single use of Cassidy's Deadeye in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/9040675FB0C8C651359A62DDAAE7DB12CD646B26.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Death From Above",
+          "detail": "Kill 4 enemies in a row without touching the ground as Pharah in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/165BDC624DA9FDBD64100F48032CBF59CA98C2B0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Clearing the Area",
+          "detail": "Knock an enemy to their death using Pharah's Concussive Blast in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/601935B5A3F1CB02C4A0790BF027D11DA8A64E1B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Rocket Man",
+          "detail": "Get 2 killing blows with a single use of Soldier: 76's Helix Rockets in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/469AC64F8B7601153DC82F57B45E4D11E2815932.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Target Rich Environment",
+          "detail": "Kill 4 enemies with a single use of Soldier: 76's Tactical Visor in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/58965ED9985A23976273D0268DA96956609ABBD5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Total Recall",
+          "detail": "Recover 400 health using Tracer's Recall without dying in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/68A5DB7714FC70AE423DA2CDCEEFB08399F9D498.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Special Delivery",
+          "detail": "Stick 4 of Tracer's Pulse Bombs onto enemies in a single Quick or Competitive Play game.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/D6C03924261FE19D826515F6B210632E03927951.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Triple Threat",
+          "detail": "Kill 2 enemies in each of Bastion's configurations without dying in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/395B7CFE3D1D099FF3C1A2B7C11AD16AD54AE926.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Incoming!",
+          "detail": "Kill 3 enemies with a single use of Bastion's Configuration: Artillery in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/A9C0E14E8D8C56EE370A657B69A859D6ACDA01AE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Simple Geometry",
+          "detail": "Get 3 killing blows with a single use of Hanzo's Storm Arrows in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/E938509A259D6F3750E9287B8B8EA0313C676979.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "The Dragon Is Sated",
+          "detail": "Kill 4 enemies with one of Hanzo's Spirit Dragons in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/281C5BFB5C26A1AA88D28890D9BEF92C635019A9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Mine Like a Steel Trap",
+          "detail": "Knock an enemy into your Steel Trap using Junkrat's Concussion Mine in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/C993E435AB6F19398A7840C8B751E661F87A567A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Roadkill",
+          "detail": "Kill 4 enemies with a single use of Junkrat's RIP-Tire in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/6EA40358A81892E0F04DCD764780445320EE99C8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Ice Blocked",
+          "detail": "Block 1000 damage with a single use of Mei's Ice Wall in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/2A0E2B681266E55AE7EFFA1271E68C8DF0ED202F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Cold Snap",
+          "detail": "Freeze 4 enemies at once with Mei in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/2F754650AF20B6CC61F83A91633FC90F23268F48.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Raid Wipe",
+          "detail": "Kill 4 enemies during a single use of Torbjörn's Molten Core in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/3298B8CF74294177E2D8E713AE62B632977589F7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Armor Up!",
+          "detail": "Absorb 500 damage with Torbjörn's Overload without dying in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/1ACE311A5D3DE3D7C28F0723E0B522ACEC8A12A4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Did That Sting?",
+          "detail": "Kill 4 enemies using Widowmaker's Venom Mine during a single Quick or Competitive Play game.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/16BED06B53AB0B8950D429ADB0717622299DA009.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Smooth as Silk",
+          "detail": "Kill an enemy with a scoped headshot while airborne as Widowmaker in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/D8C42C9279E9ED0FA4D2B05566F05AD8A3DB5E4A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Shot Down",
+          "detail": "Prevent 1250 damage with a single use of D.va's Defense Matrix in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/EE6CE22E7A85C34BAF495F5B4DF156AE378C28A9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Game Over",
+          "detail": "Kill 4 enemies with a single use of D.va's Self Destruct in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/EB5CCE9D61FD7B35F17C5A14E84D3156CE96AB3E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "I Am Your Shield",
+          "detail": "Block 7500 damage with Reinhardt's Barrier Field without dying in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/49A6EC3DF642677A5EEA71EBC8EB664119A5A0F1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Storm, Earth and Fire",
+          "detail": "Land Reinhardt's Fire Strike and Charge after an Earthshatter stun in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/7CF511F37792426470EB798334790139762E8E9A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Giving You the Hook",
+          "detail": "Interrupt an enemy ultimate ability with Roadhog's Hook in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/4294914AB86286BB58135FA23DEE7DD006C436C8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Hog Wild",
+          "detail": "Knock 2 enemies to their deaths with one use of Roadhog's Whole Hog in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/E3BC0C7614C1031D5B3614A8952A00CB10C9B2FB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Mine Sweeper",
+          "detail": "Destroy 10 turrets or traps using Winston's Tesla Cannon without dying in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/ED0FC38022050CDA34741B9A72C3EC4C63CBF270.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Anger Management",
+          "detail": "Damage 5 enemies during a single use of Winston's Primal Rage in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/792046A1C2B6084AFFB3E3927F07A0E7BB831C14.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Power Overwhelming",
+          "detail": "Keep Zarya's particle cannon above 70 power for 60 seconds in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/CE1ABD04AB567F061F13AE242EB894BA2F96E676.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "The Power of Attraction",
+          "detail": "Capture 4 enemies in a single use of Zarya's Graviton Surge in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/C18812569072C37F50D1EE9139A8D1242155BF0E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "silver",
+          "name": "Undying",
+          "detail": "Get a 20 player kill streak in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/199448A850BDAA3EEF63FB40F08C3702AED25BAE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "The Floor Is Lava",
+          "detail": "Get 3 killing blows while wall riding as Lúcio without dying in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/D45AACDAC6FED5DD9CF1B477947A7937EBFD6DC6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Supersonic",
+          "detail": "Block 900 damage with a single use of Lúcio's Sound Barrier in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/817FD402C50B295331161516B26FAA9EF6884306.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "Group Health Plan",
+          "detail": "Restore 150 health for 4 allies without dying as Mercy in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/D1F2181ECFFD319037A3A570AC7A33AF697F60B8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "Huge Rez",
+          "detail": "Resurrect 5 allies without dying as Mercy in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/3381289AC87FE29F32D210E21D051A9232BA33AF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "The Car Wash",
+          "detail": "Hit an enemy with 3 beams simultaneously as Symmetra in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/17E07054965BA777ABD2712FECA114D153EDC823.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "Huge Success",
+          "detail": "Teleport 15 allies in a single Quick or Competitive Play game as Symmetra.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/F995157EE7B0A862F41979253DA35DF72943BE0D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "Rapid Discord",
+          "detail": "Get 4 kills or assists with Zenyatta's Orb of Discord within 6 seconds in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/4A0D100A4AC303827C651869C1CA3B2CEBB223F7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "The Iris Embraces You",
+          "detail": "Restore 1250 health with a single use of Zenyatta's Transcendence in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/202AD6D1E44CC313787786CD557BBDF6BF07AB83.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "bronze",
+          "name": "Lockdown",
+          "detail": "Win a game of Assault Maps on defense without losing the first objective.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/13D3530453E42BCDCCDF73B283A8C3C6DF96E9E0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "silver",
+          "name": "Double Cap",
+          "detail": "Capture both objectives on a game of Assault Maps without dying.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/9B4E8E079D2B97AD2BEFA915DA4A6835DEEA2A5A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "Escort Duty",
+          "detail": "Push a payload 100 meters without leaving it in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/843572BCFB194AF2DF444450FD858EE68E4E4020.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "silver",
+          "name": "Can't Touch This",
+          "detail": "Prevent the attacking team from touching the payload for 1 minute in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/E45CD2F89CFD20F72B9F353CB83A7A8A216A0801.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2022-10-09T01:06:33Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 59.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "silver",
+          "name": "Shutout",
+          "detail": "Win a Control map without the enemy capturing an objective in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/9B5880777E7E3D0724658092B448F3DF388339B2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2022-10-09T00:14:46Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 59,
+          "type": "bronze",
+          "name": "World Traveler",
+          "detail": "Win a Quick or Competitive Play game on 12 different maps.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/F50BD7302586D91114944F7553F726BBEF690CB7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Overwatch",
+      "detail": "Overwatch",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/460C12F440421F9C648A358EB129D477F770D25B.PNG",
+      "definedTrophies": {
+        "bronze": 12,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 60,
+          "type": "bronze",
+          "name": "Naptime",
+          "detail": "Interrupt an enemy ultimate ability with Ana's Sleep Dart in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/0C008F0BE4BCC7685069457F0BA5AA82D6858827.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 61,
+          "type": "bronze",
+          "name": "Enabler",
+          "detail": "Get 4 kills or assists with a single use of Ana's Nano Boost in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/0FE7FAB5D8893F738FFE8832324D0F160C04B458.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "bronze",
+          "name": "Hack the Planet",
+          "detail": "Weaken an enemy that would have dealt lethal damage to an ally using Cyberspace in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/45B33D26B51B29F9B7EFA19F94CEEF2247F029B2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 63,
+          "type": "bronze",
+          "name": "Power Outage",
+          "detail": "Hack 5 enemies at once as Sombra in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/51076116C71CFA2F5ED50926EB87A4401E78A680.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 64,
+          "type": "bronze",
+          "name": "Terrable Terrable Damage",
+          "detail": "Kill 3 enemies with a single use of Orisa's Terra Surge in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/7C1C580CF0A1BBEB656C6CC621E01CBEFB4491B4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 65,
+          "type": "bronze",
+          "name": "Tip Of The Spear",
+          "detail": "Knock an enemy to their death using Orisa's Energy Javelin in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/BBFAEA50D95E9DA5F6C8493D4BA4DF8CA5E174F5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 66,
+          "type": "bronze",
+          "name": "Power Punch",
+          "detail": "Slam 3 enemies into a wall with Doomfist's Empowered Rocket Punch in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/65ABE3A37A10F6FD8447826AA66659CA2C02C5FD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 67,
+          "type": "bronze",
+          "name": "Cratered",
+          "detail": "Hit 4 enemies with a single use of Doomfist's Meteor Strike in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/B0710205A41ED048EEBBF5773A418BE1E16F7CB3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 68,
+          "type": "bronze",
+          "name": "Antipode",
+          "detail": "Hit 6 targets simultaneously with Moira's Coalescence in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/F81C691439FBE2D5CDD9ACA80112709276F285A4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 69,
+          "type": "bronze",
+          "name": "Simple Trigonometry",
+          "detail": "Fully deplete both types of Moira's Biotic Orb without dying in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/1D2D43A2BCA35BE4E9A85BF793BC0A879A41D689.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 70,
+          "type": "bronze",
+          "name": "Grounded",
+          "detail": "Kill an airborne enemy with Brigitte's Whip Shot in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/F2506890164A11883D4DD1644C879B919D9AEA4A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 71,
+          "type": "bronze",
+          "name": "Excuse Me",
+          "detail": "Kill an enemy hero with Brigitte's Shield Bash in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/E32993AF33820DCA809817F4C7D349F03168559B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "Overwatch",
+      "detail": "Overwatch",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/19407539BEAA0D75EFBEF83927C887FBAEEC03DC.PNG",
+      "definedTrophies": {
+        "bronze": 11,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 72,
+          "type": "bronze",
+          "name": "Adaptation",
+          "detail": "Absorb 1250 damage with Wrecking Ball's Adaptive Shield without dying in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/97A8860130B9B4CE0827EDCA006176D116B49977.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 73,
+          "type": "bronze",
+          "name": "Strike",
+          "detail": "Roll through 4 enemies within 2 seconds as Wrecking Ball in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/532D0B90134818909D63288F4AE9CA7018BCA44E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 74,
+          "type": "bronze",
+          "name": "Served Up",
+          "detail": "Get a killing blow as Ashe on an enemy knocked into the air by B.O.B. in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/AE2658EDC7C8C3D80D9B7F46E3FCCBFE969A140C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 75,
+          "type": "bronze",
+          "name": "Short Fuse",
+          "detail": "Kill an enemy by shooting Ashe’s Dynamite from at least 30 meters away in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/0B5730A623BDF9F241901F07B4778AEE36689217.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 76,
+          "type": "bronze",
+          "name": "Window of Opportunity",
+          "detail": "Amplify 2000 combined damage and healing without dying as Baptiste in Quick or Competitive play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/D8F264B0F61B6F164B7DEBD71210F8C91D31446B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 77,
+          "type": "bronze",
+          "name": "Stand By Me",
+          "detail": "Prevent 4 unique deaths with a single use of Baptiste's Immortality Field in Quick or Competitive play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/79B522EDB8E75CDE573AA3B66B8E4243A245558E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 78,
+          "type": "bronze",
+          "name": "Event Horizon",
+          "detail": "Get 3 killing blows during a single use of Sigma's Gravitic Flux in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/DF3B6F9E5166605E3E4953AAB9E8681BE6CAD369.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 79,
+          "type": "bronze",
+          "name": "Conservation of Energy",
+          "detail": "Gain 350 shields with a single use of Sigma's Kinetic Grasp in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/ABDF4B21D7CA2D00379A7AB252FBFDEB09A71769.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 80,
+          "type": "bronze",
+          "name": "Focused",
+          "detail": "Earn 2 killing blows with a single use of Echo’s Focusing Beam in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/62F4A72E4EAC5DA43D189F35E1F473D5A2ECEC89.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 81,
+          "type": "bronze",
+          "name": "Adaptability",
+          "detail": "Use 2 other heroes’ ultimates without dying as Echo in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/1CC5F32B365FADE3F4350966AA2DD529182B0021.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 82,
+          "type": "bronze",
+          "name": "Purified",
+          "detail": "Cleanse 5 negative effects with one use of Kiriko's Protection Suzu in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/83AF923CFF2B2DD97D555E2598D5EA1A445619D4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "name": "Overwatch",
+      "detail": "Overwatch",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/0C0FB8A0865EBD6F9DC88E585A2FB24E90EF62A5.PNG",
+      "definedTrophies": {
+        "bronze": 9,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 83,
+          "type": "bronze",
+          "name": "Yokai",
+          "detail": "Restore 1500 health and land 5 critical hits without dying as Kiriko in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/486EDDB84D5CAD56FB58332B7644A6FAAF49115F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 84,
+          "type": "bronze",
+          "name": "On The Move",
+          "detail": "Kill an enemy with a charged Railgun headshot while sliding in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/F550DB8DAE0E144FA026ADC0184C9896716E8060.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 85,
+          "type": "bronze",
+          "name": "Taking Charge",
+          "detail": "Get 4 killing blows with a single use of Sojourn's Overclock in Quick or Competitive play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/C0591862501B40D154C1F0BF6488869FA7B76F80.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 86,
+          "type": "bronze",
+          "name": "Adrenaline Junkie",
+          "detail": "Have 7 of Junker Queen's wounds active on enemies at the same time in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/1D76F10FA756F3EAFA4C50BF80374977FF1F3F31.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 87,
+          "type": "bronze",
+          "name": "Coup De Gracie",
+          "detail": "Use Junker Queen’s Jagged Blade and Carnage to pull and kill an enemy in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/31EDD52CD39E63268690D3D070CA0DFA6B6B1E7C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 88,
+          "type": "bronze",
+          "name": "Any Means",
+          "detail": "Eliminate 3 enemies in a single use of Ramattra's Annihilation in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/CDB24BA762E6D9DB37E44AC50A5FAD4072C38729.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 89,
+          "type": "bronze",
+          "name": "Incomparable Pain",
+          "detail": "Block 300 or more damage and survive in a single use of Nemesis Form in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/93F03E7C89F4CDE27D4369791F1B70ABE39C5432.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 90,
+          "type": "bronze",
+          "name": "Giving Tree",
+          "detail": "Restore 1200 health with a single use of Lifeweaver's Tree of Life in Quick or Competitive Play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/7E964827EF2B492557D6B4A7A5071DA1311D71D9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 91,
+          "type": "bronze",
+          "name": "Life Weaving",
+          "detail": "Prevent 3 deaths using Lifeweaver's Life Grip without dying yourself in Quick or Competitive play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR08516_00_001AE9FF0FAAF27A158B0F4BFB3278F58708E28EE7/D2A443CF5B73112C798AD6EE630A527F3B1A1B53.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

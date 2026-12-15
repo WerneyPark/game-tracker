@@ -1,0 +1,1002 @@
+{
+  "generatedAt": "2026-12-15T02:29:31.341Z",
+  "npCommunicationId": "NPWR16560_00",
+  "npServiceName": "trophy",
+  "titleName": "Crash™ Team Racing Nitro-Fueled",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/81DBB28E72619BBDF7525F720738EC18E2E1DDFD.PNG",
+  "definedTrophies": {
+    "bronze": 35,
+    "silver": 10,
+    "gold": 2,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 25,
+    "silver": 1,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Crash™ Team Racing Nitro-Fueled",
+      "detail": "Crash™ Team Racing Nitro-Fueled Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/81DBB28E72619BBDF7525F720738EC18E2E1DDFD.PNG",
+      "definedTrophies": {
+        "bronze": 35,
+        "silver": 10,
+        "gold": 2,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 25,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Woah!",
+          "detail": "Earn all the other trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/A53FE3223C31D41DE6C88CA14D0D0EAE89BA4DD9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Off to a Good Start",
+          "detail": "Win your first race in the Adventure Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/6B3570DD639CDDDA276DF2E5203BCADFD1020376.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-06-21T02:36:48Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 52.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Crazier than the Ripper",
+          "detail": "Win against Ripper Roo in the Adventure Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/EF2B600117873EFCFAA69DD55C46F076F88E9C19.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-06-21T03:15:00Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Me Fast, You Slow",
+          "detail": "Win against Papu Papu in the Adventure Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/69268ECEE4F63673E3AF8B8C5CFEC7A0FABE4BA8.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-06-23T01:22:50Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Komodone",
+          "detail": "Win against Komodo Joe in the Adventure Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/FCFA15E99FE914DECDEF8FF1B71C1E1D7EE8C32D.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-06-23T20:45:21Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Why don't you get a job?",
+          "detail": "Win against PinStripe in the Adventure Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/29EAD7135E21822E9F064086744D9442CA023423.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-06-24T01:33:59Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "Interstellar Challenge",
+          "detail": "Win against Nitros Oxide in the Adventure Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/BD8F2B9AF9C200865EC586CD92FD8819EA1846C2.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-06-24T01:44:19Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "gold",
+          "name": "Galaxy's Fastest",
+          "detail": "Defeat Nitros Oxide in the Adventure Mode once and for all.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/F016C4A6D55BE5677BA27592CB22858B068A088C.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Arena Explorer",
+          "detail": "Complete a Crystal Challenge in the Adventure Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/BC99B5382ADE3CEB736980FFA960262A5FAB0878.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-09-29T02:00:08Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Spare Change",
+          "detail": "Win a CTR challenge in the Adventure Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/C2731C11C78AC1D09EF26AC60B5CFFAF627F87A0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-06-23T00:32:13Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Sprinter",
+          "detail": "Win a Relic Race in the Adventure Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/1E7AFFE908CFB939E00A9865FFE35E6361571F9A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-06-23T01:28:25Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Booyah, Grandma!",
+          "detail": "Win a Cup Race in the Adventure Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/CA681C479F60DEA4A201FA40DD8D76B37BE8E6F6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Relic Collector",
+          "detail": "Earn all the Relics in the Adventure Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/71696E3DFC2E036CCAABEF4D534ADE61CF4DB98B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "Gem Collector",
+          "detail": "Earn all the Gems in the Adventure Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/6DA0786067C2838A04747A0168295C9DCF5119AF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Token Collector",
+          "detail": "Earn all the CTR Tokens in the Adventure Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/8960596734F7DF1FCA8629520F132C8CDF02EA42.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Photo Finish",
+          "detail": "Win a race with less than 0.3 seconds between you and the second place.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/B1ED43003089FB44AEB0624436FC5280E8267E51.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-06-21T02:36:50Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "BOOM!",
+          "detail": "Hit two opponents with a single Bowling Bomb.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/FE8ED70DD62752FB82B75261CB38ED6D68CE3644.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-06-21T01:54:19Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Super Boost!",
+          "detail": "Do a Super Boost.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/9547F60FAE266D2794FE903FB7405DCBE1B70065.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-06-21T01:55:23Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Expert Dodger",
+          "detail": "Win a boss challenge without getting hit by any of the boss' Power-Ups.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/3DDF2ED6814DA61413DD3B7C112F87EB8642868A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-06-23T01:22:50Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Drifter",
+          "detail": "Drift 15 Times in a row during a race.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/F4C7D619786FF1E2CAD015BB4472F7DFE2AED422.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "Master Drifter",
+          "detail": "Successfully use all three Turbo Boost charges 5 times in a row during a race.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/A948564599CF8318643716DCC18A6366B58AADA7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Burning Rubber!",
+          "detail": "Drift Boost a total of 500 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/4529771A8E101A34C59B33DBF1235B145DD7B13F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-06-21T02:17:53Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "Yeeee HAW!",
+          "detail": "Complete the Adventure Mode on the Hard difficulty.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/D1C019EB862E3BA279CCB4958EAC35DF0B94521D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Hyper Speed",
+          "detail": "Finish first when you were last on the final lap.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/BCB005178C18DD16DEF8C2037CCEB51AD11F6BB8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Rear-viewed",
+          "detail": "Block an incoming missile with all of the following Power-Ups: Beaker, Crate, Bowling Bomb.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/A444FE472C503B7A79477A251D669483494A694C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "The New Time-Master",
+          "detail": "Beat all of Nefarious Tropy's times in Time Trial Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/B55E1CA194A51D9723C3899090A9512F847A1A99.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "gold",
+          "name": "Gasmoxian Slug",
+          "detail": "Beat all of Nitros Oxide's times in Time Trial Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/212B4B3E3C172FE49238FD90C10533ED2D19FBF9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Natural",
+          "detail": "Win a race without using any Power-Ups.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/50184FD786D02149A5749C65363821F3217A1697.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "Nitrostalgia",
+          "detail": "Finish first on all tracks. (CTR & CNK)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/665C8E40CC4B50E6A2CD127E8A2EDD48BA7DFC91.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Can't Hide From Me",
+          "detail": "Successfully land all three missiles from a Triple Missile Power-Up.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/E5ADC29E23F39B9822AC86D517CFBB7849BA6CE8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-06-22T01:35:15Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 66.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Weapon Technician",
+          "detail": "Use every Power-Up once. (Race & Battle Arena)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/E19A40D4B9B4A993FD58C459A6011BC3451BDA1D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-12-28T12:09:27Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Dungeon Vaulter",
+          "detail": "Use the shortcut in Cortex Castle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/DF36A52A1D7C56FEB8864388AFE853ED14CB2D50.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-06-23T20:49:34Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Arctic Hurdler",
+          "detail": "Use the shortcut in Polar Pass.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/C8144442B27079F410C221CB7EF2E1C179D1CEBE.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-06-22T00:12:54Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Winter Time Off-Roading",
+          "detail": "Use all of Blizzard Bluff's shortcuts in the same race.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/0B8FD42768567ADE512968FC69B1167A73F3B464.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Pyramid Parkour",
+          "detail": "Use all of Papu's Pyramid's shortcuts in the same race.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/2BD8BE6E33DEA20FDA9988C9A4EC8E4733558B97.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Puddle Hopper",
+          "detail": "Use the shortcut in Crash Cove.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/19EC99EB0C4239E60EBAB9073EDDA152A41A9416.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-06-21T01:20:04Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Half-Pipe Karting",
+          "detail": "Use the shortcut in Sewer Speedway.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/9FBFE20D8FFA7DB345BEC69225C06EF7F2961C82.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-06-21T02:55:51Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Let me in!",
+          "detail": "Use the shortcut in Tiger Temple.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/9D8FB46C7C4578D7D01C90A82F22727A3D238C10.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-06-21T01:24:02Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Minekarting",
+          "detail": "Use the shortcut in Dragon Mines without being crushed.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/B27B04D74409D3FF27B8F57AEC69A92EFA74599E.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-06-23T01:42:01Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "I know the way!",
+          "detail": "Earn all the shortcut trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/02E03416EE15B1ED0F8CFD008DC80AF4F9D0A543.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Juiced Up!",
+          "detail": "Use all Juiced Up Power-Ups once. (Race & Battle Arena)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/79B4344240917BB20CDF14DDF7A2C0791863001C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-12-28T12:47:48Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "silver",
+          "name": "Unstoppable",
+          "detail": "Sustain your boost for a whole lap.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/186D6E5CE3558620E434863AEC458395910262E9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "The Dominator!",
+          "detail": "Win a match in every type of Battle Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/3261CF89CFEC34B2271BCB5799953BAD3CF9D333.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Get off me!",
+          "detail": "Free yourself from a TNT crate.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/257545BF0A9A0A78D589F11BFA62B71A9A04D801.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-06-21T01:19:39Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Alchemist",
+          "detail": "Directly hit an opponent with a thrown Beaker Power-Up.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/22B6B4B23F1325D02B2E47B98DA36307A7D88300.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-11T19:42:39Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "That's How I Roll",
+          "detail": "Customize your ride.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/5C0C7E4083DAC5FC056418CA762AE1EE6486D795.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-06-21T01:40:07Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 70
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "silver",
+          "name": "Is everyone here?",
+          "detail": "Unlock all characters from the original roster.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/DC2EA838C5E035F770478EA3F109CDD57A923672.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Oh, Shiny!",
+          "detail": "Complete all Crystal Challenges. (CTR & CNK)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16560_00_0007A02C97951137CEE4D2A048FD1C00709B5FB59B/66929F8AD8A1D8BDE53C280500B6CA387A3A38FB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

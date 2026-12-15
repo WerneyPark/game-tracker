@@ -1,0 +1,802 @@
+{
+  "generatedAt": "2026-12-15T02:28:37.325Z",
+  "npCommunicationId": "NPWR23624_00",
+  "npServiceName": "trophy",
+  "titleName": "FIFA 22",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/66DCECE27B16E28FB319080E482C8305617118C5.PNG",
+  "definedTrophies": {
+    "bronze": 24,
+    "silver": 9,
+    "gold": 4,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 5,
+    "silver": 3,
+    "gold": 1,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "FIFA 22",
+      "detail": "FIFA 22",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/66DCECE27B16E28FB319080E482C8305617118C5.PNG",
+      "definedTrophies": {
+        "bronze": 24,
+        "silver": 9,
+        "gold": 4,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 5,
+        "silver": 3,
+        "gold": 1,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Trophy Hunter",
+          "detail": "Unlock all other trophies (excluding additional content trophies)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/E7DA58C68FE4B43905E48E09BCA85009790A35F1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Volta's best",
+          "detail": "Reach 90 OVR with your Avatar in VOLTA FOOTBALL",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/281DCBBEA8B8EEA0BAA4193BD8DFC341924C2C64.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Teamwork works",
+          "detail": "Win a VOLTA SQUADS match with 3 friends",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/9953E923D86D8C3A81E9DB4EA3654834C378764F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Fresh Fit",
+          "detail": "Change an item in the \"Outfits\" tab",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/1EDD0F607FEBA0DE0B6909A565D686D2664E6421.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "gold",
+          "name": "Full wardrobe",
+          "detail": "Unlock 50 different vanity items",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/DC20CFC888141B8FAF951CA331F1689F30AF4A8B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Shop till you drop",
+          "detail": "Purchase an item in the VOLTA Store",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/C421068906F54C165B135AA010E0FF4598DF4598.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "On the way up",
+          "detail": "Reach Level 7 in a VOLTA Season",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/1AD99B8327647F93900A9E0DDDB1F73B77BF71B6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Dead-ball specialist",
+          "detail": "Score a goal from a Free Kick",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/6A1C10E4D42A5DC769E872ED4E9D4196A9D0ABC9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2022-12-08T01:07:19Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Intuition and Execution",
+          "detail": "Win a penalty shoot-out without missing",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/20EDBC9C0C137BCE916811BCCDA871869A7899C0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Training Addict",
+          "detail": "Complete all Main Menu Skill Games",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/F95D2BBE7564AD0ECFFBE7D9F9E797A2F7F731DD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Clinical finish",
+          "detail": "Score a goal from a cross when using Player Lock",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/B37513B27D512C4BBE5DC98826667086EEA0E187.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Bring it on",
+          "detail": "Play a single player match with the Competitive Master Switch turned On",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/88A5E3058B453F03B6C35279E3E3C8D948123BEA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Squad Building Curriculum",
+          "detail": "Complete 10 Squad Building Challenges in FIFA Ultimate Team",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/665D51BC3337F4ED14AB7809C4D1F67B302E782A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Define the Meta",
+          "detail": "Create your own custom tactic in FIFA Ultimate Team",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/B47DEFC9483F85E46B09DBC1EA88A9C6366043B0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "My House, My Rules",
+          "detail": "Play a game using any House Rule in FUT Friendlies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/0C2EEAC960523D8A3E9BDA1B78A624D0C6679608.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Bus Parking Simulator",
+          "detail": "Keep 10 clean sheets in FUT Squad Battles",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/86D314EFA50522A18F1A227109ED9F5E653790F4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "gold",
+          "name": "Club Icon",
+          "detail": "Reach 200 club appearances with a player in FIFA Ultimate Team",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/1318FE261567818745808F07F8D6B8D2D7E54A7C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "Point to Prove",
+          "detail": "Earn enough FUT Champions Qualification Points to qualify for FUT Champions Play-Offs",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/FB8E53B4391E71F574D27BFBFAD3217841948E96.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Be My Guest",
+          "detail": "Win a Co-Op game in Online Friendlies Public Matchmaking in FIFA Ultimate Team",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/587B310A93F63E60D4337C100BCA33C29E4653C1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Friends for Life",
+          "detail": "Win 10 Co-Op games with online friends in FUT Squad Battles or FUT Division Rivals",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/A2FDE1D82BD6DDC34007DDB5AA6300A88D5208D2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "Winning Mentality",
+          "detail": "Gain a winstreak in FUT Division Rivals",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/9B4C70207CFCD83BFE4B0080C0A50D30392B918C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "True Grit",
+          "detail": "Reach Milestone 1 in a FUT Division Rivals Season",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/78EF5008668D4CE9ED8EA9A23731ECE5F958455E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "gold",
+          "name": "Design and Conquer",
+          "detail": "Win 1 Division Rivals match with 4 different Pitch Trophies equipped in your FUT Stadium",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/F0DDDE92DE5B910DA2D32949D102D796AF94F3E9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "Best Seats in the House",
+          "detail": "Equip a customization item in each of the Stands customization slots of the Tier 3 FUT Stadium",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/BA86455B7815881904CD743A3CDFE2F29B548382.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "Tactical Mastermind",
+          "detail": "Unlock all the traits within a skill-tree in Pro Clubs",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/096167572750AB695AB70B63236832B0713FEBF1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Dream Debut",
+          "detail": "Complete and win your first Pro Club Seasons league match",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/8A3A2FA6A633FAAEE0A0AFDE9471E7A332B3925D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Our Club, Our Rules",
+          "detail": "Play and Complete a Cup House Rules Match in Pro Clubs",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/C9B5C63258412469E812C7B0F95CC84C501C89F3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "silver",
+          "name": "Maestro",
+          "detail": "Unlock a Speciality in Pro Clubs",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/BDBD46B6450063BBC8CDE11FA10F512045B1B446.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "Trust the process",
+          "detail": "Jump into a Sim match in Career Mode and win it.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/9A83FD54AEF0773B86B2AFE043B242DA79215CF2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-02-19T05:22:59Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "Total Football",
+          "detail": "Successfully convert a player to a new position in Career Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/2B651713FEACADB3E3BDD8433593E126C004ED86.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-02-20T02:06:02Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Favorite One",
+          "detail": "Achieve Top Manager Rating Values with your current player",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/F31B7863BDD33491B334924E3E829563EBB9979E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2022-05-05T02:56:43Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Objective Driven",
+          "detail": "Complete a total of 30 objectives across all matches",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/4F09694314FFD46B79F7AD26195A8741034516D9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2022-06-04T22:21:00Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Newcomers",
+          "detail": "Play a season with a newly Created Club",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/3E49D1BF3F77B080131D221E392EBFD8DE041890.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-02-21T05:32:18Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "silver",
+          "name": "Maxed Out",
+          "detail": "Reach Level 25 in the Player Career",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/A8F3C90F0535648E41CAF8AB53A9952F27F2413C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2022-12-10T03:50:42Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "True Challenge",
+          "detail": "Complete 10 enhanced objectives across all matches",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/8F946DF4298399993C0980C8D4BB215D878A3916.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2022-06-04T22:48:02Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "gold",
+          "name": "European Glory",
+          "detail": "Win the UEFA Champions League Final",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/8144B39210E6AEED4F9E49054AACA4C9C2689986.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2022-12-10T03:50:31Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Winner Stays",
+          "detail": "Play 5 H2H matches with a friend in Kick Off",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/3D0F552911FCD068EEB919A203F7CEF8007833D4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Passion",
+          "detail": "Play a women's International football match",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23624_00_0071B23B44E1AFAA039FD5FEFC66050A35717B1F19/C6659812897E180CC58022FF66BAB1D50C20C744.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

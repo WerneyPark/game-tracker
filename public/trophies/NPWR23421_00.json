@@ -1,0 +1,1382 @@
+{
+  "generatedAt": "2026-12-15T02:29:35.240Z",
+  "npCommunicationId": "NPWR23421_00",
+  "npServiceName": "trophy",
+  "titleName": "Godfall",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/B9DEDD50C045874233F2285BCCC7B7F5A052F732.PNG",
+  "definedTrophies": {
+    "bronze": 44,
+    "silver": 14,
+    "gold": 5,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 5,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Godfall",
+      "detail": "Godfall",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/B9DEDD50C045874233F2285BCCC7B7F5A052F732.PNG",
+      "definedTrophies": {
+        "bronze": 34,
+        "silver": 9,
+        "gold": 2,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Highlord of Aperion",
+          "detail": "Earn all available Trophies for Godfall",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/E01B5CB68DF25CCA6318461156566E26C0707EB1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Solaris",
+          "detail": "Defeat Solaris",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/FB077199456A5FF87353A66B75E74F26ADC87872.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2021-12-11T17:11:32Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Zamora",
+          "detail": "Defeat Zamora",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/1B49466473C353BEB313D40EC395D713B1D9ADB7.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Lunara",
+          "detail": "Defeat Lunara",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/54A464A49939B6A53A66AF5B6F9F25271B2D4946.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Grieves Sunsteel",
+          "detail": "Defeat Grieves Sunsteel",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/BBEFC7DE974C31FC80E90F01D43A0F2AE0F5E5D7.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Gilden Knight",
+          "detail": "Defeat Gilden Knight",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/9EA8EB5E6D8C39667FE094490A14D6BF841B12F0.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "gold",
+          "name": "Macros",
+          "detail": "Defeat Macros",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/7263CB479E5656E3C22BB170F1BD0C0D40BA3332.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "Slayer",
+          "detail": "Defeat 2000 enemies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/AE9854EDE0E200B0291DF5ABECF76D3F8080B2DA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Salt the Earth",
+          "detail": "Defeat 200 Vargul",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/E07BB9BA32473EED4D68908BD5E7C6440ACD6871.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Shatter the Bastions",
+          "detail": "Defeat 200 Crimson Wind",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/B42B56F8DB3AC549CB9CEE0410CB99464F11D728.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "End the Deep Ones",
+          "detail": "Defeat 200 Abyssian",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/23BDE87AEA009DC7254D846B8A17CC4157CDDAFA.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Pierce the Heavens",
+          "detail": "Defeat 200 Nyak",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/4701A8B3107277B4F3B5BDE5A5380932AE81D5DF.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Punish the Traitors",
+          "detail": "Defeat 200 Blacktide",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/9CDB1D554A7813B84EF17149B16A5D9E768C4477.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Master of Elements",
+          "detail": "Inflict an Ailment 300 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/DA5E29FB271F7663775333E634292E945A2A4783.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Disciple of Alaz",
+          "detail": "Ignite an enemy 100 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/8CA40A525FA70D2D5AE9F59D8415686647449E03.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Frost Brand",
+          "detail": "Chill an enemy 100 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/38F212E59A4295EF59DD12BACC251C67EF5DBB58.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Stormbringer",
+          "detail": "Shock an enemy 100 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/6BB84DE68D94229A6D051563CB5A67651B9E9B66.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Child of the Earth",
+          "detail": "Poison an enemy 100 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/1BEF68D9F0394A34C152CAD8F7B47B4D92D63900.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "The Razor's Edge",
+          "detail": "Bleed an enemy 100 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/8A77B2F247799C3AD501E032837F9E03B635C84F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Kosmera's Embrace",
+          "detail": "Curse an enemy 100 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/71B37ADC3089C278AC573F6E50C707ED04DB0673.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Ultimate Warrior",
+          "detail": "Activate Archon Fury 40 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/01BB18FD4CA0A711257D4F3251A1A3677CEBDF87.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Shield Captain",
+          "detail": "Hit an enemy with Shield Throw 200 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/67A99196E4FD2733F1F52F9E708C10E91970F9B7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Archon of War",
+          "detail": "Perform 100 Takedowns",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/55C812805E439BCE93A837DE590DA1E6B4C251F0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Versatile Warrior",
+          "detail": "Perform a Polarity Shockwave 100 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/101F5B25A0191449D8EE68A531AFC5FCBD020A2B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Dervish",
+          "detail": "Activate Inner Focus 100 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/45CB160C1CDDDE24083209453384E1D01B80764C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Dragoon",
+          "detail": "Perform a Polearm Weapon Technique 100 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/DB881C23FDC0691E4E621AF2D3CEAA8517D696B2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Sword Saint",
+          "detail": "Perform a Longsword Weapon Technique 100 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/43536C5148A8463872630C3FBEAB9B9D6FAF5EC6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Berserker",
+          "detail": "Perform a Greatsword Weapon Technique 100 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/2E7313C17C2E1A830D9E4FB0E87DF5D96E8182A8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Earthshaker",
+          "detail": "Perform a Warhammer Weapon Technique 100 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/683A0EE46B6C99A8CD65FF54B9FE67C1D6CB1D3E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "Defender",
+          "detail": "Parry 100 attacks",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/BA6050FB481EC69C4E6273594AB6B7CBDEB09565.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "Deflector",
+          "detail": "Parry 30 projectiles",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/336E10DA55997AF7102ED2B15522FE7C47203637.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "silver",
+          "name": "Soul Reaper",
+          "detail": "Soulshatter an enemy 500 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/8274EDD3A202D71DEEF0F74975879AC816ABF58F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "silver",
+          "name": "S-Rank Duelist",
+          "detail": "Hit 200 enemy Weakpoints",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/AF99CF7F9476B343422B39CB8185F67308D0AB73.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "silver",
+          "name": "Assassin",
+          "detail": "Perform 40 Deathblows",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/ACEEDA929924C4504E4E1A9C0A8A2B1799329830.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "silver",
+          "name": "Egalitarian",
+          "detail": "Defeat 75 Elite Enemies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/F73E2DC75997BC44C7AE3875FD0DA0397B325212.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "silver",
+          "name": "Hunter",
+          "detail": "Defeat 40 Mid-Bosses",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/24CF3E03429FF54F0F9718F67063D0A8DF23473A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Armor of the Gods",
+          "detail": "Pick up 30 Valorplate Cores from Fallen Soldiers",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/87A0D3D8AEE308411D90C41D4F4B0AD5B84E647E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Scavenger",
+          "detail": "Pick up 250 pieces of equipment",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/1A11F985021711032F3716F72115088D70A5765F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Awakening",
+          "detail": "Pick up a legendary piece of equipment",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/309BDFFE7E991617278E157398150A9FE307BCF0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-12-11T17:48:51Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Gold, Silver, and...",
+          "detail": "Pick up 100,000 electrum",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/11B8A40A0C42D9D7F55FCED255BC3D0D73B5C98D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Raider",
+          "detail": "Open 50 chests",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/AA418DCFCB1EADF7520DBC064C2E9EC28A04C9C8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Gatherer",
+          "detail": "Collect from 50 Motherlodes",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/7299F1D850840584D5890390B73218EB0DF333D8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Geared Up",
+          "detail": "Pick up 5 legendary pieces of equipment",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/2DDE73AD695D0B39B188F24007EC695AF7FB1C5C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-12-11T17:48:46Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Keymaker",
+          "detail": "Earn 200 Keys in Tower of Trials",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/1DEBD7A2325B6BC852A5352000F84B4AB3E56A88.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "silver",
+          "name": "Rise Up",
+          "detail": "Reach trial 10 in the Ascended Tower of Trials",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/39098B7796AB54A892381EC5A3F6AC81F52D45FF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "gold",
+          "name": "Ascendant",
+          "detail": "Reach trial 20 in the Ascended Tower of Trials",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/B17A333A24C317C39A39E78FEFD58BA1333F48B9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Fire & Darkness",
+      "detail": "Fire & Darkness",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/24BCBE6289738A07F6FD38B7B1FC9CE8A9BA6894.PNG",
+      "definedTrophies": {
+        "bronze": 4,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Guardian Kuriakos",
+          "detail": "Defeat Guardian Kuriakos",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/7FD86EB028732AA66A4F5ABEA833795345DDEDDA.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Flameblood Abomination",
+          "detail": "Defeat Flameblood Abomination",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/81323D7DE3BB7DE7035DE1F208CF4103DEF45154.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "High Lord Makantor",
+          "detail": "Defeat High Lord Makantor",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/526FB241E29FF85D96027790AD1086DBE88F7487.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "gold",
+          "name": "Kragani the Unstable",
+          "detail": "Defeat Kragani the Unstable",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/A451FF3DC48CF4F0FFAFA2A6C50100BCF52594F8.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "silver",
+          "name": "Moirax",
+          "detail": "Defeat Moirax",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/16D4A03D8AD2ECA7021AF375A1B42BFD400AE18D.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "Smother the Flame",
+          "detail": "Defeat 200 Flameblood",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/EA9B0BDBA1EED05B6C38603FB5D6B3A66DB98CD9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "Lightbringer",
+      "detail": "Lightbringer",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/FED48DFC6F1904D278594D2088037A8F52EE647F.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 2,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "Need that Light",
+          "detail": "Open 200 Light chests",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/052229590AB5255EA61FE73B3E33587A119A160D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "Heartbreaker",
+          "detail": "Complete Lightbringer 1 time",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/33B8B26B1A110FA718221ACA096033F0F9967224.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "silver",
+          "name": "Lightbringer",
+          "detail": "Complete Lightbringer 10 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/9BE7B9428A8AA23EF96EC7FEE7B7DEFD63977363.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "Cursed Collector",
+          "detail": "Pick up 10 Cursed Items",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/A5B087F9734FDEDF23BA51F58018DFC5D063D1F5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "silver",
+          "name": "Indiscriminate Looter",
+          "detail": "Pick up 50 Cursed Items",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/B0CC3BB9EE2A3A229F6F8A59CABD0360E2B71605.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "gold",
+          "name": "Struggle against the Darkness",
+          "detail": "Complete Lightbringer with 3 curses applied",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/FA367CC94D43241D69C52F104977A480ED025EBD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "name": "Challenger",
+      "detail": "Challenger",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/E4AB4D55875C309717312AAA7925B1EB373D10CF.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 2,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 2,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 58,
+          "type": "bronze",
+          "name": "Small Steps",
+          "detail": "Complete your first Quest Objective",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/EB698FCE805910A30E42A59C3A5272CBB3350678.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-12-11T17:48:32Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 59,
+          "type": "bronze",
+          "name": "Great Deeds",
+          "detail": "Complete your first legendary Quest Objective",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/5FFB2C3EDE1CCEB875592FC076824450A7FA80B9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-12-11T17:48:32Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "silver",
+          "name": "Great Victories",
+          "detail": "Complete your tenth legendary Quest Objective",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/CFE1F38EFE7C49D1EED57154298281619CE20BCB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 61,
+          "type": "bronze",
+          "name": "The Road to Greatness",
+          "detail": "Complete your first Quest",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/D50BAC5D74357531810FDAB098E46F474F103287.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "silver",
+          "name": "Valorian Hero",
+          "detail": "Complete your fifth Quest",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/5B75CD7CE486293FEB444F084E678D2A6AD65919.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 63,
+          "type": "gold",
+          "name": "Valorian Champion",
+          "detail": "Complete your tenth Quest",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23421_00_00038D1E6A2543737139FBDCEFF95345E5F499494A/3402AFFD66676A864388FAD3169921D801299B9C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

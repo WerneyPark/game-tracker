@@ -1,0 +1,1422 @@
+{
+  "generatedAt": "2026-12-15T02:29:01.999Z",
+  "npCommunicationId": "NPWR18979_00",
+  "npServiceName": "trophy",
+  "titleName": "SWORD ART ONLINE Alicization Lycoris",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/8772314C0E3A985E9A23E6C4ED7EF63976EDE6D2.PNG",
+  "definedTrophies": {
+    "bronze": 54,
+    "silver": 10,
+    "gold": 2,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 49,
+    "silver": 9,
+    "gold": 2,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "SWORD ART ONLINE Alicization Lycoris",
+      "detail": "SWORD ART ONLINE Alicization Lycoris Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/8772314C0E3A985E9A23E6C4ED7EF63976EDE6D2.PNG",
+      "definedTrophies": {
+        "bronze": 36,
+        "silver": 9,
+        "gold": 2,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 36,
+        "silver": 9,
+        "gold": 2,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Master of the Underworld",
+          "detail": "Obtain all trophies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/433B21A8B083E182ADDA49A9C120659CA5B82C08.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-24T20:56:41Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Seize the System",
+          "detail": "Complete chapter 1",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/6C1CFA7A8597CFCA8C7CA2C487EAF16F4F450C37.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-11T23:45:56Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Underworld, Under Attack",
+          "detail": "Complete chapter 2",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/BF9B9513A4313263F41C58FAE34FAED96EB5B507.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-12T22:51:00Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Homecoming",
+          "detail": "Complete chapter 3",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/57D609FFDE035CCCD3CA33BBBD7AF82F39E955A1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-14T01:54:36Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Medina and Kirito",
+          "detail": "Complete chapter 4",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/0FCC282757E28DA6463E5EE0F7796612460A7DDE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-15T16:51:10Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Thick as Thieves",
+          "detail": "Complete chapter 5",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/D85FE2E2D186A884C38ABE9466179955B1CC8B32.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-17T12:51:47Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "The Main Visualizer",
+          "detail": "Complete chapter 6",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/3ED1795F5E47C47BF7D76C4DA757533CB68CE226.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-17T21:54:03Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Weaponmaster",
+          "detail": "Attain a total of 5,000 weapon proficiency",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/DA5FF472A2B14705870F6EC3F0EF88CA59044112.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-22T02:49:49Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Skill Seeker",
+          "detail": "Obtain 400 skills",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/E24DE57F41FF9747F3C050A5FC09A24E404EE5BB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-24T19:26:51Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Pro Hero",
+          "detail": "Raise Kirito's level to 50",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/4B1CCF193DABBB6169573B8F4365FF775299999F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-18T18:56:58Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "Not-So-Secret Arts",
+          "detail": "Unlock all Sword Skills in all 9 weapon categories",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/71BB4F3F949CA0CA3E5074735D80591A7280E684.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-23T03:35:34Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Search and Destroy",
+          "detail": "Land a total of 500 hits on enemies with the charge gauge at max",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/A3DED2EF2D9FD02E4A9F00163BFDA72483095706.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-21T14:41:31Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Blue Rose Sword",
+          "detail": "Obtain 4 affinity with Eugeo",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/01A46443BBE857EA62758C69E9808F2AF86F6A97.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-12T01:51:33Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Osmanthus Blade",
+          "detail": "Obtain 4 affinity with Alice",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/C5CD3C0ACE603B5EC0879604638543CEE797A7AE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-12T08:08:22Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Mirage Blade",
+          "detail": "Obtain 4 affinity with Medina",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/339A6615C1470CB3E0942571F93A191DC0FE029C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-12T14:36:34Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Divine Light",
+          "detail": "Obtain 4 affinity with Asuna",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/BA9D07061FFC0D845365BD9B18951297AF7CFF9D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-18T21:57:10Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Elderowl Dagger",
+          "detail": "Obtain 4 affinity with Silica",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/59ECF662A9D26BFF05E6B42FB98EC2A16BB4F412.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-12T09:39:40Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Incinerator Truncheon",
+          "detail": "Obtain 4 affinity with Lisbeth",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/E3285288DA621AE9ED03980B48002E03E8D33ADD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-12T09:00:22Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Flowering Breeze",
+          "detail": "Obtain 4 affinity with Leafa",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/E2D2E2D9DFBEE136ED88216F3C841A995E77A57A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-12T08:46:12Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Bolide Bow",
+          "detail": "Obtain 4 affinity with Sinon",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/8B81185C1CCE6CB38D10D65650206D5496EF15DD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-12T08:30:09Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Ronie's Favorite Blade",
+          "detail": "Obtain 4 affinity with Ronie",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/428E25D35B3AACBD2427EA89D9CDD325371F7A05.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-12T12:14:19Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Tiese's Favorite Blade",
+          "detail": "Obtain 4 affinity with Tiese",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/EFAF47826C8B650C78EBBFAA3D0D41BBEEDACDA4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-12T11:49:21Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Sortiliena's Favorite Blade",
+          "detail": "Obtain 4 affinity with Sortiliena",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/DA0CA4AC83B434E053B8A322EF484179F0824961.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-12T11:23:41Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Time-Splitting Sword",
+          "detail": "Obtain 4 affinity with Bercouli",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/4B165E5A403AF3095D05EFDB269FF7B18C49D0FF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-16T23:49:04Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Heaven-Piercing Blade",
+          "detail": "Obtain 4 affinity with Fanatio",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/15B3C3E3764903B5341A95D088B5090CA5490087.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-13T00:32:35Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Conflagration Bow",
+          "detail": "Obtain 4 affinity with Deusolbert",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/67A58DE3B10BBC2595B51314165C65D962CEEAD1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-13T22:34:42Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Frostscale Whip",
+          "detail": "Obtain 4 affinity with Eldrie",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/3BDD8F6C89EA5370B657CE68E6D2D6DD710BC9DF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-13T01:37:34Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Black Lily Sword",
+          "detail": "Obtain 4 affinity with Sheyta",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/A3B98619EBE4CEFAD74A2C8C1B0267EFF808F9D8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-15T19:43:10Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Twin-Wing Blades",
+          "detail": "Obtain 4 affinity with Renly",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/3DD989651F9B11B7381AB2885884442F3F391574.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-13T01:47:56Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Sister-in-Training",
+          "detail": "Obtain 4 affinity with Selka",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/05500E8C52D052F2D5A5DE5765373D14F0436C8D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-14T10:17:17Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Poisoned Steel Stiletto",
+          "detail": "Obtain 4 affinity with Linel",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/A8663D66052F0A7A531CEDB6FE7436611EC7EFB1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-13T23:16:29Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Ruberyl Poisoned Steel Dagger",
+          "detail": "Obtain 4 affinity with Fizel",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/523A2EE4E463E8D9605E8720101CC731DEC9E5B7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-13T23:53:19Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "gold",
+          "name": "My Love Knows No Bounds",
+          "detail": "Obtain 4 affinity with all heroines",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/0F88892A5BF7748BEE0D73B2DB36989E35CC104C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-18T21:57:10Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "gold",
+          "name": "Recordkeeper",
+          "detail": "Unlock 90% of the gallery",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/2D719034E510981B0BAC4084D794FB1E21600F2D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-23T05:20:29Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Neither a Test Player nor an NPC",
+          "detail": "Reach affinity rank 2 with 100 people",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/FB393C16ED55C00DF6AFB51FD01BE5FE1DD27B64.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-24T04:35:08Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Not Designed for This",
+          "detail": "Max out enhancement for one piece of equipment",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/401C491D9E4976EFAA3983DDE59654708A6E5CC0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-19T20:55:15Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "I Bite My Thumb at Your \"Limits\"",
+          "detail": "Obtained a piece of legendary equipment",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/8C49E1100E1E638E482A27FF6F6BB04B79B8622B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-20T02:20:26Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "silver",
+          "name": "Eat the Rich",
+          "detail": "Obtain 1,000,000 shia",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/7127561AEE96BC1F2C00BFD93D348F0AA77E6FED.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-24T20:56:41Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "silver",
+          "name": "As Old as Time Itself",
+          "detail": "Defeat 10 mythic-class enemies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/F2052E7101826E7B9ECD2736E2E7A9DED3F9EFF3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-23T07:18:05Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "silver",
+          "name": "Walking Encyclopedia",
+          "detail": "Clear the game with over 100 hours of playtime",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/B332D9BCC568A93F7F0DE9F2041CA2E0656ABA45.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-17T22:28:47Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Sword Skills",
+          "detail": "Defeat an enemy with a Secret Art",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/726444FCE2D153B9E860985A976D5D21956BEE6B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-10T20:13:24Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 64.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Enhance Armament",
+          "detail": "Defeat an enemy with a Perfect Weapon Control Art",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/8DADC4784E7F32E992A5BA4533394A1E3598695D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-13T16:01:54Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Release Recollection",
+          "detail": "Defeat an enemy with a Memory Release",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/533DE011DECDC338A95F4D8309DE7BD67F5269BA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-18T02:40:47Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "silver",
+          "name": "Sword Skill Guru",
+          "detail": "Defeat 100 enemies with a Secret Art",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/99EA5E3381FA527417E83EC31CADEFDF5407E74E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-11T10:13:05Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "silver",
+          "name": "Enhance Armament Guru",
+          "detail": "Defeat 30 enemies with a Perfect Weapon Control Art",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/87613791C6160FF4E55AC49854AF1A140A0D4B59.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-20T13:36:39Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "silver",
+          "name": "Release Recollection Guru",
+          "detail": "Defeat 30 enemies with a Memory Release",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/61F4E6067CD81CF1E3F0E839A878499772596A0A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-20T14:31:49Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Weed Whacker",
+          "detail": "Defeat 100 Clamps",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/6D843D04E7BC809BF43ACB18A15A006F2BCF177A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-16T13:01:39Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "silver",
+          "name": "Ripping Evil Out at the Roots",
+          "detail": "Defeat 10 Clamp Clusters",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/4239B47398E8007A24F766AE7134533B2955443E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-16T02:39:06Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Blooming of Forget-me-not",
+      "detail": "SWORD ART ONLINE: Alicization Lycoris — Blooming of Forget-me-not",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/CD6FEC5C27CDFFA8ABAA8DFB08A1B061C2347D82.PNG",
+      "definedTrophies": {
+        "bronze": 7,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 6,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "The Journey Begins",
+          "detail": "Complete Beginnings",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/CCC36F4A325C04F8EB89B06462A2D2D785370617.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-11-02T03:56:55Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "A Rage Stronger Than Love",
+          "detail": "Complete Ironwood Blossom",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/CF8FCCA16B71246470BAFDE6073ACC7A9AFD1445.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-11-02T05:08:04Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "Conquest & Clatter",
+          "detail": "Complete Glowworm",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/5F159FDD03FCBF90593CFA040CD44AAA4F80881E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-11-02T06:16:05Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "To the Place of My Dreams",
+          "detail": "Complete Hiddenmind",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/16294BE849D5FC6430C8CE76EF6477F33A3C0FC6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-11-02T07:11:14Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "Living With the Past",
+          "detail": "Complete Serein",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/0D266B3733CDF5A9ACA717872DE69C8C837396E8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-11-02T08:08:08Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "Forget-Me-Not",
+          "detail": "Complete The Unforgettable",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/7EEBC96F26E9B2199C2E90E31A1839066724E51A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-11-02T09:04:24Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "bronze",
+          "name": "The Destroyer of the Divine",
+          "detail": "Destroy every divine beast in new Blooming of Forget-me-not areas",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/37E02E202F9CDD9A82735E42CC7C753689EEC1BF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "Blooming of Matricaria",
+      "detail": "SWORD ART ONLINE: Alicization Lycoris — Blooming of Matricaria",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/2579D66436EA52AC4C72F979A952C9018955B453.PNG",
+      "definedTrophies": {
+        "bronze": 11,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 7,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "Beginnings of Unrest",
+          "detail": "Complete Sprouting",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/2F3FA9AF233A7D05E211AD10B0B7B8D9AE9E5EEB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2022-07-27T00:04:55Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "Hundred Days War",
+          "detail": "Complete Pruning",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/E620248791405729828D6FC943C251CA7EDCDA33.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2022-07-27T00:49:59Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "bronze",
+          "name": "Lord of Acceptance",
+          "detail": "Complete Germination",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/98D029260924A3BC107D089581FE99D5914C4241.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2022-07-27T02:04:55Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "bronze",
+          "name": "Lady of Chronicles",
+          "detail": "Complete Axillary Bud",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/A58887FFC1E85E56976A41B1099EB13E6AD7B31D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2022-07-27T03:32:27Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 59,
+          "type": "bronze",
+          "name": "Lord of Conformity",
+          "detail": "Complete Flower Bud",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/F61EB41BF00BE08075CF624FB4010902340F0549.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2022-07-28T00:25:14Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "bronze",
+          "name": "Lord of Agency",
+          "detail": "Complete Bearing Fruit",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/0BB11B3E8A090B0F72FDEA2280AFE773E5D6A466.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2022-07-28T00:47:01Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 61,
+          "type": "bronze",
+          "name": "Guardians of the Human Realm",
+          "detail": "Watch the ending in Dazzling",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/2751B771C971082719EAA0BE54018DF69C69DA7D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2022-07-28T02:02:15Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "bronze",
+          "name": "All-Out War",
+          "detail": "Watch the ending in Scattering",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/8CA06DDF9EC20940627677583DE73A2BDF1DCAD1.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 63,
+          "type": "bronze",
+          "name": "Consummate Explorer",
+          "detail": "Watch the ending in Blooming",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/06CFAE78C28B6B599614D8C88586B165A0CF2E69.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 64,
+          "type": "bronze",
+          "name": "Triumphant Bonds",
+          "detail": "Watch the ending in Withering",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/C7F9A8B54926FBB8124090C7E705110E61C6D488.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 65,
+          "type": "bronze",
+          "name": "The Mightiest Commander",
+          "detail": "See the ending in Sprouting",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/DE848F0ED258A407D8F27A61A1DAD764DAAE863C.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 66,
+          "type": "silver",
+          "name": "Blossoming Feverfew",
+          "detail": "Watch every ending of Blooming of Matricaria",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18979_00_001F17A3FC4702EFD4CA0139BBB6E213693341D5AE/809945408758AABB2E43FC6819732F985ACEA8BA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,862 @@
+{
+  "generatedAt": "2026-12-15T02:30:04.003Z",
+  "npCommunicationId": "NPWR25242_00",
+  "npServiceName": "trophy",
+  "titleName": "Freddy Spaghetti 2",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/627918E54DFABDB6820E769E3B8564EBEFD77D0B.PNG",
+  "definedTrophies": {
+    "bronze": 18,
+    "silver": 20,
+    "gold": 2,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 18,
+    "silver": 20,
+    "gold": 2,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Freddy Spaghetti 2",
+      "detail": "Freddy Spaghetti 2",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/627918E54DFABDB6820E769E3B8564EBEFD77D0B.PNG",
+      "definedTrophies": {
+        "bronze": 18,
+        "silver": 20,
+        "gold": 2,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 18,
+        "silver": 20,
+        "gold": 2,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Platinum Spaghetti 2",
+          "detail": "Get all other trophies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/868CFAA80C40F13EB54DAB1700BFF1AF7FAA9B3E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:28:17Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 86.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Level 1",
+          "detail": "Complete Level 1",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/A57FBFE823029668FAA2325D46B9287D64079C71.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T00:56:13Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 98.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Level 2",
+          "detail": "Complete Level 2",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/6311AB98C0BA1858751E2AB074F3406FE11188BE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T00:57:23Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 95.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Level 3",
+          "detail": "Complete Level 3",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/5439F0710737B81DE373D0A9EFEFAD6CB9F05616.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T00:58:12Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 93.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Level 4",
+          "detail": "Complete Level 4",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/79F3152EE8B94B68757935BE895030D9905E75AC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T00:58:49Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 93.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Level 5",
+          "detail": "Complete Level 5",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/3E2292C0044FC5D23FAD8E9436681DC3591D6431.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:00:22Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 93.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Level 6",
+          "detail": "Complete Level 6",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/B5142BD5BD38262D4546E088568863BF47E5CA80.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:00:52Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Level 7",
+          "detail": "Complete Level 7",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/489EC27DD36BD097D9DE19D2ED11BC982258BC34.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:01:17Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Level 8",
+          "detail": "Complete Level 8",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/25D5F6B75C8B0FEF42BB15708F4E12ECA92783B3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:01:39Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Level 9",
+          "detail": "Complete Level 9",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/05E959D7CC31912870BC4346C793FC339AAE5E88.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:02:09Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Level 10",
+          "detail": "Complete Level 10",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/2287AF002B010AB7E51D890031A853D37DC2D442.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:02:49Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Level 11",
+          "detail": "Complete Level 11",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/28A31708F115E894A40E1AB43BFE21B05BC85909.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:06:31Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 89.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Level 12",
+          "detail": "Complete Level 12",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/33CF1CAD547E116142F8EC3481715062EEBC1FF8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:06:58Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 89.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Level 13",
+          "detail": "Complete Level 13",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/019A4170722B51AB611D71B2DAD9A080C48F4EC7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:07:18Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 89.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Level 14",
+          "detail": "Complete Level 14",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/015DE24B9FA73AA959A269035FBC2C572B5A4E79.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:07:52Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 89.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Level 15",
+          "detail": "Complete Level 15",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/4FD45EBEA9F3095E418762FBF5569B092977C45C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:09:23Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 89.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Level 16",
+          "detail": "Complete Level 16",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/665D1A9B745D703970B4256AA452C7798723821B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:09:52Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 89.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Level 17",
+          "detail": "Complete Level 17",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/7B9BB5F5A409F31F36AED077D96D0BA2634CF62A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:11:16Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 89.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Level 18",
+          "detail": "Complete Level 18",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/4E0C2BA8CC4C3094315B79286D6953F29B70791A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:11:34Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 89.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "Level 19",
+          "detail": "Complete Level 19",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/CBFEC0E187785073F777A353F21C0207DF95C9ED.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:12:05Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 89
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "Level 20",
+          "detail": "Complete Level 20",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/7FF5DDAB3C0F2D72C67DE5BACDFC72D9E24544D6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:12:51Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "Level 21",
+          "detail": "Complete Level 21",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/93ABDF66789C4B3D9F51823A09A6126287DFDF58.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:13:15Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "Level 22",
+          "detail": "Complete Level 22",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/860515C38AC0FBCC819898900829AA3D21D77DF0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:13:38Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "Level 23",
+          "detail": "Complete Level 23",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/FBBFC105831155499296C6AF76D06DE0E06E4D47.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:14:24Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "Level 24",
+          "detail": "Complete Level 24",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/DE2CFEE94088F95FA46D2415A0F53F63D99184EF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:14:44Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "Level 25",
+          "detail": "Complete Level 25",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/9BD326AAF1D8D6421D9EFA15A44606B3587A8D34.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:15:20Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "silver",
+          "name": "Level 26",
+          "detail": "Complete Level 26",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/86D2E4989CF6889550BFF2B61A0F86D2D1F4BEB5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:15:40Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "silver",
+          "name": "Level 27",
+          "detail": "Complete Level 27",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/18E2DA53A967FF13D3E4916479A6FF79778BF11F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:16:24Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "Level 28",
+          "detail": "Complete Level 28",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/E0CE01521AEE4C5BFEF7F2FEB8E5939C99DA009B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:17:41Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 87.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "Level 29",
+          "detail": "Complete Level 29",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/60D493E8BD37597291E7508FB026C278C08DBA77.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:18:19Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 87.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "Level 30",
+          "detail": "Complete Level 30",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/5C85E07FD1CEFC2ECD18D86E36FC60F6E7A8E50E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:18:45Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 87.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "silver",
+          "name": "Level 31",
+          "detail": "Complete Level 31",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/267F362DD793BEDA5B428597F00B277395E429BE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:19:21Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 87.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "silver",
+          "name": "Level 32",
+          "detail": "Complete Level 32",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/B450E51AB32641D84F13F8CEC082E91482299153.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:20:40Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 87.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "silver",
+          "name": "Level 33",
+          "detail": "Complete Level 33",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/F9D44D4DA6230D143A6E071651ED98C5556F5F57.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:21:31Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 87.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "silver",
+          "name": "Level 34",
+          "detail": "Complete Level 34",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/C9C338CD36409EE6F3FE71C7B6EC7FD148556EB2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:22:18Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 87.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "silver",
+          "name": "Level 35",
+          "detail": "Complete Level 35",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/CEF9EF616F957B4CB0B9A03B26C4007EE61289D6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:22:45Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 87.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "silver",
+          "name": "Level 36",
+          "detail": "Complete Level 36",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/BA8B9D734D11FEE8F4D26140FBF97AB66D8E0E8A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:23:04Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 87.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "silver",
+          "name": "Level 37",
+          "detail": "Complete Level 37",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/77FB14AB000DAFF5E13924DEA46145B05EFD91F7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:23:44Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 87.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "silver",
+          "name": "Level 38",
+          "detail": "Complete Level 38",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/46A2090E14199E5D204047AA88F2B8FED02934C8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:26:41Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 86.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "gold",
+          "name": "Level 39",
+          "detail": "Complete Level 39",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/06A018F7B862DE4CDDF3FE02970E867A0EBAED78.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:27:47Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 86.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "gold",
+          "name": "Level 40",
+          "detail": "Complete Level 40",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR25242_00_00F1F49251CFF711C5EB6D9361324A67D94743B548/DBE079DC0DF1AAA310CEEF055CD7BC1B7E880F34.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-15T01:28:17Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 86.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

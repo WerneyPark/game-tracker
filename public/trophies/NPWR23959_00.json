@@ -1,0 +1,262 @@
+{
+  "generatedAt": "2026-12-15T02:29:14.704Z",
+  "npCommunicationId": "NPWR23959_00",
+  "npServiceName": "trophy",
+  "titleName": "Yu-Gi-Oh! Master Duel",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23959_00_00FB39995E01EFE9A501EF72557A5E89115B7F4688/55FB76353D36B90F62F350C78D036B558E07D49D.PNG",
+  "definedTrophies": {
+    "bronze": 5,
+    "silver": 5,
+    "gold": 1,
+    "platinum": 0
+  },
+  "earnedTrophies": {
+    "bronze": 1,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Yu-Gi-Oh! Master Duel",
+      "detail": "The Trophy set of Yu-Gi-Oh! Master Duel",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23959_00_00FB39995E01EFE9A501EF72557A5E89115B7F4688/55FB76353D36B90F62F350C78D036B558E07D49D.PNG",
+      "definedTrophies": {
+        "bronze": 5,
+        "silver": 5,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "bronze",
+          "name": "Welcome to MASTER DUEL",
+          "detail": "Register the player name",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23959_00_00FB39995E01EFE9A501EF72557A5E89115B7F4688/77237B947D48B731E51F9FA35BBAF411FBD0B662.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2022-01-22T14:55:00Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 85.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Come Forth...",
+          "detail": "Tribute Summon a total of 20 or more monsters in Ranked/Event Duels",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23959_00_00FB39995E01EFE9A501EF72557A5E89115B7F4688/AC4F1F61FE5788EA395C4D4DA5B84DA579BAF2C6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Master of Special Summoning",
+          "detail": "Special Summon a total of 50 or more monsters in Ranked/Event Duels",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23959_00_00FB39995E01EFE9A501EF72557A5E89115B7F4688/82589F7AE1485FE8775600BF71C0E8775613B60C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Chain Blazer",
+          "detail": "Make a Chain of 5 or more effects (including both players have activated) in a Ranked/Event Duel",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23959_00_00FB39995E01EFE9A501EF72557A5E89115B7F4688/F1653FD150A33DEE35CD2E3B015763DAB7DC9E17.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Let's Duel!",
+          "detail": "Declare attack to monsters 100 or more times in Ranked/Event Duels",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23959_00_00FB39995E01EFE9A501EF72557A5E89115B7F4688/BFDC2950AFCA6897952E2229BC2C855732205009.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Beginner No More",
+          "detail": "Duel in Standard 30 times or more in Ranked Duels",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23959_00_00FB39995E01EFE9A501EF72557A5E89115B7F4688/F9D34FF3ABBC05F47D1B2B3C0142A591D224CF14.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "Master of Spells & Traps",
+          "detail": "Activate 100 or more Spell/Trap Card in Ranked/Event Duels",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23959_00_00FB39995E01EFE9A501EF72557A5E89115B7F4688/A731376E8536C51CD636960D89CDAE624E410724.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "Ultra Burst",
+          "detail": "Defeat your opponent by dealing more than 4000 damage at a time in a Ranked/Event Duel",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23959_00_00FB39995E01EFE9A501EF72557A5E89115B7F4688/E761D3B807759E3B100489CB08E6732FF0CACB22.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "Necromancer",
+          "detail": "Special Summon 50 or more monsters from the Graveyard in Ranked/Event Duels",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23959_00_00FB39995E01EFE9A501EF72557A5E89115B7F4688/8B6232F6E15F41C75058563C17D4DDF75D600993.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "Burn It All",
+          "detail": "Deal a total of 100K or more damage with card effects in Ranked/Event Duels",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23959_00_00FB39995E01EFE9A501EF72557A5E89115B7F4688/942394CC26FE71F8B720864A8E74ACD6B6D38FB5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "gold",
+          "name": "To Greater Heights",
+          "detail": "Reach the Platinum rank or higher in Standard",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23959_00_00FB39995E01EFE9A501EF72557A5E89115B7F4688/C014121635C467D1B12EAAD8413633B32D5546B6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

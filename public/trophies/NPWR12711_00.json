@@ -1,0 +1,1142 @@
+{
+  "generatedAt": "2026-12-15T02:28:35.201Z",
+  "npCommunicationId": "NPWR12711_00",
+  "npServiceName": "trophy",
+  "titleName": "OUTRIDERS",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/295BD902EB5B2D00FF35753C042D8AEAACCFA3CB.PNG",
+  "definedTrophies": {
+    "bronze": 38,
+    "silver": 9,
+    "gold": 5,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 29,
+    "silver": 6,
+    "gold": 2,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "OUTRIDERS",
+      "detail": "OUTRIDERS",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/295BD902EB5B2D00FF35753C042D8AEAACCFA3CB.PNG",
+      "definedTrophies": {
+        "bronze": 32,
+        "silver": 7,
+        "gold": 4,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 29,
+        "silver": 6,
+        "gold": 2,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "\"The Vanguard of Humanity\"",
+          "detail": "Obtain all Trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/9F1E218DEE5FD33CE2F35A693660317EEEC2E326.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Awoken to a Nightmare",
+          "detail": "Awake to the new, dark era of Enoch's history.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/9514660F9062BC6F63CF43E7A1DBC16AC5939BC6.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2023-02-22T03:51:07Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 83.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "In Rode A Hero",
+          "detail": "Kill Gauss at the Solar Tower.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/9AD300EB1A7BF845F6F45ADE526D3E7EDD4D0884.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2023-03-04T15:38:13Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 74.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Wavelengths and Wishes",
+          "detail": "Uncover the direction of the signal's source.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/C377551EE695A01A44D318EA840FE15EF3F4FD08.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2023-03-04T20:37:42Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 58.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "One Way Ride",
+          "detail": "Prepare your truck to enter the Forest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/7DB9B4BFA57B3D5FD152970BDBBB582447B2766D.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2023-03-06T00:09:47Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Malpractice",
+          "detail": "Put an end to Scurlock.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/271F2E6B9DFFF7B81377FCA900251918E6EC662E.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2023-03-09T02:10:32Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Breaking the Seal",
+          "detail": "Open the Gate leading out of the Forest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/52D4A3565CCA36257DFFD83DF4EEA286450C7533.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2023-03-11T23:14:18Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Fatherhood Ain't Easy, Boss",
+          "detail": "Defeat Yagak in Utargak.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/81093DCDDAE5628B7A0A6279975E8423E9D31C77.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2023-03-12T01:12:40Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Descent to Fury",
+          "detail": "Unravel the Ferals' origins.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/0F616D6E00C3CFFC694AEB99E3DA4033B44D4678.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2023-03-12T04:59:23Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "gold",
+          "name": "One Last Chance",
+          "detail": "Bring down the Drop Pods.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/E0A6D36FDD18A837F6CF0512A3033D51CEEEAD8D.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2023-03-16T00:50:20Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Patron of the Past",
+          "detail": "Complete the Historian questline.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/94997692851324859E873109AB8DB94375D25FC7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-03-15T02:51:02Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Hand of Death",
+          "detail": "Complete the Wanted questline.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/EA930B47CEBD88A211433E13D368696C4EB7D87C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-03-11T22:24:24Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Big Game Hunter",
+          "detail": "Complete the Hunter questline.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/F43F783ED22B73828B404FA5806B3DE0C21D8C0A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-03-15T02:42:08Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "The Burdens We Bear",
+          "detail": "Complete \"The Outrider's Legacy\".",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/76E93098427A27A14C832DFF604C87E4E8E355CF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-03-11T21:30:25Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Urgent Task",
+          "detail": "Complete a side quest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/C26C60FF9F90FBF05DC890BDB35C9F3D2547C45C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-02-22T05:24:00Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 68.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "Multitasking",
+          "detail": "Complete 25 side quests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/E54EB36A2A13EA58BA24257F76DAF7462588B8ED.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-03-06T00:05:31Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "gold",
+          "name": "Squaretasking",
+          "detail": "Complete all side quests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/9978F6DB1E23C2C91D17097C84EAABF0C508D131.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-03-16T01:13:30Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Overtime at the Morgue",
+          "detail": "Kill 3500 enemies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/3099DC7B9F50A9A6C463C07B4AAEC0FA908929ED.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-03-11T19:33:17Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "gold",
+          "name": "Gravedigger's BFF",
+          "detail": "Kill 7500 enemies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/DCEBD3A8DCC46664569EC22252B33910D5CCA773.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Snap of the Fingers",
+          "detail": "Deal a total of 1,000,000 damage.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/9F98E7212A6DEBFA1F8F416E28B470B1AC5267AA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-03-04T14:53:20Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 57.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Misfortune Loves Company",
+          "detail": "Kill 10 enemies with no more than 2 seconds between each kill.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/4B4B6CB5345BE254AB29D0C678D616343111F8A5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-03-05T21:39:28Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Coup de Grâce",
+          "detail": "Kill an enemy afflicted with at least 4 different status effects.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/130F902CDDA1E6DA2202ED0933B7D29102F8CAF2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-03-05T20:25:02Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Clash of the Altered",
+          "detail": "Kill 5 Elites using skills only.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/06D76E36C8A767128FD5A1BAF00FD90A10A0E841.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-03-19T18:32:26Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Hitting the Jackpot",
+          "detail": "Kill 1000 enemies in Expeditions.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/67D9F21D72742DBC2115BBA604DA0D68E065F0AC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-03-19T18:11:50Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Ace in the Hole",
+          "detail": "Use a skill enhanced by 4 different mods.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/737E7ACC3E07C06CC04C6F0D04F46D158E5C066F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Fistbump",
+          "detail": "Kill a total of 50 enemies with any Melee skill.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/86A1465444A755BCCA6E46B5E5368DE9624C1D2E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Fortune Favors the Bold",
+          "detail": "Reach character level 10.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/965CC34C1348714754DCBECB796800F4B04D58EA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-03-04T17:48:28Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "silver",
+          "name": "Leave Humanity Behind",
+          "detail": "Reach character level 30.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/E8F33D1A9814DA24B47A7E77FC44AA1DFC115F80.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-03-15T01:07:47Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "A Gathering Storm",
+          "detail": "Unlock a class tree node.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/6499C260C8E1F15EF4B628AD65D248C32C7A5B11.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-03-04T15:28:49Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 73
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Surpassing the Tempest",
+          "detail": "Master a branch of the class tree for any class.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/EEF7CA1F84C790F802D4502BE82EC2AC21F4C095.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-03-12T01:35:16Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Hard Bargainer",
+          "detail": "Sell 300 items.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/5EEC8179C85F11A12F5D637BE3BB794AE9F2FA11.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-03-12T04:04:58Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "One Man's Junk...",
+          "detail": "Dismantle 300 items.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/DC2EB905361B268A6CF810FE2937BE727385FB0C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-03-05T23:19:16Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "True Potential",
+          "detail": "Use crafting to improve the rarity of 15 items.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/B9C8799A6054EA35DEC5BE1AF6475B6B9BED45FB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Extreme Engineering",
+          "detail": "Use crafting to replace 10 item mods.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/B7076D8C02003E11A2010E5C8406050D8541CF3B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-03-15T02:56:15Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "silver",
+          "name": "Inventor's Almanac",
+          "detail": "Unlock 125 unique weapon and armor mods for crafting.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/9B5AFF65FDF095FA7BD23C1EC9E486714034FBF3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-03-16T01:04:14Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Spoils of War",
+          "detail": "Equip a legendary item.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/49F9BD050DEAE8768AA1CB4927DEF273D7FCEF22.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-03-06T00:17:09Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 50.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "silver",
+          "name": "Legacy of Enoch",
+          "detail": "Equip a character with epic or legendary items only.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/E7A5C99D1E6DC482835B5B26F15B01D34D24D293.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-03-11T20:45:02Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Prospector",
+          "detail": "Mine ore from a deposit 30 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/A817957C8F00330096A8F9A184D29A64E6B468ED.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-03-04T20:34:57Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Knowledge is Power",
+          "detail": "Fill in 150 journal pages.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/1059F811C6306C694E2F73F4965F2F44C481B973.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-03-05T19:22:37Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "silver",
+          "name": "One for the Books",
+          "detail": "Fill in 300 journal pages.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/48B37578579466F590BE5FCE7BCE6C03A9C529E1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-03-15T02:42:10Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Classy",
+          "detail": "Complete the highest tier of 4 class-related Accolades for any class.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/C1D84AD3282639AC3AC9DA485DA7A767CA1E2E76.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-03-15T01:07:07Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "silver",
+          "name": "Outrider, First Class",
+          "detail": "Complete all class-related Accolades for any class.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/76A85031756A451CAE247956C2B796A82F2C5558.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Been There, Done That...",
+          "detail": "Reach Accolade level 10.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/1CDFF1039947DDCBDD1217E5756A6F11CF66A71B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-03-06T01:00:22Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "gold",
+          "name": "Been Everywhere, Done It All",
+          "detail": "Reach Accolade level 20.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/AFCA28C63CEDC0B48E27AB0E30028CD6076A0BE7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "OUTRIDERS: NEW HORIZON",
+      "detail": "OUTRIDERS: NEW HORIZON",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/5BFFB12AD2C436876983CF98B460E1E35CE8582B.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Just Take the Pod",
+          "detail": "Complete all New Horizon Expeditions.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/DE169F26DCE1179C418F9CF98614D04E90C60253.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "One Half of Every Married Couple",
+          "detail": "Dispose of the Acari in Molten Depths while playing in a duo.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/9E0A56C13B307CDD0DDC5B0BC52566EFB3EB8C2E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Button Mashing",
+          "detail": "Interfere with an experiment in The Marshal's Complex.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/23937114E60621B4AEAF9952EA35A54D8C2159BD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "OUTRIDERS: WORLDSLAYER",
+      "detail": "OUTRIDERS: WORLDSLAYER",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/79C71BA081DEE4B30FCFE7D02CFA0C2FEC568240.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 2,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Court Marshal",
+          "detail": "Grant a stay of execution.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/A05FF53A4FAB86867FAB472B94C22DDF7980408C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "Null and Void",
+          "detail": "Learn Salvador's strange discovery.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/EECA31D33065D8E0C3AB27A9AB02D6C53093803A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "gold",
+          "name": "Apex Altered",
+          "detail": "Secure the valley's future.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/EAC4F5E8E80F0C3E24CCA740DF8A7BB70951F361.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "Empire of Thorns",
+          "detail": "Return to Tarya Gratar and face the first Arbiter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/222201B951DDCA106CD5E559200434AC63010EBE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "silver",
+          "name": "Beyond Humanity",
+          "detail": "Embrace the Madness.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/0731D07ADAE8A2FED962ED627B71AE376FD8DFFC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "silver",
+          "name": "Approaching the Apocalypse",
+          "detail": "Defeat final Arbiter on Apocalypse Tier 25.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12711_00_0067BAD33BA2112BA42A51FA10823E5EFBAC32A043/424CB8F2B90C37BE159B68527CEA431676DEA08D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}
