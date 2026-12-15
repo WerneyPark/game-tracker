@@ -491,21 +491,38 @@ function countByType(trophies, onlyEarned = false) {
   return counts;
 }
 
+export function isRateLimitError(err) {
+  if (!err) return false;
+  const status = err.status ?? err.statusCode ?? err.response?.status ?? err.code;
+  if (Number(status) === 429) return true;
+  const msg = String(err.message || "");
+  return /\b429\b|too many requests|rate.?limit|quota/i.test(msg);
+}
+
 export async function pullGameTrophies(
   auth,
   accountId = "me",
   npCommunicationId,
-  { npServiceName = "", platform = "" } = {}
+  { npServiceName = "", platform = "", requestDelayMs = 0, onRequest = null } = {}
 ) {
   const token = { accessToken: auth.accessToken };
   const services = serviceOrderForGame({ npServiceName, platform });
   let lastError = null;
 
+  const runReq = async (fn) => {
+    onRequest?.();
+    const res = await fn();
+    if (requestDelayMs > 0) await sleep(requestDelayMs);
+    return res;
+  };
+
   for (const service of services) {
     try {
-      const groupsResp = await getTitleTrophyGroups(token, npCommunicationId, {
-        npServiceName: service,
-      });
+      const groupsResp = await runReq(() =>
+        getTitleTrophyGroups(token, npCommunicationId, {
+          npServiceName: service,
+        })
+      );
       const rawGroups = groupsResp?.trophyGroups || [];
       const groupIds = rawGroups.length
         ? rawGroups.map((g) => g.trophyGroupId).filter(Boolean)
@@ -513,20 +530,20 @@ export async function pullGameTrophies(
 
       const defsById = new Map();
       for (const gid of groupIds) {
-        const defsResp = await getTitleTrophies(token, npCommunicationId, gid, {
-          npServiceName: service,
-        });
+        const defsResp = await runReq(() =>
+          getTitleTrophies(token, npCommunicationId, gid, {
+            npServiceName: service,
+          })
+        );
         for (const t of defsResp?.trophies || []) {
           defsById.set(t.trophyId, { ...t, trophyGroupId: gid });
         }
       }
 
-      const earnedResp = await getUserTrophiesEarnedForTitle(
-        token,
-        accountId,
-        npCommunicationId,
-        "all",
-        { npServiceName: service }
+      const earnedResp = await runReq(() =>
+        getUserTrophiesEarnedForTitle(token, accountId, npCommunicationId, "all", {
+          npServiceName: service,
+        })
       );
       const earnedById = new Map(
         (earnedResp?.trophies || []).map((t) => [t.trophyId, t])
@@ -595,6 +612,7 @@ export async function pullGameTrophies(
         groups,
       };
     } catch (err) {
+      if (isRateLimitError(err)) throw err;
       lastError = err;
     }
   }

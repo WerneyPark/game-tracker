@@ -14,6 +14,7 @@ import { pathToFileURL } from "node:url";
 import { PSN_ONLINE_ID } from "./src/config.js";
 import {
   getAuth,
+  isRateLimitError,
   pullGameTrophies,
   pullProfileSummary,
   pullTrophyTitles,
@@ -195,6 +196,60 @@ async function fileExists(path) {
   }
 }
 
+export async function syncTrophyBatch({
+  games,
+  fetchGameTrophies,
+  writeGameFile,
+  onGameSynced,
+  maxRequests = 220,
+  initialRequests = 0,
+  requestDelayMs = 450,
+  gameDelayMs = 350,
+  sleepFn = sleep,
+}) {
+  let requestsUsed = initialRequests;
+  let syncedCount = 0;
+  let stoppedReason = null;
+
+  for (let i = 0; i < games.length; i += 1) {
+    if (maxRequests > 0 && requestsUsed >= maxRequests) {
+      stoppedReason = "budget";
+      console.log(
+        `PSN request budget reached (${requestsUsed}/${maxRequests}); stopping batch cleanly.`
+      );
+      break;
+    }
+
+    const game = games[i];
+    try {
+      const detail = await fetchGameTrophies(game, {
+        requestDelayMs,
+        onRequest: () => {
+          requestsUsed += 1;
+        },
+      });
+      await writeGameFile(game, detail);
+      onGameSynced?.(game, detail);
+      syncedCount += 1;
+    } catch (err) {
+      if (isRateLimitError(err)) {
+        stoppedReason = "rate_limit";
+        console.warn(
+          `PSN rate limit (429) hit at ${game.npComm} (${game.name}); stopping cleanly with ${syncedCount} game(s) saved.`
+        );
+        break;
+      }
+      console.warn(`Skipped trophies for ${game.npComm} (${game.name}): ${err.message}`);
+    }
+
+    if (gameDelayMs > 0 && i < games.length - 1) {
+      await sleepFn(gameDelayMs);
+    }
+  }
+
+  return { syncedCount, requestsUsed, stoppedReason };
+}
+
 async function main() {
   for (const key of ["NPSSO", "SHEET_ID", "GOOGLE_SERVICE_ACCOUNT_KEY"]) {
     if (!process.env[key]) throw new Error(`Missing required environment variable: ${key}`);
@@ -259,6 +314,10 @@ async function main() {
   const batchSize = Number.isFinite(batchRaw) && batchRaw >= 0 ? batchRaw : 40;
   const delayRaw = Number(process.env.TROPHY_SYNC_DELAY_MS ?? 350);
   const delayMs = Number.isFinite(delayRaw) && delayRaw >= 0 ? delayRaw : 350;
+  const maxReqRaw = Number(process.env.TROPHY_SYNC_MAX_REQUESTS ?? 220);
+  const maxRequests = Number.isFinite(maxReqRaw) && maxReqRaw >= 0 ? maxReqRaw : 220;
+  const reqDelayRaw = Number(process.env.TROPHY_SYNC_REQUEST_DELAY_MS ?? 450);
+  const requestDelayMs = Number.isFinite(reqDelayRaw) && reqDelayRaw >= 0 ? reqDelayRaw : 450;
 
   const toSync = selectGamesToSync({
     titles,
@@ -269,22 +328,30 @@ async function main() {
     batchSize,
   });
 
+  const initialRequests = 2 + Math.ceil(titles.length / 100);
   console.log(
-    `PSN trophy details: ${titles.length} titles found, ${toSync.length} queued for sync (batch=${batchSize}).`
+    `PSN trophy details: ${titles.length} titles found, ${toSync.length} queued for sync (batch=${batchSize}, maxRequests=${maxRequests}).`
   );
 
-  let syncedCount = 0;
-  for (const game of toSync) {
-    try {
-      const detail = await pullGameTrophies(auth, accountId, game.npComm, {
+  const { syncedCount, requestsUsed, stoppedReason } = await syncTrophyBatch({
+    games: toSync,
+    maxRequests,
+    initialRequests,
+    requestDelayMs,
+    gameDelayMs: delayMs,
+    fetchGameTrophies: (game, opts) =>
+      pullGameTrophies(auth, accountId, game.npComm, {
         npServiceName: game.npServiceName,
         platform: game.platform,
-      });
-      await writeFile(
+        ...opts,
+      }),
+    writeGameFile: (game, detail) =>
+      writeFile(
         join(trophiesDir, `${game.npComm}.json`),
         JSON.stringify(detail, null, 2) + "\n",
         "utf8"
-      );
+      ),
+    onGameSynced: (game, detail) => {
       manifest.games[game.npComm] = {
         name: game.name,
         platform: detail.platform || game.platform || null,
@@ -295,11 +362,11 @@ async function main() {
         earnedTrophies: detail.earnedTrophies,
         syncedAt: detail.generatedAt,
       };
-      syncedCount += 1;
-    } catch (err) {
-      console.warn(`Skipped trophies for ${game.npComm} (${game.name}): ${err.message}`);
-    }
-    if (delayMs > 0) await sleep(delayMs);
+    },
+  });
+
+  if (stoppedReason) {
+    console.log(`Batch ended early (${stoppedReason}) after ~${requestsUsed} PSN requests.`);
   }
 
   const now = new Date().toISOString();

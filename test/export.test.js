@@ -1,11 +1,13 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { buildExport, parseNpCommId, slugifyGameId } from "../export-games-json.js";
+import { isRateLimitError } from "../src/psn.js";
 import {
   buildProfilePayload,
   buildSheetTotals,
   collectHiddenSet,
   selectGamesToSync,
+  syncTrophyBatch,
 } from "../export-psn-details.js";
 
 const SAMPLE_HEADER = [
@@ -244,4 +246,80 @@ test("buildProfilePayload computes official PSN points and totals", () => {
   assert.equal(payload.points, 112 * 300 + 400 * 90 + 1200 * 30 + 5372 * 15);
   assert.equal(payload.totals.games, 553);
   assert.equal(payload.totals.psn100, 12);
+});
+
+test("isRateLimitError detects 429 and ignores 404", () => {
+  assert.equal(isRateLimitError({ status: 429 }), true);
+  assert.equal(isRateLimitError({ response: { status: 429 } }), true);
+  assert.equal(isRateLimitError(new Error("HTTP 429 Too Many Requests")), true);
+  assert.equal(isRateLimitError({ status: 404, message: "Not Found" }), false);
+});
+
+test("syncTrophyBatch stops cleanly when request budget is reached", async () => {
+  const games = [
+    { npComm: "NPWR00001_00", name: "Game 1" },
+    { npComm: "NPWR00002_00", name: "Game 2" },
+    { npComm: "NPWR00003_00", name: "Game 3" },
+  ];
+  const saved = [];
+
+  const result = await syncTrophyBatch({
+    games,
+    maxRequests: 6,
+    initialRequests: 2,
+    requestDelayMs: 0,
+    gameDelayMs: 0,
+    sleepFn: async () => {},
+    fetchGameTrophies: async (game, { onRequest }) => {
+      onRequest();
+      onRequest();
+      onRequest();
+      return { titleName: game.name };
+    },
+    writeGameFile: async (game) => {
+      saved.push(game.npComm);
+    },
+  });
+
+  assert.equal(result.stoppedReason, "budget");
+  assert.equal(result.syncedCount, 2);
+  assert.equal(result.requestsUsed, 8);
+  assert.deepEqual(saved, ["NPWR00001_00", "NPWR00002_00"]);
+});
+
+test("syncTrophyBatch stops immediately on 429 and preserves previously saved games", async () => {
+  const games = [
+    { npComm: "NPWR00001_00", name: "Game 1" },
+    { npComm: "NPWR00002_00", name: "Game 2" },
+    { npComm: "NPWR00003_00", name: "Game 3" },
+  ];
+  const saved = [];
+  const called = [];
+
+  const result = await syncTrophyBatch({
+    games,
+    maxRequests: 220,
+    initialRequests: 0,
+    requestDelayMs: 0,
+    gameDelayMs: 0,
+    sleepFn: async () => {},
+    fetchGameTrophies: async (game, { onRequest }) => {
+      called.push(game.npComm);
+      onRequest();
+      if (game.npComm === "NPWR00002_00") {
+        const err = new Error("Too Many Requests");
+        err.status = 429;
+        throw err;
+      }
+      return { titleName: game.name };
+    },
+    writeGameFile: async (game) => {
+      saved.push(game.npComm);
+    },
+  });
+
+  assert.equal(result.stoppedReason, "rate_limit");
+  assert.equal(result.syncedCount, 1);
+  assert.deepEqual(called, ["NPWR00001_00", "NPWR00002_00"]);
+  assert.deepEqual(saved, ["NPWR00001_00"]);
 });

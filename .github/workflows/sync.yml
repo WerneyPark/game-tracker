@@ -71,6 +71,8 @@ jobs:
           SHEET_TAB: ${{ vars.SHEET_TAB || 'Games' }}
           TROPHY_SYNC_BATCH: ${{ vars.TROPHY_SYNC_BATCH || '40' }}
           TROPHY_SYNC_DELAY_MS: ${{ vars.TROPHY_SYNC_DELAY_MS || '350' }}
+          TROPHY_SYNC_MAX_REQUESTS: ${{ vars.TROPHY_SYNC_MAX_REQUESTS || '220' }}
+          TROPHY_SYNC_REQUEST_DELAY_MS: ${{ vars.TROPHY_SYNC_REQUEST_DELAY_MS || '450' }}
 
       - name: Export games.json for the hub
         run: node export-games-json.js
