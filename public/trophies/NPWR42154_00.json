@@ -1,0 +1,2282 @@
+{
+  "generatedAt": "2026-12-15T00:58:18.972Z",
+  "npCommunicationId": "NPWR42154_00",
+  "npServiceName": "trophy2",
+  "titleName": "Darkest Dungeon II",
+  "platform": "PS5",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/1c272a9f-72cd-4c2b-a71b-2d09e434f7b3.png",
+  "definedTrophies": {
+    "bronze": 96,
+    "silver": 8,
+    "gold": 2,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 4,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Darkest Dungeon II",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/1c272a9f-72cd-4c2b-a71b-2d09e434f7b3.png",
+      "definedTrophies": {
+        "bronze": 46,
+        "silver": 6,
+        "gold": 2,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 4,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Faced Your Failures",
+          "detail": "Obtain all trophies for Darkest Dungeon II.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/57d3e5d7-236c-4d56-9244-d889a88e10dc.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Don't Make Me Turn This Coach Around",
+          "detail": "Have a hero meltdown",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/4f3bfa28-a128-4040-b0bf-1c9f48f05387.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-01-25T00:33:22Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Serenity Now!",
+          "detail": "Have a hero become resolute",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/65cc713e-aeab-4bee-ad03-5d711fc8b348.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-01-25T00:33:33Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "It Rings a Bell",
+          "detail": "Apply a memory onto a hero",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/4a22d5aa-f622-441e-a391-996817642fde.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "A Life Well Lived",
+          "detail": "Apply 5 memories onto a single hero",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/41f1615b-b481-473d-b94d-6f5af000ce95.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": 0,
+            "target": 5,
+            "rate": 0
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Resurrection",
+          "detail": "Unlock the Flagellant",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/5fde83c3-55a1-4b65-b496-39e041cb36fb.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Unleash Hell",
+          "detail": "Unlock the Hellion",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/b7e523a2-aa0f-4cac-9945-be5403ad309f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Funny Guy",
+          "detail": "Unlock the Jester",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/3cdccb34-04e8-4b66-a1d1-491828d277e2.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Long Live the King",
+          "detail": "Unlock the Leper",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/63bc79b2-14ea-46ce-b516-a24a15c7a238.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Wyrdly Reconstructed",
+          "detail": "Unlock the Occultist",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/7c22e0ea-37ea-405d-965f-1437cf0cdf65.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Boxcar Kid",
+          "detail": "Unlock the Runaway",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/3436a613-0822-46cb-afd7-13a9e6950964.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Unfulfilled Desires",
+          "detail": "Unlock the Vestal",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/ff5fff67-6c72-4fbf-aad8-1c293199989c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "The World As It Was",
+          "detail": "Unlock 100% of the Altar of Hope",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/4534e3a0-a5f4-4f1c-a3bc-140cf968846c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "This Looks Familiar",
+          "detail": "Unlock 50% of the Altar of Hope",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/3e98b457-e2db-4a4d-93e4-02ea8ece876c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.6
+          },
+          "progress": {
+            "current": 1,
+            "target": 50,
+            "rate": 2
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Hope Rekindled",
+          "detail": "Unlock 25% of the Altar of Hope",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/5249aeb8-b650-4205-8511-83b9131f169e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.1
+          },
+          "progress": {
+            "current": 1,
+            "target": 25,
+            "rate": 4
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "This Belongs in a Museum",
+          "detail": "Defeat the Antiquarian",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/76e4011a-eadb-4f0e-9b64-078aeb623bdf.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Not Today!",
+          "detail": "Defeat Death",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/890ad65a-7176-4928-9813-6ee8de91ebe1.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Creep and Sleep",
+          "detail": "Defeat the lair boss found in the Tangle",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/717e04f8-4834-41ac-b9f6-62f2e086cf73.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Now Stay Dead",
+          "detail": "Kill 100 Gaunt",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/d80fca07-a79f-4d33-8068-0a9a66fc8b99.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.9
+          },
+          "progress": {
+            "current": 11,
+            "target": 100,
+            "rate": 11
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Meat and Greet",
+          "detail": "Defeat the lair boss found in the Foetor",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/99eb6f99-37f8-405c-8317-04a3a4bdbd25.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Clearing the Ledger",
+          "detail": "Land the killing blow on a lair boss from the Bounty Hunter",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/e783fef1-9f85-4811-aee3-0ae2af102b6a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Catch and Decease",
+          "detail": "Defeat the lair boss found in the Shroud",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/6a740c5c-6511-411f-8230-996390c6f836.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Overdue Notice",
+          "detail": "Defeat the lair boss found in the Sprawl",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/a7b89449-1778-4071-a459-fc8f578f6aea.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Escape from the Black Hole",
+          "detail": "Defeat a Shambler",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/a5dd07f3-a163-4e26-84e3-9ab3836a8a1d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Circle of Life",
+          "detail": "Defeat a Shambler with Shambler's Spawn equipped",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/d66a0b89-1970-4b5f-a6dd-6b70f34e8668.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "No Gravestone Left Unturned",
+          "detail": "Party wipe against each Confession endboss",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/f566f6e9-6136-494c-8531-49e263a8efc0.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": 0,
+            "target": 5,
+            "rate": 0
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "It Happens",
+          "detail": "Party wipe against any Confession endboss",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/5cb1b3a7-98ad-449b-8708-f9e0166fd7f2.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "silver",
+          "name": "Hat Trick",
+          "detail": "Defeat 3 lair bosses in a single expedition",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/42745733-77d8-47a7-8dfb-b71e9804456d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": 0,
+            "target": 3,
+            "rate": 0
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Spelunker",
+          "detail": "Clear the Sluice",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/11fe2e62-80fd-4384-b46c-8365a0999c5a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Rush Hour",
+          "detail": "Clear the Sprawl",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/083ffb04-820c-4e70-97fe-e83e16dd0e8e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Merry Time",
+          "detail": "Clear the Shroud",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/1cb55253-5b5f-449a-9b56-fb2212d3c849.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Harvest Festival",
+          "detail": "Clear the Foetor",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/c778641a-7e81-4dc6-bb33-ae248dd3918d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "To Grandmother's House",
+          "detail": "Clear the Tangle",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/014dc51d-2232-41cf-8c44-12746539df7e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Autodidact",
+          "detail": "Master 5 skills on a single hero during an expedition",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/32630dd5-0902-4ff5-869a-e5d05919a277.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-01-25T00:11:24Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.3
+          },
+          "progress": {
+            "current": null,
+            "target": 5,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Shrine of Reflection",
+          "detail": "Complete all heroes' entire backstory",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/3a03ddc0-5150-4866-a536-f810e433332b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "A Clear Conscience",
+          "detail": "Complete any hero's entire backstory",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/288a8618-a4cc-48ad-b641-b42b3b42ab56.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Whale",
+          "detail": "Purchase an indelible trinket from the Hoarder",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/eae9eff2-70aa-4947-8296-abc1fc251ed8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Triage",
+          "detail": "Treat a disease, remove a negative quirk, and lock-in a positive quirk at a single Field Hospital",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/871f0496-27ab-4b75-9643-023c778e0177.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "A Place to Lay Your Head",
+          "detail": "Reach the first Inn",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/21def162-1cf0-48a5-ae65-3f8f123e0b8c.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-01-24T23:57:56Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 71.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "When You Want Something Done Right",
+          "detail": "Hire the Bounty Hunter",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/1007f098-1b1a-4470-9622-51da587fe97e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "FNG",
+          "detail": "Find a replacement for a fallen hero",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/0243d88e-e84f-4d96-9443-e6238cfadee9.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "The Clash",
+          "detail": "Enter the Mountain with a full party and all negative relationships",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/ab4a97d2-f807-4f08-ae5b-d82708e8033d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": 0,
+            "target": 6,
+            "rate": 0
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Utopia",
+          "detail": "Enter the Mountain with a full party and all positive relationships",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/4190d3c9-a28a-4922-8572-e2c3cf835098.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.9
+          },
+          "progress": {
+            "current": 0,
+            "target": 6,
+            "rate": 0
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Eidetic",
+          "detail": "Have a full roster of heroes with at least one memory each",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/f9f4f893-261b-4d3a-bfc2-8977344d9256.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": 0,
+            "target": 11,
+            "rate": 0
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Nope",
+          "detail": "Abandon an expedition",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/5ab68866-b4a0-4bd4-947b-455341394ec7.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Unshackled",
+          "detail": "Complete Denial",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/f2e3cae1-4c03-4142-8d2c-a55838e9b893.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "silver",
+          "name": "Hot Air",
+          "detail": "Complete Resentment",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/67488d5b-a518-43f4-95fe-d500822dc82a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "silver",
+          "name": "Eyes Up",
+          "detail": "Complete Obsession",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/26293d44-c850-4a91-941c-ebb0afcafbd6.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "silver",
+          "name": "Handled",
+          "detail": "Complete Ambition",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/7228c9fc-36df-4770-a4a8-d3970def5b2a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "silver",
+          "name": "Body of Work",
+          "detail": "Complete Cowardice",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/e27a7235-c633-4f70-9864-3e982362e959.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "gold",
+          "name": "Grand Slam",
+          "detail": "Defeat all 5 Confessions with the same four heroes without any of them dying",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/e4b3c6ee-0d33-4f63-afcf-f7d79b059ae6.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": 0,
+            "target": 5,
+            "rate": 0
+          }
+        },
+        {
+          "id": 51,
+          "type": "gold",
+          "name": "Hard Mode",
+          "detail": "Defeat the final boss with the Stygian Blaze equipped",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/b2feafbf-7905-4345-9ec8-d23e61e20af3.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "Road Trip",
+          "detail": "Have a trophy, pet, and four stagecoach items equipped all at once",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/483bdca3-d713-48a4-8946-032348d99859.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "This guy... again?",
+          "detail": "Defeat the Collector",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/1f88a162-a1fc-4033-ae1a-4904cd0e5af3.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "bronze",
+          "name": "Malpractice Assurance",
+          "detail": "Defeat the Chirurgeon",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/ab3bc64b-5572-49a8-bd05-3caa4c8079be.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Darkest Dungeon II: The Binding Blade",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/2e77cc7a-f411-4b6d-a193-dc016fc21230.png",
+      "definedTrophies": {
+        "bronze": 11,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "Et Tu, Riposte?",
+          "detail": "Land a Riposte with Man-at-Arms, Highwayman, and Duelist in a single fight",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/6f5d0b2c-c286-484d-8e90-d0cc7f0ec3dd.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "These Boots Are Made For Kickin'",
+          "detail": "Land the killing blow on a lair boss with The Boot from the Duelist",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/287716f5-4ce0-456d-bbf5-ab2522160206.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "bronze",
+          "name": "Slap on the Wrist",
+          "detail": "Deal 20 damage with a Riposte skill from the Duelist",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/edb13fdd-9425-4efe-a85a-9b367a288d98.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "bronze",
+          "name": "Bloody Graduation",
+          "detail": "Complete the Duelist's backstory",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/99bd5e52-915c-405b-a32c-0883add7e9eb.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 59,
+          "type": "bronze",
+          "name": "Maître De La Lame",
+          "detail": "Apply 5 memories onto the Duelist",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/6bd4a3f6-963c-4d31-92f2-d52fef3f4671.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "bronze",
+          "name": "Battle Hardened",
+          "detail": "Apply 5 memories onto the Crusader",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/33419d62-c99c-47fc-a1cc-11eb3f50ea28.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 61,
+          "type": "bronze",
+          "name": "Ploughshares to Swords",
+          "detail": "Complete the Crusader's backstory",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/c922d700-bf5e-41ea-b5c8-7427efed64f9.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "silver",
+          "name": "On This Long Road, We Found Redemption",
+          "detail": "Complete Cowardice with the Highwayman and Crusader in your party",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/53f9ae50-3eee-4b06-8000-006ce509eb89.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 63,
+          "type": "bronze",
+          "name": "No Mercy",
+          "detail": "Land the killing blow on the Warlord from the Crusader",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/42219cce-0b91-41b5-98ee-c68caf21a9e6.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 64,
+          "type": "bronze",
+          "name": "Lost and Found",
+          "detail": "Complete The Lost Crusade",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/e13adf4a-3f32-4d28-9686-437c78d180c9.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 65,
+          "type": "bronze",
+          "name": "Friends 'Til the End",
+          "detail": "Have the Highwayman and the Crusader form a positive relationship",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/04cdd705-723f-47dd-9d7d-ad2f193fdc82.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 66,
+          "type": "bronze",
+          "name": "For Old Time' Sake",
+          "detail": "Complete an expedition with The Usual Suspects",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/f2bd4bef-fa4c-4585-b0cf-3f7d4f3f37d7.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "Darkest Dungeon II: Inhuman Bondage",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/30bc377a-442d-4f5b-baba-0a72365b5df1.png",
+      "definedTrophies": {
+        "bronze": 12,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 67,
+          "type": "bronze",
+          "name": "Unnerving Mass",
+          "detail": "Kill 7+ Slimes in a single combat",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/4a738c11-078e-4b93-8711-a7d315dba10a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 68,
+          "type": "bronze",
+          "name": "Catacomb Cracker",
+          "detail": "Have any hero use a Cracked Geode in combat",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/61057b97-1543-4b59-a9b2-42be13a8e06d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 69,
+          "type": "bronze",
+          "name": "Chthonian Nightmares",
+          "detail": "Clear the Catacombs and the Sluice in a single expedition",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/2017ce43-3d95-4ffe-b8e4-5ec7e5765367.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 70,
+          "type": "bronze",
+          "name": "Transformed",
+          "detail": "Complete Abomination's Backstory",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/99e2b083-51e3-4b04-84d2-5546627d7688.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 71,
+          "type": "bronze",
+          "name": "Inquisition's Prize",
+          "detail": "Apply 5 memories onto the Abomination",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/25fe475e-4115-42e8-ae31-312736985ec6.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 72,
+          "type": "bronze",
+          "name": "Sacrilegious",
+          "detail": "Form a team with the Abomination and 3 of the following heroes: Vestal, Crusader, Flagellant, Leper",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/296cde55-766f-400e-ae90-497aaef9f228.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 73,
+          "type": "bronze",
+          "name": "It's Not A Phase",
+          "detail": "Have the Abomination force a resolve check for 2 heroes in a single Expedition or Kingdom campaign.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/6750ece3-3815-4ca3-9011-b786980f55f2.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 74,
+          "type": "bronze",
+          "name": "Three Chains",
+          "detail": "Have the Abomination use a Coiled Chain on the Cryptkeeper in the Catacombs",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/3e12caf9-b181-4bc0-94a1-ef86b9d2dcf4.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 75,
+          "type": "bronze",
+          "name": "Undecided",
+          "detail": "Have the Abomination transform into beast form three times in a single fight",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/be0d847b-a779-40cb-860c-960194934cf7.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 76,
+          "type": "bronze",
+          "name": "Let Them Fight",
+          "detail": "Land the killing blow on the Alpha Rot Claw from the Abomination",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/87f16b2e-4e15-4353-a035-a250a6e3d5a0.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 77,
+          "type": "bronze",
+          "name": "Paid Off",
+          "detail": "Hit the Antiquarian with a Ragged Coin Purse",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/4ab74727-f473-4fc4-b445-30947d3477cc.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 78,
+          "type": "bronze",
+          "name": "Toxoplasma Gondii",
+          "detail": "Gain each of the effects from the Purloiner Felid at least once in a single expedition or campaign",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/44aa8941-1f98-435d-9502-0d2aa8641412.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "name": "Darkest Dungeon II: Kingdoms",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/c1ac9ed7-540b-4b9b-a6e8-cd8094d08188.png",
+      "definedTrophies": {
+        "bronze": 13,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 79,
+          "type": "bronze",
+          "name": "Beasts Brought Low",
+          "detail": "Successfully complete the K1: Hunger of the Beast Clan module on any difficulty",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/077c7e31-89e2-4e79-b690-c10d62598bd9.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 80,
+          "type": "bronze",
+          "name": "Fanfare for the Common",
+          "detail": "Defend a siege using only Peasant Militia",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/644ad918-c166-4b2f-9861-e22bba49058d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 81,
+          "type": "bronze",
+          "name": "Bat Signal",
+          "detail": "Use a Signal Flare",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/46266068-8e6d-423d-b9da-047eb5d680e0.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 82,
+          "type": "bronze",
+          "name": "A Little Hope",
+          "detail": "Purchase an Inn Capstone",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/3fec4d12-2bfa-459c-af0a-f78ac18f9300.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 83,
+          "type": "bronze",
+          "name": "Professional",
+          "detail": "Complete 5 kill contracts in a single campaign",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/280163f9-97fc-4b1e-916f-c39b2303a347.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 84,
+          "type": "bronze",
+          "name": "Trophy Case",
+          "detail": "Possess a Trophy from the Sprawl, Foetor, Tangle, Tundra and Shroud at once in a single campaign",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/d67edb16-6c4a-45b4-bc1d-1ff90dd62eaa.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 85,
+          "type": "bronze",
+          "name": "It's Complicated",
+          "detail": "Have 8 heroes involved in relationships at the same time",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/318b8aec-8ac0-4255-9b9d-0b712ca63362.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 86,
+          "type": "bronze",
+          "name": "Rebuilt",
+          "detail": "Purchase one of each Inn Capstone in a single campaign",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/29e0a255-2b42-41e4-b20a-33b90446657e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 87,
+          "type": "bronze",
+          "name": "Rumormonger",
+          "detail": "Deliver 5 rumours over the course of a single campaign",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/31a7c487-fe3f-44f6-8298-679d2cb8d60f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 88,
+          "type": "bronze",
+          "name": "Beast Blood",
+          "detail": "Successfully complete the K1: Hunger of the Beast Clan module on Blood Moon difficulty",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/755b6129-d1e1-498d-8097-e815fa878a4f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 89,
+          "type": "bronze",
+          "name": "Hard Day's Night",
+          "detail": "Successfully complete a Kingdoms campaign on any difficulty without ever passing a day.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/5e27f31f-6d3a-4975-a782-e17c3ec60a5b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 90,
+          "type": "bronze",
+          "name": "Teetering on the Brink",
+          "detail": "Successfully complete a Kingdoms campaign with no possible Inn losses remaining",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/6a4641f7-1497-4fb7-a8f7-e91d263be99b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 91,
+          "type": "bronze",
+          "name": "A Great Tomorrow",
+          "detail": "Successfully complete a Kingdoms campaign while losing only a single Inn",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/4c1b659e-91c3-4a21-8685-c9e2a251b173.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "name": "Darkest Dungeon II: Kingdoms 2",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/766961f0-14f0-473a-baf9-7d1f38484ea9.png",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 92,
+          "type": "bronze",
+          "name": "Veni Vidi VVitchy",
+          "detail": "Successfully complete the K2: Secrets of the Coven module on any difficulty",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/c56fe338-5c4f-458f-9db0-e9e5f9288bbe.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 93,
+          "type": "bronze",
+          "name": "I've Been Here the Whole Time",
+          "detail": "Clear 30 stealth tokens over the course of a single expedition or campaign",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/a90c3ccd-0998-41a2-9846-31cd7ebc9e96.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 94,
+          "type": "bronze",
+          "name": "True Sight",
+          "detail": "Always make the correct choice when encountering the Suspicious Few in a single campaign",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/54596554-9b31-434a-8ce9-a9fd60117e85.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "005",
+      "name": "Darkest Dungeon II: Kingdoms 2 + 3",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/57ed294d-9777-404d-a0da-2427144d5824.png",
+      "definedTrophies": {
+        "bronze": 11,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 95,
+          "type": "bronze",
+          "name": "Pure Skill",
+          "detail": "Have any hero use a Mandrake Root and fail to stun an enemy while also stunning yourself",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/8ac19081-405e-4daa-909a-b3120f00cb65.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 96,
+          "type": "bronze",
+          "name": "License Revoked",
+          "detail": "Have any hero use a Magic Mushroom on the Chirurgeon",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/7970e82c-c388-453e-bf76-9ef78219c8ed.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 97,
+          "type": "bronze",
+          "name": "Soup's On",
+          "detail": "Defeat a cauldron before it can apply any herb effects, without using a Finger Bomb",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/637a47a7-c097-498f-8a30-23f2c4ac357b.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 98,
+          "type": "bronze",
+          "name": "Killing Moon",
+          "detail": "Successfully complete the K2: Secrets of the Coven module on Blood Moon difficulty",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/357d7490-1689-4c62-ae10-fbcac7073a8f.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 99,
+          "type": "bronze",
+          "name": "(Arch)duke it out",
+          "detail": "Successfully complete the K3: Curse of the Court module on any difficulty",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/2a9c533f-7e66-4fb5-b6de-9a3d1b0e430b.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 100,
+          "type": "silver",
+          "name": "Ducal Destruction",
+          "detail": "Successfully complete the K3: Curse of the Court module on Blood Moon difficulty",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/3fa36ff7-74b5-4548-808b-37ae1d475abc.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 101,
+          "type": "bronze",
+          "name": "Kill it with Fire",
+          "detail": "Kill 4 cocoons with a single Accelerant",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/af05784e-09e3-4e32-98af-2044bde6b27a.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 102,
+          "type": "bronze",
+          "name": "Social Distancing",
+          "detail": "Successfully complete the K3: Curse of the Court module where at least 2 heroes never become infected by the Crimson Curse",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/5fd01d17-bff2-47d8-a460-d1d06a8b0975.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 103,
+          "type": "bronze",
+          "name": "Reverse Card",
+          "detail": "Hit a Bloodsucker with a Fractured Proboscis",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/d3ec7d3d-5df0-47b5-8b2b-6089222cbf32.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 104,
+          "type": "bronze",
+          "name": "Lust on Pull",
+          "detail": "Begin combat with each hero Bloodlusting",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/049bd9dc-001a-4741-9486-cff3a4002a7a.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 105,
+          "type": "bronze",
+          "name": "En garde!",
+          "detail": "Kill an Esquire with a riposte attack",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/d11ee587-6177-482f-9530-c2c421560415.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 106,
+          "type": "bronze",
+          "name": "A Fine Vintage",
+          "detail": "Use both The Blood and The Wine over the course of a single campaign",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42154_00/7bdd721c-f1ec-4715-b1f6-df59105a91c2.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,442 @@
+{
+  "generatedAt": "2026-12-15T00:58:31.457Z",
+  "npCommunicationId": "NPWR56222_00",
+  "npServiceName": "trophy",
+  "titleName": "Lonely Guardian",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR56222_00_00016F06CF6E099087900CEB6C0467096B53B84DDE/4C1705C5E45481D919C1AE75F3885877AB237222.PNG",
+  "definedTrophies": {
+    "bronze": 5,
+    "silver": 6,
+    "gold": 8,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 5,
+    "silver": 6,
+    "gold": 8,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Lonely Guardian",
+      "detail": "Trophies Details",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR56222_00_00016F06CF6E099087900CEB6C0467096B53B84DDE/4C1705C5E45481D919C1AE75F3885877AB237222.PNG",
+      "definedTrophies": {
+        "bronze": 5,
+        "silver": 6,
+        "gold": 8,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 5,
+        "silver": 6,
+        "gold": 8,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Supreme Guardian",
+          "detail": "Unlock all other trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR56222_00_00016F06CF6E099087900CEB6C0467096B53B84DDE/8427CD9EF2A27683E1F91F92C4153BFBEDBC0EB1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T02:08:13Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "First Steps",
+          "detail": "Complete the first level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR56222_00_00016F06CF6E099087900CEB6C0467096B53B84DDE/E5D1A9E76F6475F5FB01669B29E3E6DE202CE173.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T01:54:35Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 94.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Pearl Hunter",
+          "detail": "Collect your first mystic pearl.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR56222_00_00016F06CF6E099087900CEB6C0467096B53B84DDE/88045C4A58B48FF198A299FEBB158CD20FB89B40.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T01:54:10Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 94.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Instinctive Protection",
+          "detail": "Find your first guardian pup.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR56222_00_00016F06CF6E099087900CEB6C0467096B53B84DDE/3C300F71F8B2F278FCD56DE65268CD64EB1DA512.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T01:54:29Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 94.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "No Rest",
+          "detail": "Complete a level without using a checkpoint.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR56222_00_00016F06CF6E099087900CEB6C0467096B53B84DDE/F6F8377B29EF5E591495F833CCB6CF5AEBC6774E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T02:08:13Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Platforms Ahoy",
+          "detail": "\nComplete 3 levels.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR56222_00_00016F06CF6E099087900CEB6C0467096B53B84DDE/B482C31FC303987C014F8786E0732BB51F26D6BC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T01:56:21Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 93
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "gold",
+          "name": "Roar Mastery",
+          "detail": "Defeat 3 enemies in total",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR56222_00_00016F06CF6E099087900CEB6C0467096B53B84DDE/F4B251B09A18EF5DEAC2E9B56F1A6B1FF0D3B9EF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T01:56:31Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 93
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "gold",
+          "name": "Spiritual Acrobat",
+          "detail": "Perform 30 jumps in a single stage.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR56222_00_00016F06CF6E099087900CEB6C0467096B53B84DDE/982D6CB715D8AB7FE754624B14A2BFC02874AA90.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T01:55:18Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "gold",
+          "name": "Vigilant Guardian",
+          "detail": "Activate 3 different checkpoints.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR56222_00_00016F06CF6E099087900CEB6C0467096B53B84DDE/BF0EF231600F44C208C27B467F766D798F7B9940.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T01:56:06Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 93.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "Temple Treasures",
+          "detail": "Collect 3 mystic pearls.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR56222_00_00016F06CF6E099087900CEB6C0467096B53B84DDE/EA0AD3EAEB721D405F5048B228289EBADA15D5E6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T01:55:49Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 93
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "Family Reunited",
+          "detail": "Find 3 guardian pups.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR56222_00_00016F06CF6E099087900CEB6C0467096B53B84DDE/58DAB14AA3D21B233042C5871FE74D59A6246A1B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T01:56:15Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 93
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Steps in the Forest",
+          "detail": "Complete level 5",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR56222_00_00016F06CF6E099087900CEB6C0467096B53B84DDE/A91B9153341D7161A8CB82D72C6C0B6F934DD809.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T01:57:43Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Sacred Sound",
+          "detail": "Use the roar to destroy 5 stone blocks.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR56222_00_00016F06CF6E099087900CEB6C0467096B53B84DDE/4B6D48B5BC5130AD36C5728E55EADDB7B7AE7625.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T01:54:18Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 94.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Pearl of Salvation",
+          "detail": "Collect 5 mystic pearls.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR56222_00_00016F06CF6E099087900CEB6C0467096B53B84DDE/85DDA86B603C8F765F885CCB0ADB6578EA09DFBA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T01:57:14Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "gold",
+          "name": "No Injuries",
+          "detail": "Complete 3 stages without losing any lives.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR56222_00_00016F06CF6E099087900CEB6C0467096B53B84DDE/73D6A09BC2205AE8A6C102CBA0BA9E02F6A1483D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T01:58:11Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "Spiritual Destroyer",
+          "detail": "Defeat 5 enemies in total.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR56222_00_00016F06CF6E099087900CEB6C0467096B53B84DDE/8E7CDADDDCC350B2DF79632191C52E24026F7F3B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T01:56:38Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "gold",
+          "name": "Running in the Forest",
+          "detail": "Complete level 10",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR56222_00_00016F06CF6E099087900CEB6C0467096B53B84DDE/FCA57C5DE02FA1D0BE4DF6569DD2C4601A63DE25.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T02:01:44Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "gold",
+          "name": "Echo of the Guardian",
+          "detail": "Use the roar 10 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR56222_00_00016F06CF6E099087900CEB6C0467096B53B84DDE/B93AE01B14D6DE625AE45DFD3A4C6A7879CF3E80.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T01:56:08Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 93.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "gold",
+          "name": "Proud Parent",
+          "detail": "Find 5 guardian pups.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR56222_00_00016F06CF6E099087900CEB6C0467096B53B84DDE/02EA685B445ABDD236F9A485CBC620566612E703.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T01:57:40Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "gold",
+          "name": "Dedicated to the Journey",
+          "detail": "Complete level 15",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR56222_00_00016F06CF6E099087900CEB6C0467096B53B84DDE/799B47F59390A0E621E1D1454A25CE8B9961F0AE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T02:07:43Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

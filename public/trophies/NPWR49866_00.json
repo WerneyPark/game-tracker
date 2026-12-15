@@ -1,0 +1,502 @@
+{
+  "generatedAt": "2026-12-15T00:58:39.697Z",
+  "npCommunicationId": "NPWR49866_00",
+  "npServiceName": "trophy",
+  "titleName": "SYNESTHESIA",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR49866_00_00D7ADC9D96D38F6915B24A0A2085FB3FF31A39789/7641189F7AA838B7F04D7DC34C436A1CB17EB891.PNG",
+  "definedTrophies": {
+    "bronze": 0,
+    "silver": 16,
+    "gold": 6,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 0,
+    "silver": 12,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "SYNESTHESIA",
+      "detail": "SYNESTHESIA",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR49866_00_00D7ADC9D96D38F6915B24A0A2085FB3FF31A39789/7641189F7AA838B7F04D7DC34C436A1CB17EB891.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 16,
+        "gold": 6,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 12,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Platinum Synesthesia",
+          "detail": "Get all other trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR49866_00_00D7ADC9D96D38F6915B24A0A2085FB3FF31A39789/BC9155351240C03A97FFE3C5CDCF7CADEB119F0D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 76.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "silver",
+          "name": "Synesthesia Begins",
+          "detail": "Your journey begins.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR49866_00_00D7ADC9D96D38F6915B24A0A2085FB3FF31A39789/0A8D0C74BC411554E346794298CE744F20D8E89D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-06-21T20:51:08Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Chapter 1 Complete",
+          "detail": "You have successfully completed Chapter 1.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR49866_00_00D7ADC9D96D38F6915B24A0A2085FB3FF31A39789/4B1AC509EBB73BDB6A1233D1A88610A91269081E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-06-21T20:54:12Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 86.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "Chapter 2 Complete",
+          "detail": "You have successfully completed Chapter 2.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR49866_00_00D7ADC9D96D38F6915B24A0A2085FB3FF31A39789/79CEE96C1B9FD506B55DAF1B7C58A5D68F539602.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-06-21T20:57:14Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 83.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "Keller Mini-route",
+          "detail": "Miss Keller's Mini-route has been unlocked.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR49866_00_00D7ADC9D96D38F6915B24A0A2085FB3FF31A39789/E8A51C71B7C5253484C85B374EE7A84E1AD48A1A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-06-21T20:58:56Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 81.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Bad End 1",
+          "detail": "You hit a bad end.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR49866_00_00D7ADC9D96D38F6915B24A0A2085FB3FF31A39789/6B5C38C201D6919EF5C04244F6212DB4A331D30E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-06-21T20:58:44Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 81.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "Keller End",
+          "detail": "You reached the end of Miss Keller's Mini-route.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR49866_00_00D7ADC9D96D38F6915B24A0A2085FB3FF31A39789/FAD5013F78373483A452615987653808EF9F9BBA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-06-21T20:59:34Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 82.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "Chapter 3 Complete",
+          "detail": "You have successfully completed Chapter 3.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR49866_00_00D7ADC9D96D38F6915B24A0A2085FB3FF31A39789/D244B634AB0F83C924BFB78CD115109AFF9A20B5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-06-21T21:00:20Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 82.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "Isla Route",
+          "detail": "Isla's route has been unlocked.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR49866_00_00D7ADC9D96D38F6915B24A0A2085FB3FF31A39789/D6445CD14C96A13C77C114D41E1BAEA2ABD03F49.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-06-21T21:00:23Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 81.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "Space Apprentice",
+          "detail": "You got 30 kills on Space Enforcers.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR49866_00_00D7ADC9D96D38F6915B24A0A2085FB3FF31A39789/B41D84C93283E0EBE59C5E4F27EA256C0D2D704B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-06-21T21:02:29Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 80.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "Space Master",
+          "detail": "Upon Isla's testing, you got 50 kills on Space Enforcers (second scene).",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR49866_00_00D7ADC9D96D38F6915B24A0A2085FB3FF31A39789/94C09919BFAEBF05325E971D1538F649A73515CB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-06-21T21:05:49Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 80.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Isla End",
+          "detail": "You reached the end of Isla's route.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR49866_00_00D7ADC9D96D38F6915B24A0A2085FB3FF31A39789/EF93BD280743FFF13BCDAC85B1F76BFE5455B16F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-06-21T21:06:43Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 80.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Eris Route",
+          "detail": "Eris' route has been unlocked.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR49866_00_00D7ADC9D96D38F6915B24A0A2085FB3FF31A39789/F2E5052A27CA0198FF6482E25D303FD4CB18D3B3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 80
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "Eris End",
+          "detail": "You reached the end of Eris' route.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR49866_00_00D7ADC9D96D38F6915B24A0A2085FB3FF31A39789/D40BA9B791B5456413A7F665286070EC6D3A7E6B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 79.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "True Route",
+          "detail": "True route has been unlocked.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR49866_00_00D7ADC9D96D38F6915B24A0A2085FB3FF31A39789/0584939BBAC0CA95508B44D5B2E0B087CAD8779B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 78.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "Bad End 2",
+          "detail": "You hit a bad end.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR49866_00_00D7ADC9D96D38F6915B24A0A2085FB3FF31A39789/7CED5A1A22EBEF0DECC2ED1165859819930901B9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-06-21T21:06:20Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 80
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "Bad End 3",
+          "detail": "You hit a bad end.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR49866_00_00D7ADC9D96D38F6915B24A0A2085FB3FF31A39789/76C89A217D18D29B84B27A8E7EA4A1A73F420670.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 76.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "gold",
+          "name": "Resign End",
+          "detail": "You chose the Resign Ending.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR49866_00_00D7ADC9D96D38F6915B24A0A2085FB3FF31A39789/9503730DADB1CEF90A589B03F4B9F9B4F3CC3539.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 77.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "gold",
+          "name": "Spiral End",
+          "detail": "You chose the Spiral Ending.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR49866_00_00D7ADC9D96D38F6915B24A0A2085FB3FF31A39789/746F8CEED10E7E4F634DF2F2CB73B8B9EDF0E430.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 77.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "gold",
+          "name": "True End",
+          "detail": "You reached the True Ending.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR49866_00_00D7ADC9D96D38F6915B24A0A2085FB3FF31A39789/0CABFC03119F2D92FB9ED26FCB5C383BF7788477.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 77.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "gold",
+          "name": "True Epilogue",
+          "detail": "You completed the True Epilogue.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR49866_00_00D7ADC9D96D38F6915B24A0A2085FB3FF31A39789/9EF926C46D4A0718E0FC7E153D2BB4EA3F0D3760.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 77.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "gold",
+          "name": "Eris Epilogue",
+          "detail": "You completed Eris' Epilogue.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR49866_00_00D7ADC9D96D38F6915B24A0A2085FB3FF31A39789/F002A64A54B8C4366F1096CE939F9FEF0D9395C8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 77.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "gold",
+          "name": "Isla Epilogue",
+          "detail": "You completed Isla's Epilogue.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR49866_00_00D7ADC9D96D38F6915B24A0A2085FB3FF31A39789/A3B014DDB9F79717982EA21FCA47B1E9938AD0B8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 77.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

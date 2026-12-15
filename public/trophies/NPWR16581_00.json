@@ -1,0 +1,2142 @@
+{
+  "generatedAt": "2026-12-15T00:57:00.575Z",
+  "npCommunicationId": "NPWR16581_00",
+  "npServiceName": "trophy",
+  "titleName": "Graveyard Keeper",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/AC6691A7ADFBF68A906F2132CE69134FC0C58570.PNG",
+  "definedTrophies": {
+    "bronze": 97,
+    "silver": 3,
+    "gold": 1,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 6,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Graveyard Keeper",
+      "detail": "The most inaccurate medieval cemetery management sim of all time. Build and manage your own graveyard, explore the dungeon, craft and build. Become a farmer -- or an alchemist! Complete quests and burn some witches!",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/AC6691A7ADFBF68A906F2132CE69134FC0C58570.PNG",
+      "definedTrophies": {
+        "bronze": 58,
+        "silver": 3,
+        "gold": 1,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 6,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Collect all Trophies.",
+          "detail": "Collect all Trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/D8C9A071FF0875EFB3822FDA45BDF62E5B345706.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Novice gravedigger",
+          "detail": "Buried your first body.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/D7BA6FC647EB2E585C33F4D57FAFDA21E1633355.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-10-24T01:49:17Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 84.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Advanced gravedigger",
+          "detail": "Buried 10 bodies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/2042F2CD7FA4C3673A47A07904DD88A1870E8D5E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Shovel master",
+          "detail": "Buried 50 bodies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/1C257E262FC25C825A4D81B913A597D50B44A877.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "First slice",
+          "detail": "Got your first slice of meat. Smells a little strange, but looks like ordinary meat...",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/01105AEC693EF29613E35D43B2E8B25BE214473A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-10-24T01:47:15Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 87.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Sashimi master",
+          "detail": "Made 30 slices. You've got the perfect size slice pretty much down.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/D43DC29AE6552255971E15E6B6F888B77511D759.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "His house",
+          "detail": "Upgraded the church.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/9F017DD2D3B8D084EEB1A5E411489E3E22CA83DE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "His mansion",
+          "detail": "Upgraded the church for the second time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/5EF84C84D7077615F4017357E9C9953DADF33B6A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "A fish a day!",
+          "detail": "Caught 6 different types of fish. One fish for every day!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/ED1AE7CA5E3404267CDF36370CC7F00F1B431ECE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Fish collector",
+          "detail": "Caught 10 different types of fish.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/60A64BDBD984EF50A65351B274F7663B44B9D01B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Ichthyologist",
+          "detail": "Caught 15 types of fish! You know everything about fish. They feel uncomfortable about it...",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/B75632AF624A5283001A371D6FF2C0FDC6755B78.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Brutal fisherman",
+          "detail": "Caught 200 fish. Your name is used to terrify misbehaving fish larvae.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/60B17C6B44C3D2AC7DAB0DA71C5D60A5C289D9A3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Gold fish",
+          "detail": "Got a gold fish. Want to make a wish?",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/7A40DD4BFB38D5EE8709E3403A2CD12CCC97E31E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Kitchen boy",
+          "detail": "Cooked 10 different dishes or drinks.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/9EE99E9F8051411EA53697C9D7BD4834DE39EAF1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Cook",
+          "detail": "Cooked 20 different dishes or drinks.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/2167F29A701B92DC0F1EBFA0688708C28EE6E0BF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Chef",
+          "detail": "Cooked 30 different dishes or drinks. You can call yourself a Chef now.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/65F8C44E9F3FF4C13ACBF96DC6384EA1B62DC69D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Dream dinner",
+          "detail": "Made a gold-star dinner. ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/F42BB07353C3DBB32128C5CF676600D4EEF87452.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Tastes like home",
+          "detail": "Ate a fish stick. It reminded you of home...",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/DA57A7879EDA2F919D5B2DEDD67AB198F23B8CBD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Apprentice",
+          "detail": "Discovered 5 alchemy recipes. You're getting to know how things work in the lab.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/1309D6AD7359A3081C32F46D4B0865A31BBBA549.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Alchemist",
+          "detail": "Discovered 10 alchemy recipes. Just remember, the Philosopher's Stone is a lie.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/01499F6F6B1B85DE69694EF2C89859DC8951FAEB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Master alchemist",
+          "detail": "Discovered 20 alchemy recipes. Now it's time to buy a white van and drive into the desert.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/9460A0C71EF9CB0B33D4FA600C2CA4793FF282FE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Health care",
+          "detail": "50 health potions. -- And all of them red!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/575632762EEF9C1F2EC22DD48C3BD0998E53C7ED.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "MacPlayer",
+          "detail": "There can be only one.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/11C6E20045447751BEFB46E3A4FD08F0E7692C6E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Not far from the ground",
+          "detail": "Dungeon level 5 cleared!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/459BA75F219D1DCF794CA01A40A940C89FA81DBF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Scary dungeon depths",
+          "detail": "Dungeon level 10 cleared!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/83A51851E5334E0462B8D2A5F553D02E7CE27D16.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Nothing underneath",
+          "detail": "Dungeon level 15 cleared!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/5DA5E1AA9E454164802DA5226901801E988715E7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Golden pumpkin",
+          "detail": "Harvested a gold-star pumpkin.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/AC33D49CFCCF85C87AB8AB10F787559402402A2D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Winemaker ",
+          "detail": "Made a gold-star wine.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/8F8D731EB4D5A307AA379C643B71BA1EB8366903.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Old Astrologer",
+          "detail": "Met Astrologer. He's wise and tired of everything, even life.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/3201C787D86AA7ED2CE530A64244F3BED82EA7B1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Charm itself",
+          "detail": "Met Ms Charm. There's something about this woman that you can't understand.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/151D9AEE87B1E8E5B110D7084C07DD9691EEEE32.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 54.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Wealthy merchant",
+          "detail": "Met Merchant. He's always ready to do business. Except around dinner time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/3D429A6A4357E958011473188C239B360A4F65A8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-10-25T21:48:30Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Holy Inquisition",
+          "detail": "Met the Lord Inquisitor. An unwavering kind of guy. You definitely wouldn't want to be his enemy.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/AB0BDCA9BCF297F1D38D76698ED45F46ABC84488.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-10-24T02:38:47Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Sweetheart Bishop",
+          "detail": "Met Bishop. His motto - Pray, preach, and look like you won the lottery.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/D76D9D6D9C00CB0615834123F6B90A6F00AC71AE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-10-24T01:49:41Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 84.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Shady Snake",
+          "detail": "Met Snake. He seems dangerous. You get why everybody calls him Snake. ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/656B5A1A923915C676F94080BEAFBAD4ECD4846C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-10-24T02:08:53Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 67.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Summon a chicken",
+          "detail": "Snake summoned a chicken. Well... it's a start. Better than nothing.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/19C4CC43CAB6597A7FD89418696F7AA1257A4F8D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Side quest",
+          "detail": "You killed a Vampire Hunter. In life, there are no side quests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/EEA661F0B28BBB7B85AF4472B941C518CD510726.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Simple but stylish",
+          "detail": "Decorated a Dark Shrine. Looks better than your first apartment!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/BED6EBDDE3A1BE1DC3E6F49840348908576394E3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Not a hot dog",
+          "detail": "Sold burgers at the burning ceremony. It's a mystery why you didn't make hotdogs.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/7D23D5F46FE7DFCEAB835387A6FE18682E9FC1D9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Match 3",
+          "detail": "Collected three dark organs. Three in a row! The Inquisition is going to get a prize!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/39680D208D626358C253646C5C15117F678881D4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Night watch",
+          "detail": "Got rid of the guardsmen's ambush. Now you are the Witch Hill Keeper too!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/BA068EEB407775BF4BDE0D9E1F32A79DC87DFD9E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Perfume",
+          "detail": "Gave some perfume to Ms Charm. It smells nice, and wasn't tested on animals.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/539FD1D61922194BDEAA0AB450CE4BBF34BCE1C6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Ideal song",
+          "detail": "Got an Ideal Song from Vagner. Now you know how you'll make a million bucks, once you get back home.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/11122AFFACEF972D8A4DAE03DE0B869A44A0F3AF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Graveyard Veggies",
+          "detail": "Started a company with Merchant. A great name for a successful company!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/73F59EC7B67325119E44E0D775C5561B30FD6B40.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "On every shelf",
+          "detail": "Your company achieved 5 Fame. When you want quality vegetables -- you go to the graveyard!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/F92AD248296936DC4BF231F50BACA4262757D8DC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Best seller",
+          "detail": "Gave a gold-star book to Astrologer. You should consider writing six more...",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/F59573B6AA19733158DFBB9E08438B25D5395B4D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Even here",
+          "detail": "Fixed the garden. You'll spend a lot of time here...",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/968E91E182DA8D26834B90B44B9B47AF5BA3C1BC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Stone fence",
+          "detail": "Built a stone fence around the graveyard. Your graveyard is well protected now.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/96C84A80FBE3AC65E44B848B4301D4F3A74B7368.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Marble",
+          "detail": "Got the marble quarry ready. Marble is better than stone.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/C42BC5E70736A22D3EA3F63969D19231284069C2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "A perfect gift",
+          "detail": "Gave a skull to Astrologer. A skull makes a nice present indeed!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/E5FA0D90B91DCDE38C04DEA41642C2F7BDD82D4D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "The Mill",
+          "detail": "Fixed the mill. No further need to grind everything by hand.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/16EF9B6D14E670E1BA7609AE69B7173A62B7998A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "A book with funny pictures",
+          "detail": "Gave the Necronomicon to Snake. Hope nobody uses it as cookbook!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/B973549FAC9C5D431F41271C2CF8D49BDAFC084F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "Bridge builder",
+          "detail": "Fixed the bridge. Whatever else happens, you'll always be remembered as a great bridge builder!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/EEA9FF394784E8988E107546BCC5D94382253556.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "Just green points",
+          "detail": "Collected 1000 green points. They do not decay at midnight. So that was easy.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/CD644708005D89E04C67E31554B2DEF4BAD24E6B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "Just blue points",
+          "detail": "Collected 1000 blue points. They do not decay at midnight. So that was easy.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/218D2980E326816FFCE227F34A2745A07B499FD2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "bronze",
+          "name": "Just red points",
+          "detail": "Collected 1000 red points. They do not decay at midnight. So that was easy.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/2A282947DFF64B65E2A0B56C122416A26BB9646C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "More green points!",
+          "detail": "Collected 3000 green points. Ok. Now that's impressive.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/D94F7C2BC82887E0B599641FF80516A1DD67D11B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "More blue points!",
+          "detail": "Collected 3000 blue points. Ok. Now that's impressive.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/723D2D4AA69F2EECF6306FB41CAE885D17AADD48.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "bronze",
+          "name": "More red points!",
+          "detail": "Collected 3000 red points. Ok. Now that's impressive.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/FBF3BF1B067C497BE8D7B9B5481A71833EAA8D1A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "gold",
+          "name": "Back home",
+          "detail": "Switched on the portal. Are you sure you want leave?",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/925EDFE93169FAD725FB280CABAB7C8DFABBA6BC.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 59,
+          "type": "silver",
+          "name": "Prodigal father",
+          "detail": "Helped Astrologer reunite with his family.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/C878F8D2F87677A2B20D57C508CB67B9CDFEFA7C.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "silver",
+          "name": "Two brothers",
+          "detail": "Helped Merchant forgive his brother.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/0DB4C8568080207DB3DF9B4F745F2A9DD6F3F0BD.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 61,
+          "type": "silver",
+          "name": "A father and a son",
+          "detail": "Helped Snake with his dark ceremony.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/FB7C7FD0B61B1706B99C43789956732AABDF82A3.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "bronze",
+          "name": "He trusted you...",
+          "detail": "Betrayed Gerry. That's not something you should be super-proud of.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/BC60B683253E59658FB4522284EBDF971FA0BD73.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Stranger Sins",
+      "detail": "Stranger Sins",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/28486F1F1C644C06EBB8089D7A6402471AFF0ED5.PNG",
+      "definedTrophies": {
+        "bronze": 13,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 63,
+          "type": "bronze",
+          "name": "Landlord",
+          "detail": "Bought your first land in the Village. By cheating a sick and helpless old man.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/33ACAF81F669CA2C82581F2D4ECC5D14559C9562.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 64,
+          "type": "bronze",
+          "name": "Epic skull",
+          "detail": "Your tavern's quality is 80! Ultra Wow!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/B33D4EDE20AE4B46235A48A6FE76F6C06246DA17.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 65,
+          "type": "bronze",
+          "name": "Employee of the month",
+          "detail": "Yorick became your bartender. For no salary. Slavery? No, he's made of wood! ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/FF2BCB593271C8E678472564F748D38C4B7C1068.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 66,
+          "type": "bronze",
+          "name": "Best party",
+          "detail": "Threw an excellent alco-party. It's time to open the local drunk tank.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/B9685DCE65A9782B13DCB69B344B5D8EE15F1CA4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 67,
+          "type": "bronze",
+          "name": "Best mic",
+          "detail": "Put on an excellent Comedy Show. It can't be -- the guests didn't have to be commanded to laugh!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/9ECE395DE601846D40EAE9FC32F01C52F3EC908C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 68,
+          "type": "bronze",
+          "name": "Best concert",
+          "detail": "Put on an excellent concert. Ms. Charm received a marriage proposal from each male spectator.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/2541F41D75987F1404A6CCE24CAABBCC118023FF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 69,
+          "type": "bronze",
+          "name": "Best race",
+          "detail": "Organized an excellent rat race. Two guests lost everything and drowned themselves.  ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/4CFB7EB74C5B6DDDF00DC64B97D1935EB58D7091.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 70,
+          "type": "bronze",
+          "name": "The show must go on",
+          "detail": "Organized 15 events. You're a natural-born event manager!  ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/DCC4C80CD86C04CF3789567EB016D73AE52A6B7A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 71,
+          "type": "bronze",
+          "name": "Witnessed him",
+          "detail": "Watched the Master being summon. Is that Grace you feel?",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/7CD58D0F85EEA46BD130B266F38C4E84485D91FF.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 72,
+          "type": "bronze",
+          "name": "A nation divided",
+          "detail": "Watched the scene at the Coliseum. Unemployment benefits is everything. ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/99CC0C86243DF79F0ACFC4190A723F8A2725AD85.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 73,
+          "type": "bronze",
+          "name": "Viva la King",
+          "detail": "Watched the destruction of the Bridge. Always think before destroying bridges!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/D935D1DD0D2AC735FD84A7281DBEADEE71A4B14C.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 74,
+          "type": "bronze",
+          "name": "Read before signing",
+          "detail": "Witnessed the Contract signing. Who are \"truly guilty men\"?",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/43362C01D505748D61E687576A37872F045EF201.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 75,
+          "type": "bronze",
+          "name": "King Gerry",
+          "detail": "Watched the scene in the bath house. You saw that one coming, didn't you?",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/61DC5E649CBBE46D6D7C060BBA94A5471139DED2.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "Game of Crone",
+      "detail": "Game of Crone",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/D809BFEC1B54BC1103277012A4889E804A20E430.PNG",
+      "definedTrophies": {
+        "bronze": 13,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 76,
+          "type": "bronze",
+          "name": "The face of the enemy",
+          "detail": "Exposed the vampire. Time to play Van Helsing!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/71828E628E8D3BC8B3040EF13276257724954854.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 77,
+          "type": "bronze",
+          "name": "Blood supplier",
+          "detail": "Brought corpse blood to the vampire. Not very tasty, but better than many popular diets!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/DB2C1E369BFDD753050580B6B28DCD2AAD4B9F0A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 78,
+          "type": "bronze",
+          "name": "Mysterious woman",
+          "detail": "Watched a scene from the past. Nothing is clear but it's quite intriguing...",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/DB3DD690E4BF2DFCBD102C930EA1DC6B34A684CE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 79,
+          "type": "bronze",
+          "name": "Exterminate!",
+          "detail": "All the ambushes have been cleared out. The Terminator and Rambo would have been proud.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/FDF255965243157EAF9C75BB3E19465AFDAE7E80.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 80,
+          "type": "bronze",
+          "name": "Awkward interrogation",
+          "detail": "Interrogated vampire Carl, leaving Carl greatly enlightened.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/8331032727D5F369A25062F052DD55E28FA5D8B0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 81,
+          "type": "bronze",
+          "name": "Between worlds",
+          "detail": "Worked on someone's memory. Time to add \"Neurosurgeon\" to your CV.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/229974B05441026FE2D02CD97BEF4515C550373A.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 82,
+          "type": "bronze",
+          "name": "Lesser evil",
+          "detail": "Lady Beatrice made you an offer you can't refuse. Unless you decide to refuse.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/89A4C0907ABD3DAED04FED4267CCEE949F2B9BF1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 83,
+          "type": "bronze",
+          "name": "Refugees are safe",
+          "detail": "You rescued the refugees. Welcome to the Inquisition's blacklist!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/8CA91DA187BD9CB364202C959AE1C6DB2566D151.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 84,
+          "type": "bronze",
+          "name": "Long live the Revolution",
+          "detail": "The Revolution has come to pass. It's time to look back on why you started it.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/EEBC80337F84985AADC6239DD13EDAE9DB6BD0FC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 85,
+          "type": "bronze",
+          "name": "Camp",
+          "detail": "Now you have your own camp! And hundreds of potential enemies -- in the form of Inquisitors.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/4E8B00B3204EE7E11FC96028804324B05208DF58.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 86,
+          "type": "bronze",
+          "name": "Developed camp",
+          "detail": "You've improved your camp. The chances that the refugees will die of starvation got lower.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/5F8F8DEF0C4E74225C62BFB16F920AA068F22660.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 87,
+          "type": "bronze",
+          "name": "Strengthened camp",
+          "detail": "You've provided the camp with some fortifications. They look dubious, but the settlers like them.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/5741922873F7596A2C25B8CE4E6D38C9D7E316B2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 88,
+          "type": "bronze",
+          "name": "Paradise",
+          "detail": "Your camp is flawless. You should write a guide to camp management!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/5942417B19E1C78C8B504BC435F8A716E39CA3FF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "name": "Better Save Soul",
+      "detail": "Better Save Soul",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/C39262B9E052A6B3DC82B1BC5754226B97F2AC66.PNG",
+      "definedTrophies": {
+        "bronze": 13,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 89,
+          "type": "bronze",
+          "name": "Strange delivery",
+          "detail": "Someone had to become the first client of the Donkey Express.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/DBF5458B54EDB683084A7E4A7C14A82C7CBFD073.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 90,
+          "type": "bronze",
+          "name": "Long-awaited appreciation",
+          "detail": "Fill the Bishop.. with pride.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/6F1563F2B3709A1216A07012A41A4B209FF2F352.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 91,
+          "type": "bronze",
+          "name": "The first session of curing therapy",
+          "detail": "Start Euric's treatment. ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/C1F7E2DB97E758E1D3CC6BE61738A91540787312.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 92,
+          "type": "bronze",
+          "name": "A controlled ignition ",
+          "detail": "Fire is so mesmerizing - even moreso when there's a boiling Inquisitor involved.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/96D0976142737116811FCF3FED6BD5D6CD0D4FD0.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 93,
+          "type": "bronze",
+          "name": "A fortunate gift",
+          "detail": "Share the secrets of haute cuisine with the Merchant.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/100A9D0567D37ACA467B57F305AABBD83CE2BAB8.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 94,
+          "type": "bronze",
+          "name": "The second session of curing therapy",
+          "detail": "Continue Euric's treatment. He says he's feeling better. Probably.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/E99C52CE4728A3E38C003E02BDDFDAC3EB36B010.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 95,
+          "type": "bronze",
+          "name": "Endless sadness",
+          "detail": "Practice makes perfect! Even if it's the sadness of the Astrologer.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/D31677DE2CBDB1849A40D205AF87056528B3605F.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 96,
+          "type": "bronze",
+          "name": "The birth of passion ",
+          "detail": "Witness an embarrassingly hot scene.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/55CFBFA01F2D27412E9E76E07F131ECBB63E59ED.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 97,
+          "type": "bronze",
+          "name": "A vulnerability for authority",
+          "detail": "Even the strongest and most unswerving have their weakness.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/2ED3F2B9FE7431962A19765C06B7B79BDD76DCA9.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 98,
+          "type": "bronze",
+          "name": "The third session of curing therapy",
+          "detail": "The treatment is over, but Euric doesn't look so cured.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/7B2DE558C84D6005D59E876ABD1830EB90600495.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 99,
+          "type": "bronze",
+          "name": "Dissatisfied villagers",
+          "detail": "The villagers are unhappy about something. Pray it's not your fault.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/9B0C568B963A643C5FC2197BA148BB506B67A3A8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 100,
+          "type": "bronze",
+          "name": "Help the villagers",
+          "detail": "They should be satisfied. At least for now.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/CA90BACF7BE2428FF979C55418DAF01392346BD0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 101,
+          "type": "bronze",
+          "name": "Return to the beginning",
+          "detail": "Nothing is keeping Smiler here any longer. Let him continue his journey - to a new beginning.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16581_00_00E70892B02EDF062FE354CAF2A307DAD11B339036/4B9F7D01D85DD3CDE18EEC7632B565269A5AB322.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

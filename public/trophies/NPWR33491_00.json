@@ -1,0 +1,1822 @@
+{
+  "generatedAt": "2026-12-15T00:57:35.429Z",
+  "npCommunicationId": "NPWR33491_00",
+  "npServiceName": "trophy2",
+  "titleName": "Kingdom Come: Deliverance II",
+  "platform": "PS5",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/3fa1919d-9fca-469a-9a50-e6ade1ee14ac.png",
+  "definedTrophies": {
+    "bronze": 60,
+    "silver": 21,
+    "gold": 2,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 0,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Kingdom Come: Deliverance II",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/3fa1919d-9fca-469a-9a50-e6ade1ee14ac.png",
+      "definedTrophies": {
+        "bronze": 34,
+        "silver": 12,
+        "gold": 2,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Kingdom Came",
+          "detail": "You obtained all trophies! Now go and touch some grass.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/2531a43f-7450-427c-b414-1d62bd09c4fe.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Déjà Vu",
+          "detail": "You defeated Capon during practice. Again.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/b9939f3c-09a1-47b5-90bf-9ac9d26aef24.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Silence is Golden",
+          "detail": "Thanks to you, the raid on Semine didn't happen.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/f6ae610d-0a99-4766-b094-ae1d332d077c.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Vengeance",
+          "detail": "Istvan is dead. It's about time!",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/2404ea40-d8e4-4336-bf55-f8f975c5ece2.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "New Horizons",
+          "detail": "Welcome to the Kuttenberg region!",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/54545858-8099-4278-a80d-46e5be14c082.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "High Noon",
+          "detail": "You shot a gun-wielding enemy with a gun.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/974af665-e0cf-4eab-b930-d16f9c87b978.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Bohemian Sniper",
+          "detail": "You killed an enemy with a crossbow shot to the head at long range.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/8783ebf3-43da-48fe-a7dc-73c4e68664c2.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "Overkill",
+          "detail": "You pulverized a rabbit with a gunshot.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/ca96fb59-3300-4713-8970-4939e1df3cab.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Fancy Fighting",
+          "detail": "You killed an enemy with a combo.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/676fef67-0fcb-4f4a-ba6a-1ed8f786dede.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 50.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Lights Out",
+          "detail": "You slit the throat of an enemy who was looking for you.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/9b68a468-079c-477f-9117-12a2899ee3a9.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Hic-Hic-Boom",
+          "detail": "Making gunpowder while drunk isn't a very good idea.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/ec57b69f-46db-4ff8-a86d-bcace9ed84c5.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Reforged",
+          "detail": "You reforged the sword you'd been searching for so long.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/a424bdd0-3385-4832-b653-1c67e4572192.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Man's Best Friend",
+          "detail": "You found and saved Mutt.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/d235d041-5b97-4506-817e-8a0ac5c7a9e0.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Original Gunslinger",
+          "detail": "You got four loaded hand cannons ready.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/64e095a2-4275-4b40-be8f-e6071881810b.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Shiny",
+          "detail": "You won a gold badge in a game of dice.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/2e331023-42ac-42b6-bb18-2d6a5b327b5d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "Henry the Bruiser",
+          "detail": "You beat the best brawler around.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/b2daf4b2-5853-4f9f-9173-4705ce08d9c7.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Die Another Day",
+          "detail": "As Godwin, you saved your brother.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/28ecf18a-eca6-4df9-9266-f6748fa86446.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Tales of Kuttenberg",
+          "detail": "You helped Rosa finish her book.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/d79b31fc-a9ad-43c5-a071-81f11e7f0e4c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "silver",
+          "name": "True Cardinal",
+          "detail": "You made it through the church council without raising suspicion.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/bdb9007f-4d81-4640-b256-9f7c9c993eb4.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Penitent One",
+          "detail": "You made the penitential pilgrimage.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/60631e5e-e7e0-4b61-bbc9-d68a5b7aa9c9.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Groschen Must Flow",
+          "detail": "You spent ten thousand groschen.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/aa4bd2d6-e6b7-4303-8da8-e9daf0c5021f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Slip the Noose",
+          "detail": "You managed to talk your way out of an execution.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/5a76c153-bf91-40e8-be3e-43a57a3f4b7b.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "gold",
+          "name": "The End",
+          "detail": "You completed the story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/e5ec99ff-d15e-4e84-b9f6-4da523ef2841.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "gold",
+          "name": "Been There, Done That",
+          "detail": "You've completed most of the game's content.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/a2ba361b-d203-4a23-83df-9ab24d9cac45.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "The Lord Taketh Away",
+          "detail": "You've lost ten thousand groschen.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/3cd75f04-4592-4156-a2db-b0e57c80a594.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Nimble Fingers",
+          "detail": "You picked the hardest lock.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/bd789cea-51ae-4a10-8dab-618e0142b94e.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "My Shoes!",
+          "detail": "While you were passed out drunk, somebody nicked your shoes.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/0f7d36ba-583d-4a58-9a27-95cc6b323270.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Old Raven",
+          "detail": "You found the true Lord of Nebakov.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/9198257d-2d6d-47cf-99b1-18593daf8baf.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Lent",
+          "detail": "You finished the game without eating meat or killing any animals.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/9b3e081b-3afe-4afa-a649-1502a690c3db.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Rock and Stone!",
+          "detail": "You killed an enemy with a boulder dropped from the battlements. Karl would be proud!",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/2c85be9e-7f50-47f3-9bbe-c6cf45c242b8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "No Good Deed",
+          "detail": "You saved Maleshov without getting caught.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/1d0afa45-efe6-4ff8-966c-9f2d7a67b1e6.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "An Old Friend",
+          "detail": "You found Pebbles.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/5194ac8a-5ece-4ed4-b417-7ceed0affe1d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "silver",
+          "name": "The Hydra's Heads",
+          "detail": "All three commanders are dead, and the powder magazine's been taken care of.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/b6f37df8-d94d-4e32-9535-838ccb87d2ac.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "silver",
+          "name": "Truce",
+          "detail": "You've helped the two quarreling villages reconcile. For now.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/39d690d2-c2bc-450d-8bec-84c155965b50.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "silver",
+          "name": "Master of Masters",
+          "detail": "You beat Zavish in three disciplines.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/998dcafb-7069-4b74-9713-cfe2379324fd.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Without Protection",
+          "detail": "You broke an enemy's shield.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/e57e0da3-d2b7-411c-8858-f79c04931185.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Henry the Matchmaker",
+          "detail": "You brought Victoria her sweetheart. Against his will.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/ef02be0b-a38f-4af5-aca8-733f6cebe1a0.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Face to Face",
+          "detail": "You finally met Markvart von Aulitz.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/79e79482-ec3b-48a8-9b37-7c2efa00eb80.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Under a Brown Flag",
+          "detail": "You hung used underwear on the tavern. Very used.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/2d12cc2b-6102-425b-b2a0-50c592dc9b43.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "silver",
+          "name": "Canny Shooter",
+          "detail": "You won the miners' competition on the highest difficulty.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/fba60ed0-6c22-4686-9623-1bbdfc05e76f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Under Pressure",
+          "detail": "You won three skirmishes while bleeding.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/ddbc6272-cf22-4ca4-a887-f06b46b257b8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "This Won't End Well",
+          "detail": "And that was just a beginning...",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/6fe5e170-2748-4702-9e82-a4d3d1c4f9cb.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 64.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "A Bird in the Hand",
+          "detail": "You saved Capon from the gallows.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/0d9b8ba8-c39d-4b41-bfc8-cd5d7a964deb.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "silver",
+          "name": "The Dirty Seven",
+          "detail": "You found all of Dry Devil's comrades-in-arms.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/cf32e7a9-6dc2-4bf0-8c05-22c5da0babb2.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Martyr",
+          "detail": "You helped the legate attain martyrdom.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/634d6d2e-2c8d-47f4-bb82-769f0f9e80ea.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Jack of All Trades",
+          "detail": "You have successfully completed every mini-game.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/f3f86af2-b62c-4242-b62a-3b6847022000.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Weapon of Choice",
+          "detail": "You've defeated an enemy with every type of weapon.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/5b95e1d8-f10d-40e0-b227-b91864b3fd82.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "silver",
+          "name": "A Knight's Word",
+          "detail": "You rewarded the herbwoman for her help as promised.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/53d34e67-f549-40a0-a120-8ccee7ae293e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "Remember, Remember…",
+          "detail": "Did you really think it wouldn't blow up? Really?",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/94dd3d38-c350-4667-ac00-a554ff276776.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Hardcore Mode",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/91554118-d78a-48a7-aeda-9bd46fac0bb2.png",
+      "definedTrophies": {
+        "bronze": 1,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "Hardcore Henry II",
+          "detail": "You finished the story in Hardcore mode.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/9982f584-b98c-4c3d-a802-717ce24e132c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "silver",
+          "name": "Against All Odds",
+          "detail": "You finished the game in Hardcore mode with all negative perks enabled.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/05fee1c4-f98f-4c34-8e5e-354e872fd10e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "Horse races",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/5b8c42b4-e72a-4cbd-9b78-5e891a417e8a.png",
+      "definedTrophies": {
+        "bronze": 2,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "Flagellum Dei",
+          "detail": "You scored 150 points in the mounted archery competition.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/ecb664c2-435a-43bd-a50b-960f6c1e5379.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "Boneworks",
+          "detail": "You helped the executioner, knacker, and ossuary guardian.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/1f9e365c-e617-477c-ab30-c6266d1b898f.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "name": "Brushes with Death",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/73f45d6b-ad91-4dd7-baec-e4985e00f4a9.png",
+      "definedTrophies": {
+        "bronze": 9,
+        "silver": 2,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "Nothing But the Best",
+          "detail": "You gave the painter medicine of the highest quality.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/9afadcda-407b-41af-8121-ed50c2947370.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "silver",
+          "name": "Rest in One Piece",
+          "detail": "The skull finally reached its final resting place.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/759c1ea1-74f5-483d-8a10-a3aa6aeba287.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "All Fun and Games",
+          "detail": "Hopefully now Stihlau understand there are some things you shouldn't joke about.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/72229d01-ade0-4d8a-b6ec-3ddc3aeed934.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "Curiosity Killed the Cat",
+          "detail": "If you hadn't poked around, Libor wouldn't be swinging.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/05f363d5-24f0-4232-9091-ce87a1122feb.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "bronze",
+          "name": "Painted",
+          "detail": "But not paid for.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/1e25992e-e283-4757-99b6-253e8d8b7753.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "silver",
+          "name": "Confessor",
+          "detail": "The painter told you everything.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/0b185605-0887-482c-a817-4139508a6a12.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 59,
+          "type": "bronze",
+          "name": "Poet's Gut",
+          "detail": "Every strophe is a work of art.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/e677a393-94c9-4b5f-9a09-1ae1796237e6.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "bronze",
+          "name": "Vengeance Solves Nothing",
+          "detail": "You let Burkhard live.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/8d8b524b-49bc-4fbc-a947-8535db5718a9.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 61,
+          "type": "bronze",
+          "name": "Masterpiece",
+          "detail": "You finished Brushes with Death.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/0610fa93-60d8-4e2b-b0b4-ff7462b846a3.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "bronze",
+          "name": "Bohemian Graffitti",
+          "detail": "You painted every type of shield.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/66ad046b-00ef-47ad-a6b4-0efafd94ffa5.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 63,
+          "type": "bronze",
+          "name": "Bohemians Rise Up!",
+          "detail": "You were ahead of your time and created the foundations for the state emblem of Bohemia.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/55878bbb-0bcc-4f11-ad13-b5c07c45df48.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "name": "Legacy of the Forge",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/435cf636-3e8e-40e2-a1f9-99a6d535f435.png",
+      "definedTrophies": {
+        "bronze": 9,
+        "silver": 2,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 64,
+          "type": "silver",
+          "name": "Martin’s Legacy",
+          "detail": "You’ve completed the restoration of the Kuttenberg astronomical clock.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/ad31b926-1539-4416-92fa-12a25b2a95d8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 65,
+          "type": "bronze",
+          "name": "Innovator",
+          "detail": "You've acquired all the new weapons and armour from your journeymen.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/3518fc29-b992-41f5-b514-775b363c0093.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 66,
+          "type": "bronze",
+          "name": "Master of the Blacksmiths’ Guild",
+          "detail": "You passed the Trial and became a Master blacksmith.  ",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/14c2f254-962d-4e59-9c14-ab0c0bfe5ba8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 67,
+          "type": "bronze",
+          "name": "Home Sweet Home!",
+          "detail": "You completed the reconstruction of your smithy.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/1fffdbb7-097e-451b-a55c-6aede8233573.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 68,
+          "type": "silver",
+          "name": "Nevermore",
+          "detail": "You acquired a clever raven.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/40b1b060-4bf9-4f61-9eed-0b1064b40ba3.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 69,
+          "type": "bronze",
+          "name": "Racing the Leech",
+          "detail": "You won a race against the guard nicknamed Leech.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/530b680a-d425-4f8e-8a39-677e7bef6436.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 70,
+          "type": "bronze",
+          "name": "Two Brothers",
+          "detail": "You resolved things with Koniash without a fight.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/bf9c27d7-9847-48ed-95e8-5e986a789bdf.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 71,
+          "type": "bronze",
+          "name": "The Ragman’s Dream",
+          "detail": "You helped the Ragman save his dream.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/d05c8b81-ed63-4e34-a2a5-a46f96828d51.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 72,
+          "type": "bronze",
+          "name": "Silent Partner",
+          "detail": "You handed over the evidence from the underground and no one died.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/517b6c67-8aeb-4413-9ee4-cb53485326f6.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 73,
+          "type": "bronze",
+          "name": "Voice of the Bell",
+          "detail": "Thanks to your generosity, Old Kutna gained a new bell.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/ed60ed84-3554-49a9-bf0f-26b2150d275c.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 74,
+          "type": "bronze",
+          "name": "Warlock’s Riddle",
+          "detail": "You cracked the riddle of the lost alchemist.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/117baa6e-3a3e-417f-93f1-3f7c28ef2cfc.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "005",
+      "name": "Mysteria Ecclesiae",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/58d040d6-b83b-44bb-9f91-49ee2f410038.png",
+      "definedTrophies": {
+        "bronze": 5,
+        "silver": 4,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 75,
+          "type": "silver",
+          "name": "Fresh Air",
+          "detail": "You finished DLC3.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/569c92a6-32e1-44ee-b66a-af3573e76362.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 76,
+          "type": "silver",
+          "name": "Holy Relic",
+          "detail": "You found a Holy Relic.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/bfa46f85-f337-4235-97a5-d15d09b43bdf.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 77,
+          "type": "bronze",
+          "name": "Better Safe Than Sorry",
+          "detail": "You made yourself a plague mask.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/4cfd4b27-e571-46a9-bd91-447e627628ef.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 78,
+          "type": "silver",
+          "name": "Do Good to All People",
+          "detail": "You helped the people of the monastery.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/0253c4cf-ffd3-4db8-88e2-0c3c30c9cb16.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 79,
+          "type": "bronze",
+          "name": "Feline Affection",
+          "detail": "You repeatedly interacted with a cat. Aren't you worried Mutt will know?",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/42e07fd4-a078-47b1-a23c-35ff7dadde27.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 80,
+          "type": "bronze",
+          "name": "Survivor",
+          "detail": "You listened to all of Brother Vojta's jokes… and survived.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/3bbdd9f0-b4cd-4c19-a948-f69b0cab65ef.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 81,
+          "type": "bronze",
+          "name": "Stop Licking That!",
+          "detail": "You tasted flour… from the hair of a dead person.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/a0443fa1-cc41-41de-8d60-0c6e55ca9615.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 82,
+          "type": "bronze",
+          "name": "Ostraconophobia",
+          "detail": "You were nipped to death by crayfish.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/61c72f5f-88fd-4431-8bcf-879962656579.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 83,
+          "type": "silver",
+          "name": "Quiet as a Church Mouse",
+          "detail": "The knights never had to escort you to the infirmary.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR33491_00/a664c2aa-4d05-4952-a724-de067898be49.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}
