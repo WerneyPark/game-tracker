@@ -1,0 +1,762 @@
+{
+  "generatedAt": "2026-12-15T00:58:53.742Z",
+  "npCommunicationId": "NPWR15541_00",
+  "npServiceName": "trophy",
+  "titleName": "Super Neptunia™ RPG",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/E6091604E9141ADD8D81F9ED6CA2146C6407304B.PNG",
+  "definedTrophies": {
+    "bronze": 18,
+    "silver": 13,
+    "gold": 4,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 5,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Super Neptunia™ RPG",
+      "detail": "Super Neptunia™ RPG",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/E6091604E9141ADD8D81F9ED6CA2146C6407304B.PNG",
+      "definedTrophies": {
+        "bronze": 18,
+        "silver": 13,
+        "gold": 4,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 5,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "A True Hero",
+          "detail": "This is proof you've played Super Neptunia RPG thoroughly. You're a true hero!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/17C85F45F5051540DF1135DF32305B9B7E922DA4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "silver",
+          "name": "Goddess' Second Coming",
+          "detail": "Your power as a Goddess has returned.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/05878AFAB5907ABE42A7DD99CFD11E9074D989F7.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "A Mysterious Book",
+          "detail": "You obtained Histoire.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/36F54F17C4B2A9EE1A2F6C6C0147CE04459BE57B.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-12-01T23:51:17Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "To a Bright Future",
+          "detail": "You defeated the Ultimate Dragon, and protected the future of Gamindustri.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/0174BBC4C6AFE70313B5480B10504E4848BEFE86.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "nasu wo [K]utta",
+          "detail": "You ate an eggplant.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/E9208EBC2D3DA708EDC66B38C21EA166C5F914E1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Breast Hero",
+          "detail": "You went to the hot springs with everyone.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/EA7F43884EF7275EED7ED0DFCAD45C9E93D0B5D7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "My Dearest Friend",
+          "detail": "You saved Noire.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/563A9DD01F61546555B8D4C3AB7A1788AFD2A83C.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "Unity of the Hero's Party",
+          "detail": "You were able to chain a large combo.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/6256F6F48CCD1322AAE82A17A02BCE9ADD59E980.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "gold",
+          "name": "Hero Goddess Neptune",
+          "detail": "You decided to do your best as a Goddess once more.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/5190F9BD59F25F5C92662978660B5A83422DA158.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "The Final Companion",
+          "detail": "Vert officially became a party member.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/26F88ECE4B83EC0252B530E4B5A207FAD54FD528.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "gold",
+          "name": "Neptune's Serious Mode",
+          "detail": "Neptune reached Level 100.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/768A15CC81E698F69BD5BC48C95BFA08E7C6037F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Neptune Warriors",
+          "detail": "You defeated 300 enemies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/7E4FA54A1D3D951B2A29C9FE28F2BEAADFDB7C51.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Treasure Hunter",
+          "detail": "You opened many treasure chests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/50591DE3F3BCE3EAC9427E445153CA39C28E3911.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "The First Companion",
+          "detail": "Noire and Blanc became party members.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/4D6916B646E816D11036D9862F852D09A52CC641.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-12-02T00:04:41Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "gold",
+          "name": "Multi-Millionaire Neptune",
+          "detail": "You acquired 500,000 total Credits.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/249B53B77DCCBA19CFDE0F1E8C31C7924AFCE0BD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "The First-Gen Goddess",
+          "detail": "You were able to witness the form of the First-Gen Goddess, \"Chrome Heart.\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/A7C1E5462DDB35BFFCB57D39EF38B21F6EFFA39F.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "A Goddess Through Time",
+          "detail": "You tore Histoire, and turned back time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/58FB488702B7AE5E860F3C8EDC417B34DDAEBDB6.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "hehe Chromey-kins xoxo",
+          "detail": "You yelled \"hehe Chromey-kins xoxo.\".",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/846B1712AEB32969C0D93110C9376D08E93C9074.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Octopus Party",
+          "detail": "You enjoyed the Octopus Party.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/BB94058A51731CEEC0BFFAD4116D26309D61C945.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Sleepwalking",
+          "detail": "Noire began singing in her sleep.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/B0A81C4E07713FD6FDF307BE482D3300494E2BCB.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Blanc of the Round Table",
+          "detail": "You had a mental discussion.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/DE217FCDD6948B15836F9B4BF9B319533A398DD9.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Play from Far Away with the Lights On",
+          "detail": "You enjoyed a game for 3 nights.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/3D2E30FF6C72B5B5CB7CDA0DD7103DE2CE3C67E5.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Take This Special Attack!",
+          "detail": "You saw your first Break Attack.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/763DC8E1561E7AB6C24DC83E3547264349D5727E.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-12-01T15:54:22Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Found Treasure!",
+          "detail": "You opened your first treasure chest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/93A146FDD9666E7B1C07BBF4D35A3E779E53D097.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-12-01T15:14:47Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "A Friend?",
+          "detail": "You are now able to summon Puddingo.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/2E8D36ACD1A6361BF79691683DC8708B900793D6.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Death Should Not Have Taken Thee",
+          "detail": "You got a Game Over.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/6DFC2E301D52407277FF002C9119B84D692DC8DA.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "silver",
+          "name": "Unnecessary?",
+          "detail": "You collected all 7 Tomes.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/507C23514CEE2B6B3F653598DD97AF468FCBEB68.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "silver",
+          "name": "Bounty Hunter",
+          "detail": "You cleared 15 different Hunt Quests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/EDBFD2676936F1C6A221557F50DEA4C44945282B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Weapon Collector",
+          "detail": "You acquired 50 different weapons.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/DFBB648F0870E7C824337296FCE6D4289546410B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "Accessory Collector",
+          "detail": "You acquired a total of 100 different accessories.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/FD8F1D489FF63C55B9F79DD054FF1B1404FFE046.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "Because I'm the Protagonist!",
+          "detail": "You've played as Neptune over 100 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/042F5AF51AF2C70F990757539387F61A9EE97968.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "silver",
+          "name": "Wealthy Neptune",
+          "detail": "You acquired 250,000 total Credits.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/11F5B5BDBCC3D476B0B10989BCCD583DAD20237E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Skill Expert",
+          "detail": "You learned 50 different Skills.\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/654F7496241F551E38A9EE55E3B2BDA3F06BF6E6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "silver",
+          "name": "This is the Spirit of a Hero",
+          "detail": "You defeated the Metal Dogoo.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/19B8911B53F4F5A1CA9DEEDA82062E621AB301FF.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "gold",
+          "name": "Nepko Did Her Best",
+          "detail": "You cleared many quests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/70808F6C331D90D2C51A83460C6D81041D129D22.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Path to a Hero",
+          "detail": "You defeated your first monster.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15541_00_00A01973D889AE20E91B36CE1093E26FAC87A3E511/8C52D4BD553901773B1735EA67E36343286D9D90.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-01T15:22:18Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

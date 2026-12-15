@@ -1,0 +1,522 @@
+{
+  "generatedAt": "2026-12-15T00:58:27.421Z",
+  "npCommunicationId": "NPWR37082_00",
+  "npServiceName": "trophy2",
+  "titleName": "LEGO® Horizon Adventures™",
+  "platform": "PS5,PSPC",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR37082_00/ab7daeb9-8cdf-4164-ae7b-ed7913a72ac2.png",
+  "definedTrophies": {
+    "bronze": 8,
+    "silver": 8,
+    "gold": 7,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 8,
+    "silver": 8,
+    "gold": 7,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "LEGO® Horizon Adventures™",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR37082_00/ab7daeb9-8cdf-4164-ae7b-ed7913a72ac2.png",
+      "definedTrophies": {
+        "bronze": 8,
+        "silver": 8,
+        "gold": 7,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 8,
+        "silver": 8,
+        "gold": 7,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Every Last One",
+          "detail": "Collect all other Trophies.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR37082_00/37bd8a1f-6684-4727-8e1a-fe9bef4e7260.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-12-29T00:02:58Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Too Early to Celebrate",
+          "detail": "Complete the Prologue.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR37082_00/b3f1364a-e20c-457d-b6d8-8502eb4e420f.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-12-27T01:30:53Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Out of the Woods",
+          "detail": "Complete \"Rescuing The Nora\".",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR37082_00/e99e8a4f-3ad9-42cd-aa3b-6c6136d2e89c.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-12-27T02:54:29Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "Climb Every Mountain",
+          "detail": "Complete \"Thunder in the Mountains\".",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR37082_00/429adce8-086e-4018-9a24-e8b911a87c92.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-12-28T01:22:41Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "Farewell to the Jungle",
+          "detail": "Complete \"Desperately Seeking Sawtooths\".",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR37082_00/82bab1c5-7a56-457d-b693-b80be6cfba1d.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-12-28T03:21:25Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Dune and Dusted",
+          "detail": "Complete \"Drawing Out Helis\".",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR37082_00/95e68712-15b8-4c3b-a568-2a788d033654.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-12-28T18:14:14Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "gold",
+          "name": "Light My Spire",
+          "detail": "Complete \"The Buried Shadow\".",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR37082_00/c1bdaf44-107c-41db-bb0d-218568679dc4.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-12-28T18:43:28Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Flathead",
+          "detail": "Find and complete first Tallneck.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR37082_00/3b18df31-b356-44d0-99b4-e41dcef0c15e.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-12-27T01:59:38Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "gold",
+          "name": "Walking with Giants",
+          "detail": "Find and complete 3 different Tallnecks.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR37082_00/fb2983f5-49e7-4253-95c0-8c5d02b7ef86.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-12-28T18:02:08Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Factory Setting",
+          "detail": "Find and complete first Cauldron.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR37082_00/c3bb656c-b5c0-4034-b1fd-93dff7b923ab.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-12-28T01:22:41Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "gold",
+          "name": "Toil and Trouble",
+          "detail": "Find and complete 3 different Cauldrons.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR37082_00/45038522-8431-4379-b2fc-d9fdc260ba7b.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-12-28T02:59:21Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Almost a Warrior",
+          "detail": "Unlock Varl.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR37082_00/37a97e66-ca18-4c96-b1f3-fce9492dfd28.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-12-27T02:23:19Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Together At Last",
+          "detail": "Unlock all Playable Characters.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR37082_00/7c5da7e1-8d33-490f-ae73-de4c787524da.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-12-28T00:56:02Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "Super Hero",
+          "detail": "Max Level a Character.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR37082_00/7ed68d90-d8bf-4a46-8c55-d918ba0937ec.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-12-28T23:16:20Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "gold",
+          "name": "Super Team",
+          "detail": "Max Level all Characters.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR37082_00/3d35cdbc-9a79-4fcb-9e88-58f1c7ce9fc5.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-12-29T00:02:58Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Gonna Need a Bigger Wardrobe",
+          "detail": "Obtain 75 Outfits.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR37082_00/dc649a12-4574-453c-b9db-4a2067210cd1.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-12-28T21:45:05Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Masterbuilder",
+          "detail": "Obtain 20 Roofs or Yards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR37082_00/97c675c7-e868-473a-845a-2a2a32c927de.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-12-28T19:01:05Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Just For Show",
+          "detail": "Obtain 75 Decorations.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR37082_00/0f5ada69-e053-4e08-bffc-de495db0c420.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-12-28T21:44:39Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "gold",
+          "name": "Community Service",
+          "detail": "Complete 20 Community Jobs.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR37082_00/3d63b7f2-5b98-4baf-9eb9-f94701e4418e.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-12-28T21:45:35Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "There's Gold in them Bricks",
+          "detail": "Collect first Gold Brick.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR37082_00/9b1454c2-2865-4db9-8e7a-f270ca947368.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-12-27T01:44:13Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "gold",
+          "name": "Yellow Brick Hoard",
+          "detail": "Collect 50 Gold Bricks.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR37082_00/0b76147c-43e6-4466-ab41-df89cc56f21b.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-12-28T19:43:03Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "A Rare Treat",
+          "detail": "Discover all Rare Weapons.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR37082_00/e89ddeae-24d1-45d8-8e86-c08d1ddbdb64.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-12-28T03:45:57Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "All the Toys",
+          "detail": "Discover all Gadgets.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR37082_00/8a99647c-8b80-4868-8f3b-f5c71cfced08.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-12-28T03:45:57Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "gold",
+          "name": "Top Grade",
+          "detail": "Obtain 10 Upgrades.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR37082_00/d5faf301-1018-46f9-9a7d-51927648a12a.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-12-28T02:39:21Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

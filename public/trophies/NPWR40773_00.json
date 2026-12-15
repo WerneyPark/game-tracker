@@ -1,0 +1,1682 @@
+{
+  "generatedAt": "2026-12-15T00:58:44.589Z",
+  "npCommunicationId": "NPWR40773_00",
+  "npServiceName": "trophy2",
+  "titleName": "Brotato",
+  "platform": "PS5",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/cd3675e8-4ec3-4819-9d3d-35be0e681c57.png",
+  "definedTrophies": {
+    "bronze": 71,
+    "silver": 2,
+    "gold": 4,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 69,
+    "silver": 2,
+    "gold": 2,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Brotato",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/cd3675e8-4ec3-4819-9d3d-35be0e681c57.png",
+      "definedTrophies": {
+        "bronze": 54,
+        "silver": 2,
+        "gold": 2,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 53,
+        "silver": 2,
+        "gold": 2,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Mash Master",
+          "detail": "Unlock all the Trophies.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/69e490ea-c939-4dbe-a88f-da62307d7d70.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Danger 0",
+          "detail": "Win a run in Danger 0.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/cc731dcd-b913-4deb-afb5-09c2e128a148.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-02-01T01:21:32Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 64.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Danger 1",
+          "detail": "Win a run in Danger 1.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/1cdcf2f5-5a3e-4d2f-84e9-5f8c19164902.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-02-01T02:21:53Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 52.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Danger 2",
+          "detail": "Win a run in Danger 2.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/65c2f54c-6a15-4c3a-8f01-96dc82ec0d9c.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-03-29T13:57:27Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Danger 3",
+          "detail": "Win a run in Danger 3.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/4fe732a4-25cb-46f7-9cee-532f10e1e1bc.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-03-29T14:25:38Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Danger 4",
+          "detail": "Win a run in Danger 4.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/a523f734-6416-42a0-90c9-ca49ab0c9ede.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-03-29T14:57:34Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "gold",
+          "name": "Danger 5",
+          "detail": "Win a run in Danger 5.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/c2d48aab-e9a5-455f-af4a-0489d47ecbf2.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-06-02T15:51:50Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Survivor 1",
+          "detail": "Kill 300 enemies.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/a95ad15b-4fc1-4928-b577-985d5b6b38ae.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-02-01T00:44:54Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Survivor 2",
+          "detail": "Kill 2000 enemies.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/a95ad15b-4fc1-4928-b577-985d5b6b38ae.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-02-01T00:57:09Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 86.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Survivor 3",
+          "detail": "Kill 5000 enemies.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/a95ad15b-4fc1-4928-b577-985d5b6b38ae.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-02-01T01:09:23Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 80.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Survivor 4",
+          "detail": "Kill 10000 enemies.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/a95ad15b-4fc1-4928-b577-985d5b6b38ae.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-02-01T01:40:25Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 73.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Survivor 5",
+          "detail": "Kill 20000 enemies.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/a95ad15b-4fc1-4928-b577-985d5b6b38ae.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-02-01T02:17:20Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Gatherer 1",
+          "detail": "Collect 300 materials.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/49ed3f63-7412-405e-b677-58f6e4410054.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-02-01T00:44:54Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Gatherer 2",
+          "detail": "Collect 2000 materials.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/49ed3f63-7412-405e-b677-58f6e4410054.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-02-01T00:59:08Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 84.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Gatherer 3",
+          "detail": "Collect 5000 materials.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/49ed3f63-7412-405e-b677-58f6e4410054.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-02-01T01:16:39Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 77.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Gatherer 4",
+          "detail": "Collect 10000 materials.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/49ed3f63-7412-405e-b677-58f6e4410054.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-02-01T01:51:27Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 70.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Gatherer 5",
+          "detail": "Collect 20000 materials.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/49ed3f63-7412-405e-b677-58f6e4410054.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-03-29T13:37:03Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 62.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Rookie",
+          "detail": "Die for the first time.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/638b78b8-7f75-4628-9777-455fe491c796.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-02-01T01:21:32Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 89.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Dying",
+          "detail": "Reach -5 HP Regeneration.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/8b31a255-93be-4b4e-92a6-df53900af993.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-28T15:15:20Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 54.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Agriculture",
+          "detail": "Reach +200 Harvesting.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/75f75905-a363-4ceb-bc41-9bbaf4751ed5.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-02-01T01:53:44Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Hallucination",
+          "detail": "Reach +60% Dodge.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/e7c251d6-6c86-415c-ac6c-96687de3417c.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-03-29T14:56:22Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Fast",
+          "detail": "Reach +50% Speed.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/a3fa540d-b014-4a18-8157-84880aa82755.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-06-02T15:47:15Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Hoarder",
+          "detail": "Hold 3000 materials.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/3fe86bdd-3586-4bc0-9589-b0482b21efbf.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-05-11T22:24:34Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Turrets",
+          "detail": "Get 5 turrets on the map simultaneously.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/36280ee0-15fe-46f2-a86c-7e82712236cc.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-02-01T01:27:42Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 60.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Lumberjack",
+          "detail": "Kill 50 trees.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/a2b7c77b-1618-4e73-b38e-a7169d806e4d.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-02-01T01:20:03Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 81.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Medicine",
+          "detail": "Heal 200 HP in one wave.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/50e8fb4f-98e0-40f9-9a71-f155c8cf01f2.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-02-01T02:10:28Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 57.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Perfect Vision",
+          "detail": "Reach +300 Range.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/c4b6f0b5-4b55-48e5-8704-d766e3467427.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-02-01T01:01:18Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Fireworks",
+          "detail": "Kill 15 enemies with a single explosion.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/1a88bc77-f38f-4057-8bdd-6632a47bec6b.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-28T00:57:44Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 59.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Recycling",
+          "detail": "Recycle 12 weapons during a run.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/58f0d6ca-1fd6-49eb-a5ce-651373137d45.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-05-11T22:41:12Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Slow",
+          "detail": "Reach -20% Speed.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/0d278d8d-de87-41ad-ae3a-24c84a6df0c7.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Hungry",
+          "detail": "Pick up 20 consumables during a run.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/13c1cdbc-e0f9-4a71-89d4-3e764d1eb977.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-02-01T00:47:34Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Advanced Technology",
+          "detail": "Reach 10 Ranged Damage and get 3 structures at the same time.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/7068357a-ec1b-407c-a42a-4a6a9e594f5e.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-03-29T13:51:49Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Giant Slayer",
+          "detail": "Kill a boss or an elite in less than 15 seconds.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/4701e361-c0d8-4b3b-a7a3-eb52857860ae.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-03-29T13:40:30Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Robust",
+          "detail": "Reach +100 Max HP.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/ee27bed9-7870-4664-b026-9c6cb16850be.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-02-01T01:49:59Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 57.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Baited",
+          "detail": "Get 2 Bait during a run.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/6e4a29c0-956b-4f07-96d7-e6947725d267.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-03-29T13:43:05Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "silver",
+          "name": "Forest",
+          "detail": "Finish a wave with 10 or more living trees.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/9dd68670-7e9d-41de-b966-ed9df55ca04b.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-04-28T21:54:28Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Bourgeoisie",
+          "detail": "Get 3 trier IV weapons at once.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/20169e8b-8230-42b6-958f-730faf4e9ad3.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-03-29T13:36:08Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 69
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Reckless",
+          "detail": "Finish a wave with 1 HP.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/fc5da916-fd05-46fc-9dc4-d73c2264630b.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-05-13T01:48:28Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Scavenger",
+          "detail": "Get 10 different tier 1 items during a run",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/4a6ad720-00fc-47b9-95d8-197cb2264d54.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-02-01T00:47:56Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 81.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Well-Rounded",
+          "detail": "Win a run with Well-Rounded.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/2ee5a2a0-7366-466b-b9ab-fe9f4f29b627.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-06-07T23:55:27Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Crazy",
+          "detail": "Win a run with Crazy.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/a37420bc-3efc-460d-825c-afd39d853916.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-03-29T13:57:27Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Ranger",
+          "detail": "Win a run with Ranger.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/07257f88-44e6-4076-8792-585929829df2.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-02-01T01:21:32Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Mage",
+          "detail": "Win a run with Mage.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/473f316d-a919-49f3-9f94-7f1453137cc6.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-03-29T14:25:38Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Multitasker",
+          "detail": "Win a run with Multitasker.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/7fb88aff-e122-4563-b9d3-f9c5d7168bbd.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-02-01T02:21:53Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Pacifist",
+          "detail": "Win a run with Pacifist.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/760e7f66-1a27-47f3-96d4-d52c56889f05.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-03-29T14:57:34Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Ghost",
+          "detail": "Win a run with Ghost.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/9f4af88e-0db4-4c3d-bec8-266c40e96047.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-06-08T00:24:33Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Speedy",
+          "detail": "Win a run with Speedy.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/b322e31b-e597-42cf-ac77-3cf8d57e2646.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-07-20T22:17:07Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Explorer",
+          "detail": "Win a run with Explorer.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/cdf648d8-dd0f-4966-8a58-a4e7b793524a.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-04-28T22:15:23Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "Doctor",
+          "detail": "Win a run with Doctor.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/5e07d17a-74c9-4f65-bf5c-f95995b410b2.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-06-02T15:51:49Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "Arms Dealer",
+          "detail": "Win a run with Arms Dealer.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/f8408421-1182-4a9f-9947-e3d5055ba6f8.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-05-13T02:13:06Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "Cyborg",
+          "detail": "Win a run with Cyborg.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/14fccdd0-a5a9-4b6d-b228-67b602cc4728.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-04-28T17:28:50Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "Glutton",
+          "detail": "Win a run with Glutton.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/a342db06-975e-4584-ac68-fe4650c3981f.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-04-28T01:19:49Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "Lich",
+          "detail": "Win a run with Lich.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/f31bf5e1-630e-41bf-aeb2-45be3e1973b7.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-01T02:25:28Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "gold",
+          "name": "Cryptid",
+          "detail": "Win a run with Cryptid.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/4f07a604-912c-464b-8867-a005fba0960d.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-05-05T00:20:16Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "bronze",
+          "name": "Golem",
+          "detail": "Win a run with Golem.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/e641fcf7-4bc0-4deb-955b-92ea2d235f05.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-05-14T03:10:25Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "King",
+          "detail": "Win a run with King.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/bd5b5e84-7087-496f-a133-679a4dbb3600.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-05-18T00:56:18Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "Renegade",
+          "detail": "Win a run with Renegade.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/66202fde-67b5-445c-8941-0f6e13117636.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-02-17T02:01:42Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "bronze",
+          "name": "Knight",
+          "detail": "Win a run with Knight.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/92834224-9bfd-4bfe-b633-6867acb267db.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-04-18T21:01:20Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "bronze",
+          "name": "Demon",
+          "detail": "Win a run with Demon.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/01e45ac4-35a0-4695-a91e-64963f78510b.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-29T16:08:33Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Abyssal Terrors DLC",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/6bed1c57-a63d-4453-8012-211eca3fc6d5.png",
+      "definedTrophies": {
+        "bronze": 13,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 13,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 59,
+          "type": "bronze",
+          "name": "Buccaneer",
+          "detail": "Win a run with Buccaneer",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/aca41a4b-37aa-4e17-8b94-dfaff6fb5d3e.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-30T01:06:46Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "bronze",
+          "name": "Builder",
+          "detail": "Win a run with Builder",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/31e3853c-587e-470b-9729-26a0246d1d76.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-31T20:31:20Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 61,
+          "type": "bronze",
+          "name": "Captain",
+          "detail": "Win a run with Captain",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/3484c520-5b09-49db-8a33-bc00dadb1a3b.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-04-18T01:29:26Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "bronze",
+          "name": "Chef",
+          "detail": "Win a run with Chef",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/a606ea26-d786-459b-b33d-12895e394fc6.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-04-13T23:39:55Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 63,
+          "type": "bronze",
+          "name": "Creature",
+          "detail": "Win a run with Creature",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/3e597755-334f-4789-a9bb-1c49e6a540f2.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-04-14T00:12:17Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 64,
+          "type": "bronze",
+          "name": "Curious",
+          "detail": "Win a run with Curious",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/941bade9-a230-4d35-9fa9-fd34500a739c.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-05-18T00:29:05Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 65,
+          "type": "bronze",
+          "name": "Diver",
+          "detail": "Win a run with Diver",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/ef5a982b-e39a-439d-b8d5-97d292d6eb7d.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-03-01T14:24:53Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 66,
+          "type": "bronze",
+          "name": "Druid",
+          "detail": "Win a run with Druid",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/40105401-adc3-4061-b19a-f6c3d2e059af.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-03-03T01:50:07Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 67,
+          "type": "bronze",
+          "name": "Dwarf",
+          "detail": "Win a run with Dwarf",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/9f7d92c4-7aca-40a3-89ab-ca4580235536.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-04-21T23:14:02Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 68,
+          "type": "bronze",
+          "name": "Gangster",
+          "detail": "Win a run with Gangster",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/dc793abe-b5c8-4de6-861f-a082449cb28e.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-03-03T01:19:42Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 69,
+          "type": "bronze",
+          "name": "Hiker",
+          "detail": "Win a run with Hiker",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/d452086e-2301-410e-a22e-0b41b7672199.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-02-25T01:21:45Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 70,
+          "type": "bronze",
+          "name": "Ogre",
+          "detail": "Win a run with Ogre",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/5d3014f9-470a-4294-99f3-daa03e4e1b38.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-02-24T00:23:38Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 71,
+          "type": "bronze",
+          "name": "Romantic",
+          "detail": "Win a run with Romantic",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/bc33a81f-172a-4a84-a501-e6d103c6faa4.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-05-17T01:59:59Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "Free Local Co-Op Update",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/cd3675e8-4ec3-4819-9d3d-35be0e681c57.png",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 72,
+          "type": "bronze",
+          "name": "Baby",
+          "detail": "Win a run with Baby",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/a303be05-18bd-49fd-85f7-371bb57add0e.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-29T18:00:02Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 73,
+          "type": "bronze",
+          "name": "Vampire",
+          "detail": "Win a run with Vampire",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/c015ec4e-65cf-4118-90e8-b843c4b78dfc.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-02-10T00:34:08Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 74,
+          "type": "bronze",
+          "name": "Technomage",
+          "detail": "Win a run with Technomage.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/c5df2547-dd71-4110-829b-6299b769f975.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-02-10T01:07:23Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "name": "Update \"Paws & Claws\"",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/cd3675e8-4ec3-4819-9d3d-35be0e681c57.png",
+      "definedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 75,
+          "type": "bronze",
+          "name": "Beast Master",
+          "detail": "Win a run with Beast Master",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/a7bdfe68-4927-4d2f-ab86-35634eb6fe8d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "name": "Update \"All Pain No Gain\"",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/cd3675e8-4ec3-4819-9d3d-35be0e681c57.png",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 2,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 76,
+          "type": "gold",
+          "name": "Nightmare",
+          "detail": "Win a run in Nightmare",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/bf8a4c99-c575-422d-9663-e790a163ee7d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 77,
+          "type": "gold",
+          "name": "Wounded",
+          "detail": "Win a run with Wounded",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40773_00/5b5f70c9-3ed7-4c4e-9b6f-4800e7f31674.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

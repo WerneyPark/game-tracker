@@ -1,0 +1,682 @@
+{
+  "generatedAt": "2026-12-15T00:57:03.106Z",
+  "npCommunicationId": "NPWR36179_00",
+  "npServiceName": "trophy2",
+  "titleName": "Spirit Hunters: Infinite Horde",
+  "platform": "PS5",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/0c426ac5-5616-4341-9167-0d8a85c15070.png",
+  "definedTrophies": {
+    "bronze": 17,
+    "silver": 8,
+    "gold": 6,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 17,
+    "silver": 6,
+    "gold": 1,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Spirit Hunters: Infinite Horde",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/0c426ac5-5616-4341-9167-0d8a85c15070.png",
+      "definedTrophies": {
+        "bronze": 17,
+        "silver": 8,
+        "gold": 6,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 17,
+        "silver": 6,
+        "gold": 1,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Spirit Hunter",
+          "detail": "All trophies Unlocked!",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/e377e880-024a-4f6c-9c81-bebf06617d1c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Horned Beetle",
+          "detail": "Defeated the Horned Beetle Boss",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/4d0eafdd-8fba-449e-ab25-097ed9f93656.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-08T19:09:03Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 86.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Horse Knight",
+          "detail": "Defeated the Horse Knight Boss",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/317894fa-2d7e-4f4f-a611-bc0287158a17.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-08T20:06:43Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 73.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Tombstone",
+          "detail": "Defeated the Tombstone Boss",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/57bd8948-0df7-4ad5-8818-67374b642883.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-09T00:15:15Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 60.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Tempest",
+          "detail": "Defeated the Tempest Boss",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/846a7505-65e5-428d-8c77-4cdc9465f2b0.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-12T19:28:17Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Viper Shaman",
+          "detail": "Defeated the Viper Shaman Boss",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/2d1ed167-6550-4137-9ddf-0c4b1195431f.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-13T03:58:12Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Demise",
+          "detail": "Defeated the Demise Boss",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/c0ce8dc0-72d1-478a-a991-120aa4bc0244.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-13T04:11:32Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Oniclaw",
+          "detail": "Defeated the Oniclaw Boss",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/8dfbbcd8-eb70-455e-b397-a415cdb9579e.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-12T19:58:31Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Yako Colossus",
+          "detail": "Defeated the Yako Colossus Boss",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/4544b643-6481-4ca0-98ad-4e98731976f8.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-13T03:43:45Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Megnacrom",
+          "detail": "Defeated the Megnacrom Boss",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/9ca7c2bc-73b2-4782-ac4a-8ff1a0cd0f74.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-16T00:26:40Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "The Red Witch",
+          "detail": "You unlocked Maxine",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/b56c9dd3-6e78-4474-b791-4a5a7937f167.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-08T20:07:47Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 79.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "The Treasure Genie",
+          "detail": "You unlocked Hugo",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/8cf9f7ac-e716-4282-a493-84c32a72c1b8.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-08T20:10:00Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 71
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "The Plague Master",
+          "detail": "You unlocked Shakpana",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/1f51d01d-a753-48cc-a815-82b13062a3ff.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-09T00:45:50Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 62.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "The Shield Knight",
+          "detail": "You unlocked Conrad",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/4c1e2380-f7ad-4b4c-b2f7-57a7553da74f.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-08T19:11:20Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 81.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "The Traitor",
+          "detail": "You unlocked Sickle",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/daf7e29f-14e2-4871-a84f-951dd6454473.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-12T19:14:03Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "The Minecart Menace",
+          "detail": "You unlocked McDiggins",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/65b7640f-c2ec-4a92-89e6-6908c0921815.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-09T01:02:40Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Divinity Web - Early Power",
+          "detail": "Purchase 10 upgrades in the Divinity Web",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/b7c10fa3-b453-4db2-a698-96137c74ee32.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-08T19:10:40Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90.9
+          },
+          "progress": {
+            "current": null,
+            "target": 10,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Divinity Web - Skill building",
+          "detail": "Purchase 100 upgrades in the Divinity Web",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/06931d4c-7d5a-4317-aa2d-533feae14473.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-08T23:31:23Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 67.8
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "silver",
+          "name": "Ledger - Challenge Accepted",
+          "detail": "Complete 1 Build Challenge in the Ledger",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/9ee61006-571f-4934-a4bb-9bdcde39015d.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-08T20:52:25Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 66.5
+          },
+          "progress": {
+            "current": null,
+            "target": 1,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "Ledger - Bring it on",
+          "detail": "Complete 5 Build Challenges in the Ledger",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/3753d3a1-e6c1-465f-9030-ff9d957f9880.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-12T18:52:21Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.8
+          },
+          "progress": {
+            "current": null,
+            "target": 5,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "Ledger - Winner",
+          "detail": "Complete 10 Build Challenges in the Ledger",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/79a3a526-1497-4fe7-9a8e-424d8e725415.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-13T16:52:19Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.9
+          },
+          "progress": {
+            "current": null,
+            "target": 10,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "Ledger - Stacking wins",
+          "detail": "Complete 20 Build Challenges in the Ledger",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/8527b12d-6509-48fa-b717-ce2fcf67d794.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-27T01:52:24Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.1
+          },
+          "progress": {
+            "current": null,
+            "target": 20,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "Challenger",
+          "detail": "Complete 30 Build Challenges in the Ledger",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/78df7635-66d1-4f0a-b143-67b2b1509506.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.1
+          },
+          "progress": {
+            "current": 21,
+            "target": 30,
+            "rate": 70
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "Max level",
+          "detail": "Reached level 100 with any character",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/19d1e728-3933-4b75-8a16-ce80aad1ae4a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "Pet Collector",
+          "detail": "Unlock all 20 pets in the Divinity Web",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/ff620e5f-4719-4c05-ad1c-94cc99f567ba.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-19T16:55:18Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.2
+          },
+          "progress": {
+            "current": null,
+            "target": 20,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "Divinity Web - Big Spender!",
+          "detail": "Purchase 200 upgrades in the Divinity Web",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/01623214-6b16-4d69-ab61-6e24f6d7cb1e.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-09T01:18:39Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 52.4
+          },
+          "progress": {
+            "current": null,
+            "target": 200,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "gold",
+          "name": "Hard as Nails",
+          "detail": "Beat all maps on Hard Mode",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/e4bd1986-980b-44f6-aac6-426ecf997856.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "gold",
+          "name": "Dark and difficult",
+          "detail": "Beat Caverns on Brutal Mode",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/c82595b8-962e-4f9c-bba1-68c2825e1991.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "gold",
+          "name": "Now that was Brutal",
+          "detail": "Beat all maps on Brutal Mode",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/5d2aeb92-e4eb-4216-accd-2c0bff0ca4fc.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "gold",
+          "name": "Hardcore Warrior",
+          "detail": "Unlock 100 Divinity Web upgrades in Hardcore mode",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/ac8768a7-8119-48b4-989e-6ed31d281436.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.3
+          },
+          "progress": {
+            "current": 0,
+            "target": 100,
+            "rate": 0
+          }
+        },
+        {
+          "id": 30,
+          "type": "gold",
+          "name": "Divinity Web - So Many Nodes!",
+          "detail": "Purchase 400 upgrades in the Divinity Web",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/a7c31cb1-fc4a-4f1e-99d8-24601a100338.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-13T19:46:50Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.8
+          },
+          "progress": {
+            "current": null,
+            "target": 400,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "gold",
+          "name": "Divinity Web - Pure Power!",
+          "detail": "Full Divinity Web unlocked",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36179_00/cbdf57b8-56f1-4da6-9493-4d683855d49f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.5
+          },
+          "progress": {
+            "current": 495,
+            "target": 671,
+            "rate": 73
+          }
+        }
+      ]
+    }
+  ]
+}

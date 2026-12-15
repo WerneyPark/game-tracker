@@ -1,0 +1,922 @@
+{
+  "generatedAt": "2026-12-15T00:58:58.183Z",
+  "npCommunicationId": "NPWR40172_00",
+  "npServiceName": "trophy2",
+  "titleName": "DEATH NOTE Killer Within",
+  "platform": "PS5",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/58dc0990-d68f-430d-914a-bcb9601876b0.png",
+  "definedTrophies": {
+    "bronze": 25,
+    "silver": 8,
+    "gold": 6,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 0,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "DEATH NOTE Killer Within",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/58dc0990-d68f-430d-914a-bcb9601876b0.png",
+      "definedTrophies": {
+        "bronze": 18,
+        "silver": 7,
+        "gold": 6,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "DEATH NOTE",
+          "detail": "Acquired all trophies",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/a2762dae-346f-4f81-9187-f6828846c972.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Was that adequate?",
+          "detail": "Receive an item by raising your Customization Track level",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/35a7d6ae-8ad6-465e-8e6b-f53a7f025afc.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.3
+          },
+          "progress": {
+            "current": 0,
+            "target": 1,
+            "rate": 0
+          }
+        },
+        {
+          "id": 2,
+          "type": "gold",
+          "name": "Justice will prevail",
+          "detail": "Win 80 times as part of Team L",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/0e557258-c45f-48c7-aeef-7de1987122a0.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": 0,
+            "target": 80,
+            "rate": 0
+          }
+        },
+        {
+          "id": 3,
+          "type": "gold",
+          "name": "Become the God of the New World",
+          "detail": "Win 20 times as part of Team Kira",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/14071895-dc10-4adf-a9e6-efcd7970d154.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": 0,
+            "target": 20,
+            "rate": 0
+          }
+        },
+        {
+          "id": 4,
+          "type": "gold",
+          "name": "Ace Investigator",
+          "detail": "Perform 100 Canvassing Tasks",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/701d71b0-8adc-46f3-9324-0a732a1c1c62.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.4
+          },
+          "progress": {
+            "current": 0,
+            "target": 100,
+            "rate": 0
+          }
+        },
+        {
+          "id": 5,
+          "type": "gold",
+          "name": "Deleeeete!",
+          "detail": "Judge 100 criminals with a Death Note",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/9592f56d-bbab-4de9-a4cb-6491e61045f8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": 0,
+            "target": 100,
+            "rate": 0
+          }
+        },
+        {
+          "id": 6,
+          "type": "gold",
+          "name": "I will become your eyes",
+          "detail": "Pass IDs to allies 50 times",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/1ce449a1-347f-46bb-a814-bde90cc200c9.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": 0,
+            "target": 50,
+            "rate": 0
+          }
+        },
+        {
+          "id": 7,
+          "type": "gold",
+          "name": "Exactly as planned!",
+          "detail": "Judge 100 players with a Death Note\n*This count increases for players who possess the Death Note after another player is judged and dies.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/7ca0247d-4174-410b-a4e3-94d95a7abc01.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": 0,
+            "target": 100,
+            "rate": 0
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "Our trump card",
+          "detail": "Win 40 times as part of Team L",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/7669e53e-1b26-45f3-ad27-7d743216ff0c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.9
+          },
+          "progress": {
+            "current": 0,
+            "target": 40,
+            "rate": 0
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "That's right, I'm Kira",
+          "detail": "Win 10 times as part of Team Kira",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/dbf19562-04c0-43cc-8fe5-5f35d51f72e0.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.6
+          },
+          "progress": {
+            "current": 0,
+            "target": 10,
+            "rate": 0
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "I'm L",
+          "detail": "Complete 10 joint investigations",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/737a4031-40ca-46df-836e-c1afba1f007e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.6
+          },
+          "progress": {
+            "current": 0,
+            "target": 10,
+            "rate": 0
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Veteran Investigator",
+          "detail": "Perform 50 Canvassing Tasks",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/ad671b25-4524-4c90-ace0-4cdfcda5cc94.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.2
+          },
+          "progress": {
+            "current": 0,
+            "target": 50,
+            "rate": 0
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Delete...",
+          "detail": "Judge 50 criminals with a Death Note",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/288f062f-72d2-48e7-b385-45832977fe36.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": 0,
+            "target": 50,
+            "rate": 0
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "Delivering an important notebook",
+          "detail": "Pass IDs to allies 10 times",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/b71d4ae8-1721-4c46-854a-b6df7770249a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.1
+          },
+          "progress": {
+            "current": 0,
+            "target": 10,
+            "rate": 0
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Goodbye, Raye Penber",
+          "detail": "Judge 25 players with a Death Note\n*This count increases for players who possess the Death Note after another player is judged and dies.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/f93df288-d32e-417e-8422-de6a06cf1be0.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.7
+          },
+          "progress": {
+            "current": 0,
+            "target": 25,
+            "rate": 0
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "You are Kira",
+          "detail": "Win a match as part of Team L",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/981ff1db-6a38-4d6c-ab97-daa93eba255b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.1
+          },
+          "progress": {
+            "current": 0,
+            "target": 1,
+            "rate": 0
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "One step closer to the New World",
+          "detail": "Win a match as part of Team Kira",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/5395076f-fab0-4524-9a8c-82b0769b8fe1.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.6
+          },
+          "progress": {
+            "current": 0,
+            "target": 1,
+            "rate": 0
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "The first time I've put my life on the line",
+          "detail": "Complete a joint investigation",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/8cb17830-cecf-4f8e-80d7-66285ecef442.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.9
+          },
+          "progress": {
+            "current": 0,
+            "target": 1,
+            "rate": 0
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "I need some help from the police",
+          "detail": "Finish all your Canvassing Tasks for the day",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/60971ec4-328c-4bc2-84be-4dcad678a93f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21
+          },
+          "progress": {
+            "current": 0,
+            "target": 1,
+            "rate": 0
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "L, do you know...",
+          "detail": "Judge all criminals for the day",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/579cf0c1-f6df-42cc-8997-71e25e1dc112.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.5
+          },
+          "progress": {
+            "current": 0,
+            "target": 1,
+            "rate": 0
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Comparing notebooks in Aoyama",
+          "detail": "Pass an ID to an ally",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/a6ca67a0-c124-4aa5-a225-6bb2c69d3afb.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.4
+          },
+          "progress": {
+            "current": 0,
+            "target": 1,
+            "rate": 0
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Death Note User",
+          "detail": "Judge a player with the Death Note\n*This count increases for players who possess the Death Note after another player is judged and dies.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/2811852e-7a19-4c3b-883f-9089eeb0e16e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.5
+          },
+          "progress": {
+            "current": 0,
+            "target": 1,
+            "rate": 0
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "HOW TO USE IT",
+          "detail": "Complete the full tutorial",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/3396e04a-2853-4785-9807-424d82ebf2d5.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.9
+          },
+          "progress": {
+            "current": 0,
+            "target": 1,
+            "rate": 0
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "I trust you all",
+          "detail": "Be chosen to confiscate a suspect's items",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/c4dbfeb0-4818-4e7f-8091-c174f63ea379.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21
+          },
+          "progress": {
+            "current": 0,
+            "target": 1,
+            "rate": 0
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "The Death Note... It's real!",
+          "detail": "Judge someone via a traffic accident\n*This count increases for players who possess the Death Note after another player is judged and dies.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/d8c50fb2-3b69-4239-bc11-07ffc6862efa.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.1
+          },
+          "progress": {
+            "current": 0,
+            "target": 1,
+            "rate": 0
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Gevanni did it overnight",
+          "detail": "Complete all joint investigations for the day",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/987db49d-a9f6-49ea-9d39-95f2e94545d3.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.5
+          },
+          "progress": {
+            "current": 0,
+            "target": 1,
+            "rate": 0
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "I don't understand what's going on...",
+          "detail": "Steal 1 ID while using a Kira Command Card",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/4cbf1f72-af8e-45a0-b8f2-81d06a2cefeb.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.9
+          },
+          "progress": {
+            "current": 0,
+            "target": 1,
+            "rate": 0
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Lind L. Tailor",
+          "detail": "Judge a fake L",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/d7322668-1b33-48ac-bd5f-8723e4eb2a76.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": 0,
+            "target": 1,
+            "rate": 0
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "L will now speak",
+          "detail": "Make a surveillance camera announcement",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/eabba8ef-a3c7-461f-a800-f80bada7ad86.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.2
+          },
+          "progress": {
+            "current": 0,
+            "target": 1,
+            "rate": 0
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Let's see you talk your way out of this",
+          "detail": "Win a match by reaching max Investigation Progress",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/1301de2b-c8a2-4783-98fd-2c96d25e8ef0.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.6
+          },
+          "progress": {
+            "current": 0,
+            "target": 1,
+            "rate": 0
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "The Legend of Kira the Savior",
+          "detail": "Win a match by reaching max New World Progress",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/e99c69f7-9bb1-4eac-ab45-297ca4e2c841.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.4
+          },
+          "progress": {
+            "current": 0,
+            "target": 1,
+            "rate": 0
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "I might be Kira...",
+          "detail": "Get arrested after handing off a Death Note",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/33ff4a59-90ef-4398-b251-75f0eab1fa6e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7
+          },
+          "progress": {
+            "current": 0,
+            "target": 1,
+            "rate": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Mello",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/58dc0990-d68f-430d-914a-bcb9601876b0.png",
+      "definedTrophies": {
+        "bronze": 1,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 32,
+          "type": "silver",
+          "name": "Well, then, if I don't do it…",
+          "detail": "Win by killing two members of Team Kira",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/8aebf164-306c-42b6-bd29-29019dfe735d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": 0,
+            "target": 1,
+            "rate": 0
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Be the best",
+          "detail": "Win by killing Kira",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/8f23a85a-a3b0-4695-adda-1e4351ca2cd8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.6
+          },
+          "progress": {
+            "current": 0,
+            "target": 1,
+            "rate": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "NPA Chief & Watari",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/58dc0990-d68f-430d-914a-bcb9601876b0.png",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "All data deletion",
+          "detail": "As Watari, have your team win during the meeting on the day you were killed",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/0ac33784-f9ea-4258-81b4-a20456fc461f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": 0,
+            "target": 1,
+            "rate": 0
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Soichiro Yagami",
+          "detail": "Win during an Emergency Meeting you called",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/702c85ce-98e5-4942-8eca-1521911a047f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": 0,
+            "target": 1,
+            "rate": 0
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "The Only Man Who can Contact L",
+          "detail": "As Watari, be chosen to confiscate a suspect's items",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/a889bb5b-e3ae-48ce-8d65-9ffdee7b496a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": 0,
+            "target": 1,
+            "rate": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "name": "Kira's Spokesperson",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/58dc0990-d68f-430d-914a-bcb9601876b0.png",
+      "definedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "If they don't give you anything, then get creative",
+          "detail": "Win by using Kira's Kingdom Card to get L ejected from the match\n*This trophy is given only to the player who is Kira's Spokesperson when the match is won.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/9b55d074-b067-4ecd-b0db-60f43e6f303e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": 0,
+            "target": 1,
+            "rate": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "name": "X Kira＆N",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/58dc0990-d68f-430d-914a-bcb9601876b0.png",
+      "definedTrophies": {
+        "bronze": 2,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Secret Provision for Kira",
+          "detail": "Win by having a player targeted by a SPK Tracker arrested\n*This Trophy is given only to the player who is N when the match is won.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/965c17c7-b05d-4274-bfa1-dfbe06283044.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": 0,
+            "target": 1,
+            "rate": 0
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Are you a god?",
+          "detail": "Turn a player whose role has been revealed into a Kira follower",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR40172_00/d76fd827-f269-4279-a08b-5efe88204727.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": 0,
+            "target": 1,
+            "rate": 0
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,922 @@
+{
+  "generatedAt": "2026-12-15T00:58:03.275Z",
+  "npCommunicationId": "NPWR49547_00",
+  "npServiceName": "trophy2",
+  "titleName": "EA SPORTS FC™ 26 Trophies",
+  "platform": "PS5",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/c8237009-d5b3-4976-bda2-aa864152bc91.png",
+  "definedTrophies": {
+    "bronze": 28,
+    "silver": 12,
+    "gold": 3,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 3,
+    "silver": 1,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "EA SPORTS FC™ 26 Trophies",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/c8237009-d5b3-4976-bda2-aa864152bc91.png",
+      "definedTrophies": {
+        "bronze": 28,
+        "silver": 12,
+        "gold": 3,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 3,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Accolade Collector",
+          "detail": "Unlock all other trophies (excluding additional content trophies)",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/240f16a1-0dcc-443a-bb2e-7b47202a2a30.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Masterplan",
+          "detail": "Get hired for a job you've added to the Watchlist",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/458d7387-ef6f-4775-ac49-e2ad920a2c3d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Treble Glory",
+          "detail": "Win a Treble",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/f3c67e7e-5cc0-4715-9d7e-2a34be346540.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Challenge Accepted",
+          "detail": "Successfully complete your first Challenge",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/6ef1ac8c-f8e7-40c8-9681-ddf39832575a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Expect the Unexpected",
+          "detail": "Navigate the unknown",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/bc1df15a-947a-4bb0-8a80-d25e07df08e5.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-05-11T00:12:21Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Legend on the Pitch",
+          "detail": "Field 3 ICONs or Heroes in the same match",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/5fed2c40-4b59-49db-ac3f-631a71699230.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "European Glory",
+          "detail": "Win the UEFA Champions League or the UEFA Women's Champions League in Player or Manager Career",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/1684b226-9cde-42ac-9b1d-e04ce8bf5767.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "gold",
+          "name": "Tactical Sync",
+          "detail": "Field a starting XI with all the players having a Player Role ++",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/b1ed6a7a-e798-4b5c-84e2-779a33577504.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "Campeones",
+          "detail": "Finish as the Champion of your Clubs Playoff table",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/528f3764-157b-4c41-bd2a-8a480690b6d3.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "We're Going Up",
+          "detail": "Earn a Clubs League Promotion with your Club",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/52bf5f70-295f-43ae-bf30-cafb18589065.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "Top of the Pyramid",
+          "detail": "Reach Elite Division with your Club in a Clubs League Season",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/54432b5b-f69a-4cab-8fb3-512005a3eaf4.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "First of Many",
+          "detail": "Win your first Clubs League Match",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/f02ca91c-e44c-4dd8-9643-bfafea110054.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Collect Them All",
+          "detail": "Unlock 3 Archetypes",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/e5b77d82-dd55-44ad-92e4-7480f2d8151b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Very Particular Set of Skills",
+          "detail": "Unlock and equip a Specialization with an Archetype",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/afd488f0-0ea8-43c5-85b4-5e2cf6331650.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Shop 'Til You Drop",
+          "detail": "Purchase any Archetype content gated item from the store",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/85cc8d56-e813-4269-aaa0-949a0e87b62c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "Gold Standard",
+          "detail": "Reach Gold level with an Archetype",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/d6185c69-2a14-412a-a45e-bd543fa7128c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "In a Rush",
+          "detail": "Improve your Rush Rank in Clubs",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/252cf5ea-df24-449f-951d-1488837e9bc9.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Football Friend",
+          "detail": "Participate in a Clubs Rush Live Event with one or more friends",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/9788cf4a-7af7-482d-882f-c73fbd6df413.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "silver",
+          "name": "KO Kings",
+          "detail": "Win a Clubs Rush Live Event",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/7d43e932-012e-4c86-ab18-c8bf1580cec6.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Dead-ball Specialist",
+          "detail": "Score a goal from a Free Kick",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/e8796c2e-193d-40b1-ac80-3d52ab982673.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Intuition and Execution",
+          "detail": "Win a penalty shoot-out without missing",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/3ea72407-dffd-466a-8d03-f961ff40d3d8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Power Shot",
+          "detail": "Score a goal using the Power Shot mechanic",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/8d3629d2-9182-4b6f-ab4e-5d7cb44217fa.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Bring It On",
+          "detail": "Play and win a match on Legendary difficulty with Competitor mode turned on during any offline mode",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/4ddc1556-daff-4f55-bccd-e1a7dce35595.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Surgical Aim",
+          "detail": "Complete 25 Precision Passes",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/b74e9a34-8af5-4961-91a6-4e6b4b2678dd.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Bullseye",
+          "detail": "Score a goal using Precision Shooting",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/5aaffb08-7015-49de-a5ac-6c9c699301aa.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "PlayStyles+",
+          "detail": "Score a goal with an active PlayStyle+",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/dbd84a5c-8d19-48c4-8b25-ba8823a32ad3.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-05-11T00:07:02Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Tactical Mastermind",
+          "detail": "Create, customize and name your own Tactic",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/2486291d-735a-432b-a9e9-ac381f351943.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "silver",
+          "name": "Clean Sheet",
+          "detail": "Get a clean sheet while playing Be-A-Goalkeeper in Career Mode or in Clubs",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/20b0e875-e624-4c91-bc43-ae3bfbe9cfff.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Authenticity",
+          "detail": "Play a match with the Authentic Gameplay Type selected in Kick Off, Tournaments or in Career Mode",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/a81bbdb1-51fd-4a80-b334-99ad5b36fc7c.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-05-09T14:36:52Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Squad Builder Extraordinaire",
+          "detail": "Complete 10 Squad Building Challenges in Football Ultimate Team",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/2707c65b-28b5-4bab-956e-08924c76489f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Bounty Buster",
+          "detail": "Successfully complete a Bounty in UT Division Rivals",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/c74cc843-b324-46ae-ab26-7798448322f9.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Full Chemistry Charge",
+          "detail": "Build a squad with 33 Chemistry Points in Football Ultimate Team. Excludes Concept Players and SBCs",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/d44b0c3c-c455-4070-9948-a07350794911.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Tactical Designer",
+          "detail": "Create your own custom Tactic in Football Ultimate Team",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/34c218d1-ba16-4c6d-8455-8e238f0bf6b4.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "silver",
+          "name": "Defensive Dynamo",
+          "detail": "Keep 10 clean sheets in UT Squad Battles",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/9117980c-ff39-4830-a577-3c6be0200a92.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "silver",
+          "name": "Final Evolutionary Stage",
+          "detail": "Complete an Evolution and claim the upgrades in UT",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/d281676e-7ac7-487a-8330-f9f12bea288a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Champion’s Debut",
+          "detail": "Play in a Champions Event in Football Ultimate Team",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/8a712b7c-5bfe-4909-bf23-1dd47755f84f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "gold",
+          "name": "Mythic Milestone",
+          "detail": "Reach 200 Club appearances with a player in Football Ultimate Team",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/93ec7d46-9f37-4c41-861c-1b643dbda3bc.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Makeover Maestro",
+          "detail": "Successfully complete a Cosmetic Evolution in Football Ultimate Team",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/8c7c7180-af4e-4a97-84b1-fd24a3dd0614.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Event Explorer",
+          "detail": "Play in an Event in Football Ultimate Team",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/62c0db6f-7360-442d-a7da-8ad8cae3f8ce.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "gold",
+          "name": "European Legend",
+          "detail": "Win the UEFA Champions League Final",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/1ac7d66c-46eb-4834-8b44-60d6f3cc68ab.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Best of Five",
+          "detail": "Play 5 H2H matches with a friend in Kick Off",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/7e687b59-bf16-4796-b50e-d953a9aeda00.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Football is Everything",
+          "detail": "Play a Women's International football match",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/3d01d6a1-384c-40d7-ad27-b4948f83cb1c.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-05-23T19:05:36Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "One Season, wonderful!",
+          "detail": "Fully complete and unlock all levels in a Season Pass",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/0676f6c8-55ee-4d81-bf06-296ef0c277cf.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "silver",
+          "name": "All Aboard the Premium Track!",
+          "detail": "Fully complete and unlock all levels in the Premium Pass",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49547_00/dd288cb9-3835-43cd-a7e2-63146b42af91.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,962 @@
+{
+  "generatedAt": "2026-12-15T00:58:13.600Z",
+  "npCommunicationId": "NPWR47231_00",
+  "npServiceName": "trophy2",
+  "titleName": "Infinity Nikki",
+  "platform": "PS5",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/eac0bcf5-6c3b-4434-88fe-27567019e962.png",
+  "definedTrophies": {
+    "bronze": 26,
+    "silver": 10,
+    "gold": 7,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 17,
+    "silver": 7,
+    "gold": 7,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Infinity Nikki",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/eac0bcf5-6c3b-4434-88fe-27567019e962.png",
+      "definedTrophies": {
+        "bronze": 10,
+        "silver": 6,
+        "gold": 7,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 10,
+        "silver": 6,
+        "gold": 7,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Styling Adventure Never Ends",
+          "detail": "Win all the trophies listed below",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/e60b3492-1632-43d1-b6f3-f25db94d3e82.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-10-03T23:41:54Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "What a Fresh Day",
+          "detail": "Collect 50 \"Fresh\" clothes",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/e0eca4a1-3c8d-4386-9f3b-36053e127225.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-10T00:29:38Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Be Your Own Princess",
+          "detail": "Collect 50 \"Elegant\" clothes",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/e0eca4a1-3c8d-4386-9f3b-36053e127225.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-15T01:35:08Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Cute Sweetheart, Shining Debut!",
+          "detail": "Collect 50 \"Sweet\" clothes",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/e0eca4a1-3c8d-4386-9f3b-36053e127225.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-05T15:19:33Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "How Would You Define Sexy?",
+          "detail": "Collect 50 \"Sexy\" clothes",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/e0eca4a1-3c8d-4386-9f3b-36053e127225.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-15T01:35:08Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "I'm Looking Cool Today",
+          "detail": "Collect 50 \"Cool\" clothes",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/e0eca4a1-3c8d-4386-9f3b-36053e127225.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-08T02:01:25Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 15
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "My Clothes are Amazing",
+          "detail": "Collect 10 Ability Outfits",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/e0eca4a1-3c8d-4386-9f3b-36053e127225.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-15T02:00:46Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "A Set of Design Sketches",
+          "detail": "Collect 100 sketches",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/e0eca4a1-3c8d-4386-9f3b-36053e127225.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-09T23:57:31Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "gold",
+          "name": "I Swear, This is the Last Time",
+          "detail": "Try your luck at the Surprise-O-Matic 800 times",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/e0eca4a1-3c8d-4386-9f3b-36053e127225.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-12-26T23:16:02Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "gold",
+          "name": "Heart Full of Wonders",
+          "detail": "Collect 10 iridescent Eurekas",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/e0eca4a1-3c8d-4386-9f3b-36053e127225.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-10-03T23:41:54Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "gold",
+          "name": "Walking the Wishful Lands",
+          "detail": "Activate 50 Warp Spires",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/4dd5edcb-9d9f-485d-ae34-563754e7f03d.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-15T18:16:21Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Aren't Your Hands Tired Yet?",
+          "detail": "Groom 100 animals",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/4dd5edcb-9d9f-485d-ae34-563754e7f03d.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-16T01:37:14Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Hello, Future Entomologist",
+          "detail": "Catch 100 insects",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/4dd5edcb-9d9f-485d-ae34-563754e7f03d.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-13T00:54:18Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Every Fish Counts",
+          "detail": "Catch 100 fish",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/4dd5edcb-9d9f-485d-ae34-563754e7f03d.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-22T18:31:59Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Collect as You Go!",
+          "detail": "Collect 100 plants",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/4dd5edcb-9d9f-485d-ae34-563754e7f03d.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-05T04:07:36Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "gold",
+          "name": "Heartbeat of Infinity",
+          "detail": "Collect 250 Whimstars",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/4dd5edcb-9d9f-485d-ae34-563754e7f03d.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-22T00:28:31Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "Miracle Treasure Hunter",
+          "detail": "Open 100 chests",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/4dd5edcb-9d9f-485d-ae34-563754e7f03d.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-15T14:52:12Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "Esseling Exterminator",
+          "detail": "Purify 500 Esselings",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/57c344c2-d283-475d-9065-6aa31e79cafb.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-18T23:53:19Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Aim for the Glow!",
+          "detail": "Defeat Bouldy in the Main Quest",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/57c344c2-d283-475d-9065-6aa31e79cafb.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-12-08T03:05:29Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "Faster Than Flash",
+          "detail": "Clear the Well of Fortune Trial (Hard) in the Realm of Eureka within 80 seconds",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/57c344c2-d283-475d-9065-6aa31e79cafb.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-22T18:35:00Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "Look, I Can Teleport!",
+          "detail": "Clear the Dream Warehouse Trial (Hard) in the Realm of Eureka within 120 seconds",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/57c344c2-d283-475d-9065-6aa31e79cafb.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-22T18:39:02Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "gold",
+          "name": "Master of Inspiration",
+          "detail": "Reach Level 24 at Kilo the Cadenceborn",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/e60b3492-1632-43d1-b6f3-f25db94d3e82.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-23T02:49:31Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "gold",
+          "name": "Master Photographer",
+          "detail": "Take 100 photos",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/e60b3492-1632-43d1-b6f3-f25db94d3e82.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-17T00:38:14Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "gold",
+          "name": "Immerse in the Sea of Aurosa",
+          "detail": "Collect all Wishful Aurosa Outfit sketches",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/e60b3492-1632-43d1-b6f3-f25db94d3e82.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-15T20:05:40Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Itzaland",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/eac0bcf5-6c3b-4434-88fe-27567019e962.png",
+      "definedTrophies": {
+        "bronze": 8,
+        "silver": 2,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 7,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "Shroomy Twinkle",
+          "detail": "Collect 100 Whimstars in Itzaland",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/4dd5edcb-9d9f-485d-ae34-563754e7f03d.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-12-25T01:23:10Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Born to Aim",
+          "detail": "Obtain 3 Bows",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/57c344c2-d283-475d-9065-6aa31e79cafb.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-02-16T20:03:45Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Shroom Expert",
+          "detail": "Clear the Mothershroom's Dream Trial (Hard)",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/e60b3492-1632-43d1-b6f3-f25db94d3e82.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-12-06T15:56:02Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Vault Explorer",
+          "detail": "Clear the Shiny Vault Trial (Hard)",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/e60b3492-1632-43d1-b6f3-f25db94d3e82.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-12-14T18:21:04Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Heart of Guardianship",
+          "detail": "Clear \"Shiny Vault\"",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/e60b3492-1632-43d1-b6f3-f25db94d3e82.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-12-06T20:40:05Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Relic Discovery",
+          "detail": "Clear \"Coliseum\"",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/e60b3492-1632-43d1-b6f3-f25db94d3e82.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-11-29T18:50:11Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Purify! Whirls the Guardian Beast",
+          "detail": "Defeat corrupted Whirls",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/57c344c2-d283-475d-9065-6aa31e79cafb.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-12-06T21:11:06Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Forest Box Gamer",
+          "detail": "Complete 12 different stages in \"Behemoth Beater\"",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/4dd5edcb-9d9f-485d-ae34-563754e7f03d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "If Gods Still Stayed",
+          "detail": "Collect all sketches of \"Providence Immemorial\"",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/e0eca4a1-3c8d-4386-9f3b-36053e127225.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-01-01T02:52:51Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "silver",
+          "name": "Spirit in Motion",
+          "detail": "Collect \"Providence Immemorial\" outfit",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/e0eca4a1-3c8d-4386-9f3b-36053e127225.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "Cicia",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/eac0bcf5-6c3b-4434-88fe-27567019e962.png",
+      "definedTrophies": {
+        "bronze": 8,
+        "silver": 2,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Farewell, Eternal Dream",
+          "detail": "Defeat Abyss-Aligned Alderic",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/238ec8c5-4ee3-4112-ac1c-4c46f142e5d3.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "An Answer of Our Own",
+          "detail": "Successfully stop Stella",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/238ec8c5-4ee3-4112-ac1c-4c46f142e5d3.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "silver",
+          "name": "No Need to Look Up at the Stars",
+          "detail": "Collect 100 Whimstars in Cicia",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/883ca028-6872-4916-9c48-a2d929c51234.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "The First Step to a Great Alchemist",
+          "detail": "Unlock 10 potion recipes",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/25ff7d2b-afdf-4faf-b350-c4ac18e51531.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "The Birth of a Celebrity",
+          "detail": "Cicia Arts Prestige reached \"Art Celebrity\"",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/25ff7d2b-afdf-4faf-b350-c4ac18e51531.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Let's Create Art, Ribbit!",
+          "detail": "Clear 12 stages in \"Ribbit Art\"",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/b6dd5d19-6586-41d9-881d-fc6d55d24890.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Wisdom and Strength",
+          "detail": "Clear 11 stages in \"Lupora's Art of Transport\"",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/b6dd5d19-6586-41d9-881d-fc6d55d24890.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Fly Toward Freedom",
+          "detail": "Clear The Ideal City (Hard) once",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/25ff7d2b-afdf-4faf-b350-c4ac18e51531.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "A Vow Never Forgotten",
+          "detail": "Collect 9 outfit sketches of \"For You Who Have Waited\"",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/c012c9a6-d69b-4a37-a96f-81d9d8bd562f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "silver",
+          "name": "Reunited with You",
+          "detail": "Collect the \"For You Who Have Waited\" outfit",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47231_00/c012c9a6-d69b-4a37-a96f-81d9d8bd562f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1042 @@
+{
+  "generatedAt": "2026-12-15T00:57:46.978Z",
+  "npCommunicationId": "NPWR23774_00",
+  "npServiceName": "trophy2",
+  "titleName": "Hades",
+  "platform": "PS5",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/149accbb-b2cc-4816-8579-7e8419c04e90.png",
+  "definedTrophies": {
+    "bronze": 40,
+    "silver": 7,
+    "gold": 2,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 23,
+    "silver": 3,
+    "gold": 1,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Hades",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/149accbb-b2cc-4816-8579-7e8419c04e90.png",
+      "definedTrophies": {
+        "bronze": 40,
+        "silver": 7,
+        "gold": 2,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 23,
+        "silver": 3,
+        "gold": 1,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "God of Blood",
+          "detail": "Earn all other Trophies",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/e5d0b0a7-231a-418b-9438-52ef3b332a2b.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Escaped Tartarus",
+          "detail": "Clear Tartarus",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/94bed16d-5f0c-42f5-9909-ea87a4cf4653.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-18T21:57:07Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 76.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Escaped Asphodel",
+          "detail": "Clear Asphodel",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/902f1695-caf3-4add-80f5-9a9dfe6d6806.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-18T22:11:52Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 66.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Escaped Elysium",
+          "detail": "Clear Elysium",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/b784141f-9d75-43b5-ae91-3a68e2587898.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-05-30T22:26:35Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "Champion of Elysium",
+          "detail": "Clear Elysium with the 'Extreme Measures' Condition",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/116dc6cb-518f-4877-bd34-c351184e8062.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-07-06T00:24:09Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Hold the Onions",
+          "detail": "Clear an Infernal Gate without taking damage",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/d98b535e-c883-445d-9cbd-5ace3e537a36.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-07-04T00:16:54Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "Is There No Escape?",
+          "detail": "Clear an escape attempt",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/0d7b4285-d648-41d9-8a0a-bf566342db45.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-06-23T01:29:07Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Weapon of Fate",
+          "detail": "Clear an escape attempt with a hidden Weapon Aspect",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/060ca832-d341-4fd6-9bea-d43d83fc204f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "To Charon's Credit",
+          "detail": "Earn a Loyalty Card",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/22015d64-db54-4f94-bd1c-ba584922a774.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-06-28T01:38:56Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "The Useless Trinket",
+          "detail": "Earn the first of Skelly's prizes",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/7ea40929-83be-45d1-b364-3462ab5f5a12.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "gold",
+          "name": "Skelly's Last Lamentations",
+          "detail": "Earn the second of Skelly's prizes",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/596d0f09-bc58-4b82-a30d-36a42d6ff43d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Something From Everyone",
+          "detail": "Unlock each standard Keepsake",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/a863c111-1c24-40cd-8915-17027de4601f.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-08-02T21:34:40Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Friends Forever",
+          "detail": "Max-rank each standard Keepsake",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/887ec1c1-b1e4-4be3-892f-349bdb3430fb.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Rare Collectible",
+          "detail": "Equip a Chthonic Companion",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/d4a22640-1256-46f4-a229-cb531b636695.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-06-28T00:54:36Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Complete Set",
+          "detail": "Earn all Chthonic Companions",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/517f3dbd-ed72-4ddb-8cbe-a61abf947143.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Blood Bound",
+          "detail": "Max any Weapon Aspect",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/754e00b3-ea5b-48a6-9f62-529c529a20f1.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-05-30T22:57:59Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "Infernal Arms",
+          "detail": "Unlock all Weapon Aspects",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/82e4cc8a-74ab-4cf4-980a-cfcc534f5b1c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Blessed by the Gods",
+          "detail": "Choose 100 different Olympian Boon effects",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/cd214a0c-9bb2-4fde-b1a4-c0c1f8b41da1.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-06-22T01:33:27Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Thanks, But No Thanks",
+          "detail": "Purge a Legendary Boon",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/8e0db08e-d3fb-4b51-965f-3e966607169c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Tools of the Architect",
+          "detail": "Choose 50 different Daedalus Hammer enchantments",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/9852e669-1c1b-401f-b4de-2237a8e3ec97.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-06-28T18:50:23Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Arms Collector",
+          "detail": "Unlock each of the Infernal Arms",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/335b1e22-b929-4449-8a5f-b869c60350be.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-26T01:30:25Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 57.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Grown Close",
+          "detail": "Forge a bond with any character",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/35a4204f-7ec3-440a-a01a-623a3ec56fdf.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-06-13T19:27:19Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Well Versed",
+          "detail": "Fully Unlock the Olympians' Codex entries",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/b2d9b237-bb06-45b6-b8db-540ba5dfbc95.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Day-or-Night Trader",
+          "detail": "Trade 20 times with the Wretched Broker",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/6b036086-d32f-4dab-a4df-0c4535567f5f.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-06-21T21:11:19Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Home Makeover",
+          "detail": "Pay for 50 jobs from the House Contractor",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/adc1d4eb-93ba-4bb3-bc48-47c0924f56d7.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Had to Happen",
+          "detail": "Fulfill any 15 Prophecies",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/274a9692-ed33-44cf-942c-d4e906453e52.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-07-04T01:22:25Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "River Denizens",
+          "detail": "Catch a fish from each region",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/821b3361-47dc-4ecb-af0b-6a72c3900a59.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-06-23T01:29:07Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Urge to Sing",
+          "detail": "Compel Orpheus to sing again",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/a8a48bde-53bc-45e1-8a20-a248004fcf1b.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-06-21T21:11:20Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Nyx's Mirror",
+          "detail": "Have at least one rank in each Mirror of Night Talent",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/8ec3ad13-ebf3-4ccc-8cac-aaead7dc7206.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Night and Darkness",
+          "detail": "Fulfill the 'Night and Darkness' Prophecy",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/e5e41638-0544-4941-8565-8f09c32f0942.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Chthonic Colleagues",
+          "detail": "Fulfill the 'Chthonic Colleagues' Prophecy",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/b0086287-fc54-44c7-ba83-f9cc963566fd.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-20T21:30:27Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "War-God's Bloodlust",
+          "detail": "Fulfill the 'War-God's Bloodlust' Prophecy",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/53b67728-ed0e-495d-9dd2-ab216cbc48d0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "End to Torment",
+          "detail": "Fulfill the 'End to Torment' Prophecy",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/c7a6975d-7491-4818-aef0-0904e67efc0b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Musician and Muse",
+          "detail": "Fulfill the 'Musician and Muse' Prophecy",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/64b966fd-ea95-4e95-85d5-4db953d7a14c.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-07-04T01:04:50Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Divided by Death",
+          "detail": "Fulfill the 'Divided by Death' Prophecy",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/0151c5d7-d10c-4b21-bfd2-529aaa232120.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Dark Reflections",
+          "detail": "Fulfill the 'Dark Reflections' Prophecy",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/0e3a6ed4-0793-4801-991f-588c54ba6cab.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "silver",
+          "name": "Harsh Conditions",
+          "detail": "Fulfill the 'Harsh Conditions' Prophecy",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/cd0a2896-a4d5-44ae-8fee-c7ddcaef3bdc.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "silver",
+          "name": "Master of Arms",
+          "detail": "Fulfill the 'Master of Arms' Prophecy",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/969b8228-185e-47fb-982e-fa528b0b01d9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Slashed Benefits",
+          "detail": "Fulfill the 'Slashed Benefits' Prophecy",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/523fe2a0-5cf8-4c8b-8c63-cac2002b4aa9.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Back to Work",
+          "detail": "Earn access to and enter the Administrative Chamber",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/d361b80d-20c0-40a1-9bd7-59fccdf06a3a.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-06-25T00:24:41Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "gold",
+          "name": "The Family Secret",
+          "detail": "Complete the main quest in the story",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/49221fbb-5f44-41c1-95e3-217a3d41aaaf.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-07-06T00:37:56Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "One for the Ages",
+          "detail": "Reach the epilogue of the story",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/5bb2b412-67cb-441d-9aae-674a07bcdaa9.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Well Stocked",
+          "detail": "Buy 9 'Well of Charon' items in one escape attempt",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/a830bfe1-1c35-48e6-951a-9af99742a4d8.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-18T22:15:32Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Thorn of Thanatos",
+          "detail": "Get 30% bonus damage with the Pierced Butterfly",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/fb2016d8-7553-4f3c-8329-5ab067ebc7f7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Haste of Hermes",
+          "detail": "Get 20% dodge chance with the Lambent Plume",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/3473ab81-f2b8-44c8-b3e4-81a2a45fcca3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Death Dealer",
+          "detail": "Beat Thanatos by 15 kills or more",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/7710e538-dff9-4c34-95f6-37e60ba713c4.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-06-28T02:09:59Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Friends in High Places",
+          "detail": "Use Greater Call to invoke an Olympian's aid",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/9db86fc8-5b42-4b9d-8557-4bbacd248176.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-20T20:03:49Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 57.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Bad Call",
+          "detail": "Use an Olympian's Greater Call against them in a Trial",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/9cddc15e-2336-40f2-a24c-4bea2943e766.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "Skelly Slayer",
+          "detail": "Slay Skelly 15 times",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/23128da2-2915-4164-bde7-4ad611f0aa34.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-06-24T23:41:13Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "Three-Headed Boy",
+          "detail": "Pet Cerberus 10 times",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23774_00/c97d65d0-db0f-4381-9638-ca09bc886717.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T00:44:47Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

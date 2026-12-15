@@ -1,0 +1,1302 @@
+{
+  "generatedAt": "2026-12-15T00:59:00.311Z",
+  "npCommunicationId": "NPWR25516_00",
+  "npServiceName": "trophy2",
+  "titleName": "Nexomon",
+  "platform": "PS5",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/0d78e306-0991-4161-84a5-0f94e8043be9.png",
+  "definedTrophies": {
+    "bronze": 58,
+    "silver": 3,
+    "gold": 1,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 7,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Nexomon",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/0d78e306-0991-4161-84a5-0f94e8043be9.png",
+      "definedTrophies": {
+        "bronze": 58,
+        "silver": 3,
+        "gold": 1,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 7,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Nexomon",
+          "detail": "Unlock all other trophies.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/dace981d-6905-470c-b57c-69d916a34869.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "silver",
+          "name": "Become the Nexolord",
+          "detail": "Battle Omnicron and become the new Nexolord!",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/edb4b61a-2b49-4b37-b035-552a5812647a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Collect 10 Nexomon",
+          "detail": "Capture 10 wild Nexomon.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/844a7f42-7d76-4d7a-940f-6fa31a3b9420.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-10-27T20:06:24Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 60.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Collect 120 Nexomon",
+          "detail": "Capture 120 wild Nexomon.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/e9b6ba6b-4d7e-4c07-81eb-7973d3dbd130.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Collect 180 Nexomon",
+          "detail": "Capture 180 wild Nexomon.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/9c3290e2-2830-4805-87c3-834cb0f65f25.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Collect 240 Nexomon",
+          "detail": "Capture 240 wild Nexomon.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/a4dcba51-f481-4367-b620-816c59b8cabf.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Collect 30 Nexomon",
+          "detail": "Capture 30 wild Nexomon.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/f1725c40-6d90-434f-865e-052782d8537c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Collect 300 Nexomon",
+          "detail": "Capture 300 wild Nexomon.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/7314bc7c-d64b-4e51-9b00-68bb2becf78e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Collect 60 Nexomon",
+          "detail": "Capture 60 wild Nexomon.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/05a3302d-3ad5-4ce3-9ae7-d7269b1712a3.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Capture Luxa",
+          "detail": "Capture the legendary Electric-type Nexomon, Luxa.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/ca7ed688-312d-48e9-9bc3-a458c9b1fb5a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Capture Fona",
+          "detail": "Capture the legendary Fire-type Nexomon, Fona.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/6cc92020-59f1-460c-b5dc-f40a8ba84a46.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Capture Grunda",
+          "detail": "Capture the legendary Mineral-type Nexomon, Grunda.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/e5a05873-8311-42c4-b233-ff6ca3bd3106.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Capture Metta",
+          "detail": "Capture the legendary mystery, Metta.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/c24a3826-473f-43be-ae0b-9c0581eb6a4b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Capture Nara",
+          "detail": "Capture the legendary Plant-type Nexomon, Nara.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/6dd8982f-58ee-4a50-8600-5568e4690898.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Capture Ogoon",
+          "detail": "Capture the legendary Warden of Fire, Ogoon.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/fb80cbfa-553f-4d36-83d4-7d644cd7dab4.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Capture Titan",
+          "detail": "Capture the legendary Warden of Mineral, Titan.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/94f2d30a-8e25-492f-be4e-b984df320534.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Capture Tikala",
+          "detail": "Capture the legendary Warden of Plant, Tikala.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/016800d5-0f78-4ada-873c-621b177d54b7.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Capture Krowr",
+          "detail": "Capture the legendary Warden of Thunder, Krowr.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/33f20c3a-603c-4a51-ad46-d09a75ac4d6c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Capture Darine",
+          "detail": "Capture the legendary Warden of Water, Darine.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/d0c6ce93-e07e-4ae6-9aae-ce967faafb15.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Capture Hexia",
+          "detail": "Capture the legendary Warden of Wind, Hexia.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/c8d4f83a-f5c3-48ae-9aec-a2fa71d360f3.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Capture Arqua",
+          "detail": "Capture the legendary Water-type Nexomon, Arqua.\n",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/656c3518-377e-46ce-9f1e-0c887d7df5b5.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Capture Ventra",
+          "detail": "Capture the legendary Wind-type Nexomon, Ventra.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/aa828625-c8f1-40dd-9815-c922ea3aa459.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Capture Omnicron",
+          "detail": "Capture the ultimate Nexomon, Omnicron.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/3150b14b-0fad-48d3-be6c-5d89287e81e2.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "First Capture",
+          "detail": "Catch your very first Nexomon.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/f18541ab-9f91-4778-ade0-c3df5e781bb2.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-10-27T01:38:48Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 84.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Collect All Nexomite Fragments",
+          "detail": "Collect all 41 Nexomon fragments and get the radar.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/53782d1f-2afc-458b-a80b-5bcd9fd78528.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "Collect All 310 Nexomon",
+          "detail": "Collect all monsters. A true master!",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/064a8327-4c8f-4a34-88fe-51684e50adab.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Defeat 10 Tamers",
+          "detail": "Defeat 10 tamers.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/408788ab-ef79-4653-a1d9-b4d4abcf85d0.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Defeat 20 Tamers",
+          "detail": "Defeat 20 tamers.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/9818cc79-cdb4-4cdd-9a3d-a0c1dee49378.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Defeat All Tamers",
+          "detail": "Defeat all tamers.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/78591917-f672-4216-b564-97ad53e4e4ca.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Champion Fenrir",
+          "detail": "Defeat Fenrir, the embodiment of pride.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/8de3a400-da06-4fab-b2d8-82edf63cb927.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Champion Grunda",
+          "detail": "Defeat Grunda, the underground beast.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/339f81e6-1013-474a-b787-15e86f23e59d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Volleyball Champion",
+          "detail": "Defeat Merida in a volleyball match! Easiest win ever.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/10289a2e-7bcd-45c8-a7c8-ab1678318395.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Champion Merida",
+          "detail": "Defeat Merida, the terror of the ocean.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/ba21d558-f79e-443d-9d8e-45cc385e76ac.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Champion Nadine",
+          "detail": "Defeat Nadine, the sky menace.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/bc426f29-7d42-4c91-9878-e19ed49005b8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "gold",
+          "name": "Destroy Omnicron (For Real)",
+          "detail": "Defeat Omnicron (again) and save the world (again). Congratulations!",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/fe2abae4-3f8d-4fb5-863d-7c536fda1647.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Omnicron",
+          "detail": "Defeat Omnicron in the ultimate battle.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/404520d6-14dd-43b3-a02b-9d4319abb672.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Overseer Glacia",
+          "detail": "Defeat Overseer Glacia, the jealous one.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/3d878280-02f3-4034-8106-46ada81a08be.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Overseer Hilda",
+          "detail": "Defeat Overseer Hilda, master of the paranormal.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/98784935-dcc4-4ea2-a265-da3a7f554763.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Overseer Ira",
+          "detail": "Defeat Overseer Ira, the fire rocker.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/a747fdab-d339-4bc8-98a9-8bd2ddb6604e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Overseer Ivan",
+          "detail": "Defeat Overseer Ivan. That's hardly an accomplishment, though...",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/0131d55e-2ba1-412f-a130-c9ec13a895aa.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-10-27T19:35:49Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 69.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Overseer Remus",
+          "detail": "Defeat Overseer Remus, a man who knows no fear!",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/4697b512-5979-453b-a899-a77f8cc7b2c6.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 50.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Defeat Ogoon",
+          "detail": "Defeat the Warden of Fire, Ogoon.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/25434a65-cc69-44ec-8051-8f8c12387ffe.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Defeat Titan",
+          "detail": "Defeat the Warden of Mineral, Titan.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/fb35e32e-1694-4f0f-b7cd-745d452a7a4b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Defeat Krowr",
+          "detail": "Defeat the Warden of Thunder, Krowr.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/50770ebb-6bd9-40c9-9cc5-f59f2c7ad74d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Defeat Darine",
+          "detail": "Defeat the Warden of Water, Darine.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/ac788662-7b9d-44de-aece-01568694e6b6.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Defeat Hexia",
+          "detail": "Defeat the Warden of Wind, Hexia.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/6ba3e650-303b-45ab-a0b9-b199026761cc.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Champion Zetta",
+          "detail": "Defeat Zetta, the raging thunder.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/a6346f0e-00da-401e-86d5-f78c65ace0c2.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Enter the Netherworld",
+          "detail": "Enter the mysterious Netherworld and complete your mission.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/dd21880c-1383-4832-81f6-f9b0f3756d25.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "Nexomon Tamer",
+          "detail": "Get your very first Nexomon. Now go and save the world, champ!",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/2441f63f-3837-4d83-b0fc-539f266c97b9.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-10-27T01:30:41Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "Level 30+",
+          "detail": "Own a level 30 or above Nexomon.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/29aa536d-715a-4009-83fc-f7dcc9447e1a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "Reborn Level 30+",
+          "detail": "Own a level 30 or above reborn Nexomon.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/3b1d9722-2755-4188-b447-556852621af8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "Level 60+",
+          "detail": "Own a level 60 or above Nexomon.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/3eee497e-3b81-436d-9c00-c979173c0155.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "Reborn Level 60+",
+          "detail": "Own a level 60 or above reborn Nexomon.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/76a45556-b42e-4505-8928-42c283632707.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "Level 99+",
+          "detail": "Own a level 99 or above Nexomon.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/24603c4a-70fe-4431-b9d9-ec3b4c3b012e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "bronze",
+          "name": "Reborn Level 99+",
+          "detail": "Own a level 99 or above reborn Nexomon.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/9c015206-fb60-4693-9508-f12b80c50cc8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "Overseer Hendrick",
+          "detail": "Wasn't it obvious?",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/09046177-9d42-42c7-abdc-9b0117aeb62a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "Win 100 Battles",
+          "detail": "Win 100 battles on your adventure.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/3d45719b-3898-4a69-9817-e977b0beafe8.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-01T01:09:06Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "bronze",
+          "name": "Win 200 Battles",
+          "detail": "Win 200 battles on your adventure.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/eb9d2a83-27d1-4769-a8db-c6f4ef6751ad.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "bronze",
+          "name": "Win 300 Battles",
+          "detail": "Win 300 battles on your adventure.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/dc659dba-1444-430c-a4d8-c7e4e974bcad.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 59,
+          "type": "bronze",
+          "name": "Win 400 Battles",
+          "detail": "Win 400 battles on your adventure.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/52a81911-0fb9-44a9-9d3a-32df32d9da99.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "silver",
+          "name": "Win 500 Battles",
+          "detail": "Win 500 battles on your adventure.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/cc3eb9b1-97fc-450a-a13d-7be420d4fb42.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 61,
+          "type": "bronze",
+          "name": "First Battle",
+          "detail": "Win your first Nexomon battle.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/10bc7612-df9b-49e9-9b69-cce640e4a520.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-10-27T01:32:10Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "bronze",
+          "name": "First Tamer Battle",
+          "detail": "Win your first tamer battle.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25516_00/599a25b3-d882-46fb-a899-436d43124a5a.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-10-27T19:13:07Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 78.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

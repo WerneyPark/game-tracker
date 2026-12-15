@@ -1,0 +1,1682 @@
+{
+  "generatedAt": "2026-12-15T00:59:04.213Z",
+  "npCommunicationId": "NPWR24321_00",
+  "npServiceName": "trophy2",
+  "titleName": "Horizon Zero Dawn™ Remastered",
+  "platform": "PS5,PSPC",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/96674236-573c-422c-9754-0357cfde931d.png",
+  "definedTrophies": {
+    "bronze": 65,
+    "silver": 11,
+    "gold": 2,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 64,
+    "silver": 11,
+    "gold": 2,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Horizon Zero Dawn™ Remastered",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/96674236-573c-422c-9754-0357cfde931d.png",
+      "definedTrophies": {
+        "bronze": 48,
+        "silver": 5,
+        "gold": 2,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 47,
+        "silver": 5,
+        "gold": 2,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "All trophies obtained",
+          "detail": "Obtained all Horizon Zero Dawn trophies.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/e1d63b9c-8868-4be3-8240-84bd67fa2cab.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Stealth killed 10 machines",
+          "detail": "Performed a stealth kill on 10 machines.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/dc9ce0ee-73bb-485a-afed-111ff4502981.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-11-02T23:54:25Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "3 Strikes From Above",
+          "detail": "Killed 3 enemies using the Strike from Above skill.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/461af43f-65eb-4cb0-846a-db2c835fddd4.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-11-09T17:40:16Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Tore off 10 components",
+          "detail": "Detached 10 components from machines during combat.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/5b262561-9cd7-4bb4-9cea-eb90476209d8.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-11-01T01:36:57Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "10 Vulnerable machine kills",
+          "detail": "Killed 10 machines weak to Fire while burning, or weak to Freeze while frozen.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/3e9a6ad3-61da-4cc1-96de-57a3b92c7713.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-11-09T00:22:48Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Tore off 5 heavy weapons",
+          "detail": "Detached 5 heavy weapons from machines during combat.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/8f88c4f8-dc97-49ce-99fd-e9b379f27cd5.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-11-15T15:27:08Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "7 types of machine overridden",
+          "detail": "Unlocked and used the overrides for 7 different types of machine.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/581be884-8999-49b9-86d5-44fa7e13d06a.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-20T22:24:03Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Headshot 30 human enemies",
+          "detail": "Killed 30 human enemies by landing headshots on them.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/c5aaca8d-e502-4493-8a75-eab92eacf3e2.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-11-02T20:59:18Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Downed 23 Grazer dummies",
+          "detail": "Found and knocked over all of the Grazer training dummies in the Nora region.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/6949b5d6-6282-45bf-9edd-91d1c1008951.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "First Modification",
+          "detail": "Used a Weapon Coil or Outfit Weave on a modifiable weapon or outfit.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/3a960aba-1328-42d2-82d9-3720c7fd0527.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-11-01T01:48:14Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "All Acquisition machines killed",
+          "detail": "Killed at least one of every type of Acquisition machine.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/c3f7a63f-187f-40ca-bef3-470f1fe294bc.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-20T22:20:56Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "All Recon machines killed",
+          "detail": "Killed at least one of every type of Reconnaissance machine.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/915cf5e3-087a-407f-8e9c-c7d41f5f0fd0.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-05T00:27:47Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "All Combat machines killed",
+          "detail": "Killed at least one of every type of Combat machine.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/2072aab9-41dd-40c0-9a05-ff5097b989f9.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-10T01:37:02Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "All Transport machines killed",
+          "detail": "Killed at least one of every type of Transport machine.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/a1c91f69-0020-49e3-873c-3dfa4d096837.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-17T02:34:50Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 15
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Reached level 10",
+          "detail": "Reached player level 10.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/0f0446bb-89c5-4b6d-976f-07166c5fc1c4.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-11-02T00:47:12Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Reached level 25",
+          "detail": "Reached player level 25.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/a81a9baa-8bdf-4796-9a97-0cba03f250d1.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-11-05T01:40:40Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Reached level 40",
+          "detail": "Reached player level 40.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/3446bc9f-947a-4a82-b9bc-3451d3f9675c.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-11-09T17:24:33Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Reached level 50",
+          "detail": "Reached player level 50.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/6c481d50-13ca-4573-843f-b3f120d3f560.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-11-10T01:45:33Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 15
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "All Skills learned",
+          "detail": "Learned all available skills.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/7920c3f9-b7ba-43d9-9b71-10c47f063c94.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-11-20T22:27:55Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "First Tallneck Overridden",
+          "detail": "Scaled a Tallneck and accessed its information.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/b243d656-8d22-45f9-885a-2bef7f05361f.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-02T01:13:14Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "First Bandit Camp cleared",
+          "detail": "Took back a settlement from a bandit clan.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/3de08012-f9cf-45bd-9a83-b9c36e44de91.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-02T20:19:52Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "First Core Overridden",
+          "detail": "Reached the Core of a Cauldron and accessed its information.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/e46197b3-13b5-4d37-82e4-b66bffaec613.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-03T00:05:20Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "All Suns at one Ground",
+          "detail": "Earned at least a Half Sun mark in all three trials at one Hunting Ground.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/51bc27bd-d848-425b-9ac4-949416b9fab9.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-02T00:53:57Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Blazing Suns at one Ground",
+          "detail": "Earned a Blazing Sun mark in all three trials at one Hunting Ground.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/0c072845-5f4b-4064-93ab-5b525a322409.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-02T00:53:57Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "First Corrupted Zone cleared",
+          "detail": "Killed all the corrupted machines in a Corrupted Zone.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/7e085fe8-9c74-4447-b342-7794e60f3864.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-02T02:21:32Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "All Tallnecks Overridden",
+          "detail": "Scaled all of the Tallnecks and accessed their information.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/afb61112-f3ce-4551-a863-b20f078affdf.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-16T18:11:23Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "silver",
+          "name": "Cleared all the Bandit Camps",
+          "detail": "Took back all settlements from the bandit clans.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/ca12ceca-2412-430f-b29f-d6d0716d05be.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-17T19:14:02Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "silver",
+          "name": "All Cores Overridden",
+          "detail": "Reached the Core of every Cauldron and accessed the information within.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/794aa7ee-dcdf-49e4-bb4e-77dd607e4c68.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-17T02:01:23Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "All Suns at all Grounds",
+          "detail": "Earned at least a Half Sun mark in all trials at all of the Hunting Grounds.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/054d6e00-1113-41e0-b8cd-7b655840489a.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-17T02:18:02Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "gold",
+          "name": "Blazing Suns at all Grounds",
+          "detail": "Earned a Blazing Sun mark in all trials at all of the Hunting Grounds.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/ee9ca558-b9e2-4b73-a97c-79a7bb224542.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-17T02:18:02Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "All Corrupted Zones cleared",
+          "detail": "Killed all the corrupted machines in every Corrupted Zone.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/9d9c6087-162b-4ae7-a812-4e5012dbb7df.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-17T19:18:03Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "All machines catalogued",
+          "detail": "Encountered and Focus scanned every type of machine.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/42905670-e7c9-4fe7-bcc7-61a772ee925c.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-19T00:57:05Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "First Vantage found",
+          "detail": "Found and accessed a Vantage datapoint.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/668f4d12-f48c-46ab-a67b-d8917da3c416.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-02T01:16:31Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "First Metal Flower found",
+          "detail": "Discovered a strange metal flower.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/3ed3dc38-09a8-45ed-b1b1-6eb63d11280f.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-01T01:56:42Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "First Banuk Figure found",
+          "detail": "Found a wooden effigy left by a Banuk traveler.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/42649ea1-4325-406f-b200-dd0b499e3093.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-02T20:27:55Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "First Ancient Vessel found",
+          "detail": "Found an ancient vessel once used by the Old Ones.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/f2a67fc4-ea24-48a2-8555-d9b26b1d56bf.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-02T01:08:55Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "All Vantages found",
+          "detail": "Found and accessed all of the Vantage datapoints.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/2d4cd19b-1bf5-440a-bf4d-77cc4306f012.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-17T20:07:58Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "All Metal Flowers found",
+          "detail": "Found all of the Metal Flowers.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/e7f484a0-2447-482f-b388-d5d71231eb07.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-20T18:45:50Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "All Banuk Figures found",
+          "detail": "Found all of Arnak's figures.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/951b5f99-3913-40f6-b291-787ac1fb60a3.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-17T18:53:39Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "All Ancient Vessels found",
+          "detail": "Found all the Ancient Vessels.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/7e30d667-879b-4012-9855-31783af61cb1.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-17T19:22:29Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Got the Shield-Weaver outfit",
+          "detail": "Recovered an ancient technology and put it to use.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/2cfcae84-bb85-439f-a19d-3696a3ed3cab.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-20T22:29:04Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Followed Rost's teachings",
+          "detail": "Learned to hunt and fight alongside Rost.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/86a9b3f4-1f73-4578-9605-2f245d07fd6c.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-01T00:27:21Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 71.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Defeated the Sawtooth",
+          "detail": "Defeated the Sawtooth that threatened the Nora.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/acf6650d-47dd-4fe4-a484-42b1485bb2a0.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-01T02:01:39Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 59.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Triumphed in the Proving",
+          "detail": "Overcame adversity and placed first in the Proving.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/8e2fedf4-9a40-4558-88f4-9a092fb72a1f.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-01T03:09:59Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Fought back the corruption",
+          "detail": "Destroyed the corruption inside the Nora valley.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/4828710e-02b7-4a97-ad99-698be7061c6f.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-10T01:09:45Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Learned of the ancient past",
+          "detail": "Learned of the ancient past at Maker's End.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/d6393151-4937-4595-bf8b-444a53d553e4.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-19T01:50:00Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Crashed the Eclipse network",
+          "detail": "Infiltrated the Eclipse battle camp and crashed their network.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/4eb26ffb-9de3-4974-8b47-9d3facf2340d.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-20T02:44:27Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Discovered the truth",
+          "detail": "Discovered the truth of Zero Dawn.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/77dd89eb-78dd-4b42-9ee0-61e535b39b4e.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-20T05:22:55Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "Broke the siege of All-Mother",
+          "detail": "Defeated the invaders and went inside the sacred mountain.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/2ed216d5-ab90-4524-a756-02b0789c68a2.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-20T15:07:57Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "Recovered a powerful weapon",
+          "detail": "Explored the Mountain That Fell and recovered a powerful weapon.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/43d3775e-9ecd-4545-a358-11c5bc76a6ef.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-20T19:52:54Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "All allies joined",
+          "detail": "Given Aloy's actions, all possible optional allies joined the defense.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/e3f0b711-cc6c-461c-9b76-e948ed98fec7.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-20T20:52:24Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "gold",
+          "name": "Ended the war machine threat",
+          "detail": "Ended the threat of the ancient war machines.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/924cc5a8-66f9-402e-9d86-5dc28f82fda6.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-20T21:41:49Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "Victorious with the War-Chief",
+          "detail": "Found the Nora War-Chief and defeated the killers in the Ring of Metal.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/f271e1b4-c79c-44b9-ab14-53d5519849ce.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-02T21:18:00Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "Saved Meridian from its foe",
+          "detail": "Helped Erend investigate Ersa's fate, and foiled a plot against Meridian.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/1d246bb5-e393-40dd-972c-92c31dcfd2ed.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-18T01:52:08Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "bronze",
+          "name": "Aided the defectors",
+          "detail": "Aided the escapes of Uthid and the child king Itamen from the Shadow Carja.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/3a836ec9-b939-4d73-97cd-7423b34f08fd.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-20T03:43:12Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "Hunted Redmaw with Talanah",
+          "detail": "Rose through the ranks of the Hunters Lodge and helped Talanah defeat Redmaw.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/304549a7-8eb2-4d3c-80db-67fbe1f99d7a.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-17T22:45:07Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "New Game+",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/96674236-573c-422c-9754-0357cfde931d.png",
+      "definedTrophies": {
+        "bronze": 1,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "New Game+ Completed",
+          "detail": "Completed a New Game+ playthrough on any difficulty.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/e18c08c8-9d0f-41eb-956d-5d9caa58c4ba.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-11-20T21:51:51Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "silver",
+          "name": "Ultra Hard Completed",
+          "detail": "Completed a New Game+ playthrough on Ultra Hard difficulty.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/07dc8708-5a43-4fee-a552-4ffb11b50551.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-11-20T21:51:51Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "The Frozen Wilds - Quests",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/96674236-573c-422c-9754-0357cfde931d.png",
+      "definedTrophies": {
+        "bronze": 5,
+        "silver": 4,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 5,
+        "silver": 4,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 58,
+          "type": "bronze",
+          "name": "Took the Shaman's Path",
+          "detail": "Survived the Shaman's Path and found Ourea's retreat.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/97304270-39e5-495d-b7da-500dbd256f46.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-08T00:40:27Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 59,
+          "type": "bronze",
+          "name": "Won the Werak Challenge",
+          "detail": "Challenged Aratak at the Frostfigures and won.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/ed2d3cd1-79ce-4bed-b8cb-42751daceb3f.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-09T01:34:04Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "bronze",
+          "name": "Completed the Second Expedition",
+          "detail": "Successfully assaulted Thunder's Drum.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/2f238b6b-8940-4b11-ab9f-59015a84292d.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-09T18:02:01Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 61,
+          "type": "silver",
+          "name": "Conquered the Mountain",
+          "detail": "Drove out the threat within the mountain.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/718c5bc3-3b9c-4b8f-b577-7488c3aad0cb.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-09T19:18:32Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "bronze",
+          "name": "Drained the Flood",
+          "detail": "Completely drained the floodwater from inside the Greycatch.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/65a39afa-d142-4ced-8868-d9696dab6c55.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-05T01:46:47Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 63,
+          "type": "bronze",
+          "name": "Won Ikrie's Challenge",
+          "detail": "Met Ikrie again at the Snowchants Hunting Ground and took first place in her challenge.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/e2b9c8d7-c827-4060-b65e-6b620083b0e9.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-10T02:28:45Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 64,
+          "type": "silver",
+          "name": "Fully Improved Weapons",
+          "detail": "Acquired the improved versions of three weapons from Varga.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/f99423f2-25fd-46e9-97c9-c7dd918e754d.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-11-10T01:46:36Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 65,
+          "type": "silver",
+          "name": "All Quests completed",
+          "detail": "Completed all side quests and errands in the Frozen Wilds.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/ed54cbab-cedd-4bde-86cf-77cecda2555d.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-11-10T02:28:45Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 66,
+          "type": "silver",
+          "name": "All Activities completed",
+          "detail": "Completed the Tallneck, Bandit Camp and Hunting Ground in the Cut.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/b54e4227-f6e6-47d3-8652-b30125d75f63.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-11-09T17:28:12Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "name": "The Frozen Wilds - Feats",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/96674236-573c-422c-9754-0357cfde931d.png",
+      "definedTrophies": {
+        "bronze": 11,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 11,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 67,
+          "type": "bronze",
+          "name": "First Spear Modification",
+          "detail": "Applied a modification to your spear.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/5bedd72a-2304-42a1-a13e-e5a1d549bba7.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-11-09T00:27:22Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 68,
+          "type": "bronze",
+          "name": "5 Dismount Strikes",
+          "detail": "Killed 5 enemies using the Dismount Strike skill.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/6deca64a-336b-4ea6-8aea-e9f090305002.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-11-20T22:12:45Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 69,
+          "type": "bronze",
+          "name": "5 Machine Types Repaired",
+          "detail": "Used the Machine Repair or Mount Repair skill on 5 different types of machine.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/11cd5211-9455-4664-a63e-2331fda46e32.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-11-20T22:12:05Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 70,
+          "type": "bronze",
+          "name": "Killed 15 Scorchers",
+          "detail": "Killed 15 Scorcher machines.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/e85f10a4-7649-4ad3-865b-3690bb209717.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-11-20T22:06:32Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 71,
+          "type": "bronze",
+          "name": "Killed 10 Frostclaws",
+          "detail": "Killed 10 Frostclaw machines.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/ee99dbda-d307-4b8f-a678-0ec1987648ca.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-11-09T18:18:45Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 72,
+          "type": "bronze",
+          "name": "Killed 6 Fireclaws",
+          "detail": "Killed 6 Fireclaw machines.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/6bed69b8-9f87-4661-bf78-5d12deda62cc.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-11-09T19:36:29Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 73,
+          "type": "bronze",
+          "name": "All Control Towers disabled",
+          "detail": "Disabled all Control Towers by overriding or destroying them.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/ab97e329-ec18-41c4-a437-e34eb275f95d.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-11-09T01:39:08Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 74,
+          "type": "bronze",
+          "name": "All Pigments found",
+          "detail": "Found all of the Pigments in the Cut.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/89e88c69-12f0-4d1b-95ea-b28373b0ee8c.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-11-09T00:16:21Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 75,
+          "type": "bronze",
+          "name": "All Animal Figurines found",
+          "detail": "Found all of the Animal Figurines in the Cut.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/a8fde540-5417-4ad6-b7e4-be91d6195341.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-11-09T00:21:24Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 76,
+          "type": "bronze",
+          "name": "First Bluegleam Trade",
+          "detail": "Traded Bluegleam for a special weapon or outfit.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/27487aaa-c692-408d-a3ff-80e85b8e1c1e.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-11-08T01:12:36Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 77,
+          "type": "bronze",
+          "name": "All Frozen Wilds Skills",
+          "detail": "Learned all of the new skills in the Frozen Wilds.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/c5254bff-f7aa-4b18-9477-af6a6534d511.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-11-15T15:37:38Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 78,
+          "type": "silver",
+          "name": "Reached Level 60",
+          "detail": "Reached player level 60.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24321_00/c68d9cc4-fcc8-4f85-9fd0-253055a66813.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-11-20T22:00:25Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

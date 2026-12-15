@@ -1,0 +1,862 @@
+{
+  "generatedAt": "2026-12-15T00:57:30.405Z",
+  "npCommunicationId": "NPWR36432_00",
+  "npServiceName": "trophy2",
+  "titleName": "Hell is Us",
+  "platform": "PS5",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/7799af55-7052-4080-b25f-9bbf9079a7f3.png",
+  "definedTrophies": {
+    "bronze": 26,
+    "silver": 10,
+    "gold": 4,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 1,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Hell is Us",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/7799af55-7052-4080-b25f-9bbf9079a7f3.png",
+      "definedTrophies": {
+        "bronze": 26,
+        "silver": 10,
+        "gold": 4,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Hero of Hadea",
+          "detail": "Obtain all Trophies",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/92e858a9-ecad-4240-9d1f-9ceee70c00b4.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "So It Begins",
+          "detail": "Complete Act 1",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/62e95e62-9d03-4ab4-9e38-2b83b9a5aa39.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Emotional Baggage",
+          "detail": "Complete Act 2",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/27bf21b4-375a-4392-bde6-7588e07a7b45.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Redemption",
+          "detail": "Complete Act 3",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/af49f014-9534-4b2b-ada9-dc99f6181dc6.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Good Samaritan",
+          "detail": "Accomplish a Good Deed",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/a861fe7d-d794-4d76-8974-4a3f8844720b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "gold",
+          "name": "Man of the People",
+          "detail": "Accomplish all Good Deeds",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/ce353408-0186-4fda-b69f-6f13461b960a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": 0,
+            "target": 26,
+            "rate": 0
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "End the Suffering",
+          "detail": "Close a Timeloop",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/ed921143-b9d0-44a9-9f73-5de86b034b8c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Amateur Detective",
+          "detail": "Resolve a Mystery",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/f09b0ee7-818b-428b-bd9e-462701b9ff86.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-08-23T01:31:45Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "Super-Sleuth",
+          "detail": "Resolve all Mysteries",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/000aecf6-b963-45c0-a8f2-281189a251bf.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.6
+          },
+          "progress": {
+            "current": 1,
+            "target": 43,
+            "rate": 2
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "All the Rage",
+          "detail": "Defeat all 3 Haze of Rage variants",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/e5fa5c06-7479-4398-aa86-e94823417038.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Buzz Killer",
+          "detail": "Defeat all 3 Haze of Ecstasy variants",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/902cd153-86b8-4abc-9244-82735e81b2fc.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Fear No Evil",
+          "detail": "Defeat all 3 Haze of Terror variants",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/ec77cc0f-c6fa-4fa4-aa9d-94a324336069.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Good Grief",
+          "detail": "Defeat all 3 Haze of Grief variants",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/77cc140e-d9a4-4aac-9c28-db34ee8c8719.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Big Game Hunter",
+          "detail": "Defeat all 5 Hollow Walker variants",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/2a7e8b28-5cec-4687-8eba-a7e05142f859.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Rise and Phol",
+          "detail": "Defeat 40 Hazes of tier 1",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/79074bd7-bd81-41f1-b84f-1164a4231f3f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.5
+          },
+          "progress": {
+            "current": 0,
+            "target": 40,
+            "rate": 0
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "Phol Guy",
+          "detail": "Defeat 40 Hazes of tier 2",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/2eb8b949-27a5-4a8b-b69e-71d1c522e5d9.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.2
+          },
+          "progress": {
+            "current": 0,
+            "target": 40,
+            "rate": 0
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "The Harder They Phol",
+          "detail": "Defeat 40 Hazes of tier 3",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/9a74466a-4302-4ed6-8e92-30c976debe9d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12
+          },
+          "progress": {
+            "current": 0,
+            "target": 40,
+            "rate": 0
+          }
+        },
+        {
+          "id": 17,
+          "type": "gold",
+          "name": "Legend of the Phol",
+          "detail": "Close all Timeloops and defeat all remaining entities",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/0b43cad8-68f9-4b1a-bc79-dddf7d903467.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Good Vibrations",
+          "detail": "Upgrade one of each Weapon type to Grade 5",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/4ba7dbc2-5870-4699-bb14-0d69a4f8cc4f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.5
+          },
+          "progress": {
+            "current": 0,
+            "target": 4,
+            "rate": 0
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Accessorizing",
+          "detail": "Imbue a Defensive Gear to Grade 4",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/02207aac-ce25-4043-aa5b-18ae6d046176.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "To the Teeth",
+          "detail": "Equip two Grade 5 Weapons and two Grade 4 Defensive Gear at once.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/9a18d4d0-a211-41cb-b5e5-b2f5eac8a676.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "War Correspondent",
+          "detail": "Perform research on all items related to the Civil War",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/b6f6e83d-c842-4724-a6fc-2ddf9caad51e.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Historian",
+          "detail": "Perform research on all items related to Hadea",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/18bdf7a8-a99b-406c-8fed-1e2b5c136ed6.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Conspiracy Theorist",
+          "detail": "Perform research on all items related to the Conspiracy",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/5ae9541b-7937-4b6c-8007-2a8d1b6b2e50.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Gentleman Scholar",
+          "detail": "Perform research on all items related to the Order of the Eye",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/c3c0111e-1fd5-4fd0-bc02-ef2962abc3f6.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Demonologist",
+          "detail": "Perform research on all items related to Lymbic Invasions",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/c1d00b79-52f1-4728-8da1-375eb3f8f9e2.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Sworn to Secrecy",
+          "detail": "Perform research on all items related to the Vigil",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/946cd399-1b57-4ce8-a989-e214c36342e6.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "gold",
+          "name": "Well-Read",
+          "detail": "Perform research on all items",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/f549250d-4adb-4840-bc48-46281bf33a0a.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "Vault Raider",
+          "detail": "Unseal a Vault of Forbidden Knowledge",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/b5aa5c31-6bd3-43b5-9d8d-65a874e41f20.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Tech-Savvy",
+          "detail": "Acquire all Drone Modules",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/920a31ce-4e10-4c32-a771-24eeeb1a519d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.7
+          },
+          "progress": {
+            "current": 1,
+            "target": 8,
+            "rate": 12
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Emotional Damage",
+          "detail": "Acquire at least one Glyph of each Lymbic Sphere",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/7d8d33c2-0db2-4a69-9e81-1c6a4d6cbda6.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.3
+          },
+          "progress": {
+            "current": 0,
+            "target": 5,
+            "rate": 0
+          }
+        },
+        {
+          "id": 31,
+          "type": "silver",
+          "name": "Emotional Warfare",
+          "detail": "Acquire all Glyphs of each Lymbic Sphere",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/9fa10a26-aac8-4894-9af1-9b1599cd129c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.7
+          },
+          "progress": {
+            "current": 0,
+            "target": 25,
+            "rate": 0
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Curator",
+          "detail": "Acquire 10 Relics",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/9623de03-7cb7-42f9-91f5-26716c5619dc.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.4
+          },
+          "progress": {
+            "current": 0,
+            "target": 10,
+            "rate": 0
+          }
+        },
+        {
+          "id": 33,
+          "type": "gold",
+          "name": "Antiquarian",
+          "detail": "Acquire all Relics",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/fcb918c0-9dde-49cf-a894-7fdfbe48ce54.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": 0,
+            "target": 29,
+            "rate": 0
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Well-Travelled",
+          "detail": "Visit all locations",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/21ff0c5e-87a5-434b-a4eb-e836fdd39d2b.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Lend an Ear",
+          "detail": "Converse with all NPCs",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/d0466512-2a8a-470c-9acd-53addf3726f4.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Keymaster",
+          "detail": "Solve 25 puzzles that require the right item",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/9d305adb-cac1-41af-bc83-e943be9bf7f7.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.2
+          },
+          "progress": {
+            "current": 1,
+            "target": 25,
+            "rate": 4
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Long and (not so) Winding Road",
+          "detail": "Traverse the tunnel from the Lymbic Forge to the Eye of God.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/3d7dcb93-1b0b-46cc-a31f-5f0b6f4fa048.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "silver",
+          "name": "It's Mine Now",
+          "detail": "Acquire a means of transportation",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/4e7fd0eb-925f-4dc5-b2de-2d498d7da3e9.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "silver",
+          "name": "Ever After",
+          "detail": "Ensure that all possible NPCs end up at Lake Cynon",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/c1c5f23e-4e30-4d7a-bad3-ea6dc9d47511.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "silver",
+          "name": "Passion for Fashion",
+          "detail": "Acquire and wear all baseball caps",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR36432_00/ea3083a7-9dbd-44a6-8944-d71ed15f46ce.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

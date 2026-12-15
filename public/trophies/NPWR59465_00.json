@@ -1,0 +1,1342 @@
+{
+  "generatedAt": "2026-12-15T00:56:56.475Z",
+  "npCommunicationId": "NPWR59465_00",
+  "npServiceName": "trophy2",
+  "titleName": "Aniimo",
+  "platform": "PS5",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/0a96fac2-6665-48cf-a074-7aa5ce6ec5f0.png",
+  "definedTrophies": {
+    "bronze": 62,
+    "silver": 1,
+    "gold": 1,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 43,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Aniimo",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/0a96fac2-6665-48cf-a074-7aa5ce6ec5f0.png",
+      "definedTrophies": {
+        "bronze": 62,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 43,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Aniimazing",
+          "detail": "Collect all trophies",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/b3f9e149-0b4b-4479-8ae6-a5462280ad80.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "First Step into a New World",
+          "detail": "Step onto the lands of Idyll",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/b1d081ae-d750-4072-a89d-ec9638cffec3.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-20T02:18:02Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 69.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "First Companion",
+          "detail": "Team up with Helion or Lunara",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/5f0ef5a1-5b71-47f6-b5f4-ff2b3d8bb176.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-20T00:22:20Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 80.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Starbound Journey",
+          "detail": "Earn limited badge: Starbound Journey",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/18e45342-a78e-433b-8e40-a39331cd4ae2.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-20T00:59:02Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 73.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Echo of the Veins",
+          "detail": "Activate the Branch in Breezy Plains and receive the ancient blessing",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/1191cb38-1f1b-450c-b0c2-56562891daae.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-20T02:18:02Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 64.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Badge Beginnings",
+          "detail": "Earn your first Collection Badge",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/68fbb0a4-be75-4592-9be0-52ef7aad934b.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-20T02:18:02Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 64.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Guided by the Light",
+          "detail": "Illuminate 10 Blooms and converge the beams",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/f0c4d12b-3e00-4426-807c-3f5c372c5abc.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-26T03:23:45Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.5
+          },
+          "progress": {
+            "current": null,
+            "target": 10,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Trailblazer of the Plains",
+          "detail": "Cross every area of Breezy Plains",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/2030b1fd-3af3-4955-baef-17fa7322fe81.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-10-01T00:13:16Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Blessed Flow",
+          "detail": "Level up the Branch in Breezy Plains to Prismana Radiance",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/5484dd62-a89f-42e6-bc7e-f868441c7a76.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-10-04T02:42:12Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "Wanderer’s Might",
+          "detail": "Level up the Branch in Breezy Plains to Wanderer’s Might",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/fd3c95b5-11d5-4fb5-b7a7-82dd3f74cdba.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Radiant as a Rainbow",
+          "detail": "Witness a Prismana Flow",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/def6b2a4-7a8d-4e2e-a466-5d779a2afdcf.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-29T03:25:33Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Trail of the Wind",
+          "detail": "Complete the Journey quests: Binding Oath, Stars and the Knight, and Warrior",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/5eebbbfb-db4d-4249-9a8b-4d78d2a16bcd.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-10-04T02:42:12Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Brilliant Hues",
+          "detail": "Finish the Breezy Plains lore",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/5be78002-ebb0-4525-82ff-8286941970d3.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-10-04T18:08:26Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Windswept Epilogue",
+          "detail": "Reach the destination of every journey in Breezy Plains",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/5be78002-ebb0-4525-82ff-8286941970d3.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-10-04T02:42:12Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Chest Chaser",
+          "detail": "Each of the 200 Chests across the world contains a surprise",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/de16fcd8-c638-42b0-a471-53434b1cd43c.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-10-03T00:26:29Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.5
+          },
+          "progress": {
+            "current": null,
+            "target": 200,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "First Sanctum Foray",
+          "detail": "Clear the first Sanctum and restore the Vein energy",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/bbd1708a-fb30-4e7b-a29b-145b90bc1468.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-20T02:18:02Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 60.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Sanctum Savant",
+          "detail": "10 Sanctums, each full of challenges",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/bbd1708a-fb30-4e7b-a29b-145b90bc1468.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.2
+          },
+          "progress": {
+            "current": 8,
+            "target": 10,
+            "rate": 80
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Trailblazer I",
+          "detail": "Become a Trailblazer I",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/64d5b0a1-f038-4c6d-a4a8-ca55327a448e.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-10-08T01:45:07Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Wayfarer I",
+          "detail": "Become a Wayfarer I",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/a11a81a8-c64b-48e6-99e7-bf849f076497.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-26T02:49:47Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Institute Senior",
+          "detail": "Reach Level 60",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/11836a6b-ab2e-4414-a9f7-73c2624d285d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11
+          },
+          "progress": {
+            "current": 59,
+            "target": 60,
+            "rate": 98
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Box of Badges",
+          "detail": "Collect 20 badges",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/12a6585b-89c7-4ba5-b194-0634d6f5d3e2.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-10-04T18:08:26Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.5
+          },
+          "progress": {
+            "current": null,
+            "target": 20,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Aniilog Beginner",
+          "detail": "10 Aniimo recorded in the Index, more friends to connect with",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/a057e4ba-6aa8-4296-9324-c7bc0e7d6381.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-20T02:18:02Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 61.8
+          },
+          "progress": {
+            "current": null,
+            "target": 10,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Index Adept",
+          "detail": "40 Aniimo recorded in the Index, more companions to find",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/192f8e62-8882-45b6-8a24-09a04e45b757.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-27T17:05:25Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.9
+          },
+          "progress": {
+            "current": null,
+            "target": 40,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Aniilog Expert",
+          "detail": "80 Aniimo recorded in the Index, every page full of memories",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/192f8e62-8882-45b6-8a24-09a04e45b757.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.7
+          },
+          "progress": {
+            "current": 79,
+            "target": 80,
+            "rate": 98
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Hatching Plans",
+          "detail": "Witness 10 Eggs hatching",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/64e7cb7f-36e4-4a8d-ab97-9025b4e6df21.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-21T00:57:30Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28
+          },
+          "progress": {
+            "current": null,
+            "target": 10,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "You’re Gonna Need a Bigger Aniipod",
+          "detail": "Obtain your first Alpha Aniimo",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/f44253ff-21bc-47f3-a1ea-2903b6d227a1.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-20T02:18:02Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Twinkle, Twinkle, Little Star",
+          "detail": "Your first Sparkling Aniimo, faintly shimmering",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/e6734f0c-4fcb-4111-aa45-9781b0dc23bc.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-21T02:12:47Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Prismana Splendor",
+          "detail": "Your first Prismana Aniimo, brilliantly hued",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/c264f21d-8f30-46e5-8088-ac8ebfdcc13b.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-26T02:56:13Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Perfect",
+          "detail": "5 Perfect Aniimo. The path ahead is bright",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/16318b64-af29-4a22-941f-8a5930b57940.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-26T01:54:46Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.9
+          },
+          "progress": {
+            "current": null,
+            "target": 5,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Sparkling Bright",
+          "detail": "A Sparkling Prismana Aniimo, dazzlingly radiant",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/f815e9ab-3e37-4980-90e4-bb922f7cd7c9.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-26T02:56:13Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Over the Rainbow",
+          "detail": "10 Prismana Aniimo. That’s a whole squad of rare ones",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/c264f21d-8f30-46e5-8088-ac8ebfdcc13b.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-10-22T00:55:30Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.2
+          },
+          "progress": {
+            "current": null,
+            "target": 10,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Carry That Weight",
+          "detail": "Obtain a Level 10 Carried Item",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/299d8c9d-d37e-47d3-bc55-dff061981b4c.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-28T01:30:32Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Six-Star Supremacy",
+          "detail": "Ascend an Aniimo to 6 stars for the first time. What an achievement!",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/6c779865-f81e-46f5-a9d0-aba602bcf159.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Windchaser: Bronze",
+          "detail": "Earn the Bronze Collection Badge for Breezy Plains",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/58470e58-9292-4b12-ad17-00686c1ee9fa.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-10-03T02:19:34Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Windchaser: Silver",
+          "detail": "Earn the Silver Collection Badge for Breezy Plains",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/2b53a376-f786-4378-b5ff-be64578c4dde.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-10-04T18:08:26Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "gold",
+          "name": "Windchaser: Gold",
+          "detail": "Earn the Gold Collection Badge for Breezy Plains",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/35bf84b4-346a-444b-ab70-d7d0d3a93edb.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Aniimology Expert",
+          "detail": "Upgrade the Breezy Plains Aniilog to Level 9",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/8e04a771-ceac-44b3-a485-f93359610301.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.8
+          },
+          "progress": {
+            "current": 8,
+            "target": 9,
+            "rate": 88
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Rainbow of the Ground",
+          "detail": "Team up with Irisalis",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/0ff477cd-27e5-4f3e-979f-f021a2e4720a.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-10-04T04:10:13Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Alpha Annihilator",
+          "detail": "Defeat 5 Alpha/Omega Aniimo",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/8f5674c1-7681-4f33-bb33-a55f775461e0.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-20T22:36:59Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.3
+          },
+          "progress": {
+            "current": null,
+            "target": 5,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Alpha Predator",
+          "detail": "Defeat 20 Alpha/Omega Aniimo",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/8f5674c1-7681-4f33-bb33-a55f775461e0.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-10-08T01:59:58Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.3
+          },
+          "progress": {
+            "current": null,
+            "target": 20,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Rising Challenger",
+          "detail": "Complete 10 Pathfinder Challenges, steady and sure",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/d6c703db-3642-4734-9351-a2d50ac0f655.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-10-03T02:19:34Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.9
+          },
+          "progress": {
+            "current": null,
+            "target": 10,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Challenge Ace",
+          "detail": "Complete 50 Pathfinder Challenges, forged through perseverance",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/d6c703db-3642-4734-9351-a2d50ac0f655.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.8
+          },
+          "progress": {
+            "current": 16,
+            "target": 50,
+            "rate": 32
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Holo Trainee",
+          "detail": "Clear any Holo-Battle Sim stage",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/18627cf8-d96b-454e-afec-87bc39349e5b.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-10-04T03:25:25Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Holo Training Ace",
+          "detail": "Clear any Holo-Battle Sim on its highest difficulty",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/2a953b08-2293-4f6e-a824-91c2a0c580fa.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Egg-scape Unscathed",
+          "detail": "Successfully evacuate in Operation: Egg Heist",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/077b35c1-e4da-4b81-87c3-185343fffbcd.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-10-12T01:32:32Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Safe and Sound",
+          "detail": "Evacuate safely in Operation: Egg Heist Team Mode on Nightmare",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/077b35c1-e4da-4b81-87c3-185343fffbcd.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Rising Egg Scout",
+          "detail": "Reach the Rising Egg Scout rank in Operation: Egg Heist",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/077b35c1-e4da-4b81-87c3-185343fffbcd.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Expert Egg Raider",
+          "detail": "Reach the Expert Egg Raider rank in Operation: Egg Heist",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/077b35c1-e4da-4b81-87c3-185343fffbcd.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "Prismana Hoard",
+          "detail": "Obtain 5 Prismatic collectibles in Operation: Egg Heist",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/a26ea4f6-c174-427b-869d-7009986574be.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": 0,
+            "target": 5,
+            "rate": 0
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "Interlink Star",
+          "detail": "Get 50 stars in the Holo-Battle Interlink",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/cbdc4ae7-f653-4697-ad12-53a2af8af2bf.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.1
+          },
+          "progress": {
+            "current": 0,
+            "target": 50,
+            "rate": 0
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "Victory Badges",
+          "detail": "Snatch 6 Victory Badges from Elite Pathfinders",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/6dbbeb5f-0c39-4e8d-bf09-4c699546c2ff.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": 1,
+            "target": 6,
+            "rate": 16
+          }
+        },
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "In the Same Frame",
+          "detail": "Capture a moment with your Aniimo by your side",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/a927e342-86f4-4c62-b446-ee0fe3fc56b6.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-20T22:24:28Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "Healing Hugs",
+          "detail": "Hug your Aniimo for the first time",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/62b247a5-06b1-4912-b815-4ec8eefe90f8.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-20T04:04:27Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "Home on Wheels",
+          "detail": "The Homeland is complete, and now you have a place to call your own",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/b1bd2554-1298-4c74-ad79-86bbc5b30197.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-27T21:05:31Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "bronze",
+          "name": "Aniimo Treasure Team",
+          "detail": "Your Aniimo go on 5 trips and came back loaded with gifts",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/db135d55-a392-4283-bfaa-ea318957b21a.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-10-11T22:43:41Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.6
+          },
+          "progress": {
+            "current": null,
+            "target": 5,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "Supreme Supplier",
+          "detail": "Fulfill 80 Home orders",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/780c220c-f014-41e9-a945-8316c4d45a41.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.5
+          },
+          "progress": {
+            "current": 67,
+            "target": 80,
+            "rate": 83
+          }
+        },
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "Welcome Home",
+          "detail": "Upgrade RV to Level 8. It’s becoming more and more like a proper home",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/6be1245c-01ff-4f62-a3e9-71df46e15d27.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-10-07T01:33:15Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.2
+          },
+          "progress": {
+            "current": null,
+            "target": 8,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "bronze",
+          "name": "Cashflow",
+          "detail": "500k Credits slip through your fingers",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/6744b00f-d341-4f13-920c-b3aff2d0c9c6.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-10-04T03:51:12Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "bronze",
+          "name": "A Match Made Through Music",
+          "detail": "Play the flute and meet with the first Pathfinder",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/531f9117-a708-43f8-a43f-d5a1b4ad5a13.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 59,
+          "type": "bronze",
+          "name": "Hearts in Tune",
+          "detail": "Reach Level 5 Bond with a friend",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/9fef1790-fd51-46dc-a8ed-96c8539970e9.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "bronze",
+          "name": "A Buddy for My Buddy",
+          "detail": "Gift 1 Aniimo to a friend in Companion Mode",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/d91b80b5-cb10-4647-bdd5-e158eadde99f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 61,
+          "type": "bronze",
+          "name": "Treasured Trade",
+          "detail": "Complete 1 Aniimo exchange. Both sides get what they wanted",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/759b4ba1-3768-400d-b416-507c845507db.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "bronze",
+          "name": "Friends in Focus",
+          "detail": "Take 1 photo with a friend in the Photo Studio",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/9a48393d-921a-4802-a657-bae7e026338e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 63,
+          "type": "bronze",
+          "name": "Dressed for the Part",
+          "detail": "Fill your wardrobe with 5 outfits. A fresh new look every day",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/b83e6f63-26b2-4578-bcde-a22712ab5694.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-10-01T00:22:47Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 64,
+          "type": "bronze",
+          "name": "Travel Buddy",
+          "detail": "Add your first friend",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59465_00/9c32bf29-1ce8-483d-9f1b-cc840031b7d2.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-10-04T02:42:12Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

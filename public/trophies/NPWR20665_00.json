@@ -1,0 +1,782 @@
+{
+  "generatedAt": "2026-12-15T00:57:40.096Z",
+  "npCommunicationId": "NPWR20665_00",
+  "npServiceName": "trophy",
+  "titleName": "Little Big Workshop",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/2E35808EAA0C4B9B79F19ACBB92AADB0D35394BF.PNG",
+  "definedTrophies": {
+    "bronze": 19,
+    "silver": 13,
+    "gold": 4,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 1,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Little Big Workshop",
+      "detail": "Little Big Workshop Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/2E35808EAA0C4B9B79F19ACBB92AADB0D35394BF.PNG",
+      "definedTrophies": {
+        "bronze": 19,
+        "silver": 13,
+        "gold": 4,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Pretty Big Workshop!",
+          "detail": "Your little workers have exceeded their expectations and got you 100% of the trophies. Look at them go!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/67166989A993F65674C9F10F9C825B204EACDB4B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "silver",
+          "name": "Steve's Best Friend",
+          "detail": "Completed Crazy Steve's final challenge.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/C8C4B6403F6088696FFB991C04F76BE18E15DF1E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Hi Steve!",
+          "detail": "Unlocked Crazy Steve.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/4EF80D09F21718D7728DD76EC365427CD1418376.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-08-15T20:56:22Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 62.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "G-Man",
+          "detail": "Completed IncoInc's final challenge.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/48201B7FD2C8FB364116AACACCBF08F6309F7FDD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Shady deals",
+          "detail": "Unlocked IncoInc.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/84876DB01CE138792494982A2E0E0BDFBDAF72D8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "WROOOOM!",
+          "detail": "Completed Mitzurella's final challenge.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/E30821B8C8D3437BD617E79DD9B261866BE538F6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Oil stains",
+          "detail": "Unlocked Mitzurella.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/788681126BA176130EC0B79B0A14A7433A536583.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "Totally ripped",
+          "detail": "Completed Bros N Biceps' final challenge.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/5FDB1E0121BE13D1629B74D402BD05614EA7CB7A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Get PUMPED!",
+          "detail": "Unlocked Bros N Biceps.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/73393743D38B06EB550BEA09632BADD59D8B9EFF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "Furniture dominance",
+          "detail": "Completed Swekia's final challenge.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/76FBBDB96820736B86C4D6B5562018A19BB4306D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Generic furniture company",
+          "detail": "Unlocked Swekia.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/97FA015EF4870996CF52FA96826513F1CD2AD84F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Explorer",
+          "detail": "Unlocked all plots.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/405983A14A10783843FC11C1F4DA49FFF6D529D3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Caffeine overdose",
+          "detail": "Have three break rooms at the same time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/51D0F4D99DE8F310E34F1EFCE30CBB0C9503BAA5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Horrible working conditions",
+          "detail": "Have five collapsed workers at the same time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/687E265734561D60448993D3CBE2090D49D04E62.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Sweatshop",
+          "detail": "Have 20 basic workstations at the same time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/5C931FE7569CCEFB18C9D2C390A882EFEAEA2E37.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Center of attention",
+          "detail": "Link a billboard to five workstations.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/AB6E4450C58DF0CC4C9A2BAFECCC324165C7B041.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Expansions!",
+          "detail": "Expand your factory by building a new room.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/2BC227D555C96710ACF9883642BB45F4707BB7E3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Brand name product",
+          "detail": "Sell a product worth more than 2500.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/A7C903DEF80016ED8F57114FB2597FFE02363086.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "silver",
+          "name": "Massive order",
+          "detail": "Deliver more than 50 products to the market.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/F1F8EC28CFC264600CF91F06CDC1EC75D2DF30D8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Mastermind",
+          "detail": "Plan a product before accepting a contract.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/E78FC0B73286586A184AAF9A75122DB9196E9A67.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Educated foreman",
+          "detail": "Complete the tutorial.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/DF2973C36052A8AE6C998DABFC955F3AE595B1E5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Starting out",
+          "detail": "Have a factory older than 10 days.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/40691DDE4896771A3C6E455CAD692BEFD05D5270.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "Senior position",
+          "detail": "Have a factory older than 180 days.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/F6893BC29F3C0BE915F0C4D2E18F744FE60706C0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "gold",
+          "name": "Eventful year",
+          "detail": "Have a factory older than 365 days.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/6CC90A9B3B2F4E1C5E6FD56F5C51A59C0AD3BD5D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Plastic specialist",
+          "detail": "Research your way to plastic production excellence.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/5FBC80FBC09FB61C4201B8D24553D708994BB458.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Wood Specialist",
+          "detail": "Research your way to wood production excellence.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/CF466F8B6D7FCBBF30B7C631757DD5CDF343D83C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Metal Specialist",
+          "detail": "Research your way to metal production excellence.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/CE31515EAF332C4562C8EE047F7F1CAB1065C9A4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "silver",
+          "name": "Tycoon",
+          "detail": "Reach factory level 40.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/012B3DF2E21245A5308C8859AEF02AE2AF131382.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "Show me the money!",
+          "detail": "Raise current funds to 100.000.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/573E59228564B048384E4A041A7A3D1B20CA6B84.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "gold",
+          "name": "Swimming in money",
+          "detail": "Raise current funds to 1.000.000.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/D4EBA79ABA1DD01EBF5828E6DD8F67FB46F68010.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Creative accounting",
+          "detail": "Survive having less than zero money.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/270F28A488C7C19FD1627309D1CD5233A33CF93C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Too cool for school",
+          "detail": "Skip the tutorial",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/353A71F4355A5080C585FD498A88D66DA783381F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "silver",
+          "name": "Bronze Milestone",
+          "detail": "Complete the bronze milestone set",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/604360555D26B4B08EACD3E7BA902CF6851426EB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "silver",
+          "name": "Silver Milestone",
+          "detail": "Complete the silver milestone set",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/A455D68563A0A1334433A48FB6B21F99741BC8BC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "gold",
+          "name": "Gold Milestone",
+          "detail": "Complete the gold milestone set",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/1DCA29677B0E99094702A61FF5B470E991D80093.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "gold",
+          "name": "Champion Milestone",
+          "detail": "Complete the champion milestone set",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/03030EA3036D572A9F8ED2310FB2CF40BF7D831E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Lazy Pete",
+          "detail": "In any given week he will do about 15 minutes of real actual work.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR20665_00_00616FBD44FF5D2BF9D5ACEEB2DCADACDD0B33AA7F/B0BEEE97D09376331EB8835D46C10FB455654C6B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

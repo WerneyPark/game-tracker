@@ -1,0 +1,1002 @@
+{
+  "generatedAt": "2026-12-15T00:58:37.624Z",
+  "npCommunicationId": "NPWR22810_00",
+  "npServiceName": "trophy2",
+  "titleName": "Diablo IV",
+  "platform": "PS5",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/5ada1d24-434d-450b-ad6f-374bc6566d46.png",
+  "definedTrophies": {
+    "bronze": 21,
+    "silver": 18,
+    "gold": 6,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 14,
+    "silver": 11,
+    "gold": 6,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Diablo IV",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/5ada1d24-434d-450b-ad6f-374bc6566d46.png",
+      "definedTrophies": {
+        "bronze": 7,
+        "silver": 12,
+        "gold": 6,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 7,
+        "silver": 11,
+        "gold": 6,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Arise, Champion",
+          "detail": "Collect all other trophies. ",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/a8a7fef3-3eca-45f8-bd7c-509b9f14a6a8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Emancipation",
+          "detail": "Complete the campaign.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/2e65e489-8093-4896-b08a-bab6f6b80a0c.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-07-25T01:17:41Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.2
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Dedicated Protector",
+          "detail": "Reach Level 50 with any character. ",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/da4fa3c7-0ec7-48ac-9256-2cef8960e6a6.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-07-09T02:28:42Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Legion Killer",
+          "detail": "Kill 666 Demons, Fallen, or Goatmen.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/d0e300f1-bb47-479b-b9ad-e39b277841a4.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-07-04T01:28:21Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 75.1
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Undead Undone",
+          "detail": "Kill 666 Ghosts, Skeletons, or Zombies.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/e2831736-0879-42c7-88ce-4d68b01fac5a.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-07-05T13:34:53Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 71.6
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Exterminator",
+          "detail": "Kill 666 Snakes or Spiders.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/bcbe4e1f-2f1e-43e5-ad7a-1970c0dc24bd.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-07-07T00:40:33Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 57.1
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Turned",
+          "detail": "Kill 666 Drowned, Vampires, or Werewolves.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/5d961c4b-7167-4daf-930a-32c622d6b554.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-07-04T01:50:16Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 70.8
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Tortured Souls",
+          "detail": "Kill 666 Bandits, Cultists, or Knights.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/13818120-b495-4895-96ca-fadf865002ed.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-07-05T16:45:26Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 61
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "Hammer Down",
+          "detail": "Kill 50 enemies while Berserking as a Barbarian.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/a14a1c1b-f5ca-4913-8fd4-f1898f05121d.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-08-09T22:50:24Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "Shifty Swipes",
+          "detail": "Kill 50 enemies in Werebear form and 50 enemies in Werewolf form as a Druid. ",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/5b207671-ae37-4663-ba48-d7c57b42fdde.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-08-11T00:37:30Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.9
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "Army of Bones",
+          "detail": "Summon 100 Skeleton Mages or Warriors as a Necromancer.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/51c632e3-0282-4d0e-8c2e-b247e4e85604.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-08-11T01:09:23Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.8
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "In and Out",
+          "detail": "Kill 50 enemies in melee range and 50 enemies out of melee range as a Rogue.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/3afbac26-10be-4afa-959e-e75e71073a20.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-08-11T00:29:20Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.8
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Master of the Elements",
+          "detail": "Kill 100 enemies with Fire, Frost, or Lightning damage as a Sorcerer.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/e89e4557-9ea0-44fb-a724-a3e189125831.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-07-02T01:58:05Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.8
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "Convenient Crafts",
+          "detail": "Craft any Elixir and any Incense.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/518ac9a8-1701-467b-a91c-c1e7881771f6.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-07-13T01:02:14Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Potent Alterations",
+          "detail": "Temper a piece of Armor, Jewelry, and a Weapon.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/36e03128-4e2a-4223-aba0-b90cac7cc9f5.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-07-12T23:29:53Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.2
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "Living Nightmares",
+          "detail": "Complete a Nightmare Dungeon in Torment 2 or higher.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/001da6df-7271-4bbc-b769-873d0bb2eb08.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-07-27T03:06:13Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.7
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "Turning the Tides",
+          "detail": "Collect 1000 Aberrant Cinder in Helltide zones. ",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/2f2f2916-f438-448b-8dfc-294b21f65bce.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-08-03T01:42:46Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.5
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "Chaotic Whispers",
+          "detail": "Acquire 10 Caches of Chaos from the Tree of Whispers.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/01fa065b-67ab-45f0-be0a-0806bc6ba33e.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-08-16T01:11:01Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.3
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "silver",
+          "name": "First Aid",
+          "detail": "Use your Healing Potion 1,000 times. ",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/8eb8aa96-0e8c-41ff-8ded-160d99c579d8.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-07-22T00:14:56Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "Master Combatant",
+          "detail": "Get 5 PvP kills.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/f190e3fb-715c-4007-8ddd-00af7e4c8fae.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": 0,
+            "target": 100,
+            "rate": 0
+          }
+        },
+        {
+          "id": 20,
+          "type": "gold",
+          "name": "Worldly Slayer",
+          "detail": "Kill any World Boss.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/8df446a7-0d1e-4ef7-8718-63cc42c42af5.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-07-26T04:01:56Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.2
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "gold",
+          "name": "Estuar Sightseer",
+          "detail": "Explore all of Estuar.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/0428d137-4950-405c-9365-1c99a904292a.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-08-16T01:12:40Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.4
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "gold",
+          "name": "Curious Collector",
+          "detail": "Imprint 10 items at the Occultist with an Aspect from the Codex of Power.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/499c582a-bb8f-4d45-bb53-f2c86de1e6fb.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-07-13T16:09:20Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.9
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "gold",
+          "name": "True Perseverance",
+          "detail": "Reach Level 50 with a Hardcore character.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/0fb98e86-49b9-4fcc-9a0a-c732a9da3ad6.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-08-11T00:15:54Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.9
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "gold",
+          "name": "Devoted Protector",
+          "detail": "Reach Paragon Level 200 with any character. ",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/8acbb006-5a49-487f-b80d-08db5a10de1e.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-08-04T01:04:03Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.7
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "gold",
+          "name": "End of the First Mother",
+          "detail": "Defeat the Echo of Lilith.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/049fe181-4be7-4a4a-96b8-5ddc80da41d3.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-08-16T01:50:49Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.4
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Vessel of Hatred",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/ebe1c08e-702d-492a-9800-21254947e4b3.png",
+      "definedTrophies": {
+        "bronze": 7,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 7,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Hatred Purged",
+          "detail": "Complete the Vessel of Hatred campaign.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/a5d20768-030e-4a4e-ad92-b98ea277f0e9.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-07-31T00:49:05Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.1
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Wildland Warrior",
+          "detail": "Kill 666 Dregs, Lacuni, or Hollows.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/61386680-23d1-44f6-b7f7-b2a7cb328169.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-07-26T17:35:14Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Spirited Sparring",
+          "detail": "Kill 500 enemies with Ultimate Skills as a Spiritborn.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/fbe036a4-74a1-4568-bc3f-866341603879.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-08-16T18:38:19Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.6
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Nahantu Sightseer",
+          "detail": "Explore all of Nahantu.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/b3ced43f-7daa-402f-8ece-7808926f96c8.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-08-24T19:12:24Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.7
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "Tormented Massacre",
+          "detail": "Defeat 1000 Elites on Torment IV.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/90670068-f070-45b2-b0e8-60ed4a007410.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.3
+          },
+          "progress": {
+            "current": 0,
+            "target": 100,
+            "rate": 0
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Hireling Commander",
+          "detail": "Reach level 10 with all Mercenaries.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/4861947b-7375-4887-be70-d0e8550b6610.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-08-16T21:59:16Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.6
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Bane of the Khazra",
+          "detail": "Complete the Rise of the Khazra Dark Citadel.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/021de88f-e360-43cf-8f3f-623119d72e0d.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-08-30T03:48:27Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.1
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Kurast Cleanser",
+          "detail": "Complete 25 runs of the Kurast Undercity.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/e8710a5b-8cfb-45dc-8b4f-c59ba314c262.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-08-23T17:01:32Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.8
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "silver",
+          "name": "Devout Champion",
+          "detail": "Reach Paragon 300 with any character.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/903a7127-7081-443c-9286-72964d894293.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": 0,
+            "target": 100,
+            "rate": 0
+          }
+        },
+        {
+          "id": 35,
+          "type": "silver",
+          "name": "Infernal Jungle",
+          "detail": "Collect 10,000 Aberrant Cinders in Nahantu Helltides.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/e46c297d-7ce4-4b9e-bee5-e46d0544ba92.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": 0,
+            "target": 100,
+            "rate": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "Lord of Hatred",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/089ac1c2-d7e2-494c-8f9b-1d4f09dfa03b.png",
+      "definedTrophies": {
+        "bronze": 7,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Hatred Banished",
+          "detail": "Complete the Lord of Hatred campaign.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/1a4a9ac0-0581-4f1a-a0ed-7a2fb53482b3.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.8
+          },
+          "progress": {
+            "current": 0,
+            "target": 100,
+            "rate": 0
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Skovos Sojourner",
+          "detail": "Explore all of Skovos.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/d3d8fbb9-d7e2-440a-93c3-218d8fec27b2.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": 0,
+            "target": 100,
+            "rate": 0
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Demonic Dispute",
+          "detail": "Kill 100 enemies with your Demonology skills.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/bb26ea91-b54a-46c5-8245-383004e5e092.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.8
+          },
+          "progress": {
+            "current": 0,
+            "target": 100,
+            "rate": 0
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Skovos Slayer",
+          "detail": "Kill 666 Golems, Merfolk, or Morlu.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/7ffc4d50-a854-43ca-b078-9f95b2840e95.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.3
+          },
+          "progress": {
+            "current": 0,
+            "target": 100,
+            "rate": 0
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Prepared to Fight",
+          "detail": "Complete 10 War Plans.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/14f63faf-cbb5-47d1-88f3-79d616517cc3.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.2
+          },
+          "progress": {
+            "current": 0,
+            "target": 100,
+            "rate": 0
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Adept Angler",
+          "detail": "Collect all the fish in one region.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/7ef61b02-60da-48e7-b53c-af92ee8a922d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": 0,
+            "target": 100,
+            "rate": 0
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Wholly Horadric",
+          "detail": "Activate a Charm Set's 5-piece bonus.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/6840c827-735a-4cf4-a8f9-f0395e2df59d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.3
+          },
+          "progress": {
+            "current": 0,
+            "target": 100,
+            "rate": 0
+          }
+        },
+        {
+          "id": 43,
+          "type": "silver",
+          "name": "Effective Equipment",
+          "detail": "Equip a piece of Transfigured gear in every slot.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/4da6e1be-127f-4cbb-bec9-6a5ff9ecf201.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.4
+          },
+          "progress": {
+            "current": 0,
+            "target": 100,
+            "rate": 0
+          }
+        },
+        {
+          "id": 44,
+          "type": "silver",
+          "name": "Echoing Elites",
+          "detail": "Kill 1000 Bosses/Elites in the Echoing Hatred.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/fa40689a-4391-4fd2-8cff-c600ef407b56.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": 0,
+            "target": 100,
+            "rate": 0
+          }
+        },
+        {
+          "id": 45,
+          "type": "silver",
+          "name": "Tormented Slaughter",
+          "detail": "Kill 1000 Elites in Torment XII.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22810_00/a024ef1a-59ac-40eb-993b-525883cdb631.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.5
+          },
+          "progress": {
+            "current": 0,
+            "target": 100,
+            "rate": 0
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1302 @@
+{
+  "generatedAt": "2026-12-15T00:58:34.318Z",
+  "npCommunicationId": "NPWR21656_00",
+  "npServiceName": "trophy2",
+  "titleName": "Forspoken",
+  "platform": "PS5",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/27d88c5c-f35d-4891-a052-c83dada81edb.png",
+  "definedTrophies": {
+    "bronze": 47,
+    "silver": 12,
+    "gold": 2,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 46,
+    "silver": 12,
+    "gold": 2,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Forspoken",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/27d88c5c-f35d-4891-a052-c83dada81edb.png",
+      "definedTrophies": {
+        "bronze": 44,
+        "silver": 7,
+        "gold": 2,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 43,
+        "silver": 7,
+        "gold": 2,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Forspoken ",
+          "detail": "Earn every single trophy.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/b7bda6dc-c612-4876-9887-58aac44f01e5.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Attachments",
+          "detail": "Acquire a mysterious golden bracelet.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/7946660f-b123-40db-aaa9-c07a2c1dab10.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-12-25T03:57:18Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 84.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Stuck",
+          "detail": "Journey through a beautiful yet deadly other world.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/29c9d0af-b38b-472e-8d96-f44d8677fec6.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-01-11T16:38:56Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "The Interloper",
+          "detail": "Swear vengeance on a deadly foe.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/02faab3e-ec50-478f-a0ff-6d17b708ae74.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-01-11T19:16:09Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "What Must Be Done",
+          "detail": "Survive a nightmarish ordeal.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/aacc9d2d-d89b-4de0-977e-ee9002232896.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-01-18T15:02:03Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Might and Main",
+          "detail": "Emerge victorious from a showdown in a great fortress.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/5f1e583b-c43f-4f46-a4fd-0ee75d615397.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-01-18T21:42:17Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Damned If You Do...",
+          "detail": "Taste the sweetness of peace and the bitterness of disaster.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/c7d458eb-0490-409d-9205-5513aee4df60.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-03-02T01:05:24Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "The Hue of Blue",
+          "detail": "Submit yourself to otherworldly justice.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/8beb533e-a430-493b-9ed8-da7c07d1a34a.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-03-03T23:23:50Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "The Truth Will Out",
+          "detail": "Emerge victorious from a trial to end all trials.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/53a4d20b-f6b9-484e-bf29-9266b0c0e9e1.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-03-03T23:38:36Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Breaking Point",
+          "detail": "Learn a hard truth, and accept a harder one.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/5e3ca5a7-f134-43cc-ac7b-0c6ba5667f1c.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-03-04T00:13:40Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "None the Wiser",
+          "detail": "Emerge victorious from a conflict in a twisted reality.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/d62836b5-be8e-4bf7-abf9-9e0e39468a5c.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-03-04T01:27:34Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Forspoken",
+          "detail": "Hold the fate of a world in your hands.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/db16b921-4de7-484b-b16c-05540ad0b022.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-03-04T04:24:03Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Awakening",
+          "detail": "Lay waste to a great evil for the sake of humankind.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/ab60c896-f86b-4044-aae8-84080629cce7.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-03-04T05:20:40Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Rebirth",
+          "detail": "See to the needs of the people of Cipal.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/7378c80c-3b7e-436d-825d-2d57e2040fd0.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-03-06T00:15:40Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Promises",
+          "detail": "Make a promise to someone very special.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/ee09c368-0acf-4d51-be5c-d574255d4a02.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-03-16T03:44:03Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Moves",
+          "detail": "Earn the praise of the mighty Pilo with your dancing.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/78bb7366-f627-491e-977c-249c612a31d6.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Remembrance",
+          "detail": "Say a complete set of remembrances to the departed.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/7ea83fdb-6b29-40fc-9ec9-97258f815245.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-09-13T22:52:38Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "A Roaring Trade",
+          "detail": "Trade poppets for all available items.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/a363486c-3390-4087-b6d8-80d082c7a3c6.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-03-16T03:58:25Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.1
+          },
+          "progress": {
+            "current": null,
+            "target": 4,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Outdoorsperson",
+          "detail": "Set up camp.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/03743858-f072-4137-8aaa-8fdedcfb56fa.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-01-12T18:18:11Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Pilgrimage: Initiate",
+          "detail": "Visit your first monument.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/da423e59-307f-4d94-8979-787d5f4513d9.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-01-11T18:06:19Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 50.1
+          },
+          "progress": {
+            "current": null,
+            "target": 1,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Pilgrimage: Novice",
+          "detail": "Visit twenty monuments.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/5f8d2350-bc06-4a5e-94bb-d5dfaee44020.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-03-03T22:06:29Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.3
+          },
+          "progress": {
+            "current": null,
+            "target": 20,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "Pilgrimage: Adept",
+          "detail": "Visit fifty monuments.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/ae34c00a-dcf9-44e7-9482-1c7ff7f86cea.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-03-16T02:10:49Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.9
+          },
+          "progress": {
+            "current": null,
+            "target": 50,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Explorer: Seeker",
+          "detail": "Visit ten points of interest.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/d7157455-a544-4f04-9d35-37e6717a7606.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-01-12T23:28:59Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.9
+          },
+          "progress": {
+            "current": null,
+            "target": 10,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Explorer: Pathfinder",
+          "detail": "Visit fifty points of interest.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/32752089-edb6-46df-9da8-2ce4e715999a.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-03-03T19:17:02Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.7
+          },
+          "progress": {
+            "current": null,
+            "target": 50,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "Explorer: Trailblazer",
+          "detail": "Visit one hundred points of interest.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/9a09ad6a-f2e9-4e02-bb18-f549e289a109.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-03-09T01:06:20Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Unlocked Potential",
+          "detail": "Spend mana to learn a spell for the first time.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/575986ff-4f92-4b57-8c87-003ad3e9b5d6.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-12-25T04:36:04Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 76.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Realized Potential",
+          "detail": "Learn all the spells that can possibly be learned.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/4118abcc-0f0e-4ade-8828-e4e3e9c4551f.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-03-08T19:09:47Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Call of the Fount: Baptized",
+          "detail": "Acquire magical powers for the first time at a Fount of Blessing.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/7566767e-c992-4896-8c41-b9b1b1ec0706.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-01-11T17:57:53Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 56.5
+          },
+          "progress": {
+            "current": null,
+            "target": 1,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "Call of the Fount: Beatified",
+          "detail": "Acquire the magical powers available from all the Founts of Blessing.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/488a6801-8fdc-44a5-b3cf-56276931904f.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-03-08T19:10:53Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.3
+          },
+          "progress": {
+            "current": null,
+            "target": 12,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "Paragon",
+          "detail": "Learn every spell.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/8b290dd8-b415-4da6-b96b-04ffd53e6023.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-03-08T19:10:30Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Tinkerer",
+          "detail": "Craft an item for the first time.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/d1e700bc-d565-4873-88c2-fc9660558d78.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-01-11T17:34:51Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 57.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Craftsperson",
+          "detail": "Craft a healing item and two of Frey's original pieces of equipment.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/a53d3773-9d79-407e-8682-0267720af478.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-03-10T00:52:28Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "silver",
+          "name": "Kit and Caboodle",
+          "detail": "Acquire every piece of equipment (except those only obtainable via sub-quests).",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/d85a3ec3-59d4-43ea-82c6-741b11ecab19.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-03-16T03:54:59Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Hop, Step, Jump",
+          "detail": "Perform five Shimmies in a row.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/46a16499-13fe-4265-9c5a-197f4f6757af.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-03-03T20:10:29Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Hell of a Run",
+          "detail": "Perform magic parkour for twenty seconds continuously.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/5d689343-d415-42ed-9a2f-f70e4c86798f.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-01-12T15:38:11Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Endless Runner",
+          "detail": "Travel a total of 100 km (62 mi) using magic parkour.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/5c1b97e1-2787-4ba3-a718-ed3132cba386.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-03-03T13:15:27Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.2
+          },
+          "progress": {
+            "current": null,
+            "target": 100,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "I Can Fly!",
+          "detail": "Use Float to stay airborne for ten seconds.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/a8a7ea79-4da2-4959-9ea7-e00bbf7d96b1.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-03-10T00:25:55Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Leapfrogger",
+          "detail": "Jump over enemies a total of ten times.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/8dacbad1-00d6-45f5-8919-d54b84a559cb.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-01-14T01:38:01Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.7
+          },
+          "progress": {
+            "current": null,
+            "target": 10,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Tit for Tat",
+          "detail": "Perform ten precision counters.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/d2370027-58c0-4730-a664-2a41fd9fb168.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-09-13T22:45:59Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": 10,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "No Mercy",
+          "detail": "Perform thirty Killer Blows.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/ae1c271a-24eb-485a-b2ff-59a46c74b47f.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-03-04T01:22:27Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.3
+          },
+          "progress": {
+            "current": null,
+            "target": 30,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Knock 'Em Dead",
+          "detail": "Finish three or more enemies with a single blast of Surge Magic.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/fc1c969b-38af-4db5-8c23-64fb5c0a9778.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-01-11T17:53:17Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Help Me Out Here",
+          "detail": "Use the Disperse spell three times in a single battle.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/38cae5cf-7eb2-42a2-80f7-6f9d19eb1436.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-01-11T19:13:24Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Wildfire",
+          "detail": "Defeat an enemy bound by the Tangled status effect with Sila's magic.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/80d8c2b2-87b5-4ee0-b33e-01d814e3f046.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-03-10T00:27:06Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Shocker",
+          "detail": "Electrocute three enemies at once.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/204bfd89-ff60-457d-8b46-b9fdce2a4efa.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-03-07T00:29:39Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "From Every Angle",
+          "detail": "Use all four types of Tanta magic in a single battle.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/1cdebe50-75cd-4bac-a726-d70bcc6116de.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-03-04T04:26:32Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Through the Eyes of Another: Empath",
+          "detail": "Complete your first flashback challenge at a Monument to Wisdom.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/e8362f6a-2a64-4468-bb22-4a3ff91e0924.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-01-12T23:23:40Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.8
+          },
+          "progress": {
+            "current": null,
+            "target": 1,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Through the Eyes of Another: Seer",
+          "detail": "Complete flashback challenges at ten Monuments to Wisdom.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/702c283a-39da-463b-9f1c-9735d4f1c8ba.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-03-09T00:19:50Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": 10,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "silver",
+          "name": "Through the Eyes of Another: Visionary",
+          "detail": "Complete all the flashback challenges at the Monuments to Wisdom.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/beab3fda-47d7-4ac3-b93e-65b3b858fcfe.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-03-16T03:14:10Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.5
+          },
+          "progress": {
+            "current": null,
+            "target": 20,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "Cat Person",
+          "detail": "Befriend all the Tantas' familiars.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/a21e3139-526e-428b-b5d7-c6064bde403b.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-03-16T03:38:58Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": 20,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "Happy Snapper",
+          "detail": "Show pictures taken at all the photo spots to the children.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/745e797a-6607-46dd-8b86-a3a4f2e9f6e1.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-03-16T03:53:53Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.7
+          },
+          "progress": {
+            "current": null,
+            "target": 50,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "Above and Beyond",
+          "detail": "Upgrade all your spells.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/5043231c-c8cb-412e-ad7d-74b213e6af62.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-09-13T22:31:03Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": 105,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "gold",
+          "name": "Abominizer",
+          "detail": "Defeat all four abominations.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/cccd5897-b12a-4935-88cb-ebc28e4117c7.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-03-16T02:18:53Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "gold",
+          "name": "Archivist",
+          "detail": "Unlock 80% of the Archive.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/c3d31066-db05-48e6-87a0-e8290938e003.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-03-09T20:13:24Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": 464,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "Barely There",
+          "detail": "Hide for ten whole seconds—so long that people will forget you were there.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/1cee9f71-b10b-47be-8d95-f52d25429ab4.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-09-13T22:48:34Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "In Tanta We Trust",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/da59dde1-a681-4646-927d-21ae1aba82a1.png",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 5,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 3,
+        "silver": 5,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 54,
+          "type": "bronze",
+          "name": "Birthmark",
+          "detail": "Escape to the surface.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/3b4bbad1-1572-4a6d-9005-8e22cde8e9d6.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-03-16T19:36:13Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "A Glimmer of Gold",
+          "detail": "Learn the truth.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/7b71a2d2-3dc5-4f2e-a03b-2a3b7559d6fd.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-09-13T17:48:19Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "Harbinger",
+          "detail": "Witness the beginning of the end.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/6b60188f-42be-4f80-9374-fdb9dfce8720.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-09-13T18:32:49Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "silver",
+          "name": "Dearly Departed",
+          "detail": "Collect every talisman.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/00463dd1-4583-4f3a-81b7-84b84f90dd4e.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-09-13T17:20:40Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": 4,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "silver",
+          "name": "Unbridled Potential",
+          "detail": "Learn and enhance every spell possible.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/44f176cf-1d49-49bd-b74c-33104a91db14.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-09-13T17:58:53Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 59,
+          "type": "silver",
+          "name": "Ultimate Badass",
+          "detail": "Defeat 300 Rheddig soldiers.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/368639e1-17b5-4f27-804a-7cd1b870076f.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-09-13T17:53:02Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": 300,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "silver",
+          "name": "All-Knowing",
+          "detail": "Unlock every Archive entry.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/948c9fde-f360-49e3-aa32-c64a1bd5a3da.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-09-13T18:06:19Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": 34,
+            "rate": null
+          }
+        },
+        {
+          "id": 61,
+          "type": "silver",
+          "name": "Unwavering",
+          "detail": "See the title screen after completing the game.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21656_00/4299ee09-747e-4fcd-ba07-2813956c6e9e.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2025-09-13T18:33:18Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

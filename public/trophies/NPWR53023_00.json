@@ -1,0 +1,3422 @@
+{
+  "generatedAt": "2026-12-15T00:58:10.132Z",
+  "npCommunicationId": "NPWR53023_00",
+  "npServiceName": "trophy2",
+  "titleName": "Vampire Crawlers",
+  "platform": "PS5",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/a6f13877-c928-4cac-b47a-ebaff765f1a8.png",
+  "definedTrophies": {
+    "bronze": 161,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 36,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Vampire Crawlers",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/a6f13877-c928-4cac-b47a-ebaff765f1a8.png",
+      "definedTrophies": {
+        "bronze": 70,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 12,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Legendary Crawler",
+          "detail": "They said there would be vampires.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/88f97664-1b1f-4b68-b23b-0cb61ce87bd0.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Antonio",
+          "detail": "Rescued Antonio in the average Italian countryside.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/43c02162-18bc-408b-995a-1d480edbc030.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T17:19:50Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 95.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "The Inn",
+          "detail": "Crawler Selection Unlocked.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/771c0dd9-851b-474b-ad0d-e25b4a06aaa4.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T17:40:59Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 87.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Discover Bloody Tear",
+          "detail": "Evolve Whip.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/ea6083de-91b0-4fbc-b292-991e971e645b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Power Ups Shop",
+          "detail": "Collect 250 coins.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/d1dd3880-c723-4a00-a50f-5e252cde768f.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T17:40:59Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 86.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Pasqualina",
+          "detail": "Reach Level 20 with Imelda Belpaese in Inlaid Library.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/e209eca8-f8fb-4baa-9c55-f4f1de578bda.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 56
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Runetracer",
+          "detail": "Reach a high Level with Pasqualina Belpaese.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/ae7361ca-7de3-4493-bf3b-949c03093aa1.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 50.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Discover NO FUTURE",
+          "detail": "Evolve Runetracer.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/769f9ce0-e937-4523-858c-beafcf34ffd1.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Gennaro",
+          "detail": "Defeat the Mantichana in Mad Forest.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/3fd20309-7573-40a2-9ebf-86f1521e6f36.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T17:40:59Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 73.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Discover Thousand Edge",
+          "detail": "Evolve Knife.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/e567eefc-3cfe-4fd8-82fd-e7f443b9feb6.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 62
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Arca",
+          "detail": "Play Fire Wand cards lots of times.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/a70e56a3-fcc9-42ff-8e2b-ae8746561702.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T18:59:44Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 59.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Fire Wand",
+          "detail": "Destroy 20 light sources.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/3f7a0f0d-49e5-412e-b34d-4238bda2f24a.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T18:04:22Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 76
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Discover Hellfire",
+          "detail": "Evolve Fire Wand.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/d3f1064d-12d6-489c-a6ef-b10c28fea0c3.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T18:59:44Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 67.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Mana Syphon",
+          "detail": "Gain lots and lots of Mana in a turn.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/14d961f8-06cd-4d47-b058-0637ef8570e2.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 61.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Discover Holy Wand",
+          "detail": "Evolve Magic Wand.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/0c02da4f-ee85-4d5c-a1d9-0a71cda9e511.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T18:04:22Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 74.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Sharp Mind",
+          "detail": "Play lots of purple cards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/82087e22-03a6-4ef8-8abf-2834f1175f52.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T18:26:57Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 67.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Garlic",
+          "detail": "Pick up 5 Floor Chickens.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/36fc38a2-67cc-420f-a998-5fe15ec874fe.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T18:26:57Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 72.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Discover Soul Eater",
+          "detail": "Evolve Garlic.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/728db9e0-9f02-43b4-a839-209379698ba3.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Peachone",
+          "detail": "Reach Level 25.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/5b8b4a00-cb55-4a95-b994-dfbdaefb789b.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T18:26:57Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 66.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Ebony Wings",
+          "detail": "Play Peachone card once.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/10b3974f-90ba-40f9-be79-e4cf2f3047cd.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T18:59:44Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 62.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Discover Vandalier",
+          "detail": "Unite Peachone and Ebony Wings.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/e5b57ff3-e110-4863-ae3a-caa2c10dfc46.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Dommario",
+          "detail": "Collect lots and lots of coins.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/9c410251-49cd-4a28-a1e3-a014f77f82c0.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 66.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Discover Unholy Vespers",
+          "detail": "Evolve King Bible.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/e6ae2ffa-5e6d-436e-98e0-97f917560590.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 52.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Lama",
+          "detail": "Complete a dungeon with 10% Curse or more.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/6c1209b9-68fa-404e-beeb-97137cecd3f6.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Discover Death Spiral",
+          "detail": "Evolve Axe.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/750751cd-012f-485c-af9f-24f9d12a475e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 59.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Over The Top",
+          "detail": "Play lots of Crawler cards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/ee6027fa-876f-45f7-a8b3-4c73305904a8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 64.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Ramba",
+          "detail": "Defeat the Milk Elemental.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/bd4eec66-2dda-47fd-ba8e-41a9a7ae365c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Carréllo",
+          "detail": "Destroy lots of Mine Carts.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/32669404-a902-425f-b820-120eeeeda696.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Porta",
+          "detail": "Play lots of Lightning Ring cards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/f63c8ee8-d67a-4e73-ae50-ba7efc012a80.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Lightning Ring",
+          "detail": "Defeat many enemies.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/547d3c49-79f3-4eec-aadb-bf62785059dc.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 63.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Discover Thunder Loop",
+          "detail": "Evolve Lightning Ring.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/6ad17d5e-196e-4ecd-b02d-906f154bc441.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Make a Scene",
+          "detail": "Activate lots and lots of Crawler trigger abilities.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/bf50bd1b-ba8b-4956-98ac-408eb2f97265.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 52.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Mortaccio",
+          "detail": "Defeat many Skeletons.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/eea9bfee-1603-4d50-9c2c-c7d7d6a4c873.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Bone",
+          "detail": "Reach a high Level with Mortaccio.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/ff855d76-51b3-4c7b-ba3d-4e6272bc20e8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Pugnala",
+          "detail": "Find the Coffin in Berserk Wood.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/3ac10f1f-913b-48a1-a683-7b5f8bcc5753.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 59.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Eight The Sparrow",
+          "detail": "Reach a high Level with Pugnala Provola.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/62c221b9-1e95-4f31-b590-dabfa9995e6c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Phiera Der Tuphello",
+          "detail": "Reach a very high Level with Pugnala Provola.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/72b0f565-5dcd-4754-9ed9-a242ffb441b6.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Discover Phieraggi",
+          "detail": "Unite Eight The Sparrow and Phiera Der Tuphello.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/c821fbed-f02f-4e12-bfd1-e13170346464.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "And Another",
+          "detail": "Play lots of Free-to-Play cards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/732eb9f3-5940-40c6-995e-d89931c63038.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Cavallo",
+          "detail": "Defeat many Lion Heads.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/e38463b6-3681-41b1-964e-dab6efa8c9a7.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 58.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Cherry Bomb",
+          "detail": "Reach Level 15 with Yatta Cavallo.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/0d138716-c105-4fbd-9096-61ffa51b81d3.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Giovanna",
+          "detail": "Find the Coffin in the Library Sanctum.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/d81cb803-de2c-4fb2-a1fc-1afb90328c52.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 54.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Gatti Amari",
+          "detail": "Reach a high Level with Giovanna Grana.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/8e0c6e40-30b9-4ccc-8357-942b5364fb04.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Discover Vicious Hunger",
+          "detail": "Evolve Gatti Amari.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/651fc767-1993-4f2c-a020-9d233825dc61.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Swollen Fist",
+          "detail": "Reach 40 Deck size.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/0f92caff-0584-4ca8-909f-bbfdf4a4ca72.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Krochi",
+          "detail": "Defeat many, many enemies.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/ac16f649-ebe4-4323-adbe-5b2fee3d63b3.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Cross",
+          "detail": "Find and play a Rosary card.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/66f07469-ae96-4c63-8883-d54a860bc1d3.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 62.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Discover Heaven Sword",
+          "detail": "Evolve Cross.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/eb59c78c-5de4-47a5-b693-5f2897d7632f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "Your Shield My Liege",
+          "detail": "Gain 2,000 Armor.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/fe78c6aa-065e-462f-8a87-5392f48cd000.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 57.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "Clerici",
+          "detail": "Recover lots and lots of HP.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/209c1d80-8fa0-4b05-8ce8-28610eddaef3.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "Discover La Borra",
+          "detail": "Evolve Santa Water.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/4b161c04-3c52-4f65-a3ac-5a1f180fd54e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 59
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "Unlock Gallo Tower",
+          "detail": "Complete Weeny Bridge.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/a72c3285-979a-468a-b8cb-55d4fb9c1276.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "O'Sole",
+          "detail": "Defeat many Dragon Shrimps.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/7f9a5d64-697c-4904-b24e-f13cca47a25e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "Celestial Dusting",
+          "detail": "Reach a high Level with O'Sole Meeo.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/e0c6c98f-c1b5-4d9e-8601-d0ab175195bf.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "bronze",
+          "name": "Concetta",
+          "detail": "Find the Coffin in Gallo Tower.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/95aa3f86-5599-4265-922a-9ddf09d6c956.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "Shadow Pinion",
+          "detail": "Reach Level 15 with Concetta Caciotta.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/4254dd3e-96df-488e-9750-ea8426ab10d3.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "Wings",
+          "detail": "Reach Level 40.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/949a28d3-c8cb-47af-a21f-0500e591f4dc.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "bronze",
+          "name": "Discover Valkyrie Turner",
+          "detail": "Evolve Shadow Pinion.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/7031e3a0-13db-4f57-a101-b60dc9861556.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "bronze",
+          "name": "Gallo",
+          "detail": "Defeat Gallo.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/c01ab0a1-ee37-43bb-91c0-c385985a3aa3.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 59,
+          "type": "bronze",
+          "name": "Clock Lancet",
+          "detail": "Find and play an Orologion card.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/5bf14745-1261-46ba-9100-7a626b4e1ff9.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 61.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "bronze",
+          "name": "Christine",
+          "detail": "Find and play the Pentagram card.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/cc40d5c6-4e39-42bb-a46f-ed37ea6c7a52.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 61,
+          "type": "bronze",
+          "name": "Pentagram",
+          "detail": "Reach Level 35.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/d49aed42-ee8e-4698-829e-ab3d770076cc.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 52.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "bronze",
+          "name": "Discover Gorgeous Moon",
+          "detail": "Evolve Pentagram.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/102eb1a7-5d8b-4860-b989-985b8686d93f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 63,
+          "type": "bronze",
+          "name": "Chain Link",
+          "detail": "Reach 12 Combo or above.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/2f8fce63-a89d-4a71-9cb0-145d20d41d82.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 64,
+          "type": "bronze",
+          "name": "Poppea",
+          "detail": "Find the Coffin in Milk Factory.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/166a4f6b-2128-4986-bdf1-87500161e16a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 65,
+          "type": "bronze",
+          "name": "Song of Mana",
+          "detail": "Reach a high Level with Poppea Pecorina.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/42392a84-0bb4-430a-b093-08149d7cc89c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 66,
+          "type": "bronze",
+          "name": "Discover Mannajja",
+          "detail": "Evolve Song of Mana.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/fa3070a5-2c31-49be-9895-8787608a9b33.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 67,
+          "type": "bronze",
+          "name": "Jester's Hat",
+          "detail": "Play lots of Wild cards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/e4535417-b77d-4926-afa1-e0d2f29974da.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 68,
+          "type": "bronze",
+          "name": "Bracelet",
+          "detail": "Reach a very very very high Combo.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/cf3eccf2-2ccd-4db1-a497-abd1823d5f36.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 69,
+          "type": "bronze",
+          "name": "Ovenkilt",
+          "detail": "Find the Ovenkilt Relic.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/9091ebc5-4870-4552-ba05-0e7e5a94e2c6.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 70,
+          "type": "bronze",
+          "name": "Wild Buff",
+          "detail": "Play lots and lots of cards picked up from light sources.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/eb57df4b-095a-406a-b221-911ea43494f6.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Gem Pack 1",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/a6f13877-c928-4cac-b47a-ebaff765f1a8.png",
+      "definedTrophies": {
+        "bronze": 13,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 4,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 71,
+          "type": "bronze",
+          "name": "Nduja Gem",
+          "detail": "Defeat Nesufritto.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/5bc2ec4e-292d-422f-9289-e6638e1cd106.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 69.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 72,
+          "type": "bronze",
+          "name": "Mana Rebate Gem",
+          "detail": "Gain lots and lots and lots of Mana in a turn.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/afedfd6d-cf47-439a-a248-2fd803b81e7b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 61.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 73,
+          "type": "bronze",
+          "name": "Blue Trigger Gem",
+          "detail": "Play lots of blue cards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/124c210f-b19f-454e-8e17-be47fb667aee.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T18:59:44Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 66.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 74,
+          "type": "bronze",
+          "name": "Bombard Gem",
+          "detail": "Play lots of Cherry Bomb cards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/06233804-2d44-4ead-b3b5-1420f65a422e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 75,
+          "type": "bronze",
+          "name": "Growth Gem",
+          "detail": "Play Crown cards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/6e54d7f8-ee62-422e-b84a-534609340f7f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 62.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 76,
+          "type": "bronze",
+          "name": "Calcium Gem",
+          "detail": "Play lots of Bone cards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/e03389e2-dccc-42aa-a501-faf19bbf5ca7.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 77,
+          "type": "bronze",
+          "name": "Countdown Gem",
+          "detail": "Play lots of Empty Tome cards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/48f7ad27-07dd-4f86-9414-62afa6b0f493.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 61.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 78,
+          "type": "bronze",
+          "name": "Copy Gem",
+          "detail": "Play lots and lots of cards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/6264c22a-294f-4116-b0a2-f6648f4276d1.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T18:26:57Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 71
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 79,
+          "type": "bronze",
+          "name": "Decimate Gem",
+          "detail": "Deal lots and lots of damage.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/863560e9-318c-4210-bc02-06a26fb27fc4.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 58.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 80,
+          "type": "bronze",
+          "name": "Destroy Gem",
+          "detail": "Play lots of cards picked up from light sources.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/a2858fec-cdf4-4375-80ab-6576f6b1eb99.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 81,
+          "type": "bronze",
+          "name": "Easy Combo Gem",
+          "detail": "Reach 5 Combo or above.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/c00ec803-c14c-4d5c-b84f-364ed00339b9.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T18:26:57Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 67.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 82,
+          "type": "bronze",
+          "name": "Refund Gem",
+          "detail": "Gain lots of Mana in a turn.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/f621c3cb-6d42-4532-9f11-ee0a4707f796.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T18:50:00Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 83,
+          "type": "bronze",
+          "name": "Mild Gem",
+          "detail": "Complete Gallo Tower with Gallo.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/cf73032a-2605-4163-93cb-177b36950b9c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "Gem Pack 2",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/a6f13877-c928-4cac-b47a-ebaff765f1a8.png",
+      "definedTrophies": {
+        "bronze": 13,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 84,
+          "type": "bronze",
+          "name": "Drain Gem",
+          "detail": "Heal lots of HP.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/56138d8f-c57a-4546-8fa2-239299146854.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 85,
+          "type": "bronze",
+          "name": "Duration Gem",
+          "detail": "Play Spellbinder cards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/1f519656-3002-46f8-93ba-9dbe6fba93a9.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 57.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 86,
+          "type": "bronze",
+          "name": "Free To Play Gem",
+          "detail": "Play lots and lots of Free-to-Play cards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/c8dfe67b-cd7b-4f51-a348-d84d13663b9b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 87,
+          "type": "bronze",
+          "name": "Freeze Gem",
+          "detail": "Play Clock Lancet card.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/bf32e3c9-05c5-4b39-ad49-50d4ae57fe04.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 88,
+          "type": "bronze",
+          "name": "Restore Health Gem",
+          "detail": "Play lots of Pummarola cards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/b6b1d5c8-8f0b-4de4-a2b4-8062d7a7e59f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 89,
+          "type": "bronze",
+          "name": "Coin Count Gem",
+          "detail": "Collect a vast fortune of coins.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/9323985a-17de-4ba4-b61d-6e829bb8a932.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 90,
+          "type": "bronze",
+          "name": "Luck Gem",
+          "detail": "Play Clover cards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/fe2991c9-9919-405c-af0c-e305d5e4a31f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 58
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 91,
+          "type": "bronze",
+          "name": "Magic Hat Gem",
+          "detail": "Play lots of Peachone cards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/cd68ae52-164f-4ce0-bf14-fcd04d574fd3.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 92,
+          "type": "bronze",
+          "name": "Magnetic Gem",
+          "detail": "Play lots and lots and lots of cards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/3f409610-8ad3-4460-9008-d30de73ae301.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 66.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 93,
+          "type": "bronze",
+          "name": "Mana Cost Gems",
+          "detail": "Collect lots of Mana Orbs.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/3eb1d956-bc81-4ef3-8a5d-5c2bd3756099.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 63.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 94,
+          "type": "bronze",
+          "name": "Mana Cost Gems 2",
+          "detail": "Collect lots and lots of Mana Orbs.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/2409d9f8-e644-404a-b1ba-6b440e60581b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 95,
+          "type": "bronze",
+          "name": "Midas Gem",
+          "detail": "Collect lots and lots and lots of coins.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/5abf4b2d-a7a1-403f-814a-297111964465.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 96,
+          "type": "bronze",
+          "name": "Remote Gem",
+          "detail": "Destroy lots and lots of Mine Carts.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/a47d8723-de4f-450c-804d-232a610911d7.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "name": "Gem Pack 3",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/a6f13877-c928-4cac-b47a-ebaff765f1a8.png",
+      "definedTrophies": {
+        "bronze": 13,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 6,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 97,
+          "type": "bronze",
+          "name": "Purple Trigger Gem",
+          "detail": "Play lots and lots of purple cards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/fd0c64a5-cbc4-40a5-9a73-bdaeaf17c0bf.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 63.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 98,
+          "type": "bronze",
+          "name": "Red Trigger Gem",
+          "detail": "Play lots of red cards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/fae54c54-a17e-4e6d-9149-d901db08001d.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T18:26:57Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 72.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 99,
+          "type": "bronze",
+          "name": "Retain Gem",
+          "detail": "Have 7 cards in a Hand.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/c566ef6d-df7a-4dca-a18d-a4219c1fbcfe.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 67.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 100,
+          "type": "bronze",
+          "name": "Return Gem",
+          "detail": "Play lots of cards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/20dce14c-e366-48c5-b439-8fd7c87e1e68.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T18:04:22Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 81
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 101,
+          "type": "bronze",
+          "name": "Reverse Combo Gem",
+          "detail": "Reach a high Combo.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/17809ba8-aff1-4713-b1ca-5f963c0b034c.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T18:26:57Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 59.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 102,
+          "type": "bronze",
+          "name": "Armor Strike Gem",
+          "detail": "Gain lots of Armor in a turn.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/5623aa0a-8b58-4225-ad8c-81924c4abd85.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T18:11:22Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 67.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 103,
+          "type": "bronze",
+          "name": "Recycle Gem",
+          "detail": "Have 8 cards in a Hand.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/946ed875-f4af-4e92-ac87-459a910e18fd.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 64.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 104,
+          "type": "bronze",
+          "name": "Mug Gem",
+          "detail": "Collect lots of coins.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/384a8e7e-0165-44dc-92f8-878c80365dda.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T18:59:44Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 68.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 105,
+          "type": "bronze",
+          "name": "Quick Draw Gem",
+          "detail": "Reach 30 Deck size.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/1b7dc3a9-c04e-47d0-bae8-2acd7405de81.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 50
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 106,
+          "type": "bronze",
+          "name": "Coin Card Gem",
+          "detail": "Find and play lots of Big Coin Bag cards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/5899f487-b32e-447d-9d74-83e5be7b8d1d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 107,
+          "type": "bronze",
+          "name": "Triple Damage Gem",
+          "detail": "Deal lots of damage.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/5cd8602a-5ffe-4fdf-a753-1735aa052695.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 61
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 108,
+          "type": "bronze",
+          "name": "Wild Gem",
+          "detail": "Play lots and lots of Wild cards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/ea163a97-cfdf-4acb-947a-b7f4e64f030e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 109,
+          "type": "bronze",
+          "name": "Yellow Trigger Gem",
+          "detail": "Play lots of yellow cards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/ebd2c169-0048-4c0b-a647-b29c764a5d1a.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T18:26:57Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 68.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "name": "Gem Pack 4",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/a6f13877-c928-4cac-b47a-ebaff765f1a8.png",
+      "definedTrophies": {
+        "bronze": 13,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 110,
+          "type": "bronze",
+          "name": "Poe",
+          "detail": "Play Garlic cards lots of times.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/27ed25d8-14bb-47b7-aff6-b9e2b79c125a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 67.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 111,
+          "type": "bronze",
+          "name": "Friendship Amulet",
+          "detail": "Reach a very high Combo.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/102452cc-87cc-460b-8ced-39c5a2a912dd.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 112,
+          "type": "bronze",
+          "name": "Parm Aegis",
+          "detail": "Reach a very very high Combo.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/56e4c28f-f5fb-4f28-94f9-2f948c98be9a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 113,
+          "type": "bronze",
+          "name": "Fireproof Gem",
+          "detail": "Complete Curd Refinery.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/54a52146-f7e0-47c0-9bfc-151fd66710d8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 114,
+          "type": "bronze",
+          "name": "Crawler Caller Gem",
+          "detail": "Complete Library Sanctum.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/c97276db-15eb-4ddc-ada8-e48a192cb5c6.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 115,
+          "type": "bronze",
+          "name": "Yin Yang Gem",
+          "detail": "Complete Berserk Wood",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/01743b03-a3ca-406d-8524-928a385c9055.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 56.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 116,
+          "type": "bronze",
+          "name": "Echo Gem",
+          "detail": "Play lots and lots and lots and lots of cards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/891feab5-fb4c-4ac1-ac3c-6679600d28f3.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 63
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 117,
+          "type": "bronze",
+          "name": "Leader Gem",
+          "detail": "Deal lots and lots and lots of damage.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/c0f75ec8-a207-4945-b73d-5cff5bfcced8.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T18:59:44Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 69.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 118,
+          "type": "bronze",
+          "name": "Rainbow Gem",
+          "detail": "Activate lots of Crawler trigger abilities.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/9f334d86-3bf7-4459-af5d-0bd3c35ea976.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 64.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 119,
+          "type": "bronze",
+          "name": "Kill Count Gem",
+          "detail": "Defeat many, many, many enemies.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/06d4757b-e68d-4dfa-b51a-4ec4da6cdfec.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 120,
+          "type": "bronze",
+          "name": "Uncrackable Gem",
+          "detail": "Defeat The Trickster.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/57e0b3c3-123e-4965-8482-ebff01b0c2a4.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 121,
+          "type": "bronze",
+          "name": "Mana X Damage Gem",
+          "detail": "Play lots and lots and lots of purple cards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/b4ec15c9-eaa7-44d0-8e89-c590ab7b4262.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 122,
+          "type": "bronze",
+          "name": "Greed Gem",
+          "detail": "Play Stone Mask cards 10 times.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/b1629cab-f597-4e9e-bbee-2ab95e650232.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 50.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "005",
+      "name": "Levels",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/a6f13877-c928-4cac-b47a-ebaff765f1a8.png",
+      "definedTrophies": {
+        "bronze": 13,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 123,
+          "type": "bronze",
+          "name": "Unlock Inlaid Library",
+          "detail": "Reach Level 10 in Mad Forest.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/ba0c6e1b-22bd-40c4-a446-7926c65ed753.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T17:40:59Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 86.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 124,
+          "type": "bronze",
+          "name": "Unlock Furious Forest",
+          "detail": "Complete Mad Forest.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/b59edae1-e758-4607-a1a1-14b4f833c58b.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T17:40:59Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 73.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 125,
+          "type": "bronze",
+          "name": "Unlock Library West Wing",
+          "detail": "Complete Inlaid Library.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/541a4388-305e-4847-b174-1b357890e115.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 67.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 126,
+          "type": "bronze",
+          "name": "Unlock Teeny Bridge",
+          "detail": "Reach Level 15 in Inlaid Library.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/9b328af8-8b3f-47e7-ada2-b5236f439d2a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 73.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 127,
+          "type": "bronze",
+          "name": "Unlock Dairy Plant",
+          "detail": "Complete Teeny Bridge.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/228d5889-0b7c-4c89-b948-db46e102f8af.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 59
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 128,
+          "type": "bronze",
+          "name": "Berserk Wood",
+          "detail": "Complete Furious Forest.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/5309cab2-929c-4917-9197-aade520f6669.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T18:59:44Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 62.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 129,
+          "type": "bronze",
+          "name": "Unlock Library Sanctum",
+          "detail": "Complete Library West Wing.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/67b719c9-dd85-4fca-a4b4-6ba3bddd60bd.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 58.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 130,
+          "type": "bronze",
+          "name": "Unlock Milk Factory",
+          "detail": "Complete Dairy Plant.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/1768d14a-a83d-4638-8337-906038f99487.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 52.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 131,
+          "type": "bronze",
+          "name": "Unlock Weeny Bridge",
+          "detail": "Reach Level 15 in Dairy Plant.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/e8c8759e-f381-42c6-a3c6-ae401c60ea57.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 54.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 132,
+          "type": "bronze",
+          "name": "Unlock Meany Bridge",
+          "detail": "Defeat the Giant Enemy Crab in Gallo Tower.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/a1d69dc5-7150-4b08-a1e4-3b512532e831.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 133,
+          "type": "bronze",
+          "name": "Unlock Curd Refinery",
+          "detail": "Complete Milk Factory.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/e8b458cf-3b1a-4781-829a-9f9c47da624a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 134,
+          "type": "bronze",
+          "name": "Unlock Cappella Magna",
+          "detail": "Complete Meany Bridge.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/e56072a3-c6d4-48bd-9148-a2dbd890a9ea.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 135,
+          "type": "bronze",
+          "name": "Unlock Cappella Ultima",
+          "detail": "Complete Cappella Magna.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/c7cb0de1-4c21-4a00-8cdd-93df99e33c72.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "006",
+      "name": "Passives",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/a6f13877-c928-4cac-b47a-ebaff765f1a8.png",
+      "definedTrophies": {
+        "bronze": 13,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 6,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 136,
+          "type": "bronze",
+          "name": "Hollow Heart",
+          "detail": "Reach Level 10.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/93bfc4ac-e87c-4777-83b2-4a806f17e564.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T17:40:59Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 86.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 137,
+          "type": "bronze",
+          "name": "Crown",
+          "detail": "Reach Level 15.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/e408f377-3fb3-432f-a025-9a2373f12f63.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T18:04:22Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 76.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 138,
+          "type": "bronze",
+          "name": "Spellbinder",
+          "detail": "Play Runetracer cards 10 times.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/cc9a39bd-96f2-40fd-9cbc-7416b5184ae7.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 50.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 139,
+          "type": "bronze",
+          "name": "Stone Mask",
+          "detail": "Find and play a Stone Mask.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/8c733563-ff02-4864-b52e-2d243889b2b1.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 71.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 140,
+          "type": "bronze",
+          "name": "Bracer",
+          "detail": "Play King Bible cards 99 times.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/6e24353f-c1bf-4aed-8eeb-54b7fc3a34d1.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 73.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 141,
+          "type": "bronze",
+          "name": "Empty Tome",
+          "detail": "Collect 2 Mana Orbs.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/c1743a1a-f15f-4d4b-a165-2626f7e1d818.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T17:40:59Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 86.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 142,
+          "type": "bronze",
+          "name": "Pummarola",
+          "detail": "Reach Level 10 with Gennaro Belpaese.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/8e4370e0-9a87-4ec0-95fc-b088d23e1d1a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 59.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 143,
+          "type": "bronze",
+          "name": "Attractorb",
+          "detail": "Find and play Vacuum cards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/b1a83cbd-27fc-423a-8103-1adaf944e4a5.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T18:59:44Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 67.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 144,
+          "type": "bronze",
+          "name": "Skull O'Maniac",
+          "detail": "Reach Level 30 with Lama Ladonna.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/242db807-c809-4d6e-a3f5-9191d6128e3f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 145,
+          "type": "bronze",
+          "name": "Duplicator",
+          "detail": "Play Magic Wand cards lots of times.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/54c4ca59-ba11-4ac0-8e03-8cad57c84393.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T18:04:22Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 81
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 146,
+          "type": "bronze",
+          "name": "Tirajisú",
+          "detail": "Reach Level 20 with Krochi Freetto.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/09925d9a-56ec-4589-84c9-bca765ec5df5.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 147,
+          "type": "bronze",
+          "name": "Clover",
+          "detail": "Find and play Little Clover cards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/d26d0391-9bce-44d9-bb31-1e6d93c0b570.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T18:59:44Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 68.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 148,
+          "type": "bronze",
+          "name": "Candelabrador",
+          "detail": "Play 3 Santa Water cards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/de9595c6-4539-4b42-8df6-44faed318507.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 68.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "007",
+      "name": "Relics",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/a6f13877-c928-4cac-b47a-ebaff765f1a8.png",
+      "definedTrophies": {
+        "bronze": 13,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 4,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 149,
+          "type": "bronze",
+          "name": "Combo Stack",
+          "detail": "Found these Pancakes in the Tutorial.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/c5d4292f-4f55-40e1-b513-691e6bcce4dc.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T17:16:38Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 97.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 150,
+          "type": "bronze",
+          "name": "Gem Hammer",
+          "detail": "Find the Gem Hammer Relic.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/fe3720f7-bfeb-43a3-a963-dd306925602b.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T17:25:36Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 151,
+          "type": "bronze",
+          "name": "Guiding Light",
+          "detail": "Find the Guiding Light Relic.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/c84ae519-8f23-4dcc-a661-d2b5380f307a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 76.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 152,
+          "type": "bronze",
+          "name": "Polentír",
+          "detail": "Find the Polentír Relic.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/efc6563b-4243-415f-985b-19fa816c1a15.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T18:09:03Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 68.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 153,
+          "type": "bronze",
+          "name": "Relic Museum",
+          "detail": "Play two dungeons.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/8a30ad9a-5c4c-40c0-89c1-839604a13c50.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-04-21T18:04:22Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 78.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 154,
+          "type": "bronze",
+          "name": "Grim Grimoire",
+          "detail": "Find the Grim Grimoire Relic.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/33c899cd-79a2-4199-b7cc-c59ed07e7332.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 63.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 155,
+          "type": "bronze",
+          "name": "Overkill",
+          "detail": "Find the Overkill Relic.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/80b38497-e951-4b83-812c-26f313a2fa4c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 60.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 156,
+          "type": "bronze",
+          "name": "Stardust Anvil",
+          "detail": "Find the Stardust Anvil Relic.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/6503c197-030b-4424-8d09-4ba3ecde420c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 64.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 157,
+          "type": "bronze",
+          "name": "Randomazzo",
+          "detail": "Find the Randomazzo Relic.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/4969b18c-9530-499f-91ca-8250f9b46fbe.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 158,
+          "type": "bronze",
+          "name": "Bomba Infernale",
+          "detail": "Find the Bomba Infernale Relic.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/89a65ad3-e77c-417d-a75b-113e56f46072.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 54.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 159,
+          "type": "bronze",
+          "name": "Lapidary Loupe",
+          "detail": "Find the Lapidary Loupe Relic.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/6b5827d3-4005-4e7f-9c2d-7e9705a31374.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 160,
+          "type": "bronze",
+          "name": "Sorceress' Tears",
+          "detail": "Find the Sorceress' Tears Relic.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/3acfff09-fa2d-4f99-be3a-4d8b4ae1c6c7.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 161,
+          "type": "bronze",
+          "name": "Ultimate Ultra Overkill",
+          "detail": "Find the Ultimate Ultra Overkill Relic.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53023_00/62849870-0ef6-43f4-822d-dbe70be08fac.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1562 @@
+{
+  "generatedAt": "2026-12-15T00:57:05.854Z",
+  "npCommunicationId": "NPWR54095_00",
+  "npServiceName": "trophy2",
+  "titleName": "Ball X Pit",
+  "platform": "PS5",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/d189aa05-571b-4b49-be92-19dda00db9ea.png",
+  "definedTrophies": {
+    "bronze": 70,
+    "silver": 3,
+    "gold": 1,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 9,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Ball X Pit",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/d189aa05-571b-4b49-be92-19dda00db9ea.png",
+      "definedTrophies": {
+        "bronze": 61,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 9,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Legend of New Ballbylon",
+          "detail": "Obtain all trophies in BALL x PIT",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/b2af4577-d441-4eec-ba91-e9ac5af104aa.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "BONExYARD",
+          "detail": "Complete the BONExYARD",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/14c29ccc-bd4a-4f23-b9bc-ba06bdf325bc.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-19T17:23:12Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 71.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "SNOWYxSHORES",
+          "detail": "Complete the SNOWYxSHORES",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/d5ea20ae-cc51-491f-9f33-9b2df4d3cee4.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-19T19:58:03Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 56.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "LIMINALxDESERT",
+          "detail": "Complete the LIMINALxDESERT",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/9d8ecfb4-824b-4a22-bcf7-e0ae149ff577.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-19T21:50:08Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "GORYxGRASSLANDS",
+          "detail": "Complete the GORYxGRASSLANDS",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/235a2ce7-6cd8-44a2-8353-41446b301c8a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "FUNGALxFOREST",
+          "detail": "Complete the FUNGALxFOREST",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/939223ac-2097-4391-9b7a-5593daa8ba58.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "SMOLDERINGxDEPTHS",
+          "detail": "Complete the SMOLDERINGxDEPTHS",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/194a0651-1204-482c-a574-de85fd18a6a5.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "HEAVENLYxGATES",
+          "detail": "Complete the HEAVENLYxGATES",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/86afdf85-5a00-43e8-9eb3-092df59346a4.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "VASTxVOID",
+          "detail": "Complete the VASTxVOID",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/8d8c1502-15a9-4649-b401-2dd602c542a9.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "BONExYARD Conquered",
+          "detail": "Complete the BONExYARD with 10 different characters",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/68837096-2c24-441e-aa12-9e6c3de246e1.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "SNOWYxSHORES Conquered",
+          "detail": "Complete the SNOWYxSHORES with 10 different characters",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/c849d4eb-2c1a-482c-9ac3-8a95e5a57fc8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "LIMINALxDESERT Conquered",
+          "detail": "Complete the LIMINALxDESERT with 10 different characters",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/c97da850-3070-48d8-ab16-8dd3bcfeac74.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "GORYxGRASSLANDS Conquered",
+          "detail": "Complete the GORYxGRASSLANDS with 10 different characters",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/1bdfcda2-8e38-4616-91ed-c25ea3f5fdb3.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "FUNGALxFOREST Conquered",
+          "detail": "Complete FUNGALxFOREST with 10 different characters",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/e88f95b6-e3c1-4a35-9135-b9a38dc6ab65.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "SMOLDERINGxDEPTHS Conquered",
+          "detail": "Complete the SMOLDERINGxDEPTHS with 10 different characters",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/cab855d5-bba1-4c8c-bbdc-0e719c3cf39d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "HEAVENLYxGATES Conquered",
+          "detail": "Complete the HEAVENLYxGATES with 10 different characters",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/a1c1b6a2-de8b-4709-a4d3-1a02e7d8f4e2.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "VASTxVOID Conquered",
+          "detail": "Complete the VASTxVOID with 10 different characters",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/4d330135-c874-46e3-bccf-2e1abc08194a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "True Warrior",
+          "detail": "Complete every level with The Warrior",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/2a1fb6cf-8644-4560-863a-6088084b8b04.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Repentance",
+          "detail": "Complete every level with The Repentant",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/b59025bd-de59-4abe-9e1b-c7ac9eeda0b4.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Itch Scratched",
+          "detail": "Complete every level with The Itchy Finger",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/1ecc0bbb-618d-448e-a977-f350c144164d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Cogitated",
+          "detail": "Complete every level with The Cogitator",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/3cc3ee51-ccf6-4505-ae7f-6fa421d21df4.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Master General",
+          "detail": "Complete every level with The Tactician",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/be21deba-cec4-4aee-9093-3f72a5b7b225.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "All Spent",
+          "detail": "Complete every level with The Spendthrift",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/9c9cd568-8547-466f-ace7-62d4f85a76a0.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Embedder",
+          "detail": "Complete every level with The Embedded",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/c7c38b2d-edab-43bf-b9ca-5cef3a265c9a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Radicalized",
+          "detail": "Complete every level with The Radical",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/fe630466-27ea-44ea-8a13-95f78cab0adf.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Golden Years",
+          "detail": "Complete every level with The Empty Nester",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/a1ac81f9-de9a-4665-8daa-13b11377f2ed.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Long Shadow",
+          "detail": "Complete every level with The Shade",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/08620e18-3d8e-41fa-8747-007331c26f01.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Unpacked",
+          "detail": "Complete every level with The Cohabitants",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/ac6b98f5-75ef-4867-8265-b914a7de4cb1.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Gravity's Rainbow",
+          "detail": "Complete every level with The Physicist",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/eb84cd23-5ad9-4885-bf04-549da85f5315.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Brick Breaker",
+          "detail": "Complete every level with The Shieldbearer",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/9a64f373-47b9-47e8-96a2-265704a690a6.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Herculean",
+          "detail": "Complete every level with The Makeshift Sisyphus",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/0b7c27cf-f601-4bc9-9a7b-4b0354fadde6.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Masochist",
+          "detail": "Complete every level with The Flagellant",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/3928327e-967c-4973-ba95-86467180bc65.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Entertainer",
+          "detail": "Complete every level with The Juggler",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/c527dab1-a094-4336-80b5-30a7a8cb16b8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Evolution",
+          "detail": "Create your first evolution",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/2ee91cf1-5da6-4317-8baf-17964103f0dd.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-19T17:05:25Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 82.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Fusion",
+          "detail": "Fuse two balls for the first time",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/3f69d7f0-1a07-4ea0-a3fd-0e6c0fbf31a6.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-19T17:39:39Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 84.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Nosferatu",
+          "detail": "Create Nosferatu",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/28837819-ca9c-405c-ba83-f06e69f06f60.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Nuclear Bomb",
+          "detail": "Create a Nuclear Bomb",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/535d537f-269b-4c9e-8360-2a46f5af4af4.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Satan",
+          "detail": "Create Satan",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/7f4426c7-fe65-4c7c-b98b-d87d53ffbec5.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Soul Reaver",
+          "detail": "Create a Soul Reaver",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/f8ed0b50-220a-49a2-a5d9-13a77bc4784c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Deadeye's Cross",
+          "detail": "Create Deadeye's Cross",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/59cc25ed-b043-499f-acbe-0af2c10581c2.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Legion Slayer",
+          "detail": "Kill 100,000 enemies",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/4096337b-fbe9-4662-a09f-42589e773b12.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Riches",
+          "detail": "Collect 5000 gold in total",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/ecac437f-e6b2-45f4-a672-e8e7f296666d.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-19T21:02:48Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Wheat Farmer",
+          "detail": "Collect 1000 wheat in total",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/0230dc5e-e184-455e-8630-1750abba71ad.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Woodcutter",
+          "detail": "Collect 1000 wood in total",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/6a136764-2259-4f73-a193-96d35d5c0ac7.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Stone Miner",
+          "detail": "Collect 1000 stone in total",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/c54daa1d-a109-4d5b-9998-cb1c68f8b5e5.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Gold Miner",
+          "detail": "Mine 1000 gold in a single harvest",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/ec55e596-e475-44a5-b3b7-cf8580d7ae15.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Bountiful Harvest",
+          "detail": "Collect 100 wheat in a single harvest",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/4fb7e3a4-b4f3-4b5a-b890-1b39867c0940.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Deforestation",
+          "detail": "Collect 100 wood in a single harvest",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/d5a7ad03-4ed0-442d-8455-695dc65ffb7e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "Boulder Breaker",
+          "detail": "Collect 100 stone in a single harvest",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/c1645847-944f-4b58-aa3e-27260e71aece.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "City Planner",
+          "detail": "Collect 50 blueprints",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/6be390bc-5d83-459c-b827-5b5a5524ab44.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "Trophy",
+          "detail": "Construct a trophy",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/83078494-c36f-4821-8bce-4479fbd5eb54.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-19T19:02:00Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 56.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "Monument",
+          "detail": "Construct an infinitely upgradeable building",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/74a54fa8-85da-4279-a11d-85350e6728b3.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "Worker's Guild",
+          "detail": "Construct the Worker's Guild",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/fb3da3ab-5301-402a-ba8b-ab2f929dff48.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "Evolution Chamber",
+          "detail": "Construct the Evolution Chamber",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/1b5a8e7c-9bf7-4fc5-bba1-b5e4176b041c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "bronze",
+          "name": "Relic Collector",
+          "detail": "Construct the Relic Collector",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/bdb6e516-ffa1-4486-a660-7094c7b13132.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "Bag Maker",
+          "detail": "Construct the Bag Maker",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/2c8885cb-18ce-4c00-a231-d93a84011239.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "Carpenter",
+          "detail": "Construct the Carpenter",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/ec25fca4-3b8e-4c97-8a2f-ff1fba8529f1.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "bronze",
+          "name": "Land Grabber",
+          "detail": "Expand your base 5 times",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/94b6eb42-b51c-4d54-8b25-49999a0f063d.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-19T21:03:00Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 50.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "bronze",
+          "name": "Structural Power",
+          "detail": "Reach +5 bonus in any attribute from a building",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/04677847-a5f0-40d1-87cd-29123dd81afe.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 59,
+          "type": "bronze",
+          "name": "S Rank",
+          "detail": "Reach S stat scaling in any attribute",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/0c6fd841-403e-4e65-825b-72a8b8b830ff.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "bronze",
+          "name": "Neighborhood",
+          "detail": "Build 15 housing structures",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/7b9d3d22-0693-46f7-ae3f-7ca16ee011d8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 61,
+          "type": "bronze",
+          "name": "Fusion Evolution",
+          "detail": "Fuse two evolved balls",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/521ce778-f84e-4c01-93b7-bf26541d691f.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2026-09-19T17:52:30Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "silver",
+          "name": "Scholar",
+          "detail": "Unlock every base game entry in the Encyclopedia",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/1f0e0e52-e899-4fc4-9b1d-f3d2c832cbd8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 63,
+          "type": "gold",
+          "name": "Ballbylon Has Risen",
+          "detail": "Complete the game",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/88bccaee-5009-4a20-99db-1598c9cc9331.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Risen Ballbylon",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/c362b79b-bf99-48db-86e8-001ea8f2acd1.png",
+      "definedTrophies": {
+        "bronze": 9,
+        "silver": 2,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 64,
+          "type": "bronze",
+          "name": "FLOODEDxSEWERS",
+          "detail": "Complete the FLOODEDxSEWERS",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/bbd15153-a5ca-4773-8c10-4d7926a98d28.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 65,
+          "type": "bronze",
+          "name": "FLOODEDxSEWERS Dominated",
+          "detail": "Complete the FLOODEDxSEWERS with 30 characters",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/2be034bd-7dc2-4ebf-a7de-85b97b123d5f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 66,
+          "type": "bronze",
+          "name": "SHADOWEDxALLEYS",
+          "detail": "Complete the SHADOWEDxALLEYS",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/ecdb2150-b24d-491c-b5b3-b1c75f443d25.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 67,
+          "type": "bronze",
+          "name": "SHADOWEDxALLEYS Dominated",
+          "detail": "Complete the SHADOWEDxALLEYS with 30 characters",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/3b0d704f-60ff-4335-8e81-2f176234801d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 68,
+          "type": "bronze",
+          "name": "CASTLExRAMPARTS",
+          "detail": "Complete the CASTLExRAMPARTS",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/5a41453c-b2f2-4a85-bcb9-9bb6978777d6.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 69,
+          "type": "bronze",
+          "name": "CASTLExRAMPARTS Dominated",
+          "detail": "Complete the CASTLExRAMPARTS with 30 characters",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/7794d689-4cfa-46fa-b3ca-05182499d089.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 70,
+          "type": "bronze",
+          "name": "OUTSTRETCHEDxSPIRE",
+          "detail": "Complete the OUTSTRETCHEDxSPIRE",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/b3e609d0-4105-46c4-af80-80e87dceca41.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 71,
+          "type": "bronze",
+          "name": "OUTSTRETCHEDxSPIRE Dominated",
+          "detail": "Complete the OUTSTRETCHEDxSPIRE with 30 characters",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/e0858dce-3e5a-4cb4-9ceb-ea1804f764aa.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 72,
+          "type": "bronze",
+          "name": "Crystalline",
+          "detail": "Collect 1000 Crystals in total",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/5a26c483-7e77-4589-945e-3a5aa1ec93b7.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 73,
+          "type": "silver",
+          "name": "Risen Scholar",
+          "detail": "Unlock every Risen Ballbylon entry in the Encyclopedia",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/1f8d8a13-8f11-4237-b27e-612a29c61335.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 74,
+          "type": "silver",
+          "name": "Ballbylon Falls Again",
+          "detail": "Complete the Risen Ballbylon DLC",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR54095_00/bf91f7a5-d72f-432f-a249-128a3a1429ea.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}
