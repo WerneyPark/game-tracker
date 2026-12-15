@@ -1,7 +1,7 @@
 {
   "name": "game-tracker",
-  "version": "1.0.0",
-  "description": "Sync your PlayStation library into a Google Sheet, with cover art, trophy progress and how-long-to-beat estimates.",
+  "version": "2.0.0",
+  "description": "Export your PlayStation library, profile, and trophy details directly to curated public JSON files.",
   "private": true,
   "license": "MIT",
   "type": "module",
@@ -10,15 +10,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/ahm-cmd/game-tracker.git"
+    "url": "https://github.com/WerneyPark/game-tracker.git"
   },
   "scripts": {
     "sync": "node sync.js",
-    "sync:local": "node --env-file=.env sync.js"
+    "sync:local": "node --env-file=.env sync.js",
+    "test": "node --test test/*.test.js"
   },
   "dependencies": {
-    "psn-api": "^2.18.0",
-    "googleapis": "^180.0.0",
-    "howlongtobeat-core": "^1.0.0"
+    "psn-api": "^2.18.0"
   }
 }

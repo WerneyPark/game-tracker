@@ -119,8 +119,13 @@ export async function pullTrophyTitles(auth, accountId = "me") {
     );
     const titles = res.trophyTitles || [];
     for (const t of titles) {
-      const key = norm(t.trophyTitleName);
-      if (!key) continue;
+      const baseKey = norm(t.trophyTitleName);
+      if (!baseKey) continue;
+      const existing = games.get(baseKey);
+      const key =
+        existing && existing.npComm && t.npCommunicationId && existing.npComm !== t.npCommunicationId
+          ? `${baseKey}::${t.npCommunicationId}`
+          : baseKey;
       games.set(key, {
         name: t.trophyTitleName,
         trophyName: t.trophyTitleName,

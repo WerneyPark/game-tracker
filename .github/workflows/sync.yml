@@ -6,8 +6,6 @@ on:
     - cron: "0 8 * * *"
   workflow_dispatch: {}
 
-# A scheduled run and a manual one writing to the same sheet at the same time
-# would clobber each other.
 concurrency:
   group: psn-sync
   cancel-in-progress: false
@@ -25,61 +23,21 @@ jobs:
 
       - uses: actions/setup-node@v7
         with:
-          # googleapis 180+ requires Node 22 or newer.
           node-version: 22
           cache: npm
 
       - run: npm ci
 
-      - run: node sync.js
+      - name: Sync PSN directly to public JSONs
+        run: node sync.js
         env:
           NPSSO: ${{ secrets.NPSSO }}
           PSN_ONLINE_ID: ${{ vars.PSN_ONLINE_ID || secrets.PSN_ONLINE_ID }}
-          SHEET_ID: ${{ secrets.SHEET_ID }}
-          GOOGLE_SERVICE_ACCOUNT_KEY: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_KEY }}
-          SHEET_TAB: ${{ vars.SHEET_TAB || 'Games' }}
-          HLTB_ENABLED: ${{ vars.HLTB_ENABLED || '1' }}
-          # Optional settings, set under Settings > Secrets and variables >
-          # Actions > Variables. Anything left unset arrives empty and the
-          # script falls back to its default.
-          FOLD_STALE: ${{ vars.FOLD_STALE }}
-          TITLE_BRIDGE_ENABLED: ${{ vars.TITLE_BRIDGE_ENABLED }}
-          BRIDGE_BATCH: ${{ vars.BRIDGE_BATCH }}
-          BRIDGE_DELAY_MS: ${{ vars.BRIDGE_DELAY_MS }}
-          HLTB_DELAY_MS: ${{ vars.HLTB_DELAY_MS }}
-          STATUS_OPTIONS: ${{ vars.STATUS_OPTIONS }}
-          SOURCE_OPTIONS: ${{ vars.SOURCE_OPTIONS }}
-          PRICE_FORMAT: ${{ vars.PRICE_FORMAT }}
-          FROZEN_COLUMNS: ${{ vars.FROZEN_COLUMNS }}
-          COVER_MODE: ${{ vars.COVER_MODE }}
-          COVER_W: ${{ vars.COVER_W }}
-          GAME_W: ${{ vars.GAME_W }}
-          PLATFORM_W: ${{ vars.PLATFORM_W }}
-          ROW_HEIGHT: ${{ vars.ROW_HEIGHT }}
-          HEADER_HEIGHT: ${{ vars.HEADER_HEIGHT }}
-          BANNER_HEIGHT: ${{ vars.BANNER_HEIGHT }}
-          BANNER_SPAN: ${{ vars.BANNER_SPAN }}
-
-
-      - name: Export PSN profile and trophy details
-        run: node export-psn-details.js
-        env:
-          NPSSO: ${{ secrets.NPSSO }}
-          PSN_ONLINE_ID: ${{ vars.PSN_ONLINE_ID || secrets.PSN_ONLINE_ID }}
-          SHEET_ID: ${{ secrets.SHEET_ID }}
-          GOOGLE_SERVICE_ACCOUNT_KEY: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_KEY }}
-          SHEET_TAB: ${{ vars.SHEET_TAB || 'Games' }}
+          TITLE_BRIDGE_ENABLED: ${{ vars.TITLE_BRIDGE_ENABLED || '1' }}
           TROPHY_SYNC_BATCH: ${{ vars.TROPHY_SYNC_BATCH || '40' }}
           TROPHY_SYNC_DELAY_MS: ${{ vars.TROPHY_SYNC_DELAY_MS || '350' }}
           TROPHY_SYNC_MAX_REQUESTS: ${{ vars.TROPHY_SYNC_MAX_REQUESTS || '220' }}
           TROPHY_SYNC_REQUEST_DELAY_MS: ${{ vars.TROPHY_SYNC_REQUEST_DELAY_MS || '450' }}
-
-      - name: Export games.json for the hub
-        run: node export-games-json.js
-        env:
-          SHEET_ID: ${{ secrets.SHEET_ID }}
-          GOOGLE_SERVICE_ACCOUNT_KEY: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_KEY }}
-          SHEET_TAB: ${{ vars.SHEET_TAB || 'Games' }}
 
       - name: Commit public PSN exports if changed
         run: |
@@ -93,10 +51,6 @@ jobs:
           git commit -m "chore: update public PSN exports"
           git push origin HEAD:${{ github.ref_name }}
 
-      # A scheduled job that quietly stops working is worse than one that
-      # breaks loudly. The NPSSO token expires roughly every two months, so
-      # this will fire eventually — file an issue rather than relying on
-      # someone noticing a red X.
       - name: Open an issue if the sync failed
         if: failure()
         env:
@@ -127,8 +81,5 @@ jobs:
           3. Copy the \`npsso\` value.
           4. Update the \`NPSSO\` secret under Settings > Secrets and variables > Actions.
           5. Re-run the workflow to confirm, then close this issue.
-
-          If the log points somewhere else — a Google permission error, a
-          HowLongToBeat outage — check the run before assuming the token.
           BODY
           )"
