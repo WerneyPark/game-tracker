@@ -1,0 +1,2162 @@
+{
+  "generatedAt": "2026-12-15T01:51:23.763Z",
+  "npCommunicationId": "NPWR22385_00",
+  "npServiceName": "trophy2",
+  "titleName": "Far Cry® 6",
+  "platform": "PS5",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/a0bfcc5f-03af-4104-877c-1499076cc22a.png",
+  "definedTrophies": {
+    "bronze": 81,
+    "silver": 16,
+    "gold": 2,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 3,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Far Cry® 6",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/a0bfcc5f-03af-4104-877c-1499076cc22a.png",
+      "definedTrophies": {
+        "bronze": 46,
+        "silver": 5,
+        "gold": 2,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Conquistador",
+          "detail": "Unlock all trophies",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/8de99381-f8e1-46e1-9830-e047b1f49983.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Yo Soy Dani Rojas",
+          "detail": "Select Dani's look (Solo Campaign only)",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/4b33704d-a291-49f3-95d1-4a1eead26906.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-09-03T02:48:42Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 89.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Hidden In Plain Sight",
+          "detail": "Find your way to Miami",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/d4ee091e-acfb-4573-8a99-090f50e2036f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Cutting Foreign Ties",
+          "detail": "Recruit the Legends of '67 and La Moral",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/3b3c5d82-0b09-43cc-80d6-b8f4714e0242.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Montero Justicia",
+          "detail": "Recruit the Monteros",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/5f42ec4e-dabc-454f-832c-9d094efe9c0d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Voz del Pueblo",
+          "detail": "Recruit Máximas Matanzas",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/81d8a9a0-c75c-4f54-8ad1-fd6fb8f0a535.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "gold",
+          "name": "Viva La Revolución",
+          "detail": "Take back Yara",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/0007df36-268f-4254-a3f6-c6527353731f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Ninjerilla",
+          "detail": "Capture an FND Base without being detected (Solo Campaign only)",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/d3088c49-a4fb-4a99-bf4b-12aebc57f399.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Co-Dependent",
+          "detail": "Capture an FND base with a Co-op partner",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/8946dbf3-970b-44a2-a30c-a4bcc9c733e3.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "gold",
+          "name": "Liberty",
+          "detail": "Capture all FND Bases (Solo Campaign only)",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/4d1e4f26-7ac7-468f-83cf-24a16af8ebc9.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Finders Keepers!",
+          "detail": "Return 3 FND Resource vehicles in mint condition",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/0113d247-8f1f-4257-b62a-c89e119593d9.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Check It Out",
+          "detail": "Capture 10 Checkpoints (Solo Campaign only)",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/7737d485-b351-45ff-b02e-1c1b62799757.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Friendly Skies",
+          "detail": "Blow up 16 Anti-Aircraft Cannons (Solo Campaign only)",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/5d329c33-2650-445e-b504-ba3bae8ffe82.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "It's Raining Treasure!",
+          "detail": "Intercept 10 Military Supply Drops (Solo Campaign Only)",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/cf2de92c-0c11-43dc-a7ca-f7f05a317977.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Undying Tradition",
+          "detail": "Complete the Yaran Story \"Triada Blessings\"",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/8e3c9585-88f0-4008-b338-7eb62256c607.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Top of the Pecking Order",
+          "detail": "Win a Cockfighting match",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/695f51c3-9185-4261-858c-e9d7d27791f3.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Speed Racer",
+          "detail": "Complete 3 Gran Premios",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/aee381a1-c656-46ac-80d4-10d2fc4de8b5.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Beginner's Luck",
+          "detail": "Win a Dominoes game",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/0152abbb-1f7f-4d50-a1c9-a9a7d3fcb3cb.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Overheated",
+          "detail": "Complete a Special Operation",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/75b56572-6a72-4451-88c4-adacba9fd693.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Alpha Guerrilla",
+          "detail": "Successfully complete 5 Bandido Operations",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/9489fe5a-5738-4a9c-9545-af36dacb6b06.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Road Rage",
+          "detail": "Perform a Vehicle Machete Kill from a horse",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/f163643e-3c4d-424d-a407-3ec9ecd3b174.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "Armed to the Teeth",
+          "detail": "Collect 49 Unique Weapons",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/a8ca43c8-4678-4fd0-ad59-09723fbc85ea.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "Hogar Dulce Hogar",
+          "detail": "Fully upgrade one Camp Facility at any Guerrilla Camp (Solo Campaign only)",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/40744358-e750-4f91-b94a-dfdea01cfa3e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "Backpacking",
+          "detail": "Acquire every Supremo in Yara",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/be60f584-b5b5-4705-af40-cc2270177af4.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Fry Cry",
+          "detail": "Purchase 15 Meals",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/92039e8b-2cab-452c-a694-73d6832ab266.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "That's My Jam",
+          "detail": "Find 15 USB Sticks",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/0e7a9412-a64f-408e-815b-7b615751c436.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "That's Puzzling",
+          "detail": "Unlock 15 Criptograma Chests",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/e1e5fe92-ad7a-4589-9fd0-64d3fa99d231.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Car Cry",
+          "detail": "Collect all 4 Rides",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/9dca4207-3c88-406d-b01d-408fd414d2c5.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Recrooster",
+          "detail": "Find all Roosters",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/7501e585-6498-4491-aabb-b5f2c8478a38.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Loyal Army",
+          "detail": "Recruit 5 Amigos",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/28ab5b06-e12a-4135-8f69-4fa3f49ce4f1.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "@CanYouPetTheCroc",
+          "detail": "Pet Guapo",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/4ee6c659-1453-492e-b900-24a47a4ea623.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-09-03T03:26:32Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 69.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Strutting His Stuff",
+          "detail": "Equip Chicharrón with the Motherclucker Outfit",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/ff7e72b9-3094-45ee-880b-afb89afb911e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Secret Weapon",
+          "detail": "Distract 10 soldiers with Chorizo",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/ae00c2ad-7b12-483d-bc1b-b059f0e3a5b2.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Heated Conflict",
+          "detail": "Take out 10 soldiers with active Heat",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/c224696a-39f8-47ff-996b-297987e05773.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Jawson Brody",
+          "detail": "Take out a shark with an explosion",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/d51f80a1-dfaa-46e3-8f47-6d76c0e54392.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Sophishticated",
+          "detail": "Catch 10 fish",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/2b6094d0-7c76-43c1-8c43-4f42ab3688e8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Outdated Tech",
+          "detail": "Take out a soldier by sabotaging an alarm",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/9ebb0a1e-994c-4d6b-aea9-2a4b16359987.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Oh No You Don't!",
+          "detail": "Take out 3 Insurgent Leaders",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/58d7e56f-d575-4be1-a47f-f1b8748ec3a5.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Not So Special",
+          "detail": "Take out 10 Special Forces soldiers",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/d3c991d3-e519-4dc9-9378-6fda2898d5ba.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Not So Tough",
+          "detail": "Disable and hijack a tank using an EMP device",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/52f67d60-a099-47fb-870b-1241956faadf.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Ultimate Predator",
+          "detail": "Hunt all Mythical Animals (Solo Campaign only)",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/64d2d62f-323e-4a9a-b3bd-3c587b415d92.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Slip Sliding Away",
+          "detail": "Slide 200m at once",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/2dff4451-176f-4503-b8ea-76e7cba85de8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Hit 'n Run",
+          "detail": "Run over 10 soldiers in a vehicle",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/d518ea68-6e2e-431a-8c47-1e9fabb7e3ed.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Didn't See That Coming!",
+          "detail": "Use a Security Control Center to disable all cameras and alarms",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/a8c0ddd9-6d25-4270-a9a3-0a3c81da90c4.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Death From Above",
+          "detail": "Take out a soldier from 50m above them",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/5ec2868b-8160-463c-8aea-778f87828f72.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Toxic Influence",
+          "detail": "Have poisoned soldiers kill 5 other enemies",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/eb8c29d6-63ac-4361-9297-367cd543250c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Fashionista",
+          "detail": "Equip a full matching Gear Set",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/612d10d9-bec4-46ba-be4c-837d8dec9b89.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-09-03T21:28:09Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Do It Yourself",
+          "detail": "Install every Mod on a single Resolver Weapon",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/0ec23353-b3c9-46df-970c-172ed1b82d9f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "Glamping",
+          "detail": "Build one of each Camp Facility (Solo Campaign only)",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/e12e7eb2-d600-4ffe-ad3c-2cf8bfdc6657.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "Furiously Fast",
+          "detail": "Have 10 parts installed on a Ride",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/5ce90b9e-8650-4d2d-ad5e-cab78a0de786.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "Glorious Leader",
+          "detail": "Reach the Rank of Comandante",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/70eaaef1-1da3-4e55-9668-33db43ba260e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "Stay Cool",
+          "detail": "Complete any Special Operation without exceeding 50% on the PG-240X's temperature meter",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/5166ef2f-0ab3-453b-a43a-9eb115edc7b4.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "Hidden Cash",
+          "detail": "Locate a stash of hidden Moneda in any Special Operation",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/b965ad88-26a3-44cc-b4a0-e71666677b68.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "Termination Phase",
+          "detail": "Free 30 hostages during a Lola's Informants challenge in any Special Operation",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/ea19cd93-eb29-47b7-b025-c03c270d4194.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Salt of the Earth",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/e0d0df4f-4ff8-44f9-a565-22422e877a09.png",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 54,
+          "type": "bronze",
+          "name": "Crocodile Tears",
+          "detail": "Complete Special Operation: Cocodrilo on Mastery 3 difficulty",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/fd39200c-828a-4d90-a968-1be7ac634b4d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "Extinction Level Event",
+          "detail": "Complete Special Operation: Mesozoico on Mastery 3 difficulty",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/7372116f-1dcb-4b75-acf4-9957405f3532.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "Agua Mala",
+          "detail": "Complete Special Operation: Maceo on Mastery 3 difficulty",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/22f0ffdf-d655-4991-8d74-3ed3fa3ace90.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "Party Crasher",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/a5d093ae-0021-4bdc-8b68-cf5fa669dba1.png",
+      "definedTrophies": {
+        "bronze": 2,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 57,
+          "type": "bronze",
+          "name": "Everything Must Go",
+          "detail": "Complete Special Operation: Los Tres Santos on Mastery 3 difficulty",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/0428a81a-97bc-4df4-8fa0-ab1ca0f3bd6e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "bronze",
+          "name": "Queenslayer",
+          "detail": "Complete Special Operation: Puerta del Edén on Mastery 3 difficulty",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/6e53af63-21da-4df5-890d-6ed6c97b8bdf.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "name": "Vaas: Insanity",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/3eaea898-0d8d-489b-a10a-d40159a1e6e5.png",
+      "definedTrophies": {
+        "bronze": 7,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 59,
+          "type": "bronze",
+          "name": "No, I Won",
+          "detail": "Escape Vaas' mind",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/eb58136d-e872-46b8-8dda-365089fabbc0.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "bronze",
+          "name": "I Rule This Kingdom",
+          "detail": "Escape Vaas’ mind with a score of at least 25,000",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/2ca47706-b9d1-490c-acda-70474bf84cc9.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 61,
+          "type": "bronze",
+          "name": "The 1%",
+          "detail": "Carry at least 8,000 Cash at one time",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/713bacf3-7d78-49ac-b78a-0ae3704e6ef6.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "bronze",
+          "name": "This Is Your Brain",
+          "detail": "Discover every location in Vaas' mind",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/9925631c-c502-4bd9-82fb-c8dbcf298c5e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 63,
+          "type": "silver",
+          "name": "Freudian Field Day",
+          "detail": "Unlock all weapons in Vaas' Armory (Solo Game only)",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/aeebee9a-bba9-4656-a57f-8fb7604851cd.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 64,
+          "type": "bronze",
+          "name": "Dear Diary",
+          "detail": "Collect all of Vaas' Diary Pages",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/d0343f42-fb54-4c46-b9e5-c5f2bb716a2e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 65,
+          "type": "bronze",
+          "name": "Puff, Puff, Vaas",
+          "detail": "Collect all of the Vaas Chibis",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/239d665c-70a5-420f-b5e6-f0fd473f48e0.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 66,
+          "type": "bronze",
+          "name": "So Much For Poetics",
+          "detail": "Collect all of the Visions in Vaas' mind",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/8d46592b-55a3-4607-8da0-7f8fa3167204.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 67,
+          "type": "silver",
+          "name": "Self-Help",
+          "detail": "Fully upgrade all Weapon Cases in Vaas' Armory (Solo Game only)",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/5fb873a2-380a-4da2-af55-9ff1980d9223.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 68,
+          "type": "silver",
+          "name": "Definition of Insanity",
+          "detail": "Escape Vaas' mind at Mind Level 5",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/019a8cba-dca3-467b-abbc-2a01923f226f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "name": "Pagan: Control",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/0a673e4f-8e8c-4e79-a719-5fe64e57db95.png",
+      "definedTrophies": {
+        "bronze": 7,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 69,
+          "type": "bronze",
+          "name": "True End(ing)",
+          "detail": "Escape Pagan's mind",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/400e270c-20a2-4c16-a589-824940a4732f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 70,
+          "type": "bronze",
+          "name": "Mind Monarch",
+          "detail": "Escape Pagan's mind with a score of at least 25,000",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/0353aac8-a4e5-42d4-a8ad-0faf8ec9df94.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 71,
+          "type": "bronze",
+          "name": "Pocket Money",
+          "detail": "Carry at least 8,000 Respect at once",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/0cc5a371-f892-4fea-a325-94c46654e5e4.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 72,
+          "type": "bronze",
+          "name": "Enlightened Monarch",
+          "detail": "Discover every location in Pagan's mind",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/b1279a99-2b41-450e-888c-152e2acc4135.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 73,
+          "type": "silver",
+          "name": "Accessorizing",
+          "detail": "Unlock all weapons in Pagan's Armory (Solo Game only)",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/6592754b-9612-4871-9aee-30eacf14e5d1.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 74,
+          "type": "bronze",
+          "name": "Early Drafts",
+          "detail": "Collect all of Pagan's Diary Pages",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/1cde4c63-7ad1-424d-abfe-b96c250e86d4.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 75,
+          "type": "bronze",
+          "name": "Vanity Project",
+          "detail": "Collect all of the Pagan Chibis",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/99f1f1c8-764d-41d1-bc29-228ee4761f09.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 76,
+          "type": "bronze",
+          "name": "Radio is More My Thing",
+          "detail": "Collect all of the Visions in Pagan's mind",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/5a1c216b-c280-4df0-b797-36691959872b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 77,
+          "type": "silver",
+          "name": "Min-Maxed",
+          "detail": "Have 8 Power equipped at one time",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/ac59850b-ecb1-472a-87a5-7b9460112246.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 78,
+          "type": "silver",
+          "name": "What's a King to a God?",
+          "detail": "Escape Pagan's mind at Mind Level 5",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/b329b6a8-1cd6-4ef2-b6bd-880a5998d842.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "005",
+      "name": "Joseph: Collapse",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/c3769cc3-ba80-4c7a-ac50-95733bc05ff9.png",
+      "definedTrophies": {
+        "bronze": 7,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 79,
+          "type": "bronze",
+          "name": "A New Dawn",
+          "detail": "Successfully escape Joseph's mind",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/d436c25f-326d-4fd8-bcd7-260c391eab86.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 80,
+          "type": "bronze",
+          "name": "Crusader",
+          "detail": "Escape Joseph's mind with a score of at least 25,000",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/8024b838-611c-4be8-a9e8-0a8b249c4bd0.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 81,
+          "type": "bronze",
+          "name": "Non-Profit",
+          "detail": "Carry at least 8,000 Penance at one time",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/abda2964-eef7-4392-a290-cac64c6ed154.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 82,
+          "type": "bronze",
+          "name": "Pilgrimage",
+          "detail": "Discover every location in Joseph's mind",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/50c69bfd-d232-41f9-9d50-55127c3dadab.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 83,
+          "type": "silver",
+          "name": "Prepper",
+          "detail": "Unlock all weapons in Joseph's Armory (Solo Game only)",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/840ba747-baf2-4bb1-8ae1-1ad1707f3a5b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 84,
+          "type": "bronze",
+          "name": "Family History",
+          "detail": "Collect all of Joseph's Diary Pages",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/02b5a841-0ba2-4c65-badf-36212a502df6.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 85,
+          "type": "bronze",
+          "name": "False Idols",
+          "detail": "Collect all of the Joseph Chibis",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/370834af-93d0-4666-885e-93a6477d0b3f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 86,
+          "type": "bronze",
+          "name": "Parables",
+          "detail": "Collect all of the Visions in Joseph's mind",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/4d37ea0f-a80c-4902-8f44-988c9d4e564a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 87,
+          "type": "silver",
+          "name": "Heavenly Father",
+          "detail": "Unlock all of Joseph's traits in the Mirror",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/34236706-45f5-4ae7-988a-7b882982df6c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 88,
+          "type": "silver",
+          "name": "Walking the Path",
+          "detail": "Escape Joseph's mind at Mind Level 5",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/f1570a57-65f1-4aeb-a813-eb41fffb8bec.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "006",
+      "name": "Lost Between Worlds",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/66fb550c-1b3f-4b8a-80c4-93a300debac9.png",
+      "definedTrophies": {
+        "bronze": 9,
+        "silver": 2,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 89,
+          "type": "silver",
+          "name": "Back Home",
+          "detail": "Escape the Encasement with Fai's help",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/dfa97a3c-76bc-4fcd-b12c-7738a4b5b382.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 90,
+          "type": "silver",
+          "name": "Intergalactic Mechanic",
+          "detail": "Collect all 5 Vessel Shards",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/03dcd5dc-e5fd-479a-a59a-2b8cde59fca4.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 91,
+          "type": "bronze",
+          "name": "Refracted Yara",
+          "detail": "Enter the portal and complete Fractured Fortress",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/d8ccdd3e-7703-4412-8a70-a68db61299ca.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 92,
+          "type": "bronze",
+          "name": "Now You're Riftin'",
+          "detail": "Complete 5 consecutive rifts without using glints to respawn",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/1f1da2b7-8726-4b7a-ac68-2e6dd2846198.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 93,
+          "type": "bronze",
+          "name": "Flawless Clarity",
+          "detail": "Complete a run in Lost Between Worlds in 15 minutes",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/07df4f3e-5e5e-47a7-9543-2cf4a69b6f4d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 94,
+          "type": "bronze",
+          "name": "Into the Void",
+          "detail": "Take out 25 Defense Units with gadgets",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/88d8586b-44ee-4902-a888-ce9542d7f1ec.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 95,
+          "type": "bronze",
+          "name": "Mighty Minotaur",
+          "detail": "Take out 10 Defense Units with melee attacks in one run of The Maze",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/398b5ce7-5e45-4ec3-a40f-aca06d39865b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 96,
+          "type": "bronze",
+          "name": "Yaran National Scuba Team",
+          "detail": "Swim to a depth of 185 meters in Sunken Esperanza",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/86c6c458-5842-46f3-aae3-21908ce16dd7.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 97,
+          "type": "bronze",
+          "name": "Sun Striker",
+          "detail": "Take out 20 Defense Units in one run of Death by Darkness",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/69a4c577-9f30-4183-8857-e9e4e37d43ed.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 98,
+          "type": "bronze",
+          "name": "Demolitions Expert",
+          "detail": "Blow up 30 Defense Units as Fai in Comandante Fai",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/2b2aa93e-81c3-459d-a197-ed7762b232d9.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 99,
+          "type": "bronze",
+          "name": "Crystal Crusader",
+          "detail": "Complete Color Combat without Dani's health falling to a critical level",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22385_00/701cd89f-ce5c-4887-8dea-9431d682dcd6.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

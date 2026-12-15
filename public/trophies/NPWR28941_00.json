@@ -1,0 +1,922 @@
+{
+  "generatedAt": "2026-12-15T01:51:13.296Z",
+  "npCommunicationId": "NPWR28941_00",
+  "npServiceName": "trophy",
+  "titleName": "Sword Art Online Last Recollection",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/F156D45BAA4D85A35AFA1EC27BD641CDD59DC502.PNG",
+  "definedTrophies": {
+    "bronze": 34,
+    "silver": 5,
+    "gold": 4,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 34,
+    "silver": 5,
+    "gold": 4,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Sword Art Online Last Recollection",
+      "detail": "Trophies for Sword Art Online Last Recollection",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/F156D45BAA4D85A35AFA1EC27BD641CDD59DC502.PNG",
+      "definedTrophies": {
+        "bronze": 34,
+        "silver": 5,
+        "gold": 4,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 34,
+        "silver": 5,
+        "gold": 4,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Last Recollection",
+          "detail": "Obtained all trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/70DD47DB01CD3F9E1717C962487B0E71D428ED39.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-11-06T00:59:00Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "gold",
+          "name": "World's Dawn",
+          "detail": "Clear the final chapter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/B52766A1D9F6F53A8A652553A628B9EB4A0B0D57.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-08T08:24:26Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "gold",
+          "name": "Blade of Calamities",
+          "detail": "Clear all Sacred Disaster Quests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/F3A24DDFA0D400B11569D47892A780D803600330.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-24T01:02:59Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "gold",
+          "name": "At the Top",
+          "detail": "Learn and enhance all Skills.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/2B0F8D40FFC87C127450F445F5E4BCF50378C284.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-11-06T00:59:00Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "gold",
+          "name": "Recollections of the Soul",
+          "detail": "Complete 100% of the gallery.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/5EAD5495232DBEC517F29C7F11097A79D5DF5BC4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-12T14:27:46Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Going to Extremes",
+          "detail": "Fully learn and enhance a Skill Tree.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/E6A11EC28E463E6EE00265564C86294BC60B42D3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-11-06T00:58:15Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "The Lost Sword Skill",
+          "detail": "Learn the ultimate secret technique.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/506962B4DC3BDAE878177FE52B0C3F4514FAC4A8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-11-05T16:57:55Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "Pro Hero",
+          "detail": "Raise Kirito's Rank to 50.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/6086429EE966D09DA7A7990DFE5CB7E0330CDA66.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-12T22:41:49Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "Threads that Bind",
+          "detail": "Obtain a reward outfit.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/446451F5771AF26E2B61D5777030DCDA9895276F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-08T03:00:04Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "With You",
+          "detail": "Raise a character's affinity level to max.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/EF051C0898C6028909226E471F400919FE87F0CC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-07T18:32:11Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Girl From the Heavens",
+          "detail": "Clear Chapter 1.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/D1468F6BE1A46314513B28CE09FBE32AD81A6672.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-06T04:05:23Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 69.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "New Adventure",
+          "detail": "Clear Chapter 2.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/27C3C879DA553D08621328B0F5F06FFA9592C089.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-06T04:05:26Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Land of Everlasting Darkness",
+          "detail": "Clear Chapter 3.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/204A438EB23EEC31EB77914AC4F3DD8091043093.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-07T02:41:07Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "The Road to Peace",
+          "detail": "Clear Chapter 4.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/F24BD4C90063B6A0BBEC7A26994F72768101B9F2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-07T11:38:17Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "The Death Bell Knells",
+          "detail": "Clear Chapter 5.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/705F5C4FB3B585060DF1FAE7DE1A4ACF2F65892D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-07T11:55:04Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Let Blood Stain the Land",
+          "detail": "Clear Chapter 6.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/681C5CAB9AB2E74F48AC5EE57DFB09B56CC78A96.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-07T12:56:45Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Otherworld War",
+          "detail": "Clear Chapter 7.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/E2411562679E0479D524408A4AEFD70F95C82249.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-07T14:35:36Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "For Whom the Requiem Is Sung",
+          "detail": "Clear Chapter 8.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/6091B558FAB42D6AE24FB988A500825117A7A888.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-07T20:03:26Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Knights of the Three Worlds",
+          "detail": "Clear Chapter 9.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/8AE773E06EFC932B5AB638DBF6D4540F4A987BBA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-08T04:37:14Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Light and Dark",
+          "detail": "Clear Chapter 10.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/D3D83B71AF772CDBB2F566D773CF9C40445038DD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-08T07:39:01Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Laying the Foundation",
+          "detail": "Clear the basic tutorial.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/EE03674D7F539AE88BAD00E2CF9FD952900E355F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-06T04:05:26Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "For a Friend",
+          "detail": "Clear a quest that appeared in the field.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/20B7B1837F55BCCEB5A3BA82409FCD708D8F0955.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-06T03:31:16Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Helping Hand",
+          "detail": "Clear a quest from someone in the city.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/E28AD4E3C6B6BC698A5BC3D99BC0B085A2C22D5E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-06T04:27:25Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "On the Hunt",
+          "detail": "Clear a Hunting Quest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/B39B1C2E678DFADD3A88737487140141832CD67D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-07T18:29:37Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Braving the Storm",
+          "detail": "Clear a Disaster Quest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/DA5106B8C336BEC1A2E8498A35951157F0FF2CF1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-07T17:51:34Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "The Blade That Can Fell Gods",
+          "detail": "Defeat a Divine Beast.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/4BF102EE99D819E0F967659B16D0BAEBAA6A9675.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-16T01:42:35Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Gimme All You Got",
+          "detail": "Defeat a powerful beast.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/19F1ADE660A73DAC556BA10ACFE4B69D83365346.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-06T03:30:58Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Legendary Weapon",
+          "detail": "Obtain a legendary weapon.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/98CD51422F7B72311DC5618CAD6999F7CE5A2F6C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-16T01:16:51Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Legendary Armor",
+          "detail": "Obtain legendary armor.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/DC1CAE63C49FC0079B51E7F6FAD363BCEF6711EE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-21T20:05:19Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Legendary Accessory",
+          "detail": "Obtain a legendary accessory.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/9462A8ADF66367AE982B601005CED1F71818AAB1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-16T01:16:41Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Expert Shopper",
+          "detail": "Buy a Rare Find.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/3C97B918A871DD9D7096A03FB7584B21741EDFCA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-06T04:13:26Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Gourmet",
+          "detail": "Eat a cooked meal.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/0585BA9AC9C979AFE81C304FA69C3D8B789A046F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-07T18:20:28Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "This Is What Sword Skills Can Do!",
+          "detail": "Finish an enemy with a Sword Skill.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/AA0CA0DE0DA271A4A83C35A35905621ED9CD8E68.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-06T03:05:17Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 62.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Sheer Will",
+          "detail": "Finish off a foe with Finish Arts.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/E624C77F09A1EDFE06E0C29A1F10F417D7B81D18.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-07T00:05:23Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Resonant Strike",
+          "detail": "Finish off a foe with Unison Arts.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/8C434E8F4E9B047CC7D344E34619356D72CF1F79.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-08T04:07:32Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Let's Go Together!",
+          "detail": "Use an Ally Skill.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/6BC13164F10971316BCB49F113F33165DE25F945.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-06T03:06:36Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "In Perfect Harmony",
+          "detail": "Reach max combo level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/EAD6E49FBF4355F33D96AF562536C2FF81664BC9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-06T03:16:45Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Nothing Gets Through Me",
+          "detail": "Perform a Perfect Guard.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/ACFDA7F9A50F3124BE5A603FAA79FD85390E610A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-07T17:35:12Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Breakthrough",
+          "detail": "Charge the Break Gauge to full.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/0C71657DE501E539E0975A217810FEBEDB6CBCBE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-06T03:13:57Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 87.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Noice!",
+          "detail": "Give a Nice!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/16599E65F43CA652EB1B5999F4A152D0086FDEB4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-06T03:07:12Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "The First Step",
+          "detail": "Learn or enhance a Skill.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/4C6C76533F2C6466F4843DC9E0853EAC53F7E0F9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-06T04:09:30Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "The Art of War",
+          "detail": "Customize a Tactical Art.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/E0EFE28E8F2152E7A6251382FDE65EEA765605C6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-06T04:10:54Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Friendship",
+          "detail": "Increase any character's affinity.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/AD69A64183D6F3819D052E9765C555F906973883.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-06T03:14:18Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "What's this Sparkle?",
+          "detail": "Discover a luminous object.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR28941_00_009B5CAFCB5AE7ECC5C3D70E712F8203753C0454CD/D921F9B57CDD0B1BD8AD61B1E7A6FF15FE4D83AD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-10-06T03:05:22Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 62.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

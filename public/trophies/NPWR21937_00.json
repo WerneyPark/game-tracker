@@ -1,0 +1,862 @@
+{
+  "generatedAt": "2026-12-15T01:49:54.661Z",
+  "npCommunicationId": "NPWR21937_00",
+  "npServiceName": "trophy2",
+  "titleName": "Life is Strange: True Colors™ Trophies",
+  "platform": "PS5",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/dd9e6a26-ade3-446a-9c2f-4a1f1b2c86d2.png",
+  "definedTrophies": {
+    "bronze": 34,
+    "silver": 0,
+    "gold": 6,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 30,
+    "silver": 0,
+    "gold": 4,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Life is Strange: True Colors™ Trophies",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/dd9e6a26-ade3-446a-9c2f-4a1f1b2c86d2.png",
+      "definedTrophies": {
+        "bronze": 34,
+        "silver": 0,
+        "gold": 6,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 30,
+        "silver": 0,
+        "gold": 4,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Haven Maven",
+          "detail": "Collect all Trophies in Life is Strange: True Colors™",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/1a35766e-ad50-4a19-a049-1784e086c846.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Crack",
+          "detail": "Find the “Crack” Memory in Chapter 1",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/0d4a3091-ad93-4d9a-82b3-0abce5c5bafa.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-07-22T00:51:07Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "A Letter To Riley",
+          "detail": "Find the “Riley Letter” Memory in Chapter 1",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/696dfdca-7d5b-476c-8055-615c26f278eb.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-07-22T02:01:18Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Officer Fish",
+          "detail": "Find the “Business Card” Memory in Chapter 1",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/4aabac40-d5de-427c-a932-bf4fbd5e3b0c.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-07-22T01:57:17Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Head Count",
+          "detail": "Find the “Helmet” Memory in Chapter 1",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/7938cc61-7dc6-43c7-b1de-9eba13eceeab.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-07-22T02:38:30Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Phone",
+          "detail": "Find the “Phone” Memory in Chapter 1",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/d00b7589-6e32-46f6-99b1-33a3d2b327aa.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-07-22T02:45:34Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "I Thought I Could Hunt The Monster",
+          "detail": "Complete Chapter 1 of Life is Strange: True Colors™",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/e38b48f9-53f2-4182-87d9-a857974d9856.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-07-22T03:10:44Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "gold",
+          "name": "Emotional Enthusiast",
+          "detail": "Find all Memory Collectibles in Chapter 1",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/e5b5ae92-b1e6-40bf-b4de-316c27be5579.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-07-22T02:45:34Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "No Handouts",
+          "detail": "Find the “Rent Check” Memory in Chapter 2",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/e9c8b7b2-4d14-417d-8a98-6bdf324fbffe.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-07-22T23:50:51Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Umbrella",
+          "detail": "Find the “Umbrella” Memory in Chapter 2",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/94b27ec5-276e-4860-a5d1-5380ee0954d8.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-07-23T00:02:04Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Team Chomp-Bot",
+          "detail": "Find the “T-Shirt” Memory in Chapter 2",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/e4bed479-b593-4e27-ba4b-7300363be6a0.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-07-23T01:06:50Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Pro Tip",
+          "detail": "Find the “Gummies” Memory in Chapter 2",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/c495c3e1-5423-497e-8eb4-577389a40e59.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-07-23T00:41:25Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Time For Something New",
+          "detail": "Find the “Button” Memory in Chapter 2",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/2a326012-73c3-484c-b03c-55c4a3e9b898.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-07-22T23:40:07Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Found Dog!",
+          "detail": "Help the Hoodie Guy find his dog",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/efdddebd-6042-4397-909b-94b894dbdf73.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-07-23T00:51:59Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Bird Spotting",
+          "detail": "Help the Birdwatcher find her bird",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/1e8420a3-052a-4781-9b0e-7a079d947c82.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-07-23T00:20:59Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Something You Build",
+          "detail": "Complete Chapter 2 of Life is Strange: True Colors™",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/6a272c88-f0f8-4a74-89bd-69cbc1c3e863.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-07-23T02:28:07Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "gold",
+          "name": "Amateur Archaeophile",
+          "detail": "Find all Memory Collectibles in Chapter 2",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/0bdc9cd5-8c91-474e-835f-99e6532093f5.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-07-23T01:07:09Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Earworm Squasher",
+          "detail": "Find and play the Student's lost song",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/103006ee-7866-46f9-beb9-6b0c2e48f096.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-08-04T19:45:52Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Hell Divers",
+          "detail": "Find the “Bomber Jacket” Memory in Chapter 3",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/1db0013e-d6cc-4c11-a5ed-650681ac565a.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-08-04T19:38:43Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Ethan's Dollar",
+          "detail": "Find the “Dollar” Memory in Chapter 3",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/1196ba18-271b-4be5-a90e-e03a774aa5dd.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-08-04T20:40:48Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "And How Does That Make You Feel?",
+          "detail": "Find the “Appointment Slip” Memory in Chapter 3",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/9251ddda-5a59-49fa-9c6b-0ac1f40ea3ef.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-08-04T20:47:32Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Upright and Above Ground",
+          "detail": "Find the “Old Paper” Memory in Chapter 3",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/5357b6b3-6cc6-48b8-a8ed-a86fef0a6ba4.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-08-04T20:55:10Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Valkyrie's Dish",
+          "detail": "Find the “Valkyrie's Dish” Memory in Chapter 3",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/9d8f199e-b049-4412-90b7-b96cf3c7d379.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-08-04T21:16:58Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Burying Something",
+          "detail": "Complete Chapter 3 of Life is Strange: True Colors™",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/69233178-1cfe-4467-9b61-7daa1026683b.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-08-04T22:49:56Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "gold",
+          "name": "Memory Collector",
+          "detail": "Find all Memory Collectibles in Chapter 3",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/96ca38e9-6192-41f0-bcb6-cd5c14eee9b7.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-08-04T21:16:58Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Exactly 731",
+          "detail": "Help the Jelly Bean Counter win the contest",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/1c4fd331-621c-4fab-985b-d3f7ae99b75c.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-08-05T23:48:39Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Count Me In",
+          "detail": "Find the “Drum Kit” Memory in Chapter 4",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/1dfe57b9-b644-48a7-beab-00a7546fe5c6.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-08-05T23:42:46Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Proud Parent",
+          "detail": "Find the “CIT Sticker” Memory in Chapter 4",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/db3a1494-7009-42d3-b459-909e59b1b4c5.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "In Front of God and Everybody",
+          "detail": "Find the “Microphone” Memory in Chapter 4",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/71794e4b-e57b-43be-83e7-d9bfecfcbd81.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Pressed Rose",
+          "detail": "Find the “Pressed Rose” Memory in Chapter 4",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/829a33f5-f76b-435d-8f7b-a2bdd2bcdffa.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Birthday Boy",
+          "detail": "Find the “Polaroid” Memory in Chapter 4",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/1adcca16-908d-49ee-bd51-e104e402f6e9.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "The Kind of Thing You Can't Undo",
+          "detail": "Complete Chapter 4 of Life is Strange: True Colors™",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/fbf7c560-eeb1-4ecb-99b8-f9db6dcfd8b6.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-08-06T01:11:29Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "gold",
+          "name": "Emotional Archeologist",
+          "detail": "Find all Memory Collectibles in Chapter 4",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/c5190b25-7a2c-43be-af85-0cc3aa5038c5.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Scary News",
+          "detail": "Find the “Mom's Keys” Memory in Chapter 5",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/30753762-ec24-4bb4-8f8e-3e9d715c6418.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-08-06T01:29:34Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Some Kind of Fight",
+          "detail": "Find the “Business Card” Memory in Chapter 5",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/178b937f-ab54-488c-97ee-3dbe4f0d63da.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-08-06T01:48:59Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Guitar Strings",
+          "detail": "Find the “Guitar Strings” Memory in Chapter 5",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/42abffa0-ce38-4d0d-a1bf-66fabdd42372.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-08-06T02:01:14Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Where The Devil Sleeps",
+          "detail": "Find the “Pendant” Memory in Chapter 5",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/123b6f66-786e-4a8c-beec-7b9da39ad583.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-08-06T02:18:27Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "You're a Helldiver Now",
+          "detail": "Find the “Bomber Jacket” Memory in Chapter 5",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/bf6d7fe4-0250-40dd-ace7-e97663be0fd1.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-08-06T02:57:52Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "The Only Promise is The Adventure",
+          "detail": "Complete Chapter 5 of Life is Strange: True Colors™",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/4e006ad4-9d5b-41b3-9760-f79e19b160e2.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-08-06T03:19:32Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "gold",
+          "name": "Emotional Unearthing",
+          "detail": "Find all Memory Collectibles in Chapter 5",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/4c025fe3-1938-4088-a353-f40231c66bed.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-08-06T02:57:52Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "gold",
+          "name": "Haven Historian",
+          "detail": "Find all Memory Collectibles in Life is Strange: True Colors™",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21937_00/54183a3d-eacc-4445-ab85-47416b12eb59.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

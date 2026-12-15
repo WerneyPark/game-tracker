@@ -1,0 +1,642 @@
+{
+  "generatedAt": "2026-12-15T01:50:50.397Z",
+  "npCommunicationId": "NPWR21710_00",
+  "npServiceName": "trophy",
+  "titleName": "Legend of Mana",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/F16D71D0C814ADE24E540B6F997231B0447EAC02.PNG",
+  "definedTrophies": {
+    "bronze": 13,
+    "silver": 10,
+    "gold": 6,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 1,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Legend of Mana",
+      "detail": "Trophy set",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/F16D71D0C814ADE24E540B6F997231B0447EAC02.PNG",
+      "definedTrophies": {
+        "bronze": 13,
+        "silver": 10,
+        "gold": 6,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Legend of Mana",
+          "detail": "Earned all other trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/D15395849707CFE62AFF7ABA3F1474FFD5899B64.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "A World is Born",
+          "detail": "Placed the \"Mailbox\" artifact on the world map.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/E7FD4B0039680762DBF17EEA4A48984DE45D0B9B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-01-27T22:16:57Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Death and Rebirth",
+          "detail": "Witnessed the ending for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/3BC9D23B02DF1A221D9A5F5E72385437DF3AFD96.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "When Friendships Fall Apart",
+          "detail": "Witnessed the conclusion of events involving the Faerie world.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/FCB8BFD360A570F24E7D459739F91027AEE9BEC6.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "Contract Killers",
+          "detail": "Witnessed the conclusion of events involving the Emperor of Dragons.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/B63DD25810B1DCDAF3BA854CF4EFB8C9CB8350CF.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "It All Ended in Tears",
+          "detail": "Witnessed the conclusion of events involving the jewel thief.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/E11627D0F7DEB89DB82274F2D2D7A8A0D2A10D03.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Merchant Without Scruples",
+          "detail": "Witnessed the conclusion of events involving Niccolo.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/43A3BCDE3AA25700558E618C87311178C171C4E5.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "Plucky Sorcerers",
+          "detail": "Witnessed the conclusion of events involving Bud and Lisa.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/78F3B166D7B452807880196DAFD9F374F698D068.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Dear Diary",
+          "detail": "Read the first entry in Li'l Cactus's diary.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/CFAC7B5AEC4FA443B9D0FB33E6DCE619A5CBEB7D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "Invasion of Privacy",
+          "detail": "Read every entry in Li'l Cactus's diary.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/614045BF9240D1F1E4D6A46902E898C150B3ED0F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "gold",
+          "name": "Fingers in Every Pie",
+          "detail": "Saw the game's ending after completing 67 events.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/F3D968254D3CA9865B51BE37761BBE2C11581DB8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Abundance of Ability",
+          "detail": "Learned every Ability.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/4622D33BCCEB51B132F93480C1E9AB79908A1C41.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "gold",
+          "name": "Master-at-Arms",
+          "detail": "Learned every Special Technique.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/21958EF5A285EB0441BED31E2957ACA72ADC8260.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Braving the Elements",
+          "detail": "Caught an Elemental Spirit for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/1503A40D3FA5D68C8A084737201A14DDB97C4C28.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Universal Language",
+          "detail": "Made an instrument for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/688DBD0714E8AF81ED997FD41521D938A2567F43.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "One Million Strikes!",
+          "detail": "Made a weapon for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/FFC0EB59BAA338B15FEBD5BAB2067126B3448237.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Armor Amore",
+          "detail": "Made a piece of armor for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/FE01FD22987070D7745546150016180793DB428B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "A Fruit of One's Labor",
+          "detail": "Raised an item of produce in an orchard for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/2FE27722DB641B406CDA496305D7A97AD97DAC34.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "gold",
+          "name": "Ardent Agriculturalist",
+          "detail": "Raised every type of produce.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/949AC4A8E429493C4C5AB35CC2BFEC3922E39CB6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "It's a Shellout!",
+          "detail": "Hatched a pet from a monster egg for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/6086333A2BD6B1D028293EF432BF3CD21A057174.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "gold",
+          "name": "Crustacean Crusher",
+          "detail": "Stepped on 32 or more crabs in the crab bashing mini game.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/0F87FE894E5B9E78F41DB4859B67266C331FCD10.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "No Hope for the Future",
+          "detail": "Played the game on \"No Future\" mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/C0342BB3F87137E5E48C2FC4A22556FF5D0BEF2B.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Count to Ten",
+          "detail": "Reached level 10.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/CF54F96382AAE0ADBC36527FE4A1BA8EB5AEA7EE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Purty Thirty",
+          "detail": "Reached level 30.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/CE4B0C95E2444ADE842824DC8CC8AD0835E370C3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "Nifty Fifty",
+          "detail": "Reached level 50.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/C334CA2B40AE40184A76721EF7EA1B7E11C4CF0B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "gold",
+          "name": "On Cloud Nine-Nine",
+          "detail": "Reached level 99.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/0B887B659E6AC719A37A1F44A05D1DD80C0F28A9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Mechanical Amigo",
+          "detail": "Created a golem for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/9D1CEFAB86190790FE1F1C50F574363818BB2804.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Moneybags",
+          "detail": "Held over 10,000 lucre at one time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/0C34577AD2A36FC112B7E6C3F63C5A8B8D379EE5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "The Envy of Niccolo",
+          "detail": "Held over 100,000 lucre at one time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/440A9BFF71BE62B2836AD03C8A8D63A45810FC54.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "gold",
+          "name": "Thirst for Knowledge",
+          "detail": "Completed every entry in the encyclopedia.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR21710_00_00C9C8A1FE5E144FA007FCA77F39EF501528D235EC/23C9DDDDA778F4BE71BAEC2469307A92492621BF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

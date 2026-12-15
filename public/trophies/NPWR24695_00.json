@@ -1,0 +1,1222 @@
+{
+  "generatedAt": "2026-12-15T01:51:00.008Z",
+  "npCommunicationId": "NPWR24695_00",
+  "npServiceName": "trophy2",
+  "titleName": "Cyberpunk 2077",
+  "platform": "PS5",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/68b955dc-1ec1-4494-a4b7-751a9c90fe58.png",
+  "definedTrophies": {
+    "bronze": 39,
+    "silver": 17,
+    "gold": 1,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 1,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Cyberpunk 2077",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/68b955dc-1ec1-4494-a4b7-751a9c90fe58.png",
+      "definedTrophies": {
+        "bronze": 26,
+        "silver": 17,
+        "gold": 1,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Never Fade Away",
+          "detail": "Unlock all Trophies.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/94fa70a2-b6e4-4b18-b9d7-3cf6d8ab5a54.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "The Fool",
+          "detail": "Become a mercenary.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/9e51220d-031d-4e1d-b061-dcee0a2c22eb.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2023-12-29T21:12:39Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 79.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "The Lovers",
+          "detail": "Steal the Relic.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/d46d5ea2-05bf-4fc0-a893-d97df56e9803.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 50.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "The Hermit",
+          "detail": "Find Alt Cunningham.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/b348193d-53b6-486f-942b-1622337feac7.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "The Wheel of Fortune",
+          "detail": "Interrogate Anders Hellman.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/41ddad5f-955a-465b-96cf-f4281321f7e5.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "The High Priestess",
+          "detail": "Talk with Hanako Arasaka.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/72cabe05-0040-49ca-b26b-2cf3691c5c81.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "gold",
+          "name": "The World",
+          "detail": "Complete the main storyline.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/68dac73e-e283-4531-9fcf-17d0d4b9b2c9.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "The Devil",
+          "detail": "Help Takemura avenge the death of Saburo Arasaka.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/93878a57-fa40-4e1b-a7b4-33fec2c1c197.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "The Star",
+          "detail": "Leave Night City with the Aldecaldos.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/b7b2625a-f1ef-43b7-8d03-ffd1e6e6e96a.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "The Sun",
+          "detail": "Become a legend of the Afterlife.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/02e71319-fec0-4bbf-b7a9-c255673a62a3.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "Temperance",
+          "detail": "Let Johnny Silverhand keep your body.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/8411ba62-d68d-4327-8fc3-8d12f4144741.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "To Protect and Serve",
+          "detail": "Complete River Ward's storyline.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/19dd971e-c4c1-4cde-a0ae-82f9dff6b243.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "To Bad Decisions!",
+          "detail": "Complete Kerry Eurodyne's storyline.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/405340ea-2875-4514-bda9-51e79f3e3187.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Judy vs Night City",
+          "detail": "Complete Judy Alvarez's storyline.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/c6bdd69a-0be4-4cd1-8773-b35076b793ac.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Life of the Road",
+          "detail": "Complete Panam Palmer's storyline.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/3fcae785-b0e9-42b7-8aaa-332d80de9f60.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Bushido and Chill",
+          "detail": "Watch Bushido X with Rogue.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/ac91d445-5f1f-4620-b47d-44921784eba2.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "Breathtaking",
+          "detail": "Collect all items that once belonged to Johnny Silverhand.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/c0eed100-06f9-4aea-b3d7-f51a6bdbeb92.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "It's Elementary",
+          "detail": "Complete all gigs and NCPD Scanner Hustles in Watson.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/c68635bb-43fb-4956-ad6e-bccfc76f2dcb.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "I Am The Law",
+          "detail": "Complete all Cyberpsycho Sightings.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/9f74f169-61b5-4cf9-a406-a991623b503c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "Greetings from Pacifica!",
+          "detail": "Complete all gigs and NCPD Scanner Hustles in Pacifica.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/b983a920-5b69-439e-8bcd-4677a514a98f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "The Wasteland",
+          "detail": "Complete all gigs and NCPD Scanner Hustles in the Badlands.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/8a376d0f-59f2-455a-a2de-fa0bb0e3b8a8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "Little Tokyo",
+          "detail": "Complete all gigs and NCPD Scanner Hustles in Westbrook.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/7354e536-2427-4cb2-bc42-a03a2f731302.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "Mean Streets",
+          "detail": "Complete all gigs and NCPD Scanner Hustles in Heywood.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/c0982332-9c49-4a5f-9180-2104427f8c86.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "The Jungle",
+          "detail": "Complete all gigs and NCPD Scanner Hustles in Santo Domingo.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/b80fd6ff-9b5e-4dfe-9435-fd6244cab3bf.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "City Lights",
+          "detail": "Complete all gigs and NCPD Scanner Hustles in City Center.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/ad975a18-d9a5-4681-ab22-f66634eaa854.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Full Body Conversion",
+          "detail": "Install at least one implant in each system and body part.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/2916c32d-050a-4910-9d47-42708e117f4c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Gun Fu",
+          "detail": "Kill or incapacitate 3 enemies in quick succession with a revolver or pistol in close combat.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/534202f3-ae09-40e4-b4f8-24e91147d822.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Christmas Tree Attack",
+          "detail": "Complete a Breach Protocol with a minimum of 3 daemons uploaded.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/e8f0e2f2-f189-41b6-8909-5e75d3a9e505.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Ten out of Ten",
+          "detail": "Reach the max level in any skill.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/e98932d0-2c6a-4762-a0f4-00265d112a18.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Gunslinger",
+          "detail": "Shoot an enemy grenade in midair with a revolver.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/194662ca-b7f7-4544-9672-21487eac9e61.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Two Heads, One Bullet",
+          "detail": "Kill or incapacitate 2 enemies with the same sniper rifle shot.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/c5899c51-b7a2-4d85-a712-b111894f90da.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Rough Landing",
+          "detail": "While Berserk cyberware is active, perform a Superhero Landing to kill or incapacitate 2 enemies.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/224159fb-90c8-4c62-9e21-740e473fa683.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Stanislavski's Method",
+          "detail": "Use a dialogue option related to V's life path 10 times.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/f9ec85f3-05c8-4cf3-9837-bf51d24dea6c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "silver",
+          "name": "Autojock",
+          "detail": "Buy all vehicles available for purchase.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/4af8f5f8-4d1c-4f39-bbe2-44c720ffb175.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Master Crafter",
+          "detail": "Craft three Tier 5 items.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/ab94773b-16b6-4b10-a045-be1a8cf1725c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Daemon In The Shell",
+          "detail": "Kill or incapacitate 3 enemies with one \"Detonate Grenade\" quickhack.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/19c8c0c7-0fde-4bd0-986e-b9984598593c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "The Quick and the Dead",
+          "detail": "Kill or incapacitate 50 enemies while time is slowed.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/b903242c-e900-49a9-8e7e-48f19db3f45c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Must Be Rats",
+          "detail": "Perform the Distract Enemies quickhack 30 times without drawing attention to yourself.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/57e6bf55-e68c-43d2-8492-6d940f7a8f09.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "V for Vendetta",
+          "detail": "After reviving with Second Heart, kill or incapacitate the enemy who killed you within 5 seconds.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/90590271-00cd-443d-876a-48b03304c789.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "silver",
+          "name": "True Soldier",
+          "detail": "Kill or incapacitate 300 enemies using ranged weapons.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/ab5c1ab5-758b-405f-b0e5-d4161c203746.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "silver",
+          "name": "True Warrior",
+          "detail": "Kill or incapacitate 100 enemies using melee weapons.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/5df1c453-abf4-4675-b9da-9a21291f6c72.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Right Back At Ya",
+          "detail": "Kill or incapacitate an enemy who threw a grenade at you.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/ed5f12f7-ae25-440e-b359-63008e2b64e8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 50.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "silver",
+          "name": "The Wandering Fool",
+          "detail": "Find all the tarot graffiti for the job Fool on the Hill.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/2f585d23-310c-4ea7-ac4d-649796ab263a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 15
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Frequent Flyer",
+          "detail": "Find all fast travel dataterms.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/3af4ef8d-02f3-4aef-bb05-0531d858751a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "silver",
+          "name": "Legend of The Afterlife",
+          "detail": "Reach max Street Cred.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/7883f123-a9ca-407c-a081-39b58224bd35.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Phantom Liberty",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/b165ac79-5d66-44a2-a165-d301bcc1adcd.png",
+      "definedTrophies": {
+        "bronze": 13,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "King of Cups",
+          "detail": "Fulfill Songbird's request.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/d070af87-af05-417c-9083-89cdd7c58fed.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "King of Pentacles",
+          "detail": "Refuse Songbird's request.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/386e85d7-b235-4363-a141-e7ff74d2f885.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "King of Wands",
+          "detail": "Take Songbird to the stars.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/2c93d534-1e4a-4a4e-839f-4c890820c832.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "King of Swords",
+          "detail": "Take Songbird home.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/0b1a315f-639d-46a8-8c02-0c052934da37.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "The Tower",
+          "detail": "Complete \"Things Done Changed\".",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/4ad69a3c-4338-4a26-8f64-cf3de446f286.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "Spin Doctor",
+          "detail": "Complete “Run This Town”.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/a8d67009-e7e8-412f-8faf-f3c04bf6339a.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "All the President's Men",
+          "detail": "Save President Myers.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/83595b37-f2a4-4095-a7f5-3e9fd3262889.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "Dirty Deeds",
+          "detail": "Complete every Gig in Dogtown.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/d38f78e0-04e5-4086-8e55-332bb0eb384e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "Judgement Day",
+          "detail": "Eliminate three bosses from the \"Increased criminal activity\" category.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/8385f098-4205-492b-81df-1ef76ce337e8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "bronze",
+          "name": "Easy Come, Easy Go",
+          "detail": "Steal the Arasaka medical truck or deliver 10 vehicles to El Capitan.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/5c055ed7-0e41-4d73-91da-7b947cb62914.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "Arachnophobia",
+          "detail": "Defeat the Chimera.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/6370f603-b5d0-4f86-b513-04eb8c421d54.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "Relic Ruler",
+          "detail": "Unlock all Perks in the Relic Perk tree.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/0e920cde-30d2-4b62-9a59-b63089ec3393.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "bronze",
+          "name": "The APB is Not Enough",
+          "detail": "Become Dogtown's most wanted criminal.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/85d4619e-ea12-47b7-b535-869e3d6917b6.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

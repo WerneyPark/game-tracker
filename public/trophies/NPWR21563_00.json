@@ -1,0 +1,1062 @@
+{
+  "generatedAt": "2026-12-15T01:50:55.122Z",
+  "npCommunicationId": "NPWR21563_00",
+  "npServiceName": "trophy2",
+  "titleName": "Tiny Tina's Wonderlands",
+  "platform": "PS5",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/554ba2ad-4748-4fd4-9f27-34333516b5ff.png",
+  "definedTrophies": {
+    "bronze": 37,
+    "silver": 4,
+    "gold": 5,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 0,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Tiny Tina's Wonderlands",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/554ba2ad-4748-4fd4-9f27-34333516b5ff.png",
+      "definedTrophies": {
+        "bronze": 29,
+        "silver": 4,
+        "gold": 5,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Bunker Mastered",
+          "detail": "Unlock all Trophies.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/f395cb68-fbe2-44bc-89d1-a6a39d364622.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "A Recent Hope",
+          "detail": "Reach level 10.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/484c104c-2a94-4d2f-b7b0-dd093530c0ee.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.1
+          },
+          "progress": {
+            "current": 2,
+            "target": 10,
+            "rate": 20
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Hero Protagonist",
+          "detail": "Reach level 20.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/eed3a51a-7f9d-44bd-90c8-41311e29d43b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.2
+          },
+          "progress": {
+            "current": 2,
+            "target": 20,
+            "rate": 10
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "Wyvernheart",
+          "detail": "Reach level 30.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/723a62dc-1f1d-47e1-86e1-04f24c533864.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.6
+          },
+          "progress": {
+            "current": 2,
+            "target": 30,
+            "rate": 6
+          }
+        },
+        {
+          "id": 4,
+          "type": "gold",
+          "name": "Living Legend",
+          "detail": "Reach level 40.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/70ed62ce-841a-4106-a8ae-8764bacdfe7d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.7
+          },
+          "progress": {
+            "current": 2,
+            "target": 40,
+            "rate": 5
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Quest Get!",
+          "detail": "Complete \"Bunkers & Badasses\".",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/ca186665-0fb1-4735-8fd7-a4c814f9920a.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 74.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Brighthoof Calls for Aid",
+          "detail": "Complete \"Hero of Brighthoof\".",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/7f9b806a-d51d-499c-b51e-d88ccbeca81e.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 57.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Short Rein",
+          "detail": "Complete \"A Hard Day's Knight\".",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/7f1c09c5-1fcc-4c70-a267-91103ba24e4e.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Friend to the Forest",
+          "detail": "Complete \"Thy Bard, with a Vengeance\".",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/93ad2c41-23fd-46c6-82b5-9c23959f4f74.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Bomb Voyage!",
+          "detail": "Complete \"Emotion of the Ocean\".",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/653cfcb9-4cf6-4927-9e16-1ca48a700c9e.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Rude Sails of Magic",
+          "detail": "Complete \"Ballad of Bones\".",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/5c4478c8-0610-47e7-89ce-585020dde68f.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Brutal Narrative Dissonance",
+          "detail": "Complete \"Mortal Coil\".",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/a1461608-1bb9-401c-b2f8-89dcfbfcbcaa.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Body Unsnatcher",
+          "detail": "Complete \"The Son of a Witch\".",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/9f30df76-1cfe-4a69-a049-2fa51e67cdb2.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "The First Session",
+          "detail": "Complete \"Soul Purpose\".",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/0a9ce34a-2e7f-4966-9508-2f7398e8170f.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "gold",
+          "name": "At the Top of All Things",
+          "detail": "Complete \"Fatebreaker\".",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/8ca5ece3-c8cd-464d-bc5e-a76bcbaa7da4.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Gob Darn Good Work",
+          "detail": "Complete \"Goblins Tired of Forced Oppression\" and \"The Slayer of Vorcanar\".",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/6be585c6-65fe-4a95-b63b-e1a257df4f85.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.3
+          },
+          "progress": {
+            "current": 0,
+            "target": 2,
+            "rate": 0
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Parasites Lost",
+          "detail": "Complete \"Walk the Stalk\".",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/efa54117-9d42-41a6-9dd8-6f84ea9e236c.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "You, Esquire",
+          "detail": "Complete \"The Trial of Crooked-Eye Phil\".",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/5bb034e8-f8bf-4631-a968-0231ef7b4e14.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "So Much for That Guy",
+          "detail": "Complete \"The Ditcher\".",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/32c460d3-8d98-4c6c-8abf-b5139e8761e9.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "No Quest Too Small",
+          "detail": "Complete 20 side quests.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/be9bfb31-70dd-4624-ab22-b1267cb134f9.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.7
+          },
+          "progress": {
+            "current": 0,
+            "target": 20,
+            "rate": 0
+          }
+        },
+        {
+          "id": 20,
+          "type": "gold",
+          "name": "Completionist Is Next to Godliness",
+          "detail": "Complete all side quests.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/36032467-3a10-4c93-b354-2a735aca04b6.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.5
+          },
+          "progress": {
+            "current": 0,
+            "target": 48,
+            "rate": 0
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Grab My Hand!",
+          "detail": "Revive a partner.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/feb4c11d-14bd-46de-92c0-1285b9b7a594.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Reversal of Fates",
+          "detail": "Get a Death Save off a badass or a boss.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/b82e9cfe-b6e6-4b4d-a3e5-17e3742ee724.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "Put the RNG in Orange",
+          "detail": "Find an enchanted legendary item in the wild.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/189b37cf-7240-4af4-bfd1-e136bb2740d5.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Bursting Coffers",
+          "detail": "Have at least 100,000 gold.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/0e207cf0-51b5-4e71-8647-299c4999551f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "Goldionaire",
+          "detail": "Have at least 1,000,000 gold.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/88c2b823-962d-4264-a948-adceaf476df7.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Mag of Holding",
+          "detail": "Purchase the final tier of any inventory upgrade.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/087f9943-1dc3-4bf2-8068-3d542c20b423.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "gold",
+          "name": "Mule Character",
+          "detail": "Purchase every inventory upgrade.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/792dd41d-142c-4fb7-b6fe-bf8ac90a6040.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Take This",
+          "detail": "Trade with another player.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/d277e352-5deb-468d-9fe5-42bdda0ace58.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Shop, Drop, and Roleplay",
+          "detail": "Pick up and redeem a cosmetic item.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/b4734a91-72e7-4ce1-9174-73e5fea466e5.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 60.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Luck Amok",
+          "detail": "Have at least 3,000 total Loot Luck.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/6d186df8-d4d0-4521-b329-15bb94c02dcf.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "They Haven't Invented Podcasts Yet",
+          "detail": "Pick up a lore scroll.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/a28c3eb5-3285-4334-a6b1-b6b50c14a0fd.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 75.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Keep On Rollin'",
+          "detail": "Enchant or re-enchant an item.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/dd8fef9b-bdc7-41f7-a111-f6e60397fa16.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Dungeon Ender",
+          "detail": "Complete every Dungeon Door in the Overworld.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/e22a10a6-48af-448d-bab3-3479d660412b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12
+          },
+          "progress": {
+            "current": 0,
+            "target": 7,
+            "rate": 0
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Back Off!",
+          "detail": "Stun an enemy chasing you in the Overworld.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/f05d2e61-88c5-40fc-ad95-371c33820792.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Fired Festival",
+          "detail": "Clear out 10 encampments in the Overworld.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/a1bd5f8e-5ece-4cda-b93d-88d367fb6e43.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.3
+          },
+          "progress": {
+            "current": 0,
+            "target": 10,
+            "rate": 0
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Thank the Maker",
+          "detail": "Complete a Chaos Chamber run.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/1bc7f708-29b5-423a-a051-1ef507e79478.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "silver",
+          "name": "\"You Mean the Chaos Levels?\"",
+          "detail": "Reach Chaos level 10.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/6eee078f-7d00-4d66-8735-314baa91a600.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.3
+          },
+          "progress": {
+            "current": 0,
+            "target": 10,
+            "rate": 0
+          }
+        },
+        {
+          "id": 38,
+          "type": "gold",
+          "name": "Controlled Chaos",
+          "detail": "Reach Chaos level 20.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/490cad0e-e26d-47d2-b820-b7a4d837e462.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": 0,
+            "target": 20,
+            "rate": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Coiled Captors",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/b93b8883-b8c0-4a8a-85e1-65a8eeffdf47.png",
+      "definedTrophies": {
+        "bronze": 2,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Chums, Bested!",
+          "detail": "Complete \"Best Chums\".",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/2a213f1b-3aaf-4460-b9db-06a606d8c5a5.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Champion of Tall Fish Tales",
+          "detail": "Defeat \"Chums\" the Old God at their highest difficulty level.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/6038c3d4-25e5-47bd-a804-c7763950a328.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "Glutton's Gamble",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/ca395c8f-4af5-4c06-9a7a-3215bd1d0b16.png",
+      "definedTrophies": {
+        "bronze": 2,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "No More Hero Sandwiches",
+          "detail": "Complete \"Pesto Chango\".",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/cafb27c2-fe4a-42d4-b827-e6318e46bd5b.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "The Epic in Epicure",
+          "detail": "Defeat Imelda the Sand Witch at their highest difficulty level.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/8516fe38-7a7c-44da-8075-2abe2ad9aa2e.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "name": "Molten Mirrors",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/22611be6-c226-4aec-8684-7a84aa57a795.png",
+      "definedTrophies": {
+        "bronze": 2,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Off the Hook",
+          "detail": "Complete \"Puns and Crimeishment\".",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/b1d60dbd-0c41-41a3-a890-7db1f271f866.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Destroyer of Chains",
+          "detail": "Defeat Fyodor the Soul Warden at their highest difficulty level.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/9ffc0799-e61b-4b30-b0fc-f1447c6158d3.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "name": "Shattering Spectreglass",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/1de6b790-c9eb-4e3e-93fd-893a8d5eb2f8.png",
+      "definedTrophies": {
+        "bronze": 2,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Nothing to Fear",
+          "detail": "Complete \"Outer Daemons\".",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/2d852336-6c9d-4dac-b4d3-6f7c23820942.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Avenger of Lost Souls",
+          "detail": "Defeat Redmourne the Trivern at their highest difficulty level.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21563_00/1d044697-8b87-445b-aa78-cc5272e60c79.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,982 @@
+{
+  "generatedAt": "2026-12-15T01:50:48.249Z",
+  "npCommunicationId": "NPWR26027_00",
+  "npServiceName": "trophy2",
+  "titleName": "RESIDENT EVIL 2",
+  "platform": "PS5",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/6c7dfd47-8a19-4782-9d18-130bc74efba0.png",
+  "definedTrophies": {
+    "bronze": 30,
+    "silver": 10,
+    "gold": 4,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 5,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "RESIDENT EVIL 2",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/6c7dfd47-8a19-4782-9d18-130bc74efba0.png",
+      "definedTrophies": {
+        "bronze": 28,
+        "silver": 9,
+        "gold": 4,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 5,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Raccoon City Native",
+          "detail": "Obtain all trophies.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/05c13316-6f3d-45db-bb35-303f80b1f51b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Welcome to the City of the Dead",
+          "detail": "Make it to the police station.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/080dcae0-54a5-44f4-a2ad-17d9175229c8.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-01-27T23:00:49Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 83.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Path to the Goddess",
+          "detail": "Solve the Goddess Statue puzzle.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/2da5015a-9144-4787-9c52-b49c727da435.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 58.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Never-Ending Rain",
+          "detail": "Escape the police station.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/b5929b15-1e10-434c-9a8f-96e6fad6e29b.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Hack Complete",
+          "detail": "Complete Ada's segment.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/b44925f5-1617-4f6c-8d79-681359f5e55f.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Hide and Seek",
+          "detail": "Complete Sherry's segment.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/c034323a-c8e4-4eae-996b-702c5c0493fa.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "A Great Need for a Shower",
+          "detail": "Escape from the sewers.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/38b4ff47-f60b-4f3e-b657-3a42d108bbd3.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "A Hero Emerges",
+          "detail": "Complete Leon's story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/7c28ede4-5511-48d3-89f0-437ccf71add1.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "A Heroine Emerges",
+          "detail": "Complete Claire's story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/dc6a01c9-f49e-4d81-bcb0-da450aef9449.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "Broken Umbrella",
+          "detail": "Witness the true ending.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/b4d4aa89-c383-4221-b5c4-8f85354c1354.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "The Basics of Survival",
+          "detail": "Combine two items together.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/29293e91-f827-4aad-8be0-8bc9bb03e9ba.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-01-27T23:21:36Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 71.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Hip to Add Squares",
+          "detail": "Increase your inventory slots.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/21177d9e-f894-4575-9745-fe103efa3a13.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-01-27T23:36:10Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 68.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Customizer",
+          "detail": "Customize a weapon.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/693e052e-462a-46d4-816b-de29ba0cf4de.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 64.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Don't Need No Stinkin' Gun",
+          "detail": "Defeat an enemy with a knife.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/89616de6-b5c0-43c6-915b-d174e79c189c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Eat This!",
+          "detail": "Counterattack with a sub-weapon.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/d4204ece-1218-494d-87e8-0b955b215510.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 71.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "That'll Hold 'Em",
+          "detail": "Use Wooden Boards to board up a window.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/024f12c8-a8d6-4adc-804c-da684eb0b7f8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 68.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Vermin Extermination",
+          "detail": "Destroy a Mr. Raccoon.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/487687cd-6276-4125-8418-61a91728efa4.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 50.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "A Vault-like Mind",
+          "detail": "Open a portable safe.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/6a33518b-9ba8-49d8-8f9a-043a99e03145.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-01-27T23:32:43Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 63.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "First Break-In",
+          "detail": "Open a dial safe.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/eda9d8c8-2d64-4336-bd3d-ee663495f7cd.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-01-28T20:22:24Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 67.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Bon Appétit",
+          "detail": "Shoot the grenade you fed to an enemy.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/b22753c6-4d33-4c6a-9944-83ac7404932f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Zombie Roundup",
+          "detail": "Kill 3 enemies at once with a sub-weapon.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/60d78e11-a1fe-4a61-aab1-ba9b1861857b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Like Skeet Shooting",
+          "detail": "Shoot a zombie dog or a licker out of the air.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/c886aa87-b28c-4b1d-bfaf-9d4315199bf8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Keep Their Heads Ringin'",
+          "detail": "Paralyze a licker's sense of hearing.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/204000ec-1cb3-4eb3-ac9a-0e7fd771297c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Hats Off!",
+          "detail": "Shoot Tyrant's hat off his head.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/17284455-606a-4782-83d7-4e43a55d55a9.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "Gotcha!",
+          "detail": "Defeat Stage 2 G using the crane only once.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/23ce7a8a-dc9f-4c41-8aeb-62d64d724e2b.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Treasure Hunter",
+          "detail": "Using the photo hints, find 2 hidden items.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/afb747cd-626c-405c-a2e9-2864e6b03c20.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "A Waist of Space",
+          "detail": "Expand inventory slots to max.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/17d0df8a-a966-450c-b4c0-f436885a5da3.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "One Slick Super-spy",
+          "detail": "Use only the EMF Visualizer to complete Ada's gameplay segment.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/83a599a2-8cf3-499a-b755-91b08438d838.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Young Escapee",
+          "detail": "Escape the bedroom within 60 seconds during Sherry's segment.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/15cb65d2-5f49-4623-b914-b54865e5451f.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "With Time to Spare",
+          "detail": "Defeat Stage 4 G with 4+ minutes left until detonation.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/592a28de-8aef-44dd-be84-9fad3722f38f.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "In the Blink of an Eye",
+          "detail": "Defeat Super Tyrant with 5+ minutes left until detonation.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/c1af2a59-28e9-415d-8cde-206b0ef4f7c1.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Lore Explorer",
+          "detail": "Read all of the files.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/2636709c-4204-4012-a95d-943b1791a1c4.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "silver",
+          "name": "Complete Vermin Extermination",
+          "detail": "Destroy all Mr. Raccoons.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/01e99feb-b77f-4459-bc7e-b63ea0b566d5.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "silver",
+          "name": "Master of Unlocking",
+          "detail": "Open all of the safes and locks in the game.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/f26d8e23-bb51-4e57-a497-5b86f500d01d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "gold",
+          "name": "Leon \"S.\" Kennedy",
+          "detail": "Complete Leon's story on \"Standard\" or \"Hardcore\" with an S rank.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/8fa45981-9ae3-4312-a248-36ea12280b5c.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "gold",
+          "name": "Sizzling Scarlet Hero",
+          "detail": "Complete Claire's story on \"Standard\" or \"Hardcore\" with an S rank.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/48f4dce9-3417-4e14-bdc5-d00dc40e8216.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "gold",
+          "name": "Hardcore Rookie",
+          "detail": "Complete Leon's story on \"Hardcore\" game mode.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/6d52765c-377f-46f3-ad33-5127ef5ed2f4.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "gold",
+          "name": "Hardcore College Student",
+          "detail": "Complete Claire's story on \"Hardcore\" game mode.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/dcc3cfb6-ae30-4312-a4c3-4629e9a59ee5.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "silver",
+          "name": "Frugalist",
+          "detail": "Complete the game without using a recovery item.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/1e1b3589-bdd3-4a32-8c55-3999862d891f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "silver",
+          "name": "Minimalist",
+          "detail": "Clear the game without opening the item box.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/5140c76a-7698-4d7d-9924-06238ea3d0ff.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "silver",
+          "name": "A Small Carbon Footprint",
+          "detail": "Take 14000 steps or fewer in one playthrough.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/3fb8d60c-75c5-4a45-b8a7-0a1496086001.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Grim Reaper",
+          "detail": "Complete \"The 4th Survivor\" extra mode.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/6791d995-e328-40a3-b6ca-1a119d0cce35.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "The Ghost Survivors",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/047a0edb-9c04-4f7c-8fbb-bb895607194a.png",
+      "definedTrophies": {
+        "bronze": 1,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 42,
+          "type": "silver",
+          "name": "Hell of a Sheriff",
+          "detail": "Complete the No Way Out scenario. (No training mode)",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/66f22389-6bd9-4ad7-8a92-f0524e590763.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Got 'Em",
+          "detail": "Destroy all Mr. Raccoons hidden in The Ghost Survivors mode.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/4d10efb5-ee1a-4786-904b-f01f6ea57e20.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "Another Survivor",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/6dacf783-bb81-4b26-9e22-cfd8741b813f.png",
+      "definedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Chasing Jill",
+          "detail": "Read a letter left behind by Jill.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26027_00/768da214-c8c0-409f-9cfd-dbb1c63da403.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

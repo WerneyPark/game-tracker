@@ -1,0 +1,1242 @@
+{
+  "generatedAt": "2026-12-15T01:50:23.664Z",
+  "npCommunicationId": "NPWR22372_00",
+  "npServiceName": "trophy2",
+  "titleName": "Tales of Arise",
+  "platform": "PS5",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/50ab8be8-66e7-462b-a0e0-d6287234638b.png",
+  "definedTrophies": {
+    "bronze": 43,
+    "silver": 13,
+    "gold": 2,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 0,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Tales of Arise",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/50ab8be8-66e7-462b-a0e0-d6287234638b.png",
+      "definedTrophies": {
+        "bronze": 34,
+        "silver": 11,
+        "gold": 2,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Arisen",
+          "detail": "A testament to the knowledge gained from both worlds after many adventures and even more battles.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/c74411c9-f9da-4d1c-9ae6-04c30057b8b1.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Emissary of Liberation",
+          "detail": "Defeat Lord Balseph. Keep the flag of liberation raised high. The fight has only just begun.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/7d138428-d6fa-4e26-a322-61ead78f51ae.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 60.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Vanquishers of Darkness",
+          "detail": "Defeat Lord Ganabelt, bringing light to Cyslodia and its people for the first time in centuries.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/aa544c3c-1bd3-48b3-9cfb-f50cb7c110ef.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Comrades in Freedom",
+          "detail": "Recruit Lord Dohalim to your ranks. With friends like him, the Crown Contest's days are numbered.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/e9e05195-aa88-4f23-a46b-20b136265581.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Retired Avenger",
+          "detail": "Defeat Lord Almeidrea. A lone boy is all that stood between her and death by one of her victims.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/65683fb4-e034-482f-9916-68153b0ee746.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Liberator of Dahna",
+          "detail": "Defeat Lord Vholran. With all the Renan lords deposed, Dahna is now free at last.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/021b602b-d5ec-43da-a89c-2de0f4550d7d.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Invasion Averted",
+          "detail": "Stop the lights from the wedge. The Rena have stolen more than enough from Dahna as it is.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/32af7c64-6e3d-4b8d-bfb7-d8907e0c2c6f.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "The Truth",
+          "detail": "Learn the truth about Dahna and Rena on Daeq Faezol. Now to take the fight to the Great Spirit.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/f268a7cb-a036-4996-9c20-d3ada6452ca8.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "gold",
+          "name": "Destined Liberator",
+          "detail": "Save both worlds from impending destruction. A bright future awaits the people of the new world.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/c0cf7938-3221-4daa-bd66-67bc4c054d14.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "Wall Smasher",
+          "detail": "Forge strong bonds with all party members as a testament to all the many hours spent together.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/e5e18442-a9e2-4225-a7cc-dcb0b7316cb4.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Intertwining Hearts",
+          "detail": "Forge a strong bond with Shionne, sharing your first meal together again, and plenty more...",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/bf9c9091-16eb-4eb0-8c7e-9ca704c50a2d.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "An Honest Mage",
+          "detail": "Forge a strong bond with Rinwell, helping her come to terms with her lineage and feelings.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/d24f8b8d-a00d-4c91-a14a-147a2d489e03.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Role Model",
+          "detail": "Forge a strong bond with Law, giving him something to aspire to on and off the battlefield.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/07ba5a73-d4bc-4263-aa0a-5a7a920724b7.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "A Modest Dream",
+          "detail": "Forge a strong bond with Kisara, reminding her it's good to dream a little.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/5c519f61-9fe2-4d60-bf32-281f5ad6bc32.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Drink 'til You Drop",
+          "detail": "Forge a strong bond with Dohalim, becoming drinking buddies with a one-time lord.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/46745a52-8f69-4238-bfb8-6ef39a3b8367.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Owl Homecoming",
+          "detail": "Find and report all of the owls. Even with his cohorts back, Hootle's place remains with Rinwell.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/4557267e-5f05-4772-8d97-bb44be29fadb.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Rebellious Spark",
+          "detail": "Clear your first sub-quest in the Tales of Arise™ main game story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/fe0406b5-630a-4703-b28c-30cc990c1ec3.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 68.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "Problem Solver",
+          "detail": "Clear 70 sub-quests in the Tales of Arise™ main game story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/0435931d-fcd6-4ca9-a151-62624a2edb73.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Skilled Angler",
+          "detail": "Catch your first fish in the Tales of Arise™ main game story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/6ea6fd53-bf7c-4171-857f-c41c0da745f9.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "Godly Angler",
+          "detail": "Catch every fish type and show the Notes to the Expert in the Tales of Arise™ main game story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/34e620f9-d9c1-4a76-b6e7-98340ec60d6c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Speedy Chef",
+          "detail": "Cook your first meal in the Tales of Arise™ main game story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/6d487bd7-6b8d-4b99-8c7b-fe18ca82e91f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "Globetrotting Foodie",
+          "detail": "Acquire 30 kinds of non-DLC recipes in the Tales of Arise™ main game story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/ed2c468b-fa34-4f8f-91ff-42f1b332afec.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Arms Stockpiler",
+          "detail": "Forge 100 types of weapons in the Tales of Arise™ main game story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/6afed355-76dd-4dde-8309-9c29bbef96e2.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Jeweler",
+          "detail": "Craft 30 accessories in the Tales of Arise™ main game story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/8de0e1e5-3f63-418e-9e42-dc1809e4ccbb.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "What's in a Name?",
+          "detail": "Learn your first non-DLC title skill in the Tales of Arise™ main game story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/19d23445-4c24-40a8-98c5-2d43f72fc9a4.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 69
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "Myriad Monikers",
+          "detail": "Learn 400 non-DLC title skills in the Tales of Arise™ main game story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/f9a99fdd-78ae-49c2-b409-83791e5a6616.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Hundred-Hit Smackdown",
+          "detail": "Get over 100 hits in a combo in the Tales of Arise™ main game story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/f22c0bd9-55de-4b26-a585-d8ae8ca90081.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "One-Hit Wonder",
+          "detail": "Deal 10000 or more damage in one hit in the Tales of Arise™ main game story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/b393a77e-c1ba-4710-8ab2-77b8de48541a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Diligent Counterattacker",
+          "detail": "Perform 100 Counter Edges in the Tales of Arise™ main game story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/920d1e10-016d-4d5b-83bb-6d36465bdda1.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "High Roller",
+          "detail": "Spend 400000 gald in the Tales of Arise™ main game story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/6ff8d387-47c0-40ed-94b3-f3f02234d8bb.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "Peak Strength",
+          "detail": "Reach level 100 in the Tales of Arise™ main game story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/f0cbecdc-1e17-4092-b763-73efad12412d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Encyclopedia Zeuglica",
+          "detail": "Encounter 120 types of non-DLC enemies in the Tales of Arise™ main game story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/55a74321-1641-4b3d-b690-7db7cbb083db.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Unrelenting Blaze",
+          "detail": "Defeat Efreet Malum. What was once a small spark grew to consume even the flaming giant.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/a211bc74-263f-4c2c-a75d-7d83c8b71924.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Night Blossom",
+          "detail": "Defeat Meneiys. If only there had been time to admire the Phantom Flower just a little longer...",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/729e8b69-da4a-4af0-a9ae-14ce09d13df2.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Quaking Continent",
+          "detail": "Defeat Grand Gnome. So enormous was its body that it dwarfed even the ruins surrounding it.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/7ab56d5d-d261-4507-8185-ab97052f4197.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Billowing Cyclone",
+          "detail": "Defeat Procella Sylph. Soaring the skies on its back will forever remain a cherished memory.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/9fa8f9ce-6b4c-44fa-b857-905395dccf6e.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Raging Current",
+          "detail": "Defeat Luo Undine. Even its heft couldn't stop it from being washed away by the party's might.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/1fbd94a6-ecc3-4a87-a2c1-ad1d01611e80.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Big Game Hunter",
+          "detail": "Slay 20 gigants in the Tales of Arise™ main game story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/f6897e61-8c9d-47bf-a431-f647d75a6e34.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "gold",
+          "name": "Otherworldly Survivor",
+          "detail": "Clear the \"Otherworldly Visitors\" sub-quest and bring about a reunion between a certain pair.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/8e7c4c8b-f8c3-40c8-9396-8a17012c4cec.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "silver",
+          "name": "Putting the Past in its Place",
+          "detail": "Clear the \"Reminiscence Device\" sub-quest. No past foe is any trouble for today's party!",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/6e5813e7-9eb9-47fd-9593-56a9425ffa24.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Elite Vanguard",
+          "detail": "Clear Ultimate level of group training ground fights in the Tales of Arise™ main game story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/fe899ef9-51b4-4764-8faa-ad4807ed814b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Dilettante",
+          "detail": "Obtain your first non-DLC artifact in the Tales of Arise™ main game story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/c8d99874-0076-4146-96ef-2de6422e3da5.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "silver",
+          "name": "Curious Hobbyist",
+          "detail": "Obtain 20 types of non-DLC artifacts in the Tales of Arise™ main game story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/c0a4c9d2-5116-4604-b4c7-b6a286ed4bff.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Novice Rancher",
+          "detail": "Collect your first harvest on the ranch in the Tales of Arise™ main game story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/fd57da1c-8ad4-4bcd-8d8e-7f8445d992c5.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "silver",
+          "name": "Veteran Rancher",
+          "detail": "Collect 50 harvests on the ranch in the Tales of Arise™ main game story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/d26055f9-7033-41d4-bc4c-4a0cfa4f5a29.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Owl Spotter",
+          "detail": "Find and report 13 owls. The lonely forest is beginning to show signs of feathered life.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/c2746938-b923-4f85-aeef-41dc0f3a14fc.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "silver",
+          "name": "Owl Scouter",
+          "detail": "Find and report 32 owls. The forest is now starting to teem with hordes of hooting owls galore.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/73f0664a-69ca-4d3f-ab14-cc72ac54865a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Ceaseless Chatterbox",
+          "detail": "View 300 skits in the Tales of Arise™ main game story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/a880a897-b9d1-4917-b729-b32d20116b75.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Tales of ARISE - Beyond the Dawn",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/d0daab80-1478-46a1-b0e3-24ba3d2a3e43.png",
+      "definedTrophies": {
+        "bronze": 9,
+        "silver": 2,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "The First Seal",
+          "detail": "Seal Mausoleum of the Ruins: Helgal-Ryugola 238. A necessary act to bring peace to the new world.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/600c6c20-6580-4875-b149-c3a58ffd52a0.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "Resolution",
+          "detail": "Defend the city from the zeugle threat and subdue the chaos.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/f602c48d-afe0-4ca0-94e4-b533a2866d38.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "True Freedom",
+          "detail": "Commit to living in the new world. For the day when all binds are cut loose.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/6ebf5ff4-e733-44ef-b2b5-d9fc7f7aa8c8.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "The Second Seal",
+          "detail": "Seal Mausoleum of the Jungle: Helgal-Ryugola 67. A new destination awaits the party.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/53b2ddc3-9f8c-4459-bc9c-f153caad883c.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "silver",
+          "name": "Departure",
+          "detail": "You'll see her again someday.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/186551a5-114f-4a58-9920-1cfcb1900d7e.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "Arms Master",
+          "detail": "Craft 6 weapon types using ryugola core fragments in the Tales of Arise™ additional story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/d88f55ff-19c4-4504-b3fb-7fd73cf1226d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "silver",
+          "name": "Unparalleled Problem Solver",
+          "detail": "Clear 40 sub-quests in the Tales of Arise™ additional story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/363e3e3d-2c2f-4c44-9a25-5a5ad04c5c1f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "Individual Growth",
+          "detail": "Clear 12 character sub-quests in the Tales of Arise™ additional story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/2ecb3109-ac19-4a2b-b704-f832afab8352.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "Always on Her Mind",
+          "detail": "Find portraits of every party member. Each drawing is brimming with sentiment.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/7eaee1ae-479a-4e98-8d9b-bb82fbd1bb7a.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "bronze",
+          "name": "Hero of the Summit",
+          "detail": "Dive from the highest place in the keystone's Whirlpool Palace. Perhaps not its intended purpose.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/eb10f36c-30b5-4d46-a28c-7894434d1f44.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "bronze",
+          "name": "Elite Vanguard, Again",
+          "detail": "Clear Ultimate level of group training ground fights in the Tales of Arise™ additional story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22372_00/579f7764-60f6-415a-bf20-cf054c94d555.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}
