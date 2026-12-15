@@ -425,7 +425,7 @@ function pickAvatarUrl(avatars) {
   const sorted = [...avatars].sort(
     (a, b) => (order[String(b?.size || "").toLowerCase()] || 0) - (order[String(a?.size || "").toLowerCase()] || 0)
   );
-  return sorted[0]?.url || null;
+  return sorted[0]?.url || sorted[0]?.avatarUrl || null;
 }
 
 export async function pullProfileSummary(auth, accountId = "me", onlineId = "") {

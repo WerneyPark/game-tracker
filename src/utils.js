@@ -96,7 +96,7 @@ export const totalTrophies = (t) =>
 // The Game cell may hold a =HYPERLINK() formula rather than bare text. The game
 // name is the formula's label, and that name is the key every row is matched on,
 // so it has to be recovered before normalising or rows would duplicate.
-const HYPERLINK_LABEL = /^\s*=HYPERLINK\(\s*"[^"]*"\s*,\s*"([^"]*)"/i;
+const HYPERLINK_LABEL = /^\s*=HYPERLINK\(\s*"[^"]*"\s*[,;]\s*"([^"]*)"/i;
 export function gameNameFromCell(v) {
   if (typeof v !== "string") return v;
   const m = HYPERLINK_LABEL.exec(v);

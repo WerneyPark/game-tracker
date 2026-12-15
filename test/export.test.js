@@ -61,7 +61,7 @@ test("buildExport respects Hide, strips private fields, converts serial dates, a
     ],
     [
       '=IMAGE("https://example.com/cover2.png", 1)',
-      "Journey",
+      '=HYPERLINK("https://store.playstation.com/y"; "Journey")',
       "PS4",
       "PS Plus",
       "100",
