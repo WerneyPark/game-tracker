@@ -1,0 +1,2182 @@
+{
+  "generatedAt": "2026-12-15T04:24:15.416Z",
+  "npCommunicationId": "NPWR14876_00",
+  "npServiceName": "trophy",
+  "titleName": "Shadow of The Tomb Raider",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/47966D6D11DFFE65A722709AE0577A2798E618D2.PNG",
+  "definedTrophies": {
+    "bronze": 82,
+    "silver": 9,
+    "gold": 8,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 20,
+    "silver": 1,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Shadow of The Tomb Raider",
+      "detail": "Shadow of The Tomb Raider",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/47966D6D11DFFE65A722709AE0577A2798E618D2.PNG",
+      "definedTrophies": {
+        "bronze": 60,
+        "silver": 2,
+        "gold": 1,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 20,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Chalice of Torment",
+          "detail": "Earn all Trophies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/D5E0E1B85E1391A79F4544E4C8F112A6FDADA2D4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Treasures from the Past",
+          "detail": "Decipher a Monolith",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/89FC8CE52D22EBBBCE574E919DAF0787901F02B3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-08-08T21:49:48Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Archeologist",
+          "detail": "Complete an Artifact Collection",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/897A5C958EAE1DFDC68E360027F110BC29F3B095.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-08-08T23:27:55Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Dr. Croft",
+          "detail": "Complete all Artifact Collections",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/C76272ACC7AA37C6FE6D0E99D758163B604F77FB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Stele Hunter",
+          "detail": "Complete 3 main game Challenge Tombs",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/6EE7DBEB333FC49577C9F8030BD82918C5F23F0B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-08-10T01:29:15Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Tomb Raider",
+          "detail": "Complete all main game Challenge Tombs",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/3D96B0A56EE8BBEAD21664441241B7E039C44E90.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Chain Gang",
+          "detail": "Perform the Serpent's Fury 3 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/498F8B3A8CD54D0D53590F0745B7ED10E34B772B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Like a Shadow",
+          "detail": "Perform a Stealth Takedown on 25 enemies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/B6C3200CA068C9A78D5ABF66CE94F5A2FA39CE02.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "To the Nines",
+          "detail": "Restore and equip a matching vestige outfit",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/08E7D929EF06347AB8B321FB1DD5218D5F37F68D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-08-08T22:05:42Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Makeshift Arsenal",
+          "detail": "Fully upgrade a weapon",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/8DA05CAF32728C4EF98ACEF82A1C726F790A06C2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-08-09T01:47:45Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Up to the Challenge",
+          "detail": "Complete 5 Challenges",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/E98F61060331016F92B8BF41E07F61547171DC75.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-08-09T01:17:19Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Resting Places",
+          "detail": "Uncover 3 main game Crypts' secrets",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/CFF0D44315E5F0BB5BB4B550B9A9F223241F19D5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-08-09T01:10:28Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Thread the Past",
+          "detail": "Restore 5 vestige outfit pieces",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/C1BC71DAA558F7F96D49E2ABF7D60231733C4DA4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "Help thy Neighbor",
+          "detail": "Complete a Side Mission",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/4E77C03A794079D3494AC2847AA8D5A80BE092F5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-08-09T01:44:34Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Good Samaritan",
+          "detail": "Complete 8 Side Missions",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/47B7E22BA9790C829D2153BA922A73B6CA814669.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Surprise!",
+          "detail": "Perform 5 Eagle's Talon takedowns",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/254C62D7D5D0ADA056BC4A0D85F7410D187F7AD4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "First Steps",
+          "detail": "Purchase a Skill",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/47D2810258219ABC2C3FB69B3FA5A92368C48B55.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-08-08T20:18:22Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 64.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Specialized",
+          "detail": "Earn all Skills in one category",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/888C25A47395D4F3DFBFCA702D3FFF542481AA60.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Treasure Hunter",
+          "detail": "Find and open all the main game Conquistador treasure chests",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/ED1242EF759DA3A3CA2FA4EE3ECAF9B679582746.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Asking Price",
+          "detail": "Buy an item from a merchant",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/F4897965CCD2E5115A1DA85343A7E50C0527BD05.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-08-09T00:03:05Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Tables Turned",
+          "detail": "Kill 5 enemies while they are searching for Lara",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/BE71F5B6E9C4BD4FF5ED8C7025AA8BE2B99CB35B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-08-10T00:10:37Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Look, Over There!",
+          "detail": "Kill 3 enemies while they are distracted",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/26C3AB6D4D2D6F8EDDBC6FE54C803B72D1A6CD6C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-08-09T01:36:23Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 56.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Total Party Kill",
+          "detail": "Kill 5 enemies with friendly fire",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/3DA55F299CBF9FD40776B214E903E5990B7644C5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Playing with Fire",
+          "detail": "Burn 2 enemies simultaneously",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/96F5D2B649FDC452B27B19CD3721DFAA6FFB9164.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Gunslinger",
+          "detail": "Perform 3 headshots in 3 seconds with the pistol",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/5CB9B1EF2C4A6EE0414273EFB83A5EB06C7507F8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Last Known Position",
+          "detail": "Lose the enemy 10 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/238E4E4FA1E2E4FDEAE46773CEA3B163ECE175E9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Beast of Legend",
+          "detail": "Defeat the Nahual",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/345C14A01E2C21CF880ADE514AAD40F3662C0FFB.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Sixth Sense",
+          "detail": "Hunt and kill 10 enemies while Perception is active",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/B3597BEAF6FE6BB0BD93B846FC41BFD5882F1E7B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "In the Moment",
+          "detail": "Kill 10 enemies while Focus is active",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/B9AC51B371734D340130989F72A8815B2FD8E70A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Made to Endure",
+          "detail": "Takedown 10 enemies while Endurance is active",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/851E4DF261F95743C6FA9BAC2BA2D0FD771FA91A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Como Te Llama",
+          "detail": "Pet 5 llamas",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/F2774DA1C0850EEF0D5D2C66F24A58E18BBADDA5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Underwater Archeologist",
+          "detail": "Collect 5 underwater Artifacts",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/1F3B5447A37303D5E2E1241BA4EB04B102080D50.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "New Heights",
+          "detail": "Complete a climb after finding the Overhang Climbing Gear",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/8F37D53745044E52D15EA4BE80F1B3F612123E23.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "That's a Knife!",
+          "detail": "Fully upgrade the knife",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/AD96A341CDB5A4A0355FE1DD518BD1153004BA90.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Zoologist",
+          "detail": "Collect 20 critters",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/27C9087E86E94183D1292D22A18CEE0960AE3355.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Legendary Hunter",
+          "detail": "Hunt and loot 5 rare animals",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/D74D488915F2D693204494DDAD5C630B253AA403.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Untold Riches",
+          "detail": "Gather 40 gold ore",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/F843DDB7051860695D08B1B106AA9A6624E98903.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-08-08T22:15:57Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Marksman",
+          "detail": "Perform 20 headshots with the bow",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/4D60BCA5288CF43D41ACAE5CF0F5E11B4F5D63BA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "First Blood",
+          "detail": "Perform a Stealth Takedown from a mud-covered wall",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/3D6A072F869E65CE14EBDBA4770CC6E12D6CF3A1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-08-10T00:16:27Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Unwelcome Guests",
+          "detail": "Get rid of the pillagers outside of Kuwaq Yaku",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/7FE6D8E77B4A7D5478297D0A509C5CC1FB1161CC.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2021-08-09T01:44:32Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "I Believe Hakan Fly",
+          "detail": "Rescue Hakan from the cultists",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/F92254EB2437F8F3F1EC4EADF55A576113D11D35.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Hearts and Minds",
+          "detail": "Retrieve Manko's Necklace",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/06AC2221034689343DA83EAC4324DF777163890D.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "On the Go",
+          "detail": "Craft special ammunition 50 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/6C83BA3EF38E12E8AA46048161DBD5A82E1F9929.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Point of Interest",
+          "detail": "Learn of 5 interesting locations from civilians",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/187A7E24E1139FBF19CF65D6AEC0FFA5D4A2034C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-08-08T23:52:31Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Thanksgiving",
+          "detail": "Shoot a turkey with a Flare Round",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/AAAA4947272788343423E5AC57609D72771FE127.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Better Equipped",
+          "detail": "Get 3 pieces of equipment",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/2B89E2C27CF0D93DB1824FA2E47B6E1F7171B0A1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Path of the Stars",
+          "detail": "Decipher the Path of the Stars",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/0542E6B6F5FCFF2BDAF02D47F610B3EB176275D4.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2021-08-08T18:58:15Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 89.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Día de Muertos",
+          "detail": "Remove the dagger from the Temple of the Moon",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/90AE36F78248E42AB71E1756151D8580879766BC.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2021-08-08T19:46:57Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 72.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "Recipe for Disaster",
+          "detail": "Survive the flood",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/732CBA0C4FDE0578BE6EE02DEEB1533140AB8792.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2021-08-08T20:02:28Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 69.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "Survival Instincts",
+          "detail": "Defeat the Empress Jaguar",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/FD4F76D516C213203F74C7A11BF38241A49CEFC2.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2021-08-08T22:22:47Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 60.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "Fire of Life",
+          "detail": "Enter the Temple of Life's inner chamber",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/85E425D0367302FDC2D44E0BF377AE4F36383B71.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2021-08-10T00:35:49Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "The Hidden City",
+          "detail": "Find Paititi",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/B4BFFF68E6368D3BAFD6DE90829CC5CABB0D7EA7.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "The Underworld",
+          "detail": "Get out of the Cenote alive",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/C68FDF690C113F6D1E350624DF3849D217F46C85.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "Family Ties",
+          "detail": "Free Unuratu from prison",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/B76A8A7ACAAB19E85D6B6DBA69A4A9BFAD682037.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "bronze",
+          "name": "Heart of the Serpent",
+          "detail": "Find the Mission of San Juan",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/3FF47EEB42A841DEDE3F3C9A349FC1457A55700E.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "The Chosen One",
+          "detail": "Find the Silver Box of Ix Chel",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/86CA57F277672C97BDA13FFCBD26473B608ED24D.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "Back to Where We Started",
+          "detail": "Return to Paititi",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/3A654DBE9C7B69FC2CA7F8AB7E12A2659AF895B2.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "bronze",
+          "name": "Queen of the Damned",
+          "detail": "Make an unlikely ally",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/BA947B682B57A8FB903D3221ED4CA10A6CD3826A.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "bronze",
+          "name": "Quite the Adventure",
+          "detail": "Finish the main storyline",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/0CD3435124433CEDFE14A1FC5512430EE530F898.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 59,
+          "type": "bronze",
+          "name": "Smart and Resourceful",
+          "detail": "Complete Shadow of the Tomb Raider on Smart and Resourceful difficulty",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/966DFF1F132B2A82845C656E2FDAB5740CAE1FF8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "bronze",
+          "name": "Rite of Passage",
+          "detail": "Complete Shadow of the Tomb Raider on Rite of Passage difficulty",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/502F74AC78E79DC8E169636C11DD8AED99F452C5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 61,
+          "type": "bronze",
+          "name": "One with the Jungle",
+          "detail": "Complete Shadow of the Tomb Raider on One with the Jungle difficulty",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/8B53462A09C66179BCC538B4AF31543E392118FC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "bronze",
+          "name": "Deadly Obsession",
+          "detail": "Complete Shadow of the Tomb Raider on Deadly Obsession difficulty",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/644F03DF17F3FFA0C0079C39307D5F46050EFE3E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 63,
+          "type": "gold",
+          "name": "Completionist",
+          "detail": "Reach 100% completion",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/087130F453DC9180DA45190A40BF1B07C908931C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "The Forge",
+      "detail": "The Forge",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/5D5085972853814B7E9A00CB8514AD4B95E6A618.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 64,
+          "type": "silver",
+          "name": "Heir Born",
+          "detail": "Complete the Echoes of the Past Side Mission",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/C7787365CC0D7609EAF7BACD195C4B88C3E7ECAD.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 65,
+          "type": "gold",
+          "name": "Destiny's Trialed",
+          "detail": "Complete the Forge of Destiny Challenge Tomb",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/0003B482762ADCD0CFD841A60C2C13A44428DDDF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 66,
+          "type": "bronze",
+          "name": "Echoes of the Fast",
+          "detail": "Obtain a Bronze, Silver, or Gold medal in Time Attack for the Forge of Destiny Challenge Tomb",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/A5F732A8D37D18F476AA8513975E5C7D1FECC969.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 67,
+          "type": "bronze",
+          "name": "Echoes of the Furious",
+          "detail": "Obtain a Bronze, Silver, or Gold medal in Score Attack for the Forge of Destiny Challenge Tomb",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/65CBBD6C9441ACC79CB730892A5B3A41F502C513.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 68,
+          "type": "bronze",
+          "name": "Bleeding Edge",
+          "detail": "Obtain the Grenadier Skill, equip the Umbrage 3-80 Shade weapon, and Brocken Shadow outfit",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/A0297739CCD49607F139A8F838F54C3C0136D138.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "The Pillar",
+      "detail": "The Pillar",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/B3D0F245D527C096A2E7A6DA298A839B89B7F257.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 69,
+          "type": "silver",
+          "name": "Go With The Flow",
+          "detail": "Complete The Age Makers Side Mission",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/A90EC21687C5462625A60CFA493A6AD5570F8C62.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 70,
+          "type": "gold",
+          "name": "That Was A Breeze",
+          "detail": "Complete the Path of Huracan Challenge Tomb",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/1E3E4DACC4340FEA387CA6E9FF803A9F99586488.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 71,
+          "type": "bronze",
+          "name": "Float Like A Butterfly",
+          "detail": "Obtain a Bronze, Silver or Gold medal in Time Attack for the Path of Huracan Challenge Tomb",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/4736823E7D13B8541269C79E99170D962D0952FB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 72,
+          "type": "bronze",
+          "name": "Sting Like A Bee",
+          "detail": "Obtain a Bronze, Silver or Gold medal in Score Attack for the Path of Huracan Challenge Tomb",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/F700CD2168405C01D99E6F7BD8002503C281C539.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 73,
+          "type": "bronze",
+          "name": "Eyes Of The Storm",
+          "detail": "Obtain A Thousand Eyes skill, equip elite versions of Oathtaker's Bow and Sinchi Chiqa Battle Dress",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/994CF7F87BFCB3D46498E86653B11E825D3BDDB7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "name": "The Nightmare",
+      "detail": "The Nightmare",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/1D9FABF283773AB6434C7967705999CFD1915996.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 74,
+          "type": "silver",
+          "name": "Harmony",
+          "detail": "Complete the Path of Fear Side Mission",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/439D9A07B8640CBEA150895929C647D624548CB1.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 75,
+          "type": "gold",
+          "name": "Monkey Do",
+          "detail": "Complete the Howl of the Monkey Gods Challenge Tomb",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/47A7A6249070E5EB1EB15B4D361A109CE95BCAF2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 76,
+          "type": "bronze",
+          "name": "Howl Long",
+          "detail": "Obtain a Bronze, Silver, or Gold medal in Time Attack for the Howl of the Monkey Gods Challenge Tomb",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/6A041A866C4F9D0F581EE91709670C9C303691CC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 77,
+          "type": "bronze",
+          "name": "Organ Grinder",
+          "detail": "Obtain a Bronze, Silver or Gold medal in Score Attack for the Howl of the Monkey Gods Challenge Tomb",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/3E70F829233E8A22C01E1FE2138E2357AB987295.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 78,
+          "type": "bronze",
+          "name": "Creature Comforts",
+          "detail": "Obtain White Breath skill, equip Grip of Fear White Knuckle and Scales of Q Feathered Serpent",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/FB73539F97E32AE305999E30F34351F0990D722F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "name": "The Price of Survival",
+      "detail": "The Price of Survival",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/24876B18041369D2714E033FA06CD096FB314DFC.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 79,
+          "type": "silver",
+          "name": "He Ain't Heavy",
+          "detail": "Complete The Dragon and the Prince Side Mission",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/1E79712547835BF1F0146E2B872D500CB76D2EA8.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 80,
+          "type": "gold",
+          "name": "Mushroom With A View",
+          "detail": "Complete The Sixth Seal Challenge Tomb",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/A689A1A8E4F32B43A7A7CEB3237589AC47E9C909.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 81,
+          "type": "bronze",
+          "name": "Go Cart",
+          "detail": "Obtain a Bronze, Silver, or Gold medal in Time Attack for The Sixth Seal Challenge Tomb",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/50FCA7B611974924260A60B9C2E36211DF3C614D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 82,
+          "type": "bronze",
+          "name": "Cannonized",
+          "detail": "Obtain a Bronze, Silver, or Gold medal in Score Attack for The Sixth Seal Challenge Tomb",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/6E943546DBB2224F5E6C84F5127F06C4B5573235.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 83,
+          "type": "bronze",
+          "name": "Dressed For Success",
+          "detail": "Obtain the Raptor's Eye skill, equip the Silent Sting Scorpion weapon and Hunter's Array Apex outfit",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/A5E92B8B1931F202FC07FDCE26B103F73E80C1A4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "005",
+      "name": "The Serpent's Heart",
+      "detail": "The Serpent's Heart",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/F0C36061D1CD989754FBC66D84E5F87F3338E787.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 84,
+          "type": "silver",
+          "name": "Whole World Blind",
+          "detail": "Complete the Two Graves Side Mission",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/0D59B16176299C5AB479A50DE1AF8D242FE883CC.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 85,
+          "type": "gold",
+          "name": "Hydro Power",
+          "detail": "Complete the Slayer's Gauntlet Challenge Tomb",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/9D1CF55C2AE4B894905EC1C03FCA04483499EFD2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 86,
+          "type": "bronze",
+          "name": "Rapids",
+          "detail": "Obtain a Bronze, Silver, or Gold medal in Time Attack for the Slayer's Gauntlet Challenge Tomb",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/2C839ED3FB1F4AFBEC4E2C14A1EFF0D28B7BE8C7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 87,
+          "type": "bronze",
+          "name": "Go Fish",
+          "detail": "Obtain a Bronze, Silver, or Gold medal in Score Attack for the Slayer's Gauntlet Challenge Tomb",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/1AF8802439058FAA5944DF691FED189505349036.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 88,
+          "type": "bronze",
+          "name": "Spoiled For Choice",
+          "detail": "Obtain Divine Bounty skill, equip Serpent Lash Godslayer weapon and Dragon Scales Legend outfit",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/03B394F11F27A23F7A2F19D2191A140822B0E241.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "006",
+      "name": "The Grand Caiman",
+      "detail": "The Grand Caiman",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/FA3EC6AEC3327581380ADEA8193F9A3CBBC87FBF.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 89,
+          "type": "silver",
+          "name": "Leaping Lizards",
+          "detail": "Complete The Wrathful God Side Mission",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/6BFA71F53EB3D5738ACD6FE325C937E1A9281288.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 90,
+          "type": "gold",
+          "name": "Caiman Conquered",
+          "detail": "Complete the Zipacna's Craving Challenge Tomb",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/C2030D741905E64A5C50ABE2663F448E83549758.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 91,
+          "type": "bronze",
+          "name": "Zip It",
+          "detail": "Obtain a Bronze, Silver, or Gold medal in Time Attack for the Zipacna's Craving Challenge Tomb",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/4C690EDA73B351B53264809CD1244B2406164CD0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 92,
+          "type": "bronze",
+          "name": "Offshore Count",
+          "detail": "Obtain a Bronze, Silver, or Gold medal in Score Attack for the Zipacna's Craving Challenge Tomb",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/E505D1A395FDCFB20574C9E0B8E25FE707218EBA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 93,
+          "type": "bronze",
+          "name": "Ready To Rumble",
+          "detail": "Obtain the Volcano Skill, equip Whispering Scourge Pandemic weapon and Reptile Hide Leviathan outfit",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/956FDA02F4ECAF8AAD6AF5FB53EB136EA78910D4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "007",
+      "name": "The Path Home",
+      "detail": "The Path Home",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/2824B6D768DC49DFAEF8D6BF76FDAB48633B64D7.PNG",
+      "definedTrophies": {
+        "bronze": 4,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 94,
+          "type": "silver",
+          "name": "Moonlight Sonata",
+          "detail": "Complete the Eternal Reward Side Mission",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/7B2B855698A7882F58C700A90795171DDF52B175.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 95,
+          "type": "gold",
+          "name": "Put Herself Together",
+          "detail": "Complete the Mother Protector Challenge Tomb",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/871DB64E3C4C8F726C572B5223176DB33416525C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 96,
+          "type": "bronze",
+          "name": "Chel Game",
+          "detail": "Obtain a Bronze, Silver, or Gold medal in Time Attack for the Mother Protector Challenge Tomb",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/02217AC474B6CC9B6FEB937732E4E732E09D520C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 97,
+          "type": "bronze",
+          "name": "Chak Attack",
+          "detail": "Obtain a Bronze, Silver, or Gold medal in Score Attack for the Mother Protector Challenge Tomb",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/04B8898DF606CAF4C232059596E1C7FA582D7064.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 98,
+          "type": "bronze",
+          "name": "Moonlit Knight",
+          "detail": "Obtain Magic Touch Skill, equip Silver Strike Moonbeam weapon and Midnight Sentinel Farseer outfit",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/F7276DF65AD8AC59309BB0654C4B87B9BADABAB8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 99,
+          "type": "bronze",
+          "name": "Seasoned Pro",
+          "detail": "Complete all 7 downloadable content missions and receive the Tunic of the Shorn One",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14876_00_004DD62A7F4FB5AAF94ECCA19DBAAAB006297EDFBA/AC22B26EB007D04F5BB7218D90015EB06EAD5F27.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

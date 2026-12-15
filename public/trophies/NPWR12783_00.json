@@ -1,0 +1,702 @@
+{
+  "generatedAt": "2026-12-15T04:25:14.180Z",
+  "npCommunicationId": "NPWR12783_00",
+  "npServiceName": "trophy",
+  "titleName": "SUPERBEAT XONiC",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/B5CABC45B53370B6D27ABD685973D7FD6FDB6D57.PNG",
+  "definedTrophies": {
+    "bronze": 16,
+    "silver": 11,
+    "gold": 5,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 16,
+    "silver": 9,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "SUPERBEAT XONiC",
+      "detail": "SUPERBEAT XONiC",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/B5CABC45B53370B6D27ABD685973D7FD6FDB6D57.PNG",
+      "definedTrophies": {
+        "bronze": 16,
+        "silver": 11,
+        "gold": 5,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 16,
+        "silver": 9,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "THE SUPERBEAT",
+          "detail": "ALL TROPHIES ACQUIRED",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/8CC7E559697CE1B5C63DD6EE87E8C2B96850A736.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "gold",
+          "name": "XONiC MAESTRO",
+          "detail": "DJ LEVEL 99 ACHIEVED",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/E1DF2C91212E322BB399EA7B94C6CCFDCD93B8B3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "gold",
+          "name": "1000 XONiC",
+          "detail": "PLAY COUNT 1000 ACHIEVED",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/A5844D70C52193D5EBC7D59485F47952725AEE80.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "gold",
+          "name": "ALL ROUND PLAYER",
+          "detail": "UNLOCK ALL PATTERNS IN FREESTYLE MODE",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/20E19F47061039E509585AD761E62AC59BD1AED7.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "gold",
+          "name": "PERFECT DJ",
+          "detail": "DJ ICON 100% ACHIEVED",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/05AE6A9121B27CADB4DBE529B334F3A7A7AE0A2B.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "gold",
+          "name": "PERFECT SOUND",
+          "detail": "KEY SOUND 100% ACHIEVED",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/79DE3EEB63FF0BA0F568960B50D729D88FCD4586.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "MASTER COMBO",
+          "detail": "99999 COMBO ACHIEVED",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/52E4535B00A342D3B95F65E8F0D400EAE0B573C2.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "MASTER DJ",
+          "detail": "S++ OVERALL RANKING IN 6TRAX FX",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/E4650A85143CDCA7D1EA71FF22DE5D221C47198C.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-06-07T01:41:04Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "SUPERIOR DJ",
+          "detail": "S++ OVERALL RANKING IN 6TRAX",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/EC507DB9AB4EBC03E27592C8D4411D6EEC818033.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-06-06T10:18:51Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "EXPERT DJ",
+          "detail": "S++ OVERALL RANKING IN 4TRAX",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/30874CEA551AA0C864AC7EF968D060B6E87C4E6C.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-06-06T10:08:34Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "BANG VOX",
+          "detail": "KEY SOUND 'Bang Vox' ACHIEVED",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/BE7189C6A05D7BB764D72A93041F9A06CC78A03B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "PERFECT GAME",
+          "detail": "PERFECT PLAY ACHIEVED",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/4072C097040F5FD05639B825DFA82655A396588F.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-06-06T09:32:49Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "SUPER COMBO",
+          "detail": "ALL COMBO ACHIEVED",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/4CEBF119136735EACD3E56641723CF01D21CEDFA.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-06-06T09:32:45Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "LIVING DEAD",
+          "detail": "CLEARED WITH 10% POWER GAUGE",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/A113A22FF2F2B4067166489222183D85F6BD3926.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-06-06T09:34:56Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "HALF LIFE",
+          "detail": "DJ LEVEL 50 ACHIEVED",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/136B955FEF4451EA9D444CA95AD8B91F64A78417.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-06-15T01:30:49Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "HARD TOUR",
+          "detail": "FIRST UNLOCK HARD CLUB IN WORLD TOUR",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/4A0D9C97C09107BEF4422989565F7B0900B27182.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-06-08T04:26:42Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "DOG BITE",
+          "detail": "KEY SOUND 'Dog Bite' ACHIEVED",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/FB1B5E462AA20A5EC9C4C6CDC92E889D08881BF2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-06-15T01:06:00Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "LIFE IS PRACTICE",
+          "detail": "COMPLETED TUTORIAL 5 TIMES",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/D09B775049DD4BFC6F7056FBB2AB87E7DEEA1016.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-06-06T10:31:59Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "DON'T GIVE UP",
+          "detail": "MISSION FAILED IN WORLD TOUR",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/AFA6208A3A801F941A5A956206A0822FC5F5ADCC.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-06-07T01:19:46Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "F MAN",
+          "detail": "STAGE FAILED IN STAGE MODES",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/D606A6FB347D2DEF5CF1D2D679A6FE154E4AE1C8.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-06-06T10:34:37Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 66.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "LUCKY SEVEN",
+          "detail": "BREAK 7 CLEAR",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/EB18A5722A4DB5C13473A5BDDF33B0E171A526B3.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-06-09T02:26:07Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "OTL",
+          "detail": "3 CONSECUTIVE GAME OVERS",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/EC27E9D777D47174E445710CCE2B5DE06AD19F66.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2021-04-14T11:05:14Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "ALMOST PERFECT",
+          "detail": "BREAK 1 CLEAR",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/16C0ED2012496F721CC411C3DCACBF5B1B71BF23.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-06-06T09:38:29Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "NEED MORE DJ",
+          "detail": "DJ ICON CHANGED 20 OR MORE",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/DB5D07BD8212425FA33622F31FC9C2161F947C3A.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-06-09T02:29:35Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "HARD LIFE",
+          "detail": "DIFFICULTY HARD GAME START",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/42094B1FB9A28B96B17F3107C33F8D59BD88B287.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-06-06T09:24:06Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "100 XONiC",
+          "detail": "PLAY COUNT 100 ACHIEVED",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/DBC2F91001091FF24AD931B31E417B376654963C.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-06-09T02:07:11Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "SOUNDS GREAT",
+          "detail": "KEY SOUND 50% ACHIEVED",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/2FAE0974C4CBCBD3EAF3A60DB1CD424E36112400.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-06-07T02:19:42Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "50 XONiC",
+          "detail": "PLAY COUNT 50 ACHIEVED",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/2E05C6B319BD2D507FC6388782B12A0600A17A79.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-06-07T01:40:49Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "WANNA BE DJ",
+          "detail": "DJ ICON 10% ACHIEVED",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/69A49FE215DA3C720DCA5C3BFDD187EE5EE0645A.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-06-06T10:05:58Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "FX LICENSE",
+          "detail": "6TRAX FX CLEARED",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/0D2C61AC2BDCC35D863AF5C61F500B283DBD0818.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-06-07T01:35:35Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "NORMALIZER",
+          "detail": "6TRAX CLEARED",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/F281716DFD227E6C8A135DF302BDE28A5EBBC6AA.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-06-06T09:24:06Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "WARM UP",
+          "detail": "4TRAX CLEARED",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/764176C9DD916CA3816318E80BBFEAF2F0967065.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-06-06T09:32:42Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 78.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "THE BEGINNER",
+          "detail": "DJ LEVEL 2 ACHIEVED",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12783_00_00282E6385F7F43CBCB9684E725F1239F9D162143E/0B0B9E490900CA84932E12BED5A66CC838D1A56F.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-06-06T09:26:13Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 75.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

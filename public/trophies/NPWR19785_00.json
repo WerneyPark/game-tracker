@@ -1,0 +1,942 @@
+{
+  "generatedAt": "2026-12-15T04:24:53.044Z",
+  "npCommunicationId": "NPWR19785_00",
+  "npServiceName": "trophy",
+  "titleName": "Cyberpunk 2077",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/A9C15439E4D4B02C86C0412D2FBA0D1394CE7C9C.PNG",
+  "definedTrophies": {
+    "bronze": 26,
+    "silver": 17,
+    "gold": 1,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 2,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Cyberpunk 2077",
+      "detail": "Trophies available in Cyberpunk 2077",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/A9C15439E4D4B02C86C0412D2FBA0D1394CE7C9C.PNG",
+      "definedTrophies": {
+        "bronze": 26,
+        "silver": 17,
+        "gold": 1,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 2,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Never Fade Away",
+          "detail": "Unlock all Trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/0C723AED3412C5E66B2E9858F51659B329DDCD22.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "The Fool",
+          "detail": "Become a mercenary.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/8D7A62B639A81506E51E7B16CFBFBDD43D49968D.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2021-05-26T10:00:51Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "The Lovers",
+          "detail": "Steal the Relic.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/29EF8AD733963A2C5AF57617C13F5AEBEFCB31E6.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 57.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "The Hermit",
+          "detail": "Find Alt Cunningham.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/91C9335A48E46CAEF60886AE120061C84D59C5BF.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "The Wheel of Fortune",
+          "detail": "Interrogate Anders Hellman.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/654B65BD51545372F07514655DA16A98DCC4E8D7.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "The High Priestess",
+          "detail": "Talk with Hanako Arasaka.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/F2C7FC1729C019AFC69332317FCA3C08FD2B0CB6.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "gold",
+          "name": "The World",
+          "detail": "Complete the main storyline.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/F9B55524E573D559D8F372674B98600B725731F9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "The Devil",
+          "detail": "Help Takemura avenge the death of Saburo Arasaka.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/D6182A0518F1E28EE48AE4C4F3F0238D99313EB6.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "The Star",
+          "detail": "Leave Night City with the Aldecaldos.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/0BB3F02F02C86BC676FC153B371F37612485F6D7.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "The Sun",
+          "detail": "Become a legend of the Afterlife.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/3ABEB8EE5F783EA5DC71B1D80329DAF7EE68C8D0.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "Temperance",
+          "detail": "Let Johnny Silverhand keep your body.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/00E7A8652197D7AE25A9D4C23BBD7DCD0CBB1826.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "To Protect and Serve",
+          "detail": "Complete River Ward's storyline.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/021F3B5C75A0E6DFADB04040F362F2BD58534EB6.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "To Bad Decisions!",
+          "detail": "Complete Kerry Eurodyne's storyline.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/925CC0C4C68EDF30D9215B35710DA78BADF7F646.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Judy vs Night City",
+          "detail": "Complete Judy Alvarez's storyline.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/7E6EB4B5093EB04C625F9FC5B4795575CC7DE53C.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Life of the Road",
+          "detail": "Complete Panam Palmer's storyline.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/F956F0CF25F73832A076B038E3DDBB1FD770B7C6.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Bushido and Chill",
+          "detail": "Watch Bushido X with Rogue.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/355DF8FC3F6641A152813810BB818BEC3A570111.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "Breathtaking",
+          "detail": "Collect all items that once belonged to Johnny Silverhand.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/78610CAE93B38AA82A59E1EB85741B5C97DAC91D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "It's Elementary",
+          "detail": "Complete all gigs and NCPD Scanner Hustles in Watson.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/EB3753B0395F9343F6A80310C4558C35E4FD1CC0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "I Am The Law",
+          "detail": "Complete all Cyberpsycho Sightings.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/9B36B140F270B12EBA1108C493B76259419D0FCC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "Greetings from Pacifica!",
+          "detail": "Complete all gigs and NCPD Scanner Hustles in Pacifica.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/D413E4EE5DCDCB146FECCE3C82581BFDBD45D8CC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "The Wasteland",
+          "detail": "Complete all gigs and NCPD Scanner Hustles in the Badlands.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/F410C4E6A246C29479518A4FCDCCC3CB9F40F9D8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "Little Tokyo",
+          "detail": "Complete all gigs and NCPD Scanner Hustles in Westbrook.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/D2F7E5E8C02C17E520A07A0B398847ED246B1FA3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "Mean Streets",
+          "detail": "Complete all gigs and NCPD Scanner Hustles in Heywood.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/220EB0F5506E917655A3C01A268A23836FE759CA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "The Jungle",
+          "detail": "Complete all gigs and NCPD Scanner Hustles in Santo Domingo.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/A04F9B633395BD2C8258551316E55E07836FCF3E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "City Lights",
+          "detail": "Complete all gigs and NCPD Scanner Hustles in City Center.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/17150E6067A516BA35725E952D61ADA7C0C9585F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Full Body Conversion",
+          "detail": "Install at least one implant in each system and body part.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/A685BCC56C5EF71E8EE63C9D367D6C02FB6E6C03.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Gun Fu",
+          "detail": "Kill or incapacitate 3 enemies in quick succession with a revolver or pistol in close combat.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/EBE9C72C88B4D98EC0040606747CB05298A7AAC0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Christmas Tree Attack",
+          "detail": "Complete a Breach Protocol with a minimum of 3 daemons uploaded.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/51B941AB9547FF2BA2646590A15D5907BB7BD4C9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Ten out of Ten",
+          "detail": "Reach the max level in any skill.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/2DFD116B19640C0FFFB19A031353AC6B501772C8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Gunslinger",
+          "detail": "Shoot an enemy grenade in midair with a revolver.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/39AD2A1A143C9488ED1565040AA38DB52B1E3601.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Two Heads, One Bullet",
+          "detail": "Kill or incapacitate 2 enemies with the same sniper rifle shot.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/FCD670A9794ECE59D19B1084EDEC5DC26AE153CA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Rough Landing",
+          "detail": "While Berserk cyberware is active, perform a Superhero Landing to kill or incapacitate 2 enemies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/ADB48BBE2BC20E3BDFB6B91C60A32F834FA5A294.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Stanislavski's Method",
+          "detail": "Use a dialogue option related to V's life path 10 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/3D17BD5EE59D466DF528A458E587F3F506C680AB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "silver",
+          "name": "Autojock",
+          "detail": "Buy all vehicles available for purchase.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/E6D4E934E6A0D17F599C873EAE487D9101BADE7F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Master Crafter",
+          "detail": "Craft 3 Legendary items.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/7D02263F19D2F23217FB737E66B2FCB87730710E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Daemon In The Shell",
+          "detail": "Kill or incapacitate 3 enemies with one \"Detonate Grenade\" quickhack.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/626A98AE7228C3CB79D02BE1C89D8FFD69609431.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "The Quick and the Dead",
+          "detail": "Kill or incapacitate 50 enemies while time is slowed.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/16468D1CE47D2D5976CCF0B1E594D29E90495860.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Must Be Rats",
+          "detail": "Perform the Distract Enemies quickhack 30 times without drawing attention to yourself.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/CFC57B0E6DABB18C7E57F8514B02F8D09CC9BB67.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "V for Vendetta",
+          "detail": "After reviving with Second Heart, kill or incapacitate the enemy who killed you within 5 seconds.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/2472A121CA0D7E2CBACFA63913202E4DBBE0F75B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "silver",
+          "name": "True Soldier",
+          "detail": "Kill or incapacitate 300 enemies using ranged weapons.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/F2D5DD02A842D960535A29E9FF071627C9734AF4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "silver",
+          "name": "True Warrior",
+          "detail": "Kill or incapacitate 100 enemies using melee weapons.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/91BB9E329AC5D07E60A2777B525938EF98987245.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Right Back At Ya",
+          "detail": "Kill or incapacitate an enemy who threw a grenade at you.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/F374B68C2E21BE9A85DFC740E5F9273417DD48D7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-05-28T09:28:58Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "silver",
+          "name": "The Wandering Fool",
+          "detail": "Find all the tarot graffiti for the job Fool on the Hill.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/257EBFC75289B9A7D1AC77B7842C30B3F52333E4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Frequent Flyer",
+          "detail": "Find all fast travel dataterms.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/EA842DC78175999BB4EC302A6BFED983C35C053C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "silver",
+          "name": "Legend of The Afterlife",
+          "detail": "Reach max Street Cred.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19785_00_00157A5FE9FC5D51F15199BF5555DBA323DF24700A/A7015900B47567A071F1F05BBD1D8F3FFFCAA18D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,902 @@
+{
+  "generatedAt": "2026-12-15T04:25:36.296Z",
+  "npCommunicationId": "NPWR14318_00",
+  "npServiceName": "trophy",
+  "titleName": "CODE VEIN",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/6F3920E968F334ABE84E578FBEEC838FBA158FC2.PNG",
+  "definedTrophies": {
+    "bronze": 26,
+    "silver": 13,
+    "gold": 3,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 26,
+    "silver": 13,
+    "gold": 3,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "CODE VEIN",
+      "detail": "CODE VEIN Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/6F3920E968F334ABE84E578FBEEC838FBA158FC2.PNG",
+      "definedTrophies": {
+        "bronze": 26,
+        "silver": 13,
+        "gold": 3,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 26,
+        "silver": 13,
+        "gold": 3,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Revenant Preeminent",
+          "detail": "Earn all trophies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/F9508701FBD6CF7019DF07A06B477A9EED4A18D8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-24T02:53:56Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "gold",
+          "name": "Gift Gatherer",
+          "detail": "Learn 150 Gifts (excluding those learned when acquiring a blood code)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/45BE3DBF9A6369274E61B1A7F2AC8BF90E9C7526.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-14T23:37:15Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "gold",
+          "name": "Determiner of Fate",
+          "detail": "View every ending",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/E4B9CAAA11BC6DDB7AEF53C5AA7A0710EE6D88EA.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-17T10:46:41Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "gold",
+          "name": "Mender of Minds",
+          "detail": "Restore all Vestiges",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/49FF2B0CDA23D4890416ADA89219A0F41587A13A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-14T05:17:40Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "Deep Trailblazer",
+          "detail": "Explore every part of the depths",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/6B5BFD50A96356FD1D8710FFF01D929AF8C54163.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-14T22:39:28Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Miasma Manager",
+          "detail": "Activate all mistles",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/02990768F5E09D182DAF3F53B6893F33A6E4A374.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-14T22:58:04Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "Together Until Oblivion",
+          "detail": "Listen to partner conversations 50 times while exploring",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/83EC580C01108B10C771EA1DBAABB5EBF57E5F69.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-08T12:13:08Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 64.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "Proven Devotion",
+          "detail": "Receive 30 presents from friends",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/CCA5684ADA1AA029315E32DD22BEAD8E5CC53F33.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-17T02:12:59Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "Exalted Reputation",
+          "detail": "Raise your reputation as a companion to rank 30",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/BB89742C05A5CAA0DCF6133AA4BC4E759E593717.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-24T02:53:56Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "Burning Spirit",
+          "detail": "Unlock the ability to inherit 50 Gifts",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/0BEE90CAD335E2316241D25F23CE2B352867C3C5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-17T01:36:23Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "A Weapon for Every Season",
+          "detail": "Equip every weapon type",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/9A86C59609A9F174446C0204ABA48B972DA671A5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-08T13:49:15Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Revenant Requisites",
+          "detail": "Equip every Blood Veil type",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/C92D36A6EE85E525D75D835875D75D2AAF338029.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-11T04:25:38Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Weaver of Wills",
+          "detail": "Collect every blood code",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/40CF8C4751B75FF92782463EEB7FA0E3B5BA06D5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-17T10:46:27Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "Gifted",
+          "detail": "Learn 50 Gifts (excluding those learned when acquiring a blood code)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/74BD202B684F4C836B6AFB2E7A488C7531D20F86.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-13T10:31:31Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Ultimate Armament",
+          "detail": "Upgrade a weapon to its maximum level",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/46EE3B3E04C5E0DED4716AE11FE8B9FE659717F6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-13T15:22:39Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "Unbreakable Veil",
+          "detail": "Upgrade a Blood Veil to its maximum level",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/C285E04D48EC29487D9C6D4F74A2BD0C2510DD29.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-13T15:23:17Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "Io's Memories",
+          "detail": "View Io's memory echoes",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/92A7AB28629322CF59E0CCFB87E6F017B9302C27.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-12T14:15:47Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Building Trust",
+          "detail": "Give a desired valuable to a friend",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/307568DCDF233CBCB80FB429E32E5DE30D8341A0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-08T12:02:25Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Queen's Knight",
+          "detail": "Defeat the Queen's Knight within your memory",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/E41ADD2C8466380C042A57B6EC54C0DEA61C4712.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-11T05:19:37Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Queen's Knight Reborn",
+          "detail": "Defeat the Queen's Knight Reborn in the provisional government outskirts",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/D933C0213FED0B6750016F5BC5187552355DC094.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-13T14:52:41Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Oliver Collins",
+          "detail": "Defeat Oliver Collins in the ruined city underground",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/BB86D95E176580438CDAA3B15E3453606A288C7E.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-07T05:25:33Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Insatiable Despot",
+          "detail": "Defeat the Insatiable Despot in the dried-up trenches",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/E38448D0966BAF09A41938B818566F8A35E00090.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-08T13:38:22Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Butterfly of Delirium",
+          "detail": "Defeat the Butterfly of Delirium in the ruined city center",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/BAA95CB4CE141FF0D29FA79BC754768649CD81EB.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-08T13:01:37Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Invading Executioner",
+          "detail": "Defeat the Invading Executioner in the Howling Pit",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/09DFC58FD09D375DBBFEFD70FC9015DC23AAF318.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-10T21:49:35Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Successor of the Ribcage",
+          "detail": "Defeat the Successor of the Ribcage in the Cathedral of the Sacred Blood",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/BB0211D4D5F5D6A9A0B488200022C1D4A162A9A4.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-11T19:52:02Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Successor of the Breath",
+          "detail": "Defeat the Successor of the Breath in the Ridge of Frozen Souls",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/7AC25D115A54925779103873CD967BD30F51D18E.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-12T21:20:57Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Gilded Hunter",
+          "detail": "Defeat the Gilded Hunter in the Ashen Cavern",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/75B8AC019CB879470E54C43221FED5D90030EF9B.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-12T23:09:35Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Successor of the Claw",
+          "detail": "Defeat the Successor of the Claw in the City of Falling Flame",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/FF6F779271BCADC8F5536904051BBF0E3C1A7A0B.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-13T08:24:49Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Successor of the Throat",
+          "detail": "Defeat the Successor of the Throat in the Crown of Sand",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/49CB8EB5C100F2062D0ADB04F96B451DAADCEC8C.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-13T12:11:55Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Blade Bearer and Cannoneer",
+          "detail": "Defeat the Blade Bearer and Cannoneer in the Crypt Spire",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/A9B470918A33FFC968352C4F97FB46855C9E88E1.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-13T13:51:19Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Juzo Mido",
+          "detail": "Defeat the boss of the Crypt Spire, Juzo Mido",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/F83A861C336839182A54F6B1C8DB41182FADE9CE.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-13T14:17:04Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Skull King",
+          "detail": "Defeat the Skull King in the Gaol of the Stagnant Blood",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/DF5C56B59659A85EDD212286EA54198E3D90D239.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-14T23:05:17Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Louis's Memories",
+          "detail": "View Louis's memory echoes",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/30516D5523AAF6989A1DC5251C367355BF64E539.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-08T13:21:06Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Yakumo's Memories",
+          "detail": "View Yakumo's memory echoes",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/9EFC5DB92ED2BAE896D2268A9B939F7BDFCC778C.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-10T23:45:51Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Murasame's Memories",
+          "detail": "View Murasame's memory echoes",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/9BA098FD43E17EBEF2BA5E53FCF928DE8C9B7425.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-13T22:44:09Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Coco's Memories",
+          "detail": "View Coco's memory echoes",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/77E60BE82EFB8D2191E4C33739484DB574B8E0CA.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-11T00:00:49Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Davis's Memories",
+          "detail": "View Davis's memory echoes",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/C56FD4C98C08305F9DF1CE9787B243D7058E4F85.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-14T03:03:12Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Mia's Memories",
+          "detail": "View Mia's memory echoes",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/9F6CB2F176D638B93013ED1067A2B476A8318FEB.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-13T10:00:00Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Drink Deep",
+          "detail": "Successfully use a special drain from a parry, back attack, or launch attack",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/C8CF4BC11B363EABB5DD28FA09186CAB448B7705.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-07T04:59:59Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 77.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Heirs",
+          "detail": "View the \"Heirs\" ending",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/F76D43544428C5D72B8308DD0AED8B40C7937A2E.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-16T04:10:18Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "To Eternity",
+          "detail": "View the \"To Eternity\" ending",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/5282FA33D4604425EAD9EAA99259724D72B04C19.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-14T23:26:59Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Dweller in the Dark",
+          "detail": "View the \"Dweller in the Dark\" ending",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/9D27D04AAC7E7D095E1C89E09FD9D162E84DA43F.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-17T09:50:39Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Resonant Power",
+          "detail": "Execute a Communal Gift",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14318_00_00ED5C9FFA150D7D17CFE2C8930CE46713949B2361/BC900F450A09A50375475444215F2AF5543B671F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-15T07:27:34Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,962 @@
+{
+  "generatedAt": "2026-12-15T04:25:18.314Z",
+  "npCommunicationId": "NPWR12275_00",
+  "npServiceName": "trophy",
+  "titleName": "Fortnite",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/835174B51A4CE2BF6FE090F33BDAE01D523943F0.PNG",
+  "definedTrophies": {
+    "bronze": 32,
+    "silver": 10,
+    "gold": 3,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 9,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Fortnite",
+      "detail": "Trophies for Fortnite",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/835174B51A4CE2BF6FE090F33BDAE01D523943F0.PNG",
+      "definedTrophies": {
+        "bronze": 32,
+        "silver": 10,
+        "gold": 3,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 9,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Hero of the Storm",
+          "detail": "Earn all other Fortnite trophies to collect this trophy",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/632E85C27CB8B61F81E11E20322263FAA24D2AE5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Gunsmith",
+          "detail": "Craft your first weapon",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/CB5F6B3A616AA2FB0DC6CC7E4D4E4065511E89CB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-04-05T21:51:57Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Take Out Those Husks",
+          "detail": "Protect the survivors",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/AD0794F605E1A93F39DE9CB18218FE7400093C48.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-04-05T21:53:43Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Some Sort of Rocket",
+          "detail": "Complete your first mission",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/22EB2832896393378B6DBB66C9833AA5BBF9DD65.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-04-05T22:06:06Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Shelter from the Storm",
+          "detail": "Complete \"Homebase Storm Shield Defense 1\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/5CCA9BD2DD1F5BD89A06D07E5AFF190029A0DAB3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-04-05T22:36:33Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Constructor Leadership",
+          "detail": "Unlock access to the Constructor Hero",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/175FB40583AE65660B34886F0B84902427F6349E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-04-05T22:36:32Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Before and After Science",
+          "detail": "Complete \"Before and After Science\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/DDDB287EA029A407028F9014EBDF38B308E619F2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-04-06T00:01:39Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Ride the Lightning",
+          "detail": "Complete \"Ride the Lightning\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/DF06138A0A0234FBF328E952DC24726629436E56.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-04-07T23:16:37Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Hired Gun",
+          "detail": "Unlock and Slot your first Storm Shield Defender",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/D756C22B9EA8BF83D29CC0A37FD44B311A311346.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Man on a Mission",
+          "detail": "Unlock and Slot your first Mission Defender",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/69D95C8BAD9B3F2340A16F49CFC58ECB04057B70.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Retrieve the Data",
+          "detail": "Complete \"Retrieve the Data\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/D739CE2B8752903FE0D2128DA7C82A4A0F121AD0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Rescue the Survivors",
+          "detail": "Complete \"Rescue the Survivors\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/F087ECCB9744405898F9BA21B98C623BFA20F3FB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Can You Feel that Shield Power?",
+          "detail": "Complete \"Homebase Storm Shield Defense 6\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/30DA38BA184FA4D5B96887E818FE64AF713DB87C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Launch the Rocket",
+          "detail": "Complete all the Main Quests in Stonewood",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/44A90617ADD813346BE9BD5DB8A68308FE654C74.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Epic Troll Stash",
+          "detail": "Complete \"Epic Troll Stash\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/4E3BC7C97BB69B195351D003E382168947C6C44E.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Walk the Plank!",
+          "detail": "Complete \"Plankerton Storm Shield Defense 1\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/13EC05F4D70B71CB57029492EE1228C9C80C6E3B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Two Swirls",
+          "detail": "Complete \"Two Swirls\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/139D69DBF52C5C19154E851147165ABFAC9A15C3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Ray.README",
+          "detail": "Complete \"Ray.README\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/DBF7EC7235655971ED60D37AF73FF95D7AA9BBE1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Wow, I'm Inside!",
+          "detail": "Complete \"Six Minutes\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/63503D3132C1E4A0EEC26702C045B7FD87592C31.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Gotta Get Rifty",
+          "detail": "Complete \"Rifty Business\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/D44E10B014D69CA2B214CA8A88BEADE884509EBB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Shelter Skelter",
+          "detail": "Complete \"Shelter Skelter\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/909256E33881A6FA532B35E1BE08310483C81F4B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Liberation!",
+          "detail": "Complete \"The Battle of Plank Harbor\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/BB7F00EF5B0A59153DECC3920F2002ACAFB2D3A8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Crank Up the Gain",
+          "detail": "Complete \"Plankerton Storm Shield Defense 6\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/E96BA5F27145D102D1DFC0E61F2C55609D5E502B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "Many Planks",
+          "detail": "Complete all the Main Quests in Plankerton",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/C8E7533797D103429521B5836EEF5758BABEA2D2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Future Days",
+          "detail": "Complete \"Canny Valley Storm Shield Defense 1\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/AD8453963F511579CD5A06286CB600FCF6D1892A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Quad Squad",
+          "detail": "Complete \"Quad Squad\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/1208CB6447F89120EBCB7B6F305A29B080819047.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "silver",
+          "name": "Amped for Expansion",
+          "detail": "Complete \"Canny Valley Storm Shield Defense 6\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/21EE616AC321F18EA953B149050B291DA385D6A3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "silver",
+          "name": "Uncanny!",
+          "detail": "Complete all the Main Quests in Canny Valley",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/6DB711A27FEA814CB73A796187460844A042D275.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "Into the Night",
+          "detail": "Complete \"Twine Peaks Storm Shield Defense 1\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/FDD068E2F756CC3D6A31BF82C67C60696F6773C3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "gold",
+          "name": "All Tied Up",
+          "detail": "Complete \"Twine Peaks Storm Shield Defense 6\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/67AE9706A281E9724BB3F17C8C720F2EFD7978EE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Become a Superhero",
+          "detail": "Complete \"Hero Training - Stage 2\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/2DCE2C6D2B754E6B77FC474FEAF1AFFA6EB141DA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "All Together Now",
+          "detail": "Complete \"All Together Now\" (Daily Quest)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/D75DBB79D266446C8F7F0DD69A5E3EBD315050DA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Survivor Specialist",
+          "detail": "Complete \"Survivor Training - Stage 2\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/DBFD2C09C8101E56B9E0ABE86D4B33BA1B9655BB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Proven Defender",
+          "detail": "Complete \"Defender Training - Stage 2\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/C7B9B7C059DC8F05E7B54D0AC602385DAA9B85A8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Outlandish!",
+          "detail": "Unlock access to the Outlander Hero",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/B407C5DB8EA2EF04DF4FE63017B42CD9B75881C5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-04-05T22:48:39Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Dragon Slash!",
+          "detail": "Unlock access to the Ninja Hero",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/8A05EFD0B9E90FA8F36FDAE7C5586F18D3CDB92A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-04-05T22:45:34Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Darwin Rewards",
+          "detail": "Complete \"Weapon/Trap Evolution\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/82FE4CBAB14A87FD68C3144DE27702E03984259A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "silver",
+          "name": "Evil Things with Crazy Teeth",
+          "detail": "Complete \"Toxic Treasures - Stage 10\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/17AAEDD29CDA95AB20B437A5AA8ED48D1092E977.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "silver",
+          "name": "Talented Builder",
+          "detail": "Build 500,000 Structures in successful missions",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/CC541E5A3BEF8E660CC2262EBFCEEA82F8226F6D.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "silver",
+          "name": "Go Gnome!",
+          "detail": "Destroy 100 Garden Gnomes in successful missions",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/2F7078F420E7423FA37FA67D834A1B92436C978D.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "gold",
+          "name": "Guardian Angel",
+          "detail": "Save 10,000 Survivors in successful missions",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/DF1EEAFA1824ABBBE197772D735F83A59F6F0281.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "silver",
+          "name": "Loot Legend",
+          "detail": "Loot 300 Treasure Chests in successful missions",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/019933C9FAECBEC470E391EF604BEDF5147B9A98.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "silver",
+          "name": "World Explorer",
+          "detail": "Fully explore 1,500 zones in successful missions",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/C3ABD13A106A547C79ACF7429443162F362870E7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "silver",
+          "name": "Unspeakable Horrors",
+          "detail": "Kill 20,000 Mist Monsters in successful missions",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/EA7E648A1AB1A98536C1FC98E688129B74DD88B1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "gold",
+          "name": "Plays Well with Others",
+          "detail": "Complete 1,000 Play With Others missions",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/92C27E294E42399F28EB1C9DC81BAF0551A23B96.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "... Oops.",
+          "detail": "Complete \"I'm Probably Dead\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12275_00_00832C145FFFB98F0E046033939DDF80F4379651B5/728830CB5A14E23B29053ABC8DACA6EAF481B625.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

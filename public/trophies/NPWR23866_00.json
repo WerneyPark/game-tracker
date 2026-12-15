@@ -1,0 +1,642 @@
+{
+  "generatedAt": "2026-12-15T04:24:17.613Z",
+  "npCommunicationId": "NPWR23866_00",
+  "npServiceName": "trophy",
+  "titleName": "Hunter's Arena: Legends",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/675F5989B8DE220AFC4744ABADDC6C60AD546D25.PNG",
+  "definedTrophies": {
+    "bronze": 14,
+    "silver": 10,
+    "gold": 5,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 2,
+    "silver": 1,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Hunter's Arena: Legends",
+      "detail": "Hunter's Arena: Legends",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/675F5989B8DE220AFC4744ABADDC6C60AD546D25.PNG",
+      "definedTrophies": {
+        "bronze": 14,
+        "silver": 10,
+        "gold": 5,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 2,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Legendary Hunter",
+          "detail": "Unlock every Trophy",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/0E6465B0A9CD5F292EC64A43EF765C6DC20EB03A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "The Wealthy",
+          "detail": "Acquire 150,000 Gold",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/52740FF71B0F2188F6AEEED9DE04A7287B973254.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Overspending",
+          "detail": "Spend 20,000 Gold",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/BAEB3274F90E0DA14BE5A1F876C2F73744FD7F56.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Waste Yard",
+          "detail": "Dismantle items 500 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/369C8D28F868DDB32531D560AAE88DF79B60D73F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Enhancement Addiction",
+          "detail": "Enhance items 100 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/147277F070334FB2EF7938C78E78436DE2696C25.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Treasure Chest",
+          "detail": "Open a treasure chest for the first time",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/C81A0748AE4D609E759A7E9E879B391410E4A180.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-08-03T22:04:55Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "gold",
+          "name": "Treasure Hunter",
+          "detail": "Open treasure chests 200 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/7688DF1A939F7CF31216AFD0D7C3A16F1B906E42.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "gold",
+          "name": "Veteran Hunter",
+          "detail": "Gain a level 2,000 times in Solo/Trio",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/1455BF0349DEEA95A647614DC0BA218160D19EF3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Trap Designer",
+          "detail": "Use traps 30 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/88092B399A70AADEBBC54AF8CB8CF7ADA52B5365.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Overdose",
+          "detail": "Use potions 5,000 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/FE97BF734164C2C7C1973E1EB08F430D50579767.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Throw Weapon Specialist Hunter",
+          "detail": "Use throwing items 30 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/4797A49FF1F3C34A3E48BB8EA4348D2B36885B8D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Beginner Pathfinder",
+          "detail": "Kill monsters 750 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/D29AC0F63F3E306A13954FCEEE486314E5E1BB89.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Veteran Pathfinder",
+          "detail": "Kill monsters 1,500 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/722561DED74A5E66DF3298440949CA5DE43F02CB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Antagonist",
+          "detail": "Kill a Hunter for the first time",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/289EEEC039C3FB7676A3A4CD0289DF0AD266EB0F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-08-03T22:05:33Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "New Fighter",
+          "detail": "Kill Hunters 30 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/4B76DCB54E26F7E87B2818792BE0C762E6FEEC77.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Experienced Fighter",
+          "detail": "Kill Hunters 60 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/D9BE0274B04DD8F464A865112C6C75577D55B2B0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Potential Ability Awakening",
+          "detail": "Enchant an item with a Potential Ability for the first time",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/4F34DD622ADA51871B57C39A60FA727A4314FE9E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "Slayer",
+          "detail": "Kill 5 or more Hunters in a single game 1 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/60AAFC61D1A2A939D84E0465D198197AE6B89CA2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "silver",
+          "name": "Victory in Chaos",
+          "detail": "Kill 2 Hunters in a row 1 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/7B8D99DF7FE28E389EE8F9A94979AA4CC7F84BDE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "Trap Sweeper",
+          "detail": "Kill a player with a trap 1 time",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/440FF1C4122F4102FEB22237E2C6C992A5FA8FA2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "Top Ranker",
+          "detail": "Become a top 10 ranker 10 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/BC3D5B2E9C4565DEE60E630597064625EA64C9FE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "Demolitionist",
+          "detail": "Kill players with a bomb 1 time",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/EB7287D927E8D6158FE4449A8BBA4FBE191DD0B8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "Boss Monster",
+          "detail": "Kill Boss Monsters 2 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/74DC08C30EEA2522C1D3A27D830DD65E34EC14C6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "The Price of the Hunt",
+          "detail": "Kill monsters 2,000 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/FAFB95F2D1AE1A2C31529DC213D34D3C1CC76702.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "The Price of Combat",
+          "detail": "Kill Hunters 100 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/EBF58874C262C6E99146A5D83D8DEAC8C67DF716.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "Legendary Item",
+          "detail": "Acquire the highest tier item",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/EF0E43A35EAF11E71540B34DF72253884258595D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-08-03T22:09:02Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "silver",
+          "name": "Vanguard",
+          "detail": "Perform the first kill 2 times in game",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/C46859C8D7640FB49EB198CD5701B924A30118FA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "gold",
+          "name": "Last Man Standing",
+          "detail": "Win a Solo game in 1st place 1 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/8613236EC540D026A0E35F26318F5EC4AB2DB2D8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "gold",
+          "name": "Last Team Standing",
+          "detail": "Win a Trio game in 1st place 1 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/EFECB8C2A14829657CD5B00B1968356FCB2D3E06.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "gold",
+          "name": "Final Record",
+          "detail": "Win a Solo/Trio game in 1st place 12 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23866_00_00FD00F5B949444D58CC60931CC88A00F889A5105F/4C5F20BB32884ADAC4B25FD3B7E84C70B9024FF5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

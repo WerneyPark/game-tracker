@@ -1,0 +1,502 @@
+{
+  "generatedAt": "2026-12-15T04:25:34.170Z",
+  "npCommunicationId": "NPWR14723_00",
+  "npServiceName": "trophy",
+  "titleName": "Cat Quest",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14723_00_0073A852E4094C8C026DAB75DCA9446B714253328A/F01E4D760B7D49110B93166A79AF8B3184749E6A.PNG",
+  "definedTrophies": {
+    "bronze": 7,
+    "silver": 7,
+    "gold": 8,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 7,
+    "silver": 7,
+    "gold": 8,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Cat Quest",
+      "detail": "Cat Quest",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14723_00_0073A852E4094C8C026DAB75DCA9446B714253328A/F01E4D760B7D49110B93166A79AF8B3184749E6A.PNG",
+      "definedTrophies": {
+        "bronze": 7,
+        "silver": 7,
+        "gold": 8,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 7,
+        "silver": 7,
+        "gold": 8,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Le Platinum Trophy",
+          "detail": "MEOW!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14723_00_0073A852E4094C8C026DAB75DCA9446B714253328A/10C2825E3BB7CB33EFD16FD3881E13773AF739E1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-01-12T04:58:22Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Catventurer",
+          "detail": "Reached level 10",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14723_00_0073A852E4094C8C026DAB75DCA9446B714253328A/DFF9F5A0328E46917043A54C0FBAA00C4D6B9D09.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-01-11T22:43:10Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 72.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Furry Catventurer",
+          "detail": "Reached level 50",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14723_00_0073A852E4094C8C026DAB75DCA9446B714253328A/A77A8CB3B1DA003D818E3D8CFF54A0BD38EB733F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-01-12T01:53:39Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "gold",
+          "name": "Super Catventurer",
+          "detail": "Reached level 99",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14723_00_0073A852E4094C8C026DAB75DCA9446B714253328A/E35AAFBBD2A790E29F81D7B36C9DAFEFB77B4195.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-01-12T04:55:29Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Dungeon Litter",
+          "detail": "Cleared 5 dungeons",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14723_00_0073A852E4094C8C026DAB75DCA9446B714253328A/760FAF8C298B5B7A690C1E3B8CBFFD7199CF167D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-01-11T23:05:21Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 73
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Dungeon Scrounger",
+          "detail": "Cleared 25 dungeons",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14723_00_0073A852E4094C8C026DAB75DCA9446B714253328A/FAF8AA74B537231808025BFF7B48FDF060CCC5B4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-01-12T02:47:41Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "gold",
+          "name": "Dungeon Master",
+          "detail": "Cleared all 52 dungeons",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14723_00_0073A852E4094C8C026DAB75DCA9446B714253328A/708A7778446EAD780DF6DF9E8125BF1502727D92.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-01-12T04:39:03Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Dragon Slayer",
+          "detail": "Defeated the Flame Dragon",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14723_00_0073A852E4094C8C026DAB75DCA9446B714253328A/11EE15AEA904F3C8DF992EB45AD86D2C7977172A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-01-11T22:38:18Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 63.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "Dragon Master",
+          "detail": "Defeated the Ice Dragon",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14723_00_0073A852E4094C8C026DAB75DCA9446B714253328A/C6FF1B25032E7B89E165012C1E89ADD0404CFD6A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-01-12T00:26:13Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "gold",
+          "name": "Dragon Legend",
+          "detail": "Defeated the Arcane Dragon",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14723_00_0073A852E4094C8C026DAB75DCA9446B714253328A/7B1C69CB91CBFEF8FBCDECA3BE0DF485175AA3F4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-01-12T01:56:43Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 52.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "gold",
+          "name": "Dragon Hero",
+          "detail": "Completed the Main Quest",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14723_00_0073A852E4094C8C026DAB75DCA9446B714253328A/2F14BFE2B33CEFCC6364528F7ADFBBB7D6AC6466.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-01-12T04:58:22Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 50.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Helper of Cats",
+          "detail": "Completed 6 side quests",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14723_00_0073A852E4094C8C026DAB75DCA9446B714253328A/98D906BD1EC289E024E8FD8F17DB64BE2336ADC4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-01-11T22:51:15Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 70.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Servant of Cats",
+          "detail": "Completed 30 side quests",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14723_00_0073A852E4094C8C026DAB75DCA9446B714253328A/F4F39DCC667204CED66FE7257F32B55F7047E59F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-01-12T01:06:28Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "gold",
+          "name": "Saviour of Cats",
+          "detail": "Completed all 62 side quests",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14723_00_0073A852E4094C8C026DAB75DCA9446B714253328A/E31B1D1243A56AAAEFB383ECB8DE537E1A61BF62.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-01-12T04:28:12Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Light of the Arcane",
+          "detail": "Obtained 2 skills",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14723_00_0073A852E4094C8C026DAB75DCA9446B714253328A/E11A59C547A1777C08C17600BB549D00AFB14DF4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-01-11T22:24:03Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 76.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "Purr of the Arcane",
+          "detail": "Obtained 4 skills",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14723_00_0073A852E4094C8C026DAB75DCA9446B714253328A/129AD3ED096300E1A2FDABCD5B3FBFAB11C0A107.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-01-11T22:34:28Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 60
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "gold",
+          "name": "Power of the Arcane",
+          "detail": "Obtained all 7 skills",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14723_00_0073A852E4094C8C026DAB75DCA9446B714253328A/1F53C2E3B260C5D98C907C77D57846D09C3BF0C5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-01-12T01:20:06Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Fashionista Kitty",
+          "detail": "Obtained 3 armor or weapons",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14723_00_0073A852E4094C8C026DAB75DCA9446B714253328A/81280271880B606A274AD73F24F2B8976C49041D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-01-11T22:17:59Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 84.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "silver",
+          "name": "Fashionista Cat",
+          "detail": "Obtained 30 armor or weapons",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14723_00_0073A852E4094C8C026DAB75DCA9446B714253328A/6DF2E261977D4E80F34589B2783F14473039F988.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-01-12T00:24:21Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "gold",
+          "name": "Fashionista Lion",
+          "detail": "Obtained 66 armor or weapons",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14723_00_0073A852E4094C8C026DAB75DCA9446B714253328A/26AF0ED9FAF5DD30A3DF2A6F4B3F6AF8AE1A1374.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-01-12T04:06:51Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Felingard Lore",
+          "detail": "Located one monument",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14723_00_0073A852E4094C8C026DAB75DCA9446B714253328A/011FB63A907B4CC369E8A2A64143C8F21FD2CD9A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-01-11T22:13:55Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 87.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "Felingard Loremaker",
+          "detail": "Located half the monuments",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14723_00_0073A852E4094C8C026DAB75DCA9446B714253328A/1BC87D1BEC66A9DF7713209748686F2D1DA3465F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-01-12T00:30:59Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 58.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "gold",
+          "name": "Felingard Loremaster",
+          "detail": "Located all monuments",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14723_00_0073A852E4094C8C026DAB75DCA9446B714253328A/5246CB8F70D710BA739F9EDE2175E0EDBDDBE87C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-01-12T02:44:17Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1342 @@
+{
+  "generatedAt": "2026-12-15T04:25:24.248Z",
+  "npCommunicationId": "NPWR16873_00",
+  "npServiceName": "trophy",
+  "titleName": "GreedFall",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/BA3C576F3B2CFDB668B0347DD72EFFE7B707519B.PNG",
+  "definedTrophies": {
+    "bronze": 53,
+    "silver": 8,
+    "gold": 2,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 1,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "GreedFall",
+      "detail": "GreedFall",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/BA3C576F3B2CFDB668B0347DD72EFFE7B707519B.PNG",
+      "definedTrophies": {
+        "bronze": 50,
+        "silver": 7,
+        "gold": 1,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Trophy Platinum",
+          "detail": "Earn all GreedFall trophies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/46D8297E0D177E1B87C83454C9803DC65ADF18F2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "All sails set!",
+          "detail": "You have finally taken the path to Teer Fradee",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/55E4473A27D1525AAADD08D5CDB0964ABBDCAE1D.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "The Prince's secrets",
+          "detail": "You have discovered the secret of the Congregation and your origins",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/8951D45E8C546C7D0F2FAFEAD4A09CE9B51B48D7.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "Missed coup",
+          "detail": "You prevented the Coin Guard from attempting a coup",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/54BB09623C829C403EE7ECC048C4D36950F579B9.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Betrayal in blood",
+          "detail": "You had to kill the friend who betrayed you",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/5359BB5DA2D4D31217CE2AA7A864997C79F83F6A.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "In the name of the Enlightened",
+          "detail": "You have decided to save Thélème from the Guard's coup",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/ABE8DE281E186A1352DD5F188059BE3A7C251A26.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "A preserved Alliance",
+          "detail": "You have decided to save the Alliance from the Guard's coup",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/2DF050134ABFD2EF52E136D6F3E7B999F94EA2C0.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Waterproof",
+          "detail": "You have passed Glendan's test",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/1B72D0CB8C172AC7FA774A5266DEC3B7934E6ECD.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Outside the stone prison",
+          "detail": "You have freed Constantin from the claws of Vinbarr",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/A8E75CF9ADECDE5CBC648AA691A5F8E41FDC36A7.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Influence game",
+          "detail": "You have influenced the election to make your favourite become high-king.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/B09BB87E6A8B78E71BCD628A99F1553E957ADA56.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "En on míl frichtimen",
+          "detail": "You entered the shrine and spoke to En on míl frichtimen",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/B4FD23AA6C62D21C623BB15D832A5CE2EFEFC0E6.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Something is rotten",
+          "detail": "You have discovered Constantin's actions",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/2193C4279241E4F92E3439B5386006044A63F9A6.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "All for one, one for all!",
+          "detail": "You managed to unite all factions against Constantin",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/3D5A3E2C4F03C7A503FB8ABF48CD26A4CCC5276D.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "gold",
+          "name": "A better world",
+          "detail": "You have managed to reconcile all the factions and restore balance",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/956C97BE0F98D0FBD58C474D69EE2FCB15326F29.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Back to the roots",
+          "detail": "You have decided to abandon the old continent to its sad fate",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/FE442E48212AC26A188DC107303048391F87DF88.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "A big step towards peace",
+          "detail": "You have chosen balance, but you miss some of your allies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/8700E5E7EC94FE26C231815625ACA0284DC4BA9A.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "Island for sale",
+          "detail": "You have favoured the old world at the expense of your roots",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/D34F999BC93160D9B9FFB3D172726A0E9EE57EE7.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "New gods",
+          "detail": "You have become one of the new deities of the island alongside Constantin",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/A891B43E3D0FF5380C6AA36063867546A0081780.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "silver",
+          "name": "A passion for extreme",
+          "detail": "Complete the game in extreme mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/B2C05A6AFC699B0CE4386F779119E4EFD9F5A701.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Serve to convince",
+          "detail": "Complete 20 secondary quests",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/14C21C7EBE8671C7423970837DABEEC95A181788.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Friendship above all",
+          "detail": "Finish all companion quests",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/0ECD6844E48E5E227AD52A0DA73116341F3C7805.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Guardian of love",
+          "detail": "Be in a relationship with Kurt",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/EF2934CA9629880EC869FA9FCA08D8DBC208EB64.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Minundhanem",
+          "detail": "Be in a relationship with Siora",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/40E435092798E8528E2410C3C54FE6280B34885C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Love and botany",
+          "detail": "Be in a relationship with Aphra",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/0E5AA0E9241336005E5CE66853BF6AF94226024C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Love and the sea",
+          "detail": "Be in a relationship with Vasco",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/6786C01443C8E58A479D0B8654BC8F838C5408F9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Arena Excellence",
+          "detail": "Succeed in all the challenges of the arena",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/48E6CEEE39DF37255B7983072B6538322D160254.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Carants",
+          "detail": "Have a good reputation with the natives",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/99BF76ECED7EE1E9F8E58C78B44FBD662CFAA0FB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Thélème's chosen",
+          "detail": "Have a good reputation with Thélème",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/0599FF68F81EBBA8DCAFF643BC77D33574D318C2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Favoured with the Bridge Alliance",
+          "detail": "Have a good reputation with the Bridge Alliance",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/5D3D5A29C6026E02BA43ADB4220AB06B624AC999.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Explorer",
+          "detail": "Find and set all camp fires",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/50B5A305D5F50ED2596911F7088E56E4B0DB2AD6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Melee virtuoso",
+          "detail": "Do damage 500 times with a melee weapon",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/3FFC31EC494266A2476C8FDB55AC6B326F5705A9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "War mage",
+          "detail": "Do damage 500 times with an offensive spell",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/89138BCB2EB49FC5900712275B3140D66E917AFB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Musketeer",
+          "detail": "Do damage 300 times with shots",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/39E9BCB7561EA75E8A57A73E3C3DD1F4500EA8CB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Deceitful",
+          "detail": "Do damage 200 times with traps",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/71C80BCF4288D728336E6D827648A0FAAB780BA6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Poisoning artist",
+          "detail": "Poison enemies 100 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/A1CA5716F01AEC74345CF619884A815590808E3C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Another sip?",
+          "detail": "Use 50 potions",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/6D4DE3BDA10C999481D5AEEBDB49E7031BDE2708.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Shadow blade",
+          "detail": "Use your assassination skills 30 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/B27E3A91AAC4D47F06EE2D58AC0972D6B5D091C0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Master of the woods",
+          "detail": "Kill a Wood Guardian",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/8CAFEA01AAB79819D7F68873A7711377091A9F01.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "King of the peaks",
+          "detail": "Kill a Mountain Guardian",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/132A86C455BCD139DA0E756E80620E1A30B4FFD7.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Swamp creature",
+          "detail": "Kill a Swamp Guardian",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/340C641F30C47BA67E5ED4E9C9F02E380553A881.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "The wrecker",
+          "detail": "Kill a Beach Guardian",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/B476BD62D5A2B2857D85A1CC4A66AEF56A0D6287.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "The legend of the plains",
+          "detail": "Kill a Plains Guardian",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/B11F6DF0FF927AB36ADBF41B857C1EB1A44360B1.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Hunting with hounds",
+          "detail": "Hunt 20 animals",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/49D420C7BB97E470DF3F50E9C6428A213FD1FFF9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "The monsters' nightmare",
+          "detail": "Kill 600 monsters",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/6C74174D94718984EDB94F9253609100F4A9AC90.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Coercive diplomacy",
+          "detail": "Kill 300 humans",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/8869E127E52B70C94422B86E5FA0B09D5C4CB8DD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Full pockets",
+          "detail": "Empty 100 containers",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/2A737F409C45E739E81D1ABDEFF8BAA770E18A7A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Curiosity cabinet",
+          "detail": "Collect ingredients 200 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/8E824BA061DD6F16D84603131487CF5AB948F91A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Worthy of legends",
+          "detail": "Acquire a legendary item",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/C7DE7FE689A1EF5512CDB30EBA3DB7743D72E9D5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "In the footsteps of the masters",
+          "detail": "Unlock a new skill",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/27348F9608B6CEE5AC13ADD61AA4EDA0ECCFD9B2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-02-17T18:57:06Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "The art of war",
+          "detail": "Unlock all the warrior skills",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/32255133F8B895616B0379A2C74D32B4EEEC88C6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "Incomparable technique",
+          "detail": "Unlock all Technical skills",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/671AA28332B1AE11D47ABCADE6D6ABCED343D3D9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "Magical perfection",
+          "detail": "Unlock all Magic skills",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/B30AEA757DBE3DECAC512F982FA07FD2279C7ADF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "Full of talent",
+          "detail": "Allocate a new talent point",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/7B29C1FA7A5404E39C8390C43C2E99D5EB221BAF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "Expertise",
+          "detail": "Unlock the 3 levels of a talent",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/2E8378DDF15841101D8FDE9715350B8E7B0BA09B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "bronze",
+          "name": "Cat burglar",
+          "detail": "Pick 20 locks",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/593DDA473DBFD91D5C3C8EC493595365942A39DB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "Artisan",
+          "detail": "Craft 10 equipment improvements",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/678DEE134E25A5E9641155A07868CBB41E75406F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "Alchemist",
+          "detail": "Craft 10 alchemical elements",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/2DF4B055A521A1C9E68B103B43BBC117603F0F10.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "bronze",
+          "name": "On the path to power",
+          "detail": "Allocate a new attribute point",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/C329A9122541E4E3AC42CEF85EF1DEC4A0DAAE75.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "bronze",
+          "name": "In search of perfection",
+          "detail": "Unlock the 5 levels of an attribute",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/A9BFD3C4FAF253CD21FD39F96E2FD099162F5B6B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "The De Vespe Conspiracy",
+      "detail": "The De Vespe Conspiracy",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/B8B27A3E1BF72873CAF4E4E2D6E338D37F1020BD.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 59,
+          "type": "bronze",
+          "name": "Wildcat Hunter",
+          "detail": "Kill 20 Egsregatts",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/09E7BD5E0839EF0A1F9F57B6FF541110C70BD19A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "bronze",
+          "name": "Unique Weapons",
+          "detail": "Find all unique weapons hidden in the Aidág ol creidaw region",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/05081B26984B2CD929C709AA4E93AAFE56FAB0C2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 61,
+          "type": "bronze",
+          "name": "A Dangerous Fiancée",
+          "detail": "Bring the chest back to Aurélia De Vespe",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/6D9EB79AEBADC58D99DDD2A3745C0EDE76786E02.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "silver",
+          "name": "Cancelled Wedding",
+          "detail": "Put an end to Aurélia De Vespe's schemes",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/202BDA1D3A47DE778F8CCA5D498DFEFEF3E190CF.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 63,
+          "type": "gold",
+          "name": "De Vespe Secret Archives",
+          "detail": "Recover all of Aurélia De Vespe’s files",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16873_00_002A998F935D488E1230F719A8B117B9B92310A786/6CA2F7A8FA7EDB6D5C7EB898B8D6E8824C5CB838.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

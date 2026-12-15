@@ -1,0 +1,582 @@
+{
+  "generatedAt": "2026-12-15T04:23:50.964Z",
+  "npCommunicationId": "NPWR24739_00",
+  "npServiceName": "trophy",
+  "titleName": "Kitaria Fables",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/B63B83CD5990253FA0604991493B332787A145FB.PNG",
+  "definedTrophies": {
+    "bronze": 11,
+    "silver": 9,
+    "gold": 6,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 11,
+    "silver": 9,
+    "gold": 6,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Kitaria Fables",
+      "detail": "Kitaria Fables",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/B63B83CD5990253FA0604991493B332787A145FB.PNG",
+      "definedTrophies": {
+        "bronze": 11,
+        "silver": 9,
+        "gold": 6,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 11,
+        "silver": 9,
+        "gold": 6,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Is this the End?",
+          "detail": "Earn all the other trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/56FED0FC9E139EA207AFAA1F140A05DD36EFFF5C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-05T09:22:36Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "The Journey Begins",
+          "detail": "Complete the first quest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/42904C421BAFE83F0EB84F1C449D09D37791515F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-05T09:17:03Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 80.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "A New Duty",
+          "detail": "Learn the Fireball skill.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/D60C6F1E10E58CD55850E5B628C5FF999E218B59.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-05T09:22:36Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 75.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Dutiful Soldier",
+          "detail": "Repair the broken bridge.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/12B2CB1F1FDCB1D1CD6AC77313B35DB6B723BB80.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-04T07:47:29Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "A Long-lost Path",
+          "detail": "Open the tunnel.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/BA2D8234FDA921EB0D540BA9C9011761304986B5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-04T10:03:08Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Mysterious Power",
+          "detail": "Find the ancient relics.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/61A2CE486C526A909CC24C8D1D9EC36A211FD333.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-05T05:43:05Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Extra Protection",
+          "detail": "Craft a piece of armor.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/966C29925B887F72A845B2D03F2B1E7AEBECC42C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-04T08:07:50Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Looking Good",
+          "detail": "Craft a piece of headgear.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/1D27F7537601EF78A241C2CDAC407B53F667660D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-04T23:55:39Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Can I Fly?",
+          "detail": "Craft a wing accessory.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/E5913DCC97FA9681B6373905A2E9D29D60619456.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-04T07:36:08Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Defeat Wicked Shroom",
+          "detail": "Defeat Wicked Shroom.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/11128336F5E769EFCA84B0AC5B7E7756E854321C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-04T08:07:03Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 69.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Defeat King Gooey",
+          "detail": "Defeat King Gooey.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/299C5FD831C6FC30DD4865C8BDC1287D129C11B5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-04T08:03:13Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Defeat Orc Warrior",
+          "detail": "Defeat Orc Warrior.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/94DE08F4C645BABD4B4678BD588F99727A489BCF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-04T10:38:44Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Defeat Freddy o'Lantern",
+          "detail": "Defeat Freddy o'Lantern.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/4FAB6C61638A05105B0ED97BA4B8FB0C091B4A54.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-04T09:05:53Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "Defeat Giant Turtle Soldier",
+          "detail": "Defeat Giant Turtle Soldier.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/B2DE3F83797B68CB9B7A46397D7709DBF92CDECF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-04T17:16:47Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Defeat Dracuffy",
+          "detail": "Defeat Dracuffy.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/920D00596E7A7799589AB84F7AE1D6F0AEAC2136.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-04T22:49:49Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "Tricky Deal",
+          "detail": "Unlock pumpkin seeds.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/D2E0E6632D803EE233D3C4D1225EF6DCF653FC15.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-05T00:26:45Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "Meat Lovers",
+          "detail": "Unlock shish kabob.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/CA98B3B36FD5A874312FD42A1B4E4CB4482CCF49.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-05T08:43:25Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "Hoarder",
+          "detail": "Unlock all inventory spaces.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/8B9E97AB3D260313C13E78BB0F1D32B1A9334E46.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-04T08:22:02Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "silver",
+          "name": "Master Swordsman",
+          "detail": "Learn all sword skills.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/2A7225100C0696FD246453B690C503836B0AAE6D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-05T06:51:29Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "Master Marksman",
+          "detail": "Learn all bow skills.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/B640312D4BF4FAD67C8476CB10BF035FBEC713B6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-05T03:44:27Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "Tricked by a Cheeky Merchant",
+          "detail": "Exchange a pearl for a pumpkin.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/A7AF476667ACFF697C14249751F2D0C661C376CE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-05T00:21:32Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "gold",
+          "name": "True Peace?",
+          "detail": "Complete all the main quests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/914A8AE82E77DB7AF12CA2A5262D29EF353547DF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-05T06:39:55Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "gold",
+          "name": "Defeat Snowmonster",
+          "detail": "Defeat Snowmonster.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/DAE3B3D843DD791D31AA0B60987417BD416EEFEC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-04T22:37:57Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "gold",
+          "name": "Defeat Crystal Guardian",
+          "detail": "Defeat Crystal Guardian.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/20F7F41E0AA1BE8002BF94FC78E6CB8C1325A85E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-05T05:41:04Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "gold",
+          "name": "Legendary Magic Wielder",
+          "detail": "Learn all magic skills.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/911E8F8272F639691124B9209A1EF84159D18DF0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-05T05:25:14Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "gold",
+          "name": "A Friend to All",
+          "detail": "Complete all the side quests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/876DA499DB8AFDAED7E23FF8B5DBC0E546BEEB2C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-05T09:05:36Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "gold",
+          "name": "A Shocking Truth",
+          "detail": "Defeat an old friend.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR24739_00_00276A2DC21CF7AC8706D59FAEB258CFFA914C2649/DECD7414766BA23337B03EF973DD143CAD7552B3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-09-05T05:45:59Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

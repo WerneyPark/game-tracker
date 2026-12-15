@@ -1,0 +1,122 @@
+{
+  "generatedAt": "2026-12-15T04:24:34.804Z",
+  "npCommunicationId": "NPWR23499_00",
+  "npServiceName": "trophy",
+  "titleName": "Skateboarding - Breakthrough Gaming Arcade",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23499_00_0007BC339682F70ECEB7E3FD47AF1A073E76EF4E5F/D697EADA20201D04BE6A554612743610C6B5205F.PNG",
+  "definedTrophies": {
+    "bronze": 0,
+    "silver": 1,
+    "gold": 3,
+    "platinum": 0
+  },
+  "earnedTrophies": {
+    "bronze": 0,
+    "silver": 1,
+    "gold": 1,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Skateboarding - Breakthrough Gaming Arcade",
+      "detail": "Skateboarding - Breakthrough Gaming Arcade Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23499_00_0007BC339682F70ECEB7E3FD47AF1A073E76EF4E5F/D697EADA20201D04BE6A554612743610C6B5205F.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 1,
+        "gold": 3,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "silver",
+          "name": "Your Journey Begins!",
+          "detail": "You scored over 1000 points! Good job!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23499_00_0007BC339682F70ECEB7E3FD47AF1A073E76EF4E5F/89F271AB1C6D6BE88272CF50BAC3928F64F8EC40.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-07-25T00:59:22Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 84
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "gold",
+          "name": "You scored over 3000!",
+          "detail": "You scored over 3000 points! Good job!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23499_00_0007BC339682F70ECEB7E3FD47AF1A073E76EF4E5F/69967522D27CAFF37354BD51BAA6736FD7EB4D28.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 67
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "gold",
+          "name": "First run complete!",
+          "detail": "You completed your first run!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23499_00_0007BC339682F70ECEB7E3FD47AF1A073E76EF4E5F/E7C07F961F923C9A40C1A65DAF073BCD1E21066C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2021-07-25T00:59:53Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "gold",
+          "name": "You scored over 7000!",
+          "detail": "You scored over 7000 points! Great job!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR23499_00_0007BC339682F70ECEB7E3FD47AF1A073E76EF4E5F/3DF5B9DAB1499D24FE70758967AAF6944C771A4B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}
