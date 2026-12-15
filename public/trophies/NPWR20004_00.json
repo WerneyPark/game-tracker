@@ -1,0 +1,822 @@
+{
+  "generatedAt": "2026-12-15T01:51:35.802Z",
+  "npCommunicationId": "NPWR20004_00",
+  "npServiceName": "trophy2",
+  "titleName": "Returnal",
+  "platform": "PS5",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/f60fd55f-a01f-4274-a865-d8356dc0fd9c.png",
+  "definedTrophies": {
+    "bronze": 23,
+    "silver": 6,
+    "gold": 8,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 3,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Returnal",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/f60fd55f-a01f-4274-a865-d8356dc0fd9c.png",
+      "definedTrophies": {
+        "bronze": 18,
+        "silver": 5,
+        "gold": 7,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Helios",
+          "detail": "Collect all trophies",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/aadf79b0-5119-45a2-b925-4e9b6e4bf4ed.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Atropian Survival",
+          "detail": "Learn the basics of survival on Atropos",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/12bc43e3-ba2a-4212-a09b-721f6bcec2e6.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "gold",
+          "name": "Past the Ruins",
+          "detail": "Finish Overgrown Ruins Survey",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/93b5e243-4ead-4b23-98a2-f77f2a896a2f.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "gold",
+          "name": "Ascending the Mountain",
+          "detail": "Finish Crimson Wastes Survey",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/86d2d82e-edc1-42af-b37a-b5c454d803ae.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "gold",
+          "name": "Through the Forgotten City",
+          "detail": "Finish Derelict Citadel Survey",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/dc8449fb-85f0-4000-b289-6f8b18b8b1c4.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "gold",
+          "name": "Echoes of the Past",
+          "detail": "Finish Echoing Ruins Survey",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/366cd7e7-71a3-4377-925f-bfd8c48c9898.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "gold",
+          "name": "Frozen in Time",
+          "detail": "Finish Fractured Wastes Survey",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/b73a1dc0-920f-4048-8a27-2dc27147bd2b.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "gold",
+          "name": "Submerged in Memories",
+          "detail": "Finish Abyssal Scar Survey",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/4896880a-c317-459f-9410-30205084919f.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "A Shadow in the Fog",
+          "detail": "Defeat Phrike",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/0f4b2801-0b55-4445-b7e4-906bdbd41575.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Ascension",
+          "detail": "Defeat Ixion",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/cba696ea-8bb0-483c-9f1e-0b5e280c37a0.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Trial by Judgement",
+          "detail": "Defeat Nemesis",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/b156f90a-20de-4616-acd1-a133a3600dba.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Silence the Song",
+          "detail": "Defeat Hyperion",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/556582a5-ccde-46d8-9b7f-4af8b562b1d9.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Inner Darkness",
+          "detail": "Defeat Ophion",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/a6555183-03b2-48fe-9ed5-9e152377799e.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "Failed Escape",
+          "detail": "Finish Act 1",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/a9b19462-b3ab-4289-a784-e511cacbb21d.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Last Drive",
+          "detail": "Finish Act 2",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/6f7ac633-8a9d-4518-8459-f9235ea5b315.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "gold",
+          "name": "White Shadow",
+          "detail": "Finish Act 3",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/773b7bd4-93fe-4c53-b200-ec89e4a75aea.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Second Chance",
+          "detail": "Returned by an artifact",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/064e4dd9-0449-4e84-91dc-3ea246f02305.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Cryptic Messages",
+          "detail": "Scan a Xenoglyph",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/c873fca9-3c74-4711-88d2-dbb50ca6205a.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-07-15T01:50:46Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 56.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Cryptic Translations",
+          "detail": "Unlock all translation tiers of a Xenoglyph",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/1d875936-2d3d-4a4f-a6d1-dbb61c3baefd.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Surgical Precision",
+          "detail": "Perform 5 successful Overloads in a row",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/81ee56cc-1695-4413-b08a-c9f2e15266dc.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "Adapting to Circumstance",
+          "detail": "Achieve Weapon Proficiency level 30",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/21871ac5-2e3c-412c-b956-baa68d8654f8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "In-Field Training",
+          "detail": "Complete a daily challenge in Simulation Mode",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/34551bfc-4af9-4468-9072-1ad0db389a07.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Hardened Shell",
+          "detail": "Achieve 200% Max Integrity",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/a0e263b4-d84e-4ddf-b82f-67dca09ad469.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Risk Assessment",
+          "detail": "Finish Calculated Risk",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/c79758ad-e4c7-4250-9e61-8d337395319c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Adrenaline Spike",
+          "detail": "Achieve maximum Adrenaline Level",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/1e6a815b-bf14-4d71-90f4-863d24621564.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-07-15T14:27:06Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Irreversibly Contaminated",
+          "detail": "Have 5 Parasites simultaneously",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/41c2b3d8-924a-4e2a-9cfe-ad1f6fa3135b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Eternal Return",
+          "detail": "Experience a new cycle after death",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/6d5f962a-8a68-49a8-9fdd-413194180f4c.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2023-07-15T01:18:20Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 85.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Alternate Fates",
+          "detail": "Retrieve 10 Scout Logs",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/7236741a-ba3f-4bb9-ae56-b9cb02417a11.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.1
+          },
+          "progress": {
+            "current": 5,
+            "target": 10,
+            "rate": 50
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Welcome Home",
+          "detail": "Complete the first House sequence",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/209ad348-bf9f-4533-9075-baeb13485323.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "Sins of the Mother",
+          "detail": "Complete all House sequences",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/effc92b3-7966-42ea-a470-9f0873afd18e.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.7
+          },
+          "progress": {
+            "current": 0,
+            "target": 1,
+            "rate": 0
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "Visions of the Past",
+          "detail": "Complete a Xeno-archive set (excluding Tower of Sisyphus)",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/a248a85b-86e4-45ea-86ce-09d7bb433032.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Returnal: Ascension",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/1957967e-ce06-4b1f-b422-50759d5fbbd4.png",
+      "definedTrophies": {
+        "bronze": 5,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Eternal Ascent",
+          "detail": "Die and return in the Tower",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/d76100e0-928a-4d61-bf96-317217f325b8.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "The Watcher",
+          "detail": "Defeat Algos' first form",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/c13f3076-7253-49d0-ad91-66983bbdf1b9.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Eyes Closed",
+          "detail": "Defeat Algos' final form",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/9089c2cd-0910-471a-a32a-bcbf595b7516.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Destroyer",
+          "detail": "Kill 100 Hostiles with Disgorgers",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/c468768c-a6c3-4ced-9f0f-e75d5a9a36c2.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": 0,
+            "target": 100,
+            "rate": 0
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Broken, Restored, Empty",
+          "detail": "Complete the first Hospital sequence",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/0bdc55ac-c243-4d2f-a642-c40d6ebf9cf1.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "silver",
+          "name": "Empty Embrace",
+          "detail": "Open the Locked Door",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/bd26993a-b9dc-4d2b-a15a-6dca5c426bf2.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "gold",
+          "name": "Find Release",
+          "detail": "Gain a moment of peace",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20004_00/3270f141-9f24-4d86-b7b3-c77654e47631.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

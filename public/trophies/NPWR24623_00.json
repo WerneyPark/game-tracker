@@ -1,0 +1,862 @@
+{
+  "generatedAt": "2026-12-15T01:51:33.064Z",
+  "npCommunicationId": "NPWR24623_00",
+  "npServiceName": "trophy2",
+  "titleName": "Soulstice Trophy Set",
+  "platform": "PS5",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/f07cd994-7934-41e2-b8b9-92da2edb0c4f.png",
+  "definedTrophies": {
+    "bronze": 26,
+    "silver": 10,
+    "gold": 4,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 2,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Soulstice Trophy Set",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/f07cd994-7934-41e2-b8b9-92da2edb0c4f.png",
+      "definedTrophies": {
+        "bronze": 26,
+        "silver": 10,
+        "gold": 4,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 2,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "The Solstice of Souls",
+          "detail": "Collect all Trophies",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/4331e61a-8cb8-4d78-916a-6dc1687271e0.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "May the Torchbearer light our way",
+          "detail": "Complete Chapter 1",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/36530a31-d9af-4b9b-8c1a-aba5d617f0ea.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-07-16T16:57:48Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "A powerful aura was here",
+          "detail": "Witness the first Echo",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/c0bfbdda-48d2-4737-bc2c-f61d25da6e53.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Rumors are true",
+          "detail": "Meet Donovan, The Shadeless",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/d1f2942b-4dd9-4356-9c5c-8c210457826f.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "We'll be careful",
+          "detail": "Master the Rapture state",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/5c917420-879d-444d-831d-7eedb3ad8d8c.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Back to your senses",
+          "detail": "Recover from the Berserk state",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/7a916801-4404-4784-83c0-6b363fdefea3.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "They tricked me",
+          "detail": "Unveil the Weavers' deception",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/316257e7-fae3-4f58-8036-7aeb9d4f9017.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "We need to talk",
+          "detail": "Confront Donovan",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/34d04c7e-6afc-41d3-93a3-8885385fd462.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "I feel drawn to it",
+          "detail": "Absorb the first crystal",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/3b99b69f-6ae2-43b0-a6d3-7b03186b2e03.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Here to stay",
+          "detail": "Encounter Hannah",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/19d02235-3723-4654-a5ae-176adaca5c71.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Counting on you",
+          "detail": "Absorb the second crystal",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/6aeb650e-0f7f-44e2-a944-a2a539cab4d6.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "This is the end",
+          "detail": "Reveal the last Memory",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/8ef8d5db-10b9-40a6-9a54-c454f01faf04.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "gold",
+          "name": "We can choose to fight",
+          "detail": "Complete the game",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/5f37a806-4dd6-4f26-8546-10be6b476353.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.8
+          },
+          "progress": {
+            "current": 1,
+            "target": 25,
+            "rate": 4
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "No damsels in distress",
+          "detail": "Complete the game on Knight difficulty",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/a57a25cf-4eb9-427d-b550-29b2989d878d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": 1,
+            "target": 25,
+            "rate": 4
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "The immortal is bound to reborn",
+          "detail": "Complete the game on Chimera difficulty",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/57f8eef1-585c-44e0-bc03-b16f88613712.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": 0,
+            "target": 25,
+            "rate": 0
+          }
+        },
+        {
+          "id": 15,
+          "type": "gold",
+          "name": "A legend among Chimeras",
+          "detail": "Complete the game on Transcended difficulty",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/a5f915c2-d09b-4f34-a7b2-9b67b83330c1.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": 0,
+            "target": 25,
+            "rate": 0
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "It's only pain",
+          "detail": "Upgrade Health to max level",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/9af8004e-db4d-4451-ab08-63bc6c710064.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": 0,
+            "target": 10,
+            "rate": 0
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "I know how to handle it",
+          "detail": "Upgrade Entropy to max level",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/daa0e688-c645-48ba-925d-910f2fe60b76.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": 0,
+            "target": 10,
+            "rate": 0
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "The touch of Chaos",
+          "detail": "Discover the first Challenge",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/d89db7f4-bb18-4c8c-9c22-abb004d02476.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2023-07-16T16:37:47Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "Settle this once and for all",
+          "detail": "Complete all Challenges",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/7971f4fb-a07d-4f78-96c7-86256f50484a.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": 1,
+            "target": 20,
+            "rate": 5
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "The Ashen Knight",
+          "detail": "Purchase all of Briar's skills",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/560a559c-27b7-4eac-97ea-852bf9f2fb1f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": 0,
+            "target": 28,
+            "rate": 0
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "The Shade",
+          "detail": "Purchase all of Lute's skills",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/9ee621ab-9d05-41ff-9cb9-be6fe8b98f22.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": 0,
+            "target": 112,
+            "rate": 0
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "They won't last long",
+          "detail": "Defeat 500 Corrupted",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/ff0830b4-019b-4e8a-a458-c6e659c84b3e.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.8
+          },
+          "progress": {
+            "current": 67,
+            "target": 500,
+            "rate": 13
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Through the Veil",
+          "detail": "Defeat 500 Wraiths",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/42a33ebb-5184-452a-a5b4-c8cb47c67d58.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": 0,
+            "target": 500,
+            "rate": 0
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Call this the Judge's mercy",
+          "detail": "Defeat 500 Possessed",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/dae64c1b-b301-47b3-a5f5-e73293e28738.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": 0,
+            "target": 500,
+            "rate": 0
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Pride is a sin, young Knight",
+          "detail": "Defeat more enemies than Donovan in Chapter 4",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/136bf107-6a0b-4bd1-8b98-cef48a664c00.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "There's too many of them!",
+          "detail": "Have Lute destroy every clone of Arrowhead on her own",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/a9e170bb-0b08-4485-9af5-c33afc3ded80.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Their fate is sealed",
+          "detail": "Prevent the Weavers from reviving each other",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/f49b7f57-4830-4b26-9ecb-82674f527637.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Not even from this world",
+          "detail": "Find the stranger from another world",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/94855d46-9ebe-4e20-b697-38f9c0a1f61f.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Your wounds… They are healing so fast!",
+          "detail": "Recover more than half of your health in a fight, without using consumable items",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/1aa6622d-158b-4510-be6c-cce8de45db3e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Bring it on!",
+          "detail": "Complete one Chapter on any difficulty, obtaining Diamond",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/7a61cd32-4161-479d-9c82-a78884f406fb.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "gold",
+          "name": "I've been waiting for this!",
+          "detail": "Complete all Challenges obtaining Diamond",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/70f1fbe8-61e6-4219-8c83-1d90cb5401eb.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": 0,
+            "target": 20,
+            "rate": 0
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "You want more? I've got more!",
+          "detail": "Complete one Chapter on Knight or higher difficulty, without being hit once",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/6c51a6d7-b48d-4b36-b871-46015c246554.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "silver",
+          "name": "I'm just warming up",
+          "detail": "Complete game on Initiate difficulty, obtaining Platinum or above",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/baca6484-0422-40bc-b550-509a5c4320ea.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": 0,
+            "target": 25,
+            "rate": 0
+          }
+        },
+        {
+          "id": 34,
+          "type": "silver",
+          "name": "We learned it the hard way",
+          "detail": "Complete game on Knight difficulty, obtaining Platinum or above",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/c80c39bd-04c3-475f-8881-167f8ddf49fc.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": 1,
+            "target": 25,
+            "rate": 4
+          }
+        },
+        {
+          "id": 35,
+          "type": "gold",
+          "name": "They wanted yet another monster…",
+          "detail": "Complete game on Chimera difficulty, obtaining Platinum or above",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/b5086672-f4a0-408d-9270-e341987625c2.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": 0,
+            "target": 25,
+            "rate": 0
+          }
+        },
+        {
+          "id": 36,
+          "type": "silver",
+          "name": "Something... unnatural",
+          "detail": "Defeat the Harbinger on Transcended difficulty, obtaining Diamond",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/df5d443d-bed4-4827-abfb-e06b0ba72766.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "We strike as one",
+          "detail": "Perform one Synergy attack with each weapon in the same Chapter",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/592bbc29-e710-49af-90bd-ffbe99f13d6d.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Chaos be damned!",
+          "detail": "Perform all four Rapture finishing moves",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/748b3df0-47f9-4d1c-b45a-0eccc1c3d39a.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": 0,
+            "target": 4,
+            "rate": 0
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "I took a risk",
+          "detail": "End a fight with a Rapture finishing move",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/3fc18263-2e1b-4bc3-ab53-99e5137aa53c.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Let's raise the stakes!!",
+          "detail": "Obtain at least 3000 points from bonuses in a fight",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24623_00/77195275-ae21-45bd-91f3-6503b7251e09.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3042 @@
+{
+  "generatedAt": "2026-12-15T01:50:36.815Z",
+  "npCommunicationId": "NPWR22724_00",
+  "npServiceName": "trophy2",
+  "titleName": "Genshin Impact",
+  "platform": "PS5",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/83d540c2-0f83-4c5d-980c-e9d8195a3c10.png",
+  "definedTrophies": {
+    "bronze": 99,
+    "silver": 24,
+    "gold": 13,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 18,
+    "silver": 3,
+    "gold": 2,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Genshin Impact",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/83d540c2-0f83-4c5d-980c-e9d8195a3c10.png",
+      "definedTrophies": {
+        "bronze": 23,
+        "silver": 10,
+        "gold": 4,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 18,
+        "silver": 3,
+        "gold": 2,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "The Path of Discovery",
+          "detail": "You have collected all the trophies for Genshin Impact in the current version. May you always maintain the courage and spirit to traverse the world and conquer all its challenges!",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/3637cd02-875b-47db-b42e-91b6c52d7f02.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Geo: Of Mountains High",
+          "detail": "Obtain the power of Geo.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/32e60c72-0516-44a3-aaa2-c6cbfcd9c84b.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-01-28T23:14:44Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Onward and Upward (I)",
+          "detail": "Ascend a character to Phase 2 for the first time.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/6ade6b7c-d403-4a7d-ab1a-971be4ba4909.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-01-28T23:14:44Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Onward and Upward (II)",
+          "detail": "Ascend a character to Phase 4 for the first time.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/58d7f491-56ef-4283-9106-e1732f9bfbcb.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-01-28T23:14:44Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "Onward and Upward (III)",
+          "detail": "Ascend a character to Phase 6 for the first time.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/ca515c73-ea04-47e6-8359-9a429863ba77.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Re-Armed, Re-Forged (I)",
+          "detail": "Ascend a weapon to Phase 2.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/85af63b2-ad5a-4081-bd4d-8e9c448503f4.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-01-28T23:14:44Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Re-Armed, Re-Forged (II)",
+          "detail": "Ascend a weapon to Phase 4.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/c2a9aa1a-4038-4f08-a51e-686c39881817.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-01-28T23:14:44Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "Re-Armed, Re-Forged (III)",
+          "detail": "Ascend a weapon to Phase 6.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/80da8d61-70da-40e9-a213-0de13097968f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Wind-Chasing Treasure Hunter (I)",
+          "detail": "Open 100 chests in Mondstadt (excluding Dragonspine, Windrest Peak, and the Temple of Space).",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/2d262236-a599-4fb6-928c-c9c575be22bf.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-01-30T00:26:19Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Wind-Chasing Treasure Hunter (II)",
+          "detail": "Open 200 chests in Mondstadt (excluding Dragonspine, Windrest Peak, and the Temple of Space).",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/ab6a6c92-5b72-4875-85cd-f2e420b2d55c.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-01-28T23:14:44Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Wind-Chasing Treasure Hunter (III)",
+          "detail": "Open 400 chests in Mondstadt (excluding Dragonspine, Windrest Peak, and the Temple of Space).",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/74874830-6a44-4ee2-94de-f68783a704f0.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Rock-Steady Treasure Hunter (I)",
+          "detail": "Open 200 chests in Liyue (The Chasm and Chenyu Vale are counted separately).",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/d863f233-e3d8-4e28-b7c8-cf2ed303b02c.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-01-28T23:14:45Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Rock-Steady Treasure Hunter (II)",
+          "detail": "Open 400 chests in Liyue (The Chasm and Chenyu Vale are counted separately).",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/5de455e9-aaa9-4eec-be03-7e755cc1272b.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-01-28T23:14:45Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Rock-Steady Treasure Hunter (III)",
+          "detail": "Open 800 chests in Liyue (The Chasm and Chenyu Vale are counted separately).",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/a40124bf-6dd6-45b5-87ac-d2fdf5587517.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Explorer: Unswerving",
+          "detail": "Open the chest in the middle of the heart-shaped rock formation.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/eff0fc24-b135-4303-bc1e-515d365925d7.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-01-28T23:14:44Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Explorer: Beloved of the Anemo Archon",
+          "detail": "Take a seat in the hands of the God Statue in Mondstadt.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/eac69cb8-03e4-4808-a871-6b559353f12d.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-01-28T23:14:44Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Marksmanship: Nothing Special, Just Practice",
+          "detail": "Hit a falcon mid-flight with your bow.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/ebc85b2a-226c-42b4-b222-04e1dba9a9e9.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-01-28T23:14:44Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 15
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "Journey: The End of the Beginning",
+          "detail": "Complete the Mondstadt Archon Quests.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/49c6ea59-52e0-4d9b-a2e1-5fb386d8a817.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-01-28T23:14:44Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Mountain of Treasure (I)",
+          "detail": "Open 40 chests in Dragonspine.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/34b32558-d77b-4d12-ae4e-de876bc6c0f9.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-02-04T01:26:17Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Mountain of Treasure (II)",
+          "detail": "Open 80 chests in Dragonspine.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/4ea7030b-1c7f-4e1a-916a-26267aa5b1e9.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-02-05T00:49:46Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Mountain of Treasure (III)",
+          "detail": "Open 160 chests in Dragonspine.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/3d5ac769-4677-4a50-a3eb-5f5b3769c562.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Scarlet Sprouts (I)",
+          "detail": "Raise the Frostbearing Tree to Lv. 4.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/6a392481-79f4-401a-82f0-9d4a0435e1db.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Scarlet Sprouts (II)",
+          "detail": "Raise the Frostbearing Tree to Lv. 8.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/714e2330-2988-4da5-ae64-bbf9f95f5e76.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "Scarlet Sprouts (III)",
+          "detail": "Raise the Frostbearing Tree to Lv. 12.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/66566b28-60e8-4e8c-a730-9136d0878b7f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "gold",
+          "name": "Journey: A New Star Approaches",
+          "detail": "Complete \"A New Star Approaches.\"",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/b50383cf-fc99-44ec-9adf-d8d5565151e5.png",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2024-01-28T23:14:44Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Mondstadt: Continental Explorer",
+          "detail": "Light up the entire Mondstadt map (excluding Dragonspine, Windrest Peak, and the Temple of Space).",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/5284f099-328f-4c45-ae0a-03ea17afc149.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-01-28T23:14:44Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "silver",
+          "name": "Mondstadt: Brush of a Thousand Winds",
+          "detail": "Unlock all Teleport Waypoints in Mondstadt (excluding Dragonspine, Windrest Peak, and the Temple of Space).",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/0d8c5d30-aa01-4125-a11f-1713c2953f26.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-01-28T23:14:44Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "gold",
+          "name": "Mondstadt: Let the Wind Lead",
+          "detail": "Upgrade the Statues of The Seven in Mondstadt to their maximum level.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/84f424a6-0024-4261-ba0d-b2be1406e1e6.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-02-10T23:34:41Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Dragonspine: Skyfrost Nail",
+          "detail": "Raise the strange column.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/fee7b6c6-05d7-4777-9f34-b0ef7f92de20.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-02-05T01:11:03Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "Mondstadt: Megastar in Mondstadt",
+          "detail": "Reach Reputation Lv. 8 in Mondstadt.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/1c94aa50-0b67-4ab4-a199-a7c27a8fb4a3.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Liyue: Continental Explorer",
+          "detail": "Light up the map in the following zones: Bishui Plain, Qiongji Estuary, Minlin, Lisha, Sea of Clouds.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/adc3aad9-2329-459c-9bde-e66ee87f6544.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-01-28T23:14:44Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "silver",
+          "name": "Liyue: Surveyor of Stone",
+          "detail": "Unlock all Teleport Waypoints in Liyue (The Chasm and Chenyu Vale are counted separately).",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/3a0a090e-5340-4021-a882-5c4a372d150d.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-01-28T23:14:44Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "gold",
+          "name": "Liyue: Unmovable Mountain",
+          "detail": "Upgrade the Statues of The Seven in Liyue to their maximum level.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/17eab8ca-7c55-4046-9438-f34c7950f8ca.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "silver",
+          "name": "Liyue: Legend in Liyue",
+          "detail": "Reach Reputation Lv. 8 in Liyue.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/f04d8107-fb0c-4b75-a3a0-3147f8c1ce54.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Down We Go (I)",
+          "detail": "Clear Floor 4 of the Spiral Abyss.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/0721fefe-09c0-4b3a-871e-0d2cfe1772a9.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-01-28T23:14:44Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "silver",
+          "name": "Down We Go (II)",
+          "detail": "Clear Floor 8 of the Spiral Abyss.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/085f51ea-010e-44bd-afbe-75723079026f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "gold",
+          "name": "Down We Go (III)",
+          "detail": "Clear Floor 12 of the Spiral Abyss.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/710b7128-618d-48d0-9f78-4657c2efa936.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "silver",
+          "name": "Abyss: Abyssal Crusader",
+          "detail": "Obtain all Abyssal Stars in the Spiral Abyss.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/0ed87b6c-8f89-4ad0-977f-dea1ef9368d8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Genshin Impact Trophy: Series II",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/0372cc13-657c-4ff2-b8fd-0b14edc45969.png",
+      "definedTrophies": {
+        "bronze": 4,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Continental Explorer: Land of Surging Thunder",
+          "detail": "Light up the Narukami Island, Kannazuka, and Yashiori Island areas of the Inazuma map.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/bdab5517-9501-44e8-a524-8531a7a9d61e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "silver",
+          "name": "Thunderbolting Across the Land",
+          "detail": "Unlock all Teleport Waypoints in the Narukami Island, Kannazuka, and Yashiori Island areas of Inazuma.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/a55181ef-9d11-4f17-aa24-c7664a9a39f1.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "gold",
+          "name": "Inazuma: Eternal Thunder",
+          "detail": "Upgrade the Statues of The Seven in Inazuma to their maximum level.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/fce7859d-637c-4042-bad3-3d68e3e11891.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Lightning-Riding Treasure Hunter (I)",
+          "detail": "Open 100 Chests on Narukami Island, Kannazuka, and Yashiori Island in Inazuma.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/992537b8-647a-46eb-bb59-1713da447554.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Lightning-Riding Treasure Hunter (II)",
+          "detail": "Open 200 Chests on Narukami Island, Kannazuka, and Yashiori Island in Inazuma.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/74930e78-3e7f-4421-894e-80562467a5fc.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 15
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Lightning-Riding Treasure Hunter (III)",
+          "detail": "Open 300 Chests on Narukami Island, Kannazuka, and Yashiori Island in Inazuma.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/e6c5b4e9-e689-4bb8-946d-6cd78dc9d882.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "Genshin Impact Trophy: Series III",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/b0fcc91e-8271-49a2-b428-7ca43ac12053.png",
+      "definedTrophies": {
+        "bronze": 5,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 44,
+          "type": "gold",
+          "name": "Inazuma: Divine Roots",
+          "detail": "Reach the Max Level of Sacred Sakura's Favor.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/40dbbc88-df7f-4e13-b362-4d70a759c109.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "silver",
+          "name": "Inazuma: Illustrious in Inazuma",
+          "detail": "Reach Reputation Lv. 10 in Inazuma.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/f1d72b9c-236f-460f-8bd9-19cea70abc89.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Exploration: Tales of Monstrous Madness",
+          "detail": "Collect the entire \"Toki Alley Tales\" series.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/f7e84aae-7196-4908-81be-f9b46b903427.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Inazuma: Yamada Go's Wooden Mallet",
+          "detail": "See through the illusions of the Tanuki several times.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/d9d710e6-6ac6-4a29-9c39-e5b9a403e746.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "Inazuma: Second Blooming",
+          "detail": "Obtain Hanayama Kaoru's gift.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/c8020f0b-5029-43ab-81a1-f3d0b6d6cd0b.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "Inazuma: Jackpot",
+          "detail": "Use the Kamuijima Cannon to reveal a treasure trove.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/93c3a5a5-ffd0-4e3f-9303-1a7007c35b11.png",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "Electro: Unlimited Power!",
+          "detail": "Obtain the power of Electro.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/b4a223b7-2d9f-405e-bf38-d8e01b7f1c73.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "name": "Genshin Impact Trophy: Series IV",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/fc08c23e-d9b9-45b2-8337-dceab973dd46.PNG",
+      "definedTrophies": {
+        "bronze": 8,
+        "silver": 2,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 51,
+          "type": "silver",
+          "name": "Sumeru: Forest Roamer",
+          "detail": "Unlock all Teleport Waypoints in the following areas in Sumeru: Avidya Forest, Lokapala Jungle, Ardravi Valley, Ashavan Realm, Vissudha Field, Lost Nursery, and Vanarana.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/486e6946-6eae-405b-9160-7ac8512bb333.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "silver",
+          "name": "Journey: \"The Forest Will Remember\"",
+          "detail": "Complete \"Aranyaka.\"",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/ecabe484-ac59-4826-a037-50447f6619ba.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "Sumeru: Continental Explorer (I)",
+          "detail": "Light up the maps of the following areas in Sumeru: Avidya Forest, Lokapala Jungle, Ardravi Valley, Ashavan Realm, Vissudha Field, Lost Nursery, and Vanarana.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/5a57690a-d84c-4f4d-a026-945fd45b0204.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "bronze",
+          "name": "Greenwood Treasure Hunter (I)",
+          "detail": "Open a total of 100 treasure chests in Avidya Forest, Lokapala Jungle, Ardravi Valley, Ashavan Realm, Vissudha Field, Lost Nursery, and Vanarana.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/67271300-809b-407c-b090-2241cfcf10fc.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "Greenwood Treasure Hunter (II)",
+          "detail": "Open a total of 200 treasure chests in Avidya Forest, Lokapala Jungle, Ardravi Valley, Ashavan Realm, Vissudha Field, Lost Nursery, and Vanarana.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/94953656-c7d2-496a-b4dc-698e6869bdda.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "Greenwood Treasure Hunter (III)",
+          "detail": "Open a total of 400 treasure chests in Avidya Forest, Lokapala Jungle, Ardravi Valley, Ashavan Realm, Vissudha Field, Lost Nursery, and Vanarana.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/e313541a-bcf5-4a3a-9678-0dfd4e3454e4.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "bronze",
+          "name": "Dendro: The Essence of Flora",
+          "detail": "Obtain the power of Dendro.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/f70239b6-389b-4220-adf0-18833dbba4ff.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "bronze",
+          "name": "Journey: \"...Let Me Fade With Memory\"",
+          "detail": "Complete \"Vimana Agama.\"",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/0b2fb8d8-81bd-44d9-8723-bd3a2d7a3c0a.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 59,
+          "type": "bronze",
+          "name": "Journey: \"The Jasmines Whisper, the Pomegranates Are Glad\"",
+          "detail": "Complete \"Agnihotra Sutra.\"",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/323685ae-2d07-4f99-9576-06c1d5aede45.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "bronze",
+          "name": "Journey: \"The Rain Seeps Into the Soil\"",
+          "detail": "Complete \"Varuna Gatha.\"",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/ec62edab-1b2c-4060-8a7b-1edf444a0601.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "name": "Genshin Impact Trophy: Series V",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/f806d90f-74ab-4b63-9604-05f619f84a67.PNG",
+      "definedTrophies": {
+        "bronze": 6,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 61,
+          "type": "silver",
+          "name": "Sumeru: Nature's Infinite Wit",
+          "detail": "Reach Reputation Lv. 10 in Sumeru.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/832be9c4-12e7-48a5-b533-01761b5f008d.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "bronze",
+          "name": "Sumeru: Continental Explorer (II)",
+          "detail": "Light up the maps of the following areas in Sumeru: Hypostyle Desert, Land of Upper Setekh, and Land of Lower Setekh.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/a4e3eb00-9401-445b-b395-2ec4692d0645.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 63,
+          "type": "silver",
+          "name": "Sumeru: Over Sandstorms and Mirages (I)",
+          "detail": "Unlock all Teleport Waypoints in the following areas in Sumeru: Hypostyle Desert, Land of Upper Setekh, and Land of Lower Setekh.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/ca829cb1-b594-47ce-bb32-aa9e7bf33745.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 64,
+          "type": "bronze",
+          "name": "Quicksand Treasure Hunter (I)",
+          "detail": "Open a total of 60 treasure chests in Hypostyle Desert, Land of Upper Setekh, and Land of Lower Setekh.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/21c1d7ac-6657-4887-bc29-7acc8c2dd84a.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 65,
+          "type": "bronze",
+          "name": "Quicksand Treasure Hunter (II)",
+          "detail": "Open a total of 120 treasure chests in Hypostyle Desert, Land of Upper Setekh, and Land of Lower Setekh.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/0d7d87aa-4490-4f4e-8edf-52a93fcdd9f9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 66,
+          "type": "bronze",
+          "name": "Quicksand Treasure Hunter (III)",
+          "detail": "Open a total of 240 treasure chests in Hypostyle Desert, Land of Upper Setekh, and Land of Lower Setekh.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/62a39f64-5434-4e62-88ee-594af7caca30.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 67,
+          "type": "silver",
+          "name": "Journey: Slumber, the Brother Of...",
+          "detail": "Complete \"Golden Slumber.\"",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/d092a855-9101-4018-8a5c-10182a4c6595.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 68,
+          "type": "bronze",
+          "name": "Journey: Fata Morgana",
+          "detail": "The way to the throne has finally been revealed.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/26772079-f102-4fc6-bd1a-c40db766404b.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 69,
+          "type": "bronze",
+          "name": "Journey: The Path to Enlightenment",
+          "detail": "No one knows how these great monuments were built or why they were lost to time.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/4708a05c-4f6a-40c0-998d-d3dd46b9bb37.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "005",
+      "name": "Genshin Impact Trophy: Series VI",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/85e4d86a-e2c4-4e9b-8fd9-aa95a1edb334.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 2,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 70,
+          "type": "gold",
+          "name": "Sumeru: Fluorescent Bloom",
+          "detail": "Upgrade the Statues of The Seven in Sumeru to their maximum level.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/80a8e18a-0456-48d2-a4f6-5739bf93d342.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 71,
+          "type": "gold",
+          "name": "Sumeru: Culmination of the Great Dream",
+          "detail": "Reach the Max Level of the Tree of Dreams in Vanarana.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/80a8e18a-0456-48d2-a4f6-5739bf93d342.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "006",
+      "name": "Genshin Impact Trophy: Series VII",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/3858fc7b-036f-4edb-a96a-c4209359d40c.PNG",
+      "definedTrophies": {
+        "bronze": 10,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 72,
+          "type": "bronze",
+          "name": "Fontaine: Continental Explorer (I)",
+          "detail": "Light up the maps of the following areas in Fontaine: Court of Fontaine Region, Belleau Region, and Beryl Region.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/e9442494-9f38-4f1b-9d8e-fd9ff2dd8418.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 73,
+          "type": "silver",
+          "name": "Fontaine: Font of All Waters (I)",
+          "detail": "Unlock all Teleport Waypoints in the following areas in Fontaine: Court of Fontaine Region, Belleau Region, and Beryl Region.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/e9442494-9f38-4f1b-9d8e-fd9ff2dd8418.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 74,
+          "type": "bronze",
+          "name": "Waveriding Treasure Hunter (I)",
+          "detail": "Open 60 chests in the Court of Fontaine Region, Belleau Region, and Beryl Region.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/e9442494-9f38-4f1b-9d8e-fd9ff2dd8418.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 15
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 75,
+          "type": "bronze",
+          "name": "Waveriding Treasure Hunter (II)",
+          "detail": "Open 120 chests in the Court of Fontaine Region, Belleau Region, and Beryl Region.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/e9442494-9f38-4f1b-9d8e-fd9ff2dd8418.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 76,
+          "type": "bronze",
+          "name": "Waveriding Treasure Hunter (III)",
+          "detail": "Open 240 chests in the Court of Fontaine Region, Belleau Region, and Beryl Region.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/e9442494-9f38-4f1b-9d8e-fd9ff2dd8418.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 77,
+          "type": "bronze",
+          "name": "Journey: \"Ann in Wonderland\"",
+          "detail": "Complete the tale of the Narzissenkreuz Adventure Team.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/e9442494-9f38-4f1b-9d8e-fd9ff2dd8418.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 78,
+          "type": "bronze",
+          "name": "Journey: \"Limner, Dreamer, and Robotic Dog\"",
+          "detail": "Discover the secret to be found within Elynas.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/e9442494-9f38-4f1b-9d8e-fd9ff2dd8418.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 79,
+          "type": "bronze",
+          "name": "Hydro: Land of Fair Springs",
+          "detail": "Obtain the power of Hydro.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/f4f41a10-79e1-412d-a36c-93a5053f87be.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 80,
+          "type": "bronze",
+          "name": "\"Aesthetics of Ugliness\"",
+          "detail": "And thus does Fontaine take two steps further toward beauty.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/0b2fb8d8-81bd-44d9-8723-bd3a2d7a3c0a.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 81,
+          "type": "bronze",
+          "name": "\"These Are a Few of My...\"",
+          "detail": "...Favorite Things.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/0b2fb8d8-81bd-44d9-8723-bd3a2d7a3c0a.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 82,
+          "type": "bronze",
+          "name": "\"Truly Mouthwatering!\"",
+          "detail": "Help Henri change his fate.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/0b2fb8d8-81bd-44d9-8723-bd3a2d7a3c0a.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "007",
+      "name": "Genshin Impact Trophy: Series VIII",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/e51d49d0-c5fd-4277-bafe-c1dd8acd312e.PNG",
+      "definedTrophies": {
+        "bronze": 6,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 83,
+          "type": "silver",
+          "name": "Fontaine: In Search of Frittered Time",
+          "detail": "Reach Reputation Lv. 10 in Fontaine.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/0b2fb8d8-81bd-44d9-8723-bd3a2d7a3c0a.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 84,
+          "type": "bronze",
+          "name": "Fontaine: Continental Explorer: Land of Harmonious Springs (II)",
+          "detail": "Light up the maps of the following areas in Fontaine: Morte Region and Erinnyes Forest.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/ed0c281b-d91b-4728-aa33-52ead89c21b1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 85,
+          "type": "silver",
+          "name": "Fontaine: Font of All Waters (II)",
+          "detail": "Unlock all Teleport Waypoints in the following areas in Fontaine: Morte Region and Erinnyes Forest.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/ed0c281b-d91b-4728-aa33-52ead89c21b1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 86,
+          "type": "bronze",
+          "name": "Waveriding Treasure Hunter (IV)",
+          "detail": "Open 40 treasure chests in the Morte Region and Erinnyes Forest.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/ed0c281b-d91b-4728-aa33-52ead89c21b1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 87,
+          "type": "bronze",
+          "name": "Waveriding Treasure Hunter (V)",
+          "detail": "Open 80 treasure chests in the Morte Region and Erinnyes Forest.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/ed0c281b-d91b-4728-aa33-52ead89c21b1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 88,
+          "type": "bronze",
+          "name": "Waveriding Treasure Hunter (VI)",
+          "detail": "Open 160 treasure chests in the Morte Region and Erinnyes Forest.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/ed0c281b-d91b-4728-aa33-52ead89c21b1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 89,
+          "type": "bronze",
+          "name": "Journey: Semnai Sans Shadow",
+          "detail": "Meet a mysterious fairy on Erinnyes.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/ed0c281b-d91b-4728-aa33-52ead89c21b1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 90,
+          "type": "silver",
+          "name": "Journey: Narzissenkreuz Notes",
+          "detail": "What left its name behind? What lies spread all over the valley? What reflects itself in the mirror-water? What symbolizes the lonely, world-saving sacrifice?",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/ed0c281b-d91b-4728-aa33-52ead89c21b1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 91,
+          "type": "bronze",
+          "name": "Journey: An Immortal Emperor in a Mundane Universe",
+          "detail": "Defeat Narzissenkreuz.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/0b2fb8d8-81bd-44d9-8723-bd3a2d7a3c0a.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "008",
+      "name": "Genshin Impact Trophy: Series IX",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/0481040c-5d9a-42d1-ba82-17e6fa78699a.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 2,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 92,
+          "type": "gold",
+          "name": "Fontaine: Like Waters Clear",
+          "detail": "Upgrade the Statues of The Seven in Fontaine to their maximum level.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/e9442494-9f38-4f1b-9d8e-fd9ff2dd8418.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 93,
+          "type": "gold",
+          "name": "Fontaine: Dew Song",
+          "detail": "Reach the Max Level of the Fountain of Lucine in the Court of Fontaine.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/e9442494-9f38-4f1b-9d8e-fd9ff2dd8418.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "009",
+      "name": "Genshin Impact Trophy: Series X",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/e7a46519-cca6-457b-90de-717ed6940dc3.PNG",
+      "definedTrophies": {
+        "bronze": 10,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 94,
+          "type": "bronze",
+          "name": "Natlan: Continental Explorer (I)",
+          "detail": "Light up the maps of the following areas in Natlan: Basin of Unnumbered Flames, Tequemecan Valley, Coatepec Mountain, and Toyac Springs.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/539da03a-2470-491b-ae5c-6195831eefb0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 95,
+          "type": "silver",
+          "name": "Scaling the Scorching Sacred Mountain (I)",
+          "detail": "Unlock all Teleport Waypoints in the following areas in Natlan: Basin of Unnumbered Flames, Tequemecan Valley, Coatepec Mountain, and Toyac Springs.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/539da03a-2470-491b-ae5c-6195831eefb0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 96,
+          "type": "bronze",
+          "name": "Ignited Treasure Hunter (I)",
+          "detail": "Open 80 chests in the Basin of Unnumbered Flames, Tequemecan Valley, Coatepec Mountain, and Toyac Springs.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/539da03a-2470-491b-ae5c-6195831eefb0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 97,
+          "type": "bronze",
+          "name": "Ignited Treasure Hunter (II)",
+          "detail": "Open 160 chests in the Basin of Unnumbered Flames, Tequemecan Valley, Coatepec Mountain, and Toyac Springs.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/539da03a-2470-491b-ae5c-6195831eefb0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 98,
+          "type": "bronze",
+          "name": "Ignited Treasure Hunter (III)",
+          "detail": "Open 320 chests in the Basin of Unnumbered Flames, Tequemecan Valley, Coatepec Mountain, and Toyac Springs.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/539da03a-2470-491b-ae5c-6195831eefb0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 99,
+          "type": "bronze",
+          "name": "Journey: \"The Feat of Ancestral Reminiscence\"",
+          "detail": "Helped Titu liberate the souls of the tribe's ancestors.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/539da03a-2470-491b-ae5c-6195831eefb0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 100,
+          "type": "bronze",
+          "name": "Journey: \"The Ancient Phlogiston Code\"",
+          "detail": "Failed to find the \"panacea.\"",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/539da03a-2470-491b-ae5c-6195831eefb0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 101,
+          "type": "bronze",
+          "name": "Journey: \"The Relic Left by the Sage\"",
+          "detail": "Obtain the token needed for the pilgrimage to the volcano in the ruins of the Sage of the Stolen Flame.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/539da03a-2470-491b-ae5c-6195831eefb0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 102,
+          "type": "bronze",
+          "name": "\"Offering to Nothingness\"",
+          "detail": "Collect all the Shattered Night Jade and combine it into the sacrificial \"Night Jade\" offering.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/0b2fb8d8-81bd-44d9-8723-bd3a2d7a3c0a.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 103,
+          "type": "bronze",
+          "name": "\"Into the Painting...\"",
+          "detail": "Enter the world behind the mural.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/0b2fb8d8-81bd-44d9-8723-bd3a2d7a3c0a.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 104,
+          "type": "bronze",
+          "name": "\"For the Fairest One\"",
+          "detail": "Help the roots of the Flamegranate Tree absorb enough liquid phlogiston such that the Mountain King Flamegranates ripen.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/0b2fb8d8-81bd-44d9-8723-bd3a2d7a3c0a.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "010",
+      "name": "Genshin Impact Trophy: Series XI",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/b5d7af2c-0460-4a3a-95f3-12b23ebc37f2.PNG",
+      "definedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 2,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 105,
+          "type": "gold",
+          "name": "Natlan: Radiant As Fire",
+          "detail": "Upgrade the Statues of The Seven in Natlan to their maximum level.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/759826a1-edca-4346-bbaf-f1c5180c44c5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 106,
+          "type": "gold",
+          "name": "Natlan: The Fiery Hue of the Scorching Sun",
+          "detail": "Raise the Tablet of Tona in the Basin of Unnumbered Flames to the maximum level.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/759826a1-edca-4346-bbaf-f1c5180c44c5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 107,
+          "type": "bronze",
+          "name": "Pyro: Memory of Fire",
+          "detail": "Obtain the power of Pyro.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/33de653b-c1fe-486d-8b5d-62f371109697.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "011",
+      "name": "Genshin Impact Trophy: Series XII",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/dbb47397-4b4a-4946-af2f-762bde8bc467.PNG",
+      "definedTrophies": {
+        "bronze": 10,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 108,
+          "type": "bronze",
+          "name": "Moondust Treasure Hunter (I)",
+          "detail": "Open 60 chests on Lempo Isle, Hiisi Island, and Paha Isle.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/c8406e8b-185d-4445-bcf7-50bd16e70bbf.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 109,
+          "type": "bronze",
+          "name": "Moondust Treasure Hunter (II)",
+          "detail": "Open 120 chests on Lempo Isle, Hiisi Island, and Paha Isle.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/c8406e8b-185d-4445-bcf7-50bd16e70bbf.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 110,
+          "type": "bronze",
+          "name": "Moondust Treasure Hunter (III)",
+          "detail": "Open 240 chests on Lempo Isle, Hiisi Island, and Paha Isle.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/c8406e8b-185d-4445-bcf7-50bd16e70bbf.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 111,
+          "type": "bronze",
+          "name": "Nod-Krai: Continental Explorer (I)",
+          "detail": "Light up the maps of the following areas in Nod-Krai: Lempo Isle, Hiisi Island, and Paha Isle.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/c8406e8b-185d-4445-bcf7-50bd16e70bbf.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 112,
+          "type": "silver",
+          "name": "Frosty Groves Beyond the Darkness (I)",
+          "detail": "Unlock all Teleport Waypoints in the following areas in Nod-Krai: Lempo Isle, Hiisi Island, and Paha Isle.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/c8406e8b-185d-4445-bcf7-50bd16e70bbf.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 113,
+          "type": "bronze",
+          "name": "Journey: \"Final Night Cemetery\"",
+          "detail": "Reach maximum Construction Level at the Final Night Cemetery.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/c8406e8b-185d-4445-bcf7-50bd16e70bbf.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 114,
+          "type": "bronze",
+          "name": "Journey: \"Clink-Clank Krumkake Craftshop\"",
+          "detail": "Reach maximum Construction Level at the Clink-Clank Krumkake Craftshop.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/c8406e8b-185d-4445-bcf7-50bd16e70bbf.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 115,
+          "type": "bronze",
+          "name": "Journey: \"Frostmoon Enclave\"",
+          "detail": "Reach maximum Construction Level at the Frostmoon Enclave.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/c8406e8b-185d-4445-bcf7-50bd16e70bbf.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 116,
+          "type": "bronze",
+          "name": "\"The Weaver in the Ossuary\"",
+          "detail": "Explore the sanctum sealed off by the first Moonchanter.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/c8406e8b-185d-4445-bcf7-50bd16e70bbf.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 117,
+          "type": "bronze",
+          "name": "\"The Sins of the Fathers\"",
+          "detail": "Complete the adventure at the Kuuvahki Experimental Design Bureau.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/c8406e8b-185d-4445-bcf7-50bd16e70bbf.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 118,
+          "type": "bronze",
+          "name": "\"The Moon Is Bright Tonight\"",
+          "detail": "Complete \"Selenic Chronicles: Part I.\"",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/0b2fb8d8-81bd-44d9-8723-bd3a2d7a3c0a.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "012",
+      "name": "Genshin Impact Trophy: Series XIII",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/4a3eeee6-ff68-45ba-b766-42825995a408.PNG",
+      "definedTrophies": {
+        "bronze": 6,
+        "silver": 0,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 119,
+          "type": "gold",
+          "name": "Nod-Krai: Shine Bright Like the Moon",
+          "detail": "Upgrade the Statues of the New Moon in Nod-Krai to their maximum level.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/4886dcb8-bbda-4df0-be89-726e203c674f.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 120,
+          "type": "bronze",
+          "name": "Moonmist Treasure Hunter (I)",
+          "detail": "Open 45 chests in the Dunanna Pit and the Frost Moon",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/bfdb5c53-639a-494a-bc7d-bb01fd0ccc0b.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 121,
+          "type": "bronze",
+          "name": "Moonmist Treasure Hunter (II)",
+          "detail": "Open 90 chests in the Dunanna Pit and the Frost Moon",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/bfdb5c53-639a-494a-bc7d-bb01fd0ccc0b.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 122,
+          "type": "bronze",
+          "name": "Moonmist Treasure Hunter (III)",
+          "detail": "Open 180 chests in the Dunanna Pit and the Frost Moon",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/bfdb5c53-639a-494a-bc7d-bb01fd0ccc0b.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 123,
+          "type": "bronze",
+          "name": "6EQUJ5",
+          "detail": "Witness Ninnin launch Project Moongazer.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/bfdb5c53-639a-494a-bc7d-bb01fd0ccc0b.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 124,
+          "type": "bronze",
+          "name": "One Small Step for Paimon",
+          "detail": "Successfully land on the moon.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/0b2fb8d8-81bd-44d9-8723-bd3a2d7a3c0a.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 125,
+          "type": "bronze",
+          "name": "Immaculate Eternity and Threefold Transience",
+          "detail": "Board all the ships that have landed on the Frost Moon.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/0b2fb8d8-81bd-44d9-8723-bd3a2d7a3c0a.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "013",
+      "name": "Genshin Impact Trophy: Series XIV",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/b296705e-90c8-4e35-b65d-9112ebbdd12d.PNG",
+      "definedTrophies": {
+        "bronze": 10,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 126,
+          "type": "bronze",
+          "name": "Snezhnaya: Continental Explorer (I)",
+          "detail": "Light up the maps of Everfrozen Earth, Volkodlak Tundra, Flamefeather Valley, White Birch Snowgrave, and Fellfrost Peak in the Snezhnaya region.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/54375a90-9474-40b9-97f7-b86acd643544.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 127,
+          "type": "silver",
+          "name": "Across the Icebound Snowscape (I)",
+          "detail": "Unlock all Teleport Waypoints in Everfrozen Earth, Volkodlak Tundra, Flamefeather Valley, White Birch Snowgrave, and Fellfrost Peak in the Snezhnaya region.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/54375a90-9474-40b9-97f7-b86acd643544.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 128,
+          "type": "bronze",
+          "name": "Glacial Treasure Hunter (I)",
+          "detail": "Open 65 chests in Everfrozen Earth, Volkodlak Tundra, Flamefeather Valley, White Birch Snowgrave, and Fellfrost Peak.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/54375a90-9474-40b9-97f7-b86acd643544.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 129,
+          "type": "bronze",
+          "name": "Glacial Treasure Hunter (II)",
+          "detail": "Open 130 chests in Everfrozen Earth, Volkodlak Tundra, Flamefeather Valley, White Birch Snowgrave, and Fellfrost Peak.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/54375a90-9474-40b9-97f7-b86acd643544.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 130,
+          "type": "bronze",
+          "name": "Glacial Treasure Hunter (III)",
+          "detail": "Open 260 chests in Everfrozen Earth, Volkodlak Tundra, Flamefeather Valley, White Birch Snowgrave, and Fellfrost Peak.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/54375a90-9474-40b9-97f7-b86acd643544.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 131,
+          "type": "bronze",
+          "name": "Journey: Tidesong Cavern",
+          "detail": "Reach maximum Construction Level at the \"Meeting Point: Tidesong Cavern.\"",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/54375a90-9474-40b9-97f7-b86acd643544.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 132,
+          "type": "bronze",
+          "name": "Journey: Huntsman's Cabin",
+          "detail": "Reach maximum Construction Level at the \"Meeting Point: Huntsman's Cabin.\"",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/54375a90-9474-40b9-97f7-b86acd643544.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 133,
+          "type": "bronze",
+          "name": "Journey: The Korolevskiy Theater",
+          "detail": "Reach maximum Construction Level at the \"Meeting Point: The Korolevskiy Theater.\"",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/54375a90-9474-40b9-97f7-b86acd643544.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 134,
+          "type": "bronze",
+          "name": "Journey: Rankova Zorya",
+          "detail": "Complete the restoration of Rankova Zorya.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/54375a90-9474-40b9-97f7-b86acd643544.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 135,
+          "type": "bronze",
+          "name": "\"The Last Rose of Winter\"",
+          "detail": "...Perishing like a moth to the flame.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/0b2fb8d8-81bd-44d9-8723-bd3a2d7a3c0a.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 136,
+          "type": "bronze",
+          "name": "\"The Iceberg Sinks, Never to Rise Again\"",
+          "detail": "Witness the end of the colossal Snegovik.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22724_00/0b2fb8d8-81bd-44d9-8723-bd3a2d7a3c0a.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,442 @@
+{
+  "generatedAt": "2026-12-15T01:49:36.145Z",
+  "npCommunicationId": "NPWR56226_00",
+  "npServiceName": "trophy2",
+  "titleName": "Lonely Guardian",
+  "platform": "PS5",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR56226_00/01a70d6d-69e1-4e46-af0e-a66621972132.png",
+  "definedTrophies": {
+    "bronze": 5,
+    "silver": 6,
+    "gold": 8,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 5,
+    "silver": 6,
+    "gold": 8,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Lonely Guardian",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR56226_00/01a70d6d-69e1-4e46-af0e-a66621972132.png",
+      "definedTrophies": {
+        "bronze": 5,
+        "silver": 6,
+        "gold": 8,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 5,
+        "silver": 6,
+        "gold": 8,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Supreme Guardian",
+          "detail": "Unlock all other trophies.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR56226_00/2005f852-94e3-4ec3-970d-929f9a13e3bc.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T02:19:57Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "First Steps",
+          "detail": "Complete the first level.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR56226_00/dc45492d-f1b0-4742-b769-ab5fecef8d7b.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T02:10:00Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 96
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Pearl Hunter",
+          "detail": "Collect your first mystic pearl.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR56226_00/b9ac784e-8d33-443f-91c4-2935997fe6c2.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T02:09:50Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 96
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Instinctive Protection",
+          "detail": "Find your first guardian pup.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR56226_00/d38b97ec-4bd0-4006-acc0-a9b5b55a08c8.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T02:09:56Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 96.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "No Rest",
+          "detail": "Complete a level without using a checkpoint.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR56226_00/9320cd07-4ee8-4fb9-a1d2-ff828cbc326e.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T02:10:00Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Platforms Ahoy",
+          "detail": "Complete 3 levels.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR56226_00/221cec99-a16f-4b06-ba8e-d54168e398e7.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T02:10:54Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 94.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "gold",
+          "name": "Roar Mastery",
+          "detail": "Defeat 3 enemies in total",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR56226_00/c65d4bde-2f92-4921-83f7-18cbcc50e156.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T02:11:02Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 93.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "gold",
+          "name": "Spiritual Acrobat",
+          "detail": "Perform 30 jumps in a single stage.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR56226_00/ee96715f-d2d6-43c6-91e0-84296aca0da5.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T02:09:50Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 95.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "gold",
+          "name": "Vigilant Guardian",
+          "detail": "Activate 3 different checkpoints.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR56226_00/b7c64ee1-a66a-4207-907f-c80c24016e1d.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T02:11:05Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 94.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "Temple Treasures",
+          "detail": "Collect 3 mystic pearls.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR56226_00/86ff8549-5e68-4084-b3aa-264607f19d58.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T02:10:38Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 94.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "Family Reunited",
+          "detail": "Find 3 guardian pups.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR56226_00/ae56d271-8e51-4d9b-a4e3-96f3e31b2932.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T02:10:50Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 94.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Steps in the Forest",
+          "detail": "Complete level 5",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR56226_00/2a3c7237-7bd1-48c5-8314-6306b713a70f.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T02:12:08Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Sacred Sound",
+          "detail": "Use the roar to destroy 5 stone blocks.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR56226_00/dec1b49a-7a8f-4d22-820c-91a46071fbe8.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T02:09:09Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 96
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Pearl of Salvation",
+          "detail": "Collect 5 mystic pearls.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR56226_00/51e84ad3-4d05-40b8-ad16-34464b41a00b.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T02:11:40Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "gold",
+          "name": "No Injuries",
+          "detail": "Complete 3 stages without losing any lives.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR56226_00/71e4a960-c613-4486-a869-6246628c1bad.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T02:13:52Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "Spiritual Destroyer",
+          "detail": "Defeat 5 enemies in total.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR56226_00/2f58ee75-b310-4635-9372-52440b754ecb.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T02:11:08Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 93.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "gold",
+          "name": "Running in the Forest",
+          "detail": "Complete level 10",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR56226_00/b1daf811-f794-45c1-bc01-728a4243dc32.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T02:14:56Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "gold",
+          "name": "Echo of the Guardian",
+          "detail": "Use the roar 10 times.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR56226_00/495027c8-e82b-48f4-8bd2-5c5a4ada84a5.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T02:09:48Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 95.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "gold",
+          "name": "Proud Parent",
+          "detail": "Find 5 guardian pups.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR56226_00/c4bcdcdd-5edc-4c70-b838-b5ed81c700cd.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T02:12:06Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "gold",
+          "name": "Dedicated to the Journey",
+          "detail": "Complete level 15",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR56226_00/a843b3bc-c718-43a4-9e25-31251a230235.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2025-11-22T02:19:57Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

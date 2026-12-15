@@ -1,0 +1,442 @@
+{
+  "generatedAt": "2026-12-15T01:51:17.661Z",
+  "npCommunicationId": "NPWR18318_00",
+  "npServiceName": "trophy",
+  "titleName": "Black Desert",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18318_00_00B1C125F63709920E6085E0D4BD1AB2EBBDA22AC1/53FA8ABEDF980787DE58B1FEED20832E2E9E0F48.PNG",
+  "definedTrophies": {
+    "bronze": 3,
+    "silver": 8,
+    "gold": 8,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 1,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Black Desert",
+      "detail": "Black Desert\n",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18318_00_00B1C125F63709920E6085E0D4BD1AB2EBBDA22AC1/53FA8ABEDF980787DE58B1FEED20832E2E9E0F48.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 8,
+        "gold": 8,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "The Master",
+          "detail": "You are Master.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18318_00_00B1C125F63709920E6085E0D4BD1AB2EBBDA22AC1/2318830D0B8E35365384FAF4CD9AB381CED4FD59.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "The Rookie",
+          "detail": "A Small step, of a long walk. Achieved Combat Level 10\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18318_00_00B1C125F63709920E6085E0D4BD1AB2EBBDA22AC1/A91BCEB30543F7B29FDAD61191C5FEAF0E5CE72A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2023-09-10T17:21:01Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "The Dark Horse",
+          "detail": "Getting the hang of it. Achieve Combat level 20.\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18318_00_00B1C125F63709920E6085E0D4BD1AB2EBBDA22AC1/E49ABD76970156AC3D5BF5A2854F4848A9E7E644.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "The Veteran",
+          "detail": "Strike with certainly. Achieve Combat level 30.\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18318_00_00B1C125F63709920E6085E0D4BD1AB2EBBDA22AC1/521195A3DF465243948025EE50381D271211A64B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "gold",
+          "name": "The Undaunted One",
+          "detail": "Fight how you want. Achieve Combat level 40.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18318_00_00B1C125F63709920E6085E0D4BD1AB2EBBDA22AC1/B9BE4A94E05D0C521A678F44584FD30662D1D559.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "gold",
+          "name": "The Great One",
+          "detail": "A huge step up. Achieve Combat level 50.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18318_00_00B1C125F63709920E6085E0D4BD1AB2EBBDA22AC1/9E1017EDB1763DD9AA5EFB1F7412B143BBA5C798.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Volunteer",
+          "detail": "Helping others is more fun than i thought!\nAchieve 10 contribution points.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18318_00_00B1C125F63709920E6085E0D4BD1AB2EBBDA22AC1/6EE36804A5A2981C14FC7033139E77E0D6EDF7AE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "Joyful Contributor",
+          "detail": "I may feel tired, but to repay those who expect so much of me...\nAchieve 50 contribution points.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18318_00_00B1C125F63709920E6085E0D4BD1AB2EBBDA22AC1/1257D74A4EAC6FC81F1113CB7FCAA4D7C6CD871E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "gold",
+          "name": "Recognized By All",
+          "detail": "All the residents in the territory recognize you and smile.\nAchieve 150 contribution points.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18318_00_00B1C125F63709920E6085E0D4BD1AB2EBBDA22AC1/498F1C80492445CCCBD0CF799F9E74E11A5AC0AC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Rookie Explorer",
+          "detail": "You may have a talent for an exploring. Discover 10 nodes\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18318_00_00B1C125F63709920E6085E0D4BD1AB2EBBDA22AC1/E3BB7885D5B6EFD4B219197D765D6DC8EEC1D01B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "Skilled Explorer",
+          "detail": "That steep mountain is to easy to climb. Discover 30 nodes.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18318_00_00B1C125F63709920E6085E0D4BD1AB2EBBDA22AC1/643B8A1381B43BB8604AAAEF94205845B6EDEFC9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "gold",
+          "name": "Pioneer",
+          "detail": "You should be selling self-made maps for a living.\nDiscover 50 nodes.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18318_00_00B1C125F63709920E6085E0D4BD1AB2EBBDA22AC1/AFE1525A8782E75CCCDD3D33B2786A1D48321343.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "A Man and His Horse",
+          "detail": "Your butt might hurt. Achieve Training Level 11.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18318_00_00B1C125F63709920E6085E0D4BD1AB2EBBDA22AC1/7A970D83124D94502FFDE41B8A975A67BE0E9245.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "gold",
+          "name": "Derby Horse Trainer",
+          "detail": "Time to commune with your horse. Achieve Training Level 31.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18318_00_00B1C125F63709920E6085E0D4BD1AB2EBBDA22AC1/10399F0A8FCCFCECC68B5622DE14EE9AD33E247F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Artisan Craftsman",
+          "detail": "Roasting, drying, and throwing... Oh wait, i didn`t throw anyhing.\nAchieve Processing Level 11.\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18318_00_00B1C125F63709920E6085E0D4BD1AB2EBBDA22AC1/6076521FCE6AA9A95749E64D2A03B26A0388E0F1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "gold",
+          "name": "Firm Machinist",
+          "detail": "I can make anything. What do you want me to make?\nAchieve Processing Level 41.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18318_00_00B1C125F63709920E6085E0D4BD1AB2EBBDA22AC1/4EFA4FFAC8BF40E7D62FBE0192EEBF4476E59418.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "Reel Big Fish",
+          "detail": "Have you caught a big fish? Achieve Fishing Level 21.\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18318_00_00B1C125F63709920E6085E0D4BD1AB2EBBDA22AC1/B4235ED7993B800A09E621EE9AF20C357C938972.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "gold",
+          "name": "Fishing Guru",
+          "detail": "One with the rod. Achieve Fishing Level 51.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18318_00_00B1C125F63709920E6085E0D4BD1AB2EBBDA22AC1/E7B6EFEE226F9F8B240D26FC7AB2C38C3B9FB4AC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "silver",
+          "name": "Can you dig it?",
+          "detail": "Now you may distinguish gathering tools. Acieve Gathering Level 10.\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18318_00_00B1C125F63709920E6085E0D4BD1AB2EBBDA22AC1/E6A1735C7B85D5F7A6CD8076EA87BC6AE0D67F7C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "gold",
+          "name": "Early Spring Gatherer",
+          "detail": "Good days with earlthy sent. Achieve Gathering Level 31.\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18318_00_00B1C125F63709920E6085E0D4BD1AB2EBBDA22AC1/3F6CD8ABFDDBCB77420520B08EEE78D31313BA7C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

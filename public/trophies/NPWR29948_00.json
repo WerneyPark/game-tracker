@@ -1,0 +1,2162 @@
+{
+  "generatedAt": "2026-12-15T01:50:18.558Z",
+  "npCommunicationId": "NPWR29948_00",
+  "npServiceName": "trophy2",
+  "titleName": "MONSTER HUNTER RISE",
+  "platform": "PS5",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/c2784818-be41-4379-91db-c1fa28ed2593.png",
+  "definedTrophies": {
+    "bronze": 78,
+    "silver": 15,
+    "gold": 6,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 1,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "MONSTER HUNTER RISE",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/c2784818-be41-4379-91db-c1fa28ed2593.png",
+      "definedTrophies": {
+        "bronze": 38,
+        "silver": 9,
+        "gold": 2,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Badge of Excellence",
+          "detail": "The mark of a peerless hunter,\nconferred only to those who\nhave earned a lot of awards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/2c52cfed-f7a7-4402-9956-1b4057e90f0a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Kamura Amulet",
+          "detail": "A trinket given to new hunters\nwho have proved themselves\ncapable.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/e9aeb9ba-63a9-432f-9d18-f1f5e09b5eea.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-06-23T19:44:26Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Ancestral Blade",
+          "detail": "A prize for vanquishing\nMagnamalo. This blade has\nled Kamura for generations.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/21f2b30a-4a54-433e-b337-bfc7833d4736.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Apex Shortsword",
+          "detail": "Granted for banishing an Apex\nin the Rampage. Its blade is\nriddled with battle scars.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/19636d35-84ba-420d-8e5b-f7a03a61cc41.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Tempestuous Triumph Scroll",
+          "detail": "A hanging scroll from Master\nHojo, depicting your victory\nover Wind Serpent Ibushi.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/b32d91fb-ed57-4daa-aa7a-7fab291e6796.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Calamity Conqueror Scroll",
+          "detail": "Received upon defeating Ibushi\nand Narwa. Depicts the two\nserpents leading the Rampage.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/81b5200d-a684-44ef-a48c-9d68c202b871.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Aspiring Hunter Certificate",
+          "detail": "A souvenir from the Guild for\ncompleting many low rank\nquests.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/be430b70-5472-42aa-a093-334260c09d2c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Rampage Nemesis Certificate",
+          "detail": "A souvenir from the Guild for\ncompleting many Rampage\nquests.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/06dd2ce0-d076-4680-b153-715b92200e40.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Spiritwood Necklace",
+          "detail": "Awarded for completing 50\nquests in the Shrine Ruins.\nMade from Spiritwood branches.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/9aa40087-e72f-46a4-8560-4d867d643d30.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Frozen Lampsquid Earring",
+          "detail": "Awarded for completing 50\nquests in the Frost Islands. A\nrelic encased in primeval ice.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/cb81b8fc-77e8-4fb0-b25c-4398b60eecae.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Prismatic Chalice",
+          "detail": "Awarded for completing 50\nquests in the Flooded Forest.\nWas found buried under rubble.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/778c7537-1503-4927-8f63-d6bf2a600141.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Silver Cactus Ring",
+          "detail": "Awarded for completing 50\nquests in the Sandy Plains.\nA peculiar silver cactus ring.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/202c2192-3bf5-4eba-bc36-90ceaa2ca6f4.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Heliotrope Bracelet",
+          "detail": "Awarded for completing 50\nquests in the Lava Caverns.\nGlitters a red-blue mélange.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/eecdcb70-2103-42cb-89c0-2069ba518667.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Wreath of Honor",
+          "detail": "A wreath received from the\nvillagers as thanks for taking\non their many requests.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/47bed904-1d8b-4668-b62d-3009e06085c4.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Kamura Pinwheel",
+          "detail": "Awarded for performing 1000\nWiredashes. Spins smoothly\nin the wind.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/42bfe3ba-6614-4c27-89ef-46e0d540dfa7.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Shabby Canyne Saddle",
+          "detail": "Awarded for riding Canynes\nmany times. Worn in odd places\nfrom use on countless voyages.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/633d41ca-79f0-4633-ad31-d2dc4e57391a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Beat-up Construction Kit",
+          "detail": "Awarded for unlocking lots of\ncamps. Each of its nicks and\ngrooves tells a story.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/d2b1d27d-2e9a-4bcf-8114-54c790b5a9f2.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Great Wirebug Plate",
+          "detail": "Awarded for discovering many\nGreat Wirebug launch points.\nSports a nice relevant design.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/c9e7d84e-825b-4ffe-8692-90319c0a9ffb.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Hunting Helpers Plate",
+          "detail": "Awarded for gathering 500\nHunting Helpers. Features a\nbeautiful depiction of them.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/84ffa838-9748-4407-9433-a816ef13c912.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Golden Spiribug Plate",
+          "detail": "Awarded for gathering 1000\nGolden and Gilded Spiribugs.\nShines much like they do.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/91817be4-73d7-4e9c-a3e5-472ea24b1aa7.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Antique Bookmark",
+          "detail": "Awarded for finding many\nOld Messages. Adorned\nwith a tasteful pattern.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/59cadb76-798a-4ff5-81ca-73f5ae90a708.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Deft-hand Rod",
+          "detail": "Awarded for catching many\nfish. Feels familiar in your\nhands. One cast, one catch!",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/5d53aa75-bc92-4891-8bfb-acc454ab4792.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Well-done Grillmeister",
+          "detail": "Awarded for cooking a well-\ndone steak 30 times. Good\njob, and well done!",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/5274ffbf-b481-4051-8ecc-80c3b4ce81bd.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Copper Ecologist's Award",
+          "detail": "Awarded for photographing many\nHunting Helpers. Proof you've\nexpanded your hunter horizons.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/96f072df-7342-4a1f-a5c1-884515651b1b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Silver Ecologist's Award",
+          "detail": "Awarded by one enthusiastic\nresearcher for photographing\nmany Rare Creatures.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/f0c8b5b0-db57-4a96-874c-a1b66af08cb8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Gold Ecologist's Award",
+          "detail": "Awarded for photographing many\nEndemic Lifeforms. Now you're\na Guild-recognized researcher!",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/3c30dc84-92cf-4ee9-8cba-00f6513dbf8d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Extravagant Cashbox",
+          "detail": "Awarded for earning 1,000,000\nzenny. Heavy with impressively\nintricate goldwork.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/481ecf57-ef87-4dab-b681-d6927f130688.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Well-worn Cashbox",
+          "detail": "Awarded for accumulating\n100,000 Kamura Points. Gleams\nwith polish despite great use.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/28544ed2-9554-4733-96cf-ae54cc0c1040.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Thank-mew Letter",
+          "detail": "Awarded for hiring 50 Buddies.\nWe a-purr-eciate your\nfur-iendly patronage!",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/9af95560-7f87-46ee-9ea4-09ce9c7724f7.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Good Luck Charm",
+          "detail": "Proof of having sent\nthe Meowcenaries out\non a quest 100 times.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/28929fe0-620a-4e88-842a-73c2a45069e8.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Palamute Gear Tune-up Kit",
+          "detail": "Awarded for collecting a lot of\nPalamute Gear. Daily maintenance\nis what will make it last!",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/edb3c228-d906-4781-a51e-3a816ed249de.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Luxury Armor Stand",
+          "detail": "Awarded for forging many\nvaluable weapons and armor.\nMade from premium materials.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/3d704e10-eefd-43a2-b59e-0307506e120f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Master's Black Belt",
+          "detail": "Awarded for obtaining many\nSwitch Skills, a feat of both\nmental and bodily discipline.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/ad408194-7369-48aa-8cd0-d6b28b9eba48.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Chef's Trusty Tools",
+          "detail": "Awarded for helping Yomogi. You\ncan almost hear the Tea Dealers'\nchanting when looking at it.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/29b92902-a71a-48bc-a346-1692cecf585b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Cohoots' Dresser",
+          "detail": "Awarded to connoisseurs of\nCohoot outfits. Perfect for\nstoring your avian apparel.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/97904f53-020a-4d4f-8f0b-114abfe70ef6.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Runner's Sandals",
+          "detail": "Awarded for talking to many of\nKamura's citizens. Feels like\nwalking on a carpet of cloud.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/4358e230-6181-44f3-9f7a-858660229479.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Dreadnought Destroyer Plaque",
+          "detail": "Awarded for hunting 1,000\nlarge monsters.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/87b9b9b7-e454-455d-857f-44b77eb7ff99.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Five-in-One Plaque",
+          "detail": "Awarded for hunting 5 monsters\nin 1 Expedition Tour.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/9368446d-fca9-4323-a987-c5ea1d75eefa.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Seasoned Jockey Plaque",
+          "detail": "Awarded for riding many\ndifferent monsters.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/af8fdfe1-b1a1-4c02-84a8-dc8cf7444c19.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "silver",
+          "name": "Fan of Ascendancy",
+          "detail": "The mark of a hunter who has\nattempted some of the toughest\nquests around—and won.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/8a3de604-a240-4814-9ddd-3a0a9693bffb.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "silver",
+          "name": "Arena Fighter Certificate",
+          "detail": "A souvenir from the Guild for\ncompleting many Arena quests.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/2f3961c9-e2f0-47d8-8e25-7a0f0fb274cd.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "silver",
+          "name": "From Palicoes, with Love",
+          "detail": "Awarded for raising various\nsupport-type Palicoes to their\nmaximum levels.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/dbb84b21-c110-4353-a36e-c896ea4c9e2c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "silver",
+          "name": "Colorful Armor Stand",
+          "detail": "Awarded for forging many a\nlayered armor. Its variegated\nhues are simply captivating.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/74d587bd-bb22-4bae-92b5-a6c2345232be.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "silver",
+          "name": "Petalace Arrangement Vase",
+          "detail": "Awarded for obtaining many\nPetalaces. It fills rooms with\na delightful floral aroma.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/065d1d02-df80-4d59-a755-959081168229.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "silver",
+          "name": "Fan of Fading Crimson",
+          "detail": "A decorative fan awarded to those\nwho vanquished the crimson-glowing\nthreat to the village.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/bf8126cc-65bb-4ec1-83f7-c3bee3f8cf13.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "silver",
+          "name": "Fan of True Ascendancy",
+          "detail": "Mark of a hunter who has\nbested Infernal Springs'\nmost arduous challenges.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/d7aa3cd9-6880-4cc6-a97f-3bba07bfb234.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "silver",
+          "name": "Adept Hunter Certificate",
+          "detail": "A souvenir from the Guild for\ncompleting many high rank\nquests.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/3be1de71-ae9f-4aea-953d-6ad74192e57d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "silver",
+          "name": "Sturdy Padlock",
+          "detail": "Awarded for collecting many\ndecorations and hanging\nscrolls. Remember to lock up!",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/285add73-4bc0-4674-b4ae-4fc0ee0756f6.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "gold",
+          "name": "Mini Crown Plaque",
+          "detail": "Awarded for registering\nmany miniature crown-\nsized monsters.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/1089cb07-6f34-4ff1-8805-4a786de69613.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "gold",
+          "name": "Gold Crown Plaque",
+          "detail": "Awarded for registering\nmany gold crown-sized\nmonsters.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/324e475e-0325-41c0-b190-3208464d0f88.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "MONSTER HUNTER RISE: SUNBREAK 1",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/bd38d373-3de5-4e07-a6d7-b7a905dab2ea.png",
+      "definedTrophies": {
+        "bronze": 13,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "Royal Request for Cooperation",
+          "detail": "An official request for Kamura's\nhunter. Awarded for collaboration\nwith Elgado Outpost.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/373eaf39-4a89-450b-a698-e17347599bb3.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "Long-Distance Binoculars",
+          "detail": "Binoculars giving a clear view\nof far-off targets. Awarded\nto staunch investigators.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/ff1fe639-5725-46ac-9ab5-97a7ce581840.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "Survey Cape",
+          "detail": "Protects the wearer from the\nharshest environments. Awarded\nfor hunting the Garangolm.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/f21a7b11-edcb-480a-b015-fa8a88810ae2.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "Azure Feather Fountain Pen",
+          "detail": "A fountain pen with a blue feather\ngifted by Fiorayne. Awarded\nfor hunting the Lunagaron.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/d1d0dafb-ffc0-45dd-8de6-8393010d5927.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "bronze",
+          "name": "Majestic Desk Banner",
+          "detail": "A desk flag proving the owner's\ndistinguished service. Awarded\nfor slaying Malzeno.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/c101b1c3-29a0-4a3e-99fe-3b0d3255b0be.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "Royal Declaration of Gratitude",
+          "detail": "An official thank-you letter.\nFor hunters who contributed\ngreatly to the Kingdom's peace.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/fa1262e8-dc91-4ecd-8223-8de2e2a743cd.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "Record of Utmost Valor - Master",
+          "detail": "A souvenir from the Guild for\ncompleting many Master Rank\nquests.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/83a1a417-59af-4256-916b-66aa26fb395b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "bronze",
+          "name": "Snowy Cohoot Mini-Pouch",
+          "detail": "Awarded for befriending a fledgling\nSnowy Cohoot from Elgado. Looks\ntiny, but has a big appetite.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/8847672a-1849-4f00-b056-8d82e5996913.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "bronze",
+          "name": "Record of Utmost Valor - Arena",
+          "detail": "A souvenir from the Guild for\ncompleting even more Arena\nquests.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/39a3e141-7f24-4143-81dc-d4af2c593818.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 59,
+          "type": "bronze",
+          "name": "Painting - Foreign Threads",
+          "detail": "Awarded for completing many\nFollower Quests to mark deep\nvillage-Outpost ties.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/e8ddaf09-f83d-456d-8b2f-9b631535bb6e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "bronze",
+          "name": "Painting - Seicho's Place",
+          "detail": "Proof of having completed\nmany Support Surveys. Soar\naway into a clear blue sky.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/e67d41ed-4f51-4364-b0fd-ff7471550b2c.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 61,
+          "type": "bronze",
+          "name": "Cups of Friendship",
+          "detail": "Awarded for deepening bonds\nwith many Followers. Sharing\nthis cup fosters friendship.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/44a5da2c-f08e-4df5-bf5d-bbffe0da5751.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "bronze",
+          "name": "Painting - Crimson Nightmare",
+          "detail": "A depiction of the dreadful Qurio.\nAwarded for completing numerous\nAnomaly Quests.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/eed81bbd-526e-4561-bab1-dc970c9fddff.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "MONSTER HUNTER RISE: SUNBREAK 2",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/bd38d373-3de5-4e07-a6d7-b7a905dab2ea.png",
+      "definedTrophies": {
+        "bronze": 13,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 63,
+          "type": "bronze",
+          "name": "Sea-Blue Amulet",
+          "detail": "Awarded for completing 50\nquests in the Jungle. A talisman\nto protect you on your travels.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/abc8cc24-0cc3-4684-bbd3-d72c4bd8112d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 64,
+          "type": "bronze",
+          "name": "Copal Brooch",
+          "detail": "Awarded for completing 50\nquests in the Citadel. A charm\npraying for your good health.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/a32d584e-f246-4259-a703-83b1c1ab70a6.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 65,
+          "type": "bronze",
+          "name": "Beloved Bouquet",
+          "detail": "Awarded for fulfilling various\nrequests in Kamura and/or Elgado.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/6f237d68-1a42-4749-a560-7b30eed7aac6.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 66,
+          "type": "bronze",
+          "name": "Familiar Construction Kit",
+          "detail": "An easy-to-deploy camping kit.\nAwarded for unlocking a lot of\ncamps in the Jungle and Citadel.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/0d7138ed-354a-4d25-ba67-2304e53bfa41.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 67,
+          "type": "bronze",
+          "name": "Great Wirebug Medal",
+          "detail": "Awarded for discovering a lot of\nGreat Wirebug launch points\nin the Jungle and the Citadel.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/d82fd352-45e1-45e3-97db-f574294c01dc.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 68,
+          "type": "bronze",
+          "name": "Immaculate Bookmark",
+          "detail": "Awarded for discovering a lot of\nOld Messages in the Jungle and\nCitadel. An unspoiled antique.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/22a5b308-af3c-49d7-b8e9-fdf4d206bfd2.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 69,
+          "type": "bronze",
+          "name": "Natural Picture Frame",
+          "detail": "A smart frame awarded for\nphotographing many creatures\nin the Citadel and Jungle.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/01fd34e5-aabc-4893-8896-aa41dbae305a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 70,
+          "type": "bronze",
+          "name": "Transcender's Red Sash",
+          "detail": "Its refinement exceeds human\ncapability. Awarded for obtaining\neven more Switch Skills.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/0752e320-4b6e-415a-a799-037119e2912b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 71,
+          "type": "bronze",
+          "name": "Great Helmet",
+          "detail": "A pretty great winged helmet.\nAwarded for forging even more\nvaluable weapons and armor.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/daf8d2b9-ae9e-4984-81e8-33ff1defc5c5.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 72,
+          "type": "bronze",
+          "name": "Gorgeous Helm",
+          "detail": "A helm with golden hollows and\nblue wings. Awarded for forging\neven more valuable layered armor.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/3661ffcf-782e-4372-ba13-f3a8a3c6e27e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 73,
+          "type": "bronze",
+          "name": "Solid Padlock",
+          "detail": "Awarded for collecting even\nmore trinkets and wall hangings.\nWon't budge, no matter what.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/7fc6e801-9b60-4dc1-aad0-e44c28f3373d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 74,
+          "type": "bronze",
+          "name": "Maestro's Trusty Tools",
+          "detail": "Super popular in the Tea Shop!\nAwarded for helping make new\ndango, even in far-off Elgado.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/8e5ea503-b476-46de-a600-4c65bca33dc3.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 75,
+          "type": "bronze",
+          "name": "Secret Honey Jar",
+          "detail": "Awarded to dango connoisseurs\nfor using many Hopping Skewers.\nAdd honey to sweeten things up!",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/a9251411-1f34-444e-ba44-03291117a3e1.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "name": "MONSTER HUNTER RISE: SUNBREAK 3",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/bd38d373-3de5-4e07-a6d7-b7a905dab2ea.png",
+      "definedTrophies": {
+        "bronze": 13,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 76,
+          "type": "bronze",
+          "name": "Napping Felyne & Canyne",
+          "detail": "Toys of a cuddling Felyne and\nCanyne. Awarded to avid\ninstructors at the Buddy Dojo.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/0540a9bc-4c50-4249-96ba-c74dae96f917.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 77,
+          "type": "bronze",
+          "name": "Sojourn Necklace",
+          "detail": "A necklace that ended up with\nyour Buddy. Awarded for trading\nwith Letters of Introduction.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/42132e84-b3a2-45b5-be28-4e9ddc9384b7.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 78,
+          "type": "bronze",
+          "name": "Buddy Whistle",
+          "detail": "A simple flute with far-reaching\ntones. Awarded to those who have\nfound a lot of Recon destinations.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/c8d57c5f-b4d2-406d-96fd-aaec9df0444d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 79,
+          "type": "bronze",
+          "name": "Flaky Canyne Pie",
+          "detail": "A tasty treat for hard-working\nCanynes. Awarded for teaching\nyour Canyne lots of techniques.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/7ac49166-794f-47ae-97d3-a67108a1306d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 80,
+          "type": "bronze",
+          "name": "Polychrome Acorn",
+          "detail": "A cute and colorful painted acorn.\nAwarded for having lots of Buddies\nwith outstanding Skill Memory.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/40e1f2bc-b601-4bfd-b4c5-7acb1cd8a150.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 81,
+          "type": "bronze",
+          "name": "Windbreaker Scarf",
+          "detail": "Ignore wind as you whip through\nthe world. Awarded for performing\nmany Switch Skill Swaps.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/7c154ba5-f144-4d2a-ad9a-491bf3d36bd4.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 82,
+          "type": "bronze",
+          "name": "Jewelgrass Planter",
+          "detail": "Awarded to those who rode\nvarious monsters with the\npower of Morphed Wirebugs.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/f685b4f0-0b47-4148-93c1-73c9fecd0267.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 83,
+          "type": "bronze",
+          "name": "Unbreakable Bag",
+          "detail": "Wow! A whole bag awarded\nfor obtaining samples of\nitems from all over the place.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/85b0b715-1731-4c33-befd-5b0a57072d37.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 84,
+          "type": "bronze",
+          "name": "Comfortable Sandals",
+          "detail": "Sandals for exploring. Awarded\nfor talking with lots of people\nin the Outpost.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/4d5e5e90-1d79-4941-8b56-eb0f89614ea7.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 85,
+          "type": "bronze",
+          "name": "Hunter's Bronze Shield",
+          "detail": "Awarded for hunting 100\nlarge master rank monsters.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/60a17cfb-4455-48ca-a1e3-c6ecc64c99cb.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 86,
+          "type": "bronze",
+          "name": "Hunter's Silver Shield",
+          "detail": "Awarded for hunting 500\nlarge master rank monsters.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/31f0fc33-45f3-447f-b576-e90e4fdcca0d.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 87,
+          "type": "bronze",
+          "name": "Anomaly Hunt Silver Trophy",
+          "detail": "Awarded for slaying your\nfirst afflicted monster.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/ae9041da-908a-40e2-b11b-91ecb00f9262.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 88,
+          "type": "bronze",
+          "name": "Anomaly Research Report",
+          "detail": "An extremely detailed report,\nthe result of impressive hard\nwork researching the Anomaly.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/e583bd1a-2c4e-4d78-91e1-a6ba6a5e4a45.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "name": "MONSTER HUNTER RISE: SUNBREAK 4",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/bd38d373-3de5-4e07-a6d7-b7a905dab2ea.png",
+      "definedTrophies": {
+        "bronze": 1,
+        "silver": 6,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 89,
+          "type": "bronze",
+          "name": "Surmounter's Slaying Shield",
+          "detail": "Awarded for slaying your\nfirst Risen elder dragon.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/b15aec6a-7f32-4418-9357-2ed187aece5e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 90,
+          "type": "silver",
+          "name": "Hunter's Gold Shield",
+          "detail": "Awarded for hunting 1000\nlarge master rank monsters.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/26f9ba77-adf6-42af-a9f2-f6cd4a21af09.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 91,
+          "type": "silver",
+          "name": "Anomaly Hunt Gold Trophy",
+          "detail": "Awarded for slaying 100\nafflicted monsters.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/35886dcc-ece5-439d-921a-d0ccfb8a7403.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 92,
+          "type": "silver",
+          "name": "Vermilion Amber Essence",
+          "detail": "Awarded only to those who have\ncompleted tasks designated by the\nResearch Lab to be the most difficult.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/2268e8c5-285d-4145-bf23-3fdf8891f285.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 93,
+          "type": "silver",
+          "name": "Smithy's Custom-made Gloves",
+          "detail": "Awarded for Augmenting many weapons\nvia Qurious Crafting. Specially developed\nto handle dangerous afflicted materials.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/4555184f-d3cb-4f15-aa74-fc22fb055447.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 94,
+          "type": "silver",
+          "name": "Smithy's Tools of the Trade",
+          "detail": "Awarded for Augmenting a lot of armor\nvia Qurious Crafting. These tools can\nwork even the most brittle of materials.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/ed38f95e-9323-4c88-b6fa-a237a7a23110.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 95,
+          "type": "silver",
+          "name": "Shining Surmounter's Shield",
+          "detail": "Awarded for slaying\n15 Risen elder dragons.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/6ce19905-746d-40de-9bc0-9c88d162beb3.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "005",
+      "name": "MONSTER HUNTER RISE: SUNBREAK 5",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/bd38d373-3de5-4e07-a6d7-b7a905dab2ea.png",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 2,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 96,
+          "type": "gold",
+          "name": "Bahari's Hand-Wound Birdie",
+          "detail": "Bahari's handmade toy that\nwalks when wound up. Proves\nyou frequent the Anomaly Lab.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/c044d328-7f5b-46e5-9b7c-fb1afc65a268.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 97,
+          "type": "gold",
+          "name": "Miniature Crown Shield",
+          "detail": "Awarded for registering\nalmost all miniature\ncrown-sized monsters.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/85d1301a-ae5f-4dfc-bc48-9a7468de42e9.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "006",
+      "name": "MONSTER HUNTER RISE: SUNBREAK 6",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/bd38d373-3de5-4e07-a6d7-b7a905dab2ea.png",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 2,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 98,
+          "type": "gold",
+          "name": "Gold Crown Shield",
+          "detail": "Awarded for registering\nalmost all gold crown-\nsized monsters.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/5005583c-299f-4fef-b008-6b8c60d0c808.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 99,
+          "type": "gold",
+          "name": "Hero's Accolade",
+          "detail": "The mark of a great hero,\nwho has acquired a large\nnumber of awards.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29948_00/0f311497-a9bb-4fd9-9be2-de8bd8242fad.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

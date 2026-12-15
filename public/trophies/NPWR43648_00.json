@@ -1,0 +1,682 @@
+{
+  "generatedAt": "2026-12-15T01:49:47.054Z",
+  "npCommunicationId": "NPWR43648_00",
+  "npServiceName": "trophy2",
+  "titleName": "Harry Potter: Quidditch Champions",
+  "platform": "PS5",
+  "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/b2ad5dbe-2e6f-42f2-ab64-e5b79c2cc973.png",
+  "definedTrophies": {
+    "bronze": 14,
+    "silver": 12,
+    "gold": 5,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 10,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Harry Potter: Quidditch Champions",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/b2ad5dbe-2e6f-42f2-ab64-e5b79c2cc973.png",
+      "definedTrophies": {
+        "bronze": 14,
+        "silver": 12,
+        "gold": 5,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 10,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Yer a Wizard, Harry!",
+          "detail": "Earn all Trophies",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/f57f7104-101e-4426-b6db-721488158d7a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "silver",
+          "name": "Rough Game, Quidditch. Brutal!",
+          "detail": "Win a game of Quidditch without conceding any points",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/f11f9a56-24da-4889-9476-6f9592f4648b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Tutshill Tornado",
+          "detail": "Win 25 games of Quidditch",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/24fa084e-d05e-4a39-819d-dcbcbd89d9e0.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "gold",
+          "name": "Role-Star",
+          "detail": "Earn a Platinum medal for each role",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/e133d27e-bc24-40a5-943b-1afb66c1b647.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Look! Mum Made You a Sweater!",
+          "detail": "Customize a character in your roster",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/8a2dafca-7d3f-4074-b886-19b452ad7538.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-09-04T00:39:46Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 78.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "gold",
+          "name": "Quidditch is Easy Enough to Understand",
+          "detail": "Win any Cup on Champion difficulty",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/4910420f-f1de-4580-acc4-ecf213fe91dd.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "“E” for Exceeds Expectations",
+          "detail": "Reach level 50 in your Career",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/67aa7637-0d1b-4799-9e2e-1500a071befe.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Don’t Go Making Friends with the Wrong Sort…",
+          "detail": "Win 5 Games of Quidditch While in a Party",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/739e253a-e3e5-44b9-8cdf-81f68abb7fd4.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Bottle Fame",
+          "detail": "Complete a Career Challenge",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/1d0929ba-8826-46d6-a4d2-b776ca73e704.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-09-04T00:40:22Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 76.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Brew Glory",
+          "detail": "Complete a Mastery Challenge for each role",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/9f959a56-ddc2-42c1-a8d8-0065b052b7bb.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "gold",
+          "name": "I've Always Wanted to Use That Spell",
+          "detail": "Max out skill points in a single role",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/85a1f37b-70b8-46be-a9f5-aeca4e66d690.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "gold",
+          "name": "It's Not Any Broomstick, it's a Nimbus 2000",
+          "detail": "Upgrade a broom to max level",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/93d6de06-0c20-4516-8094-68f4dee02bfc.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "The Porskoff Ploy",
+          "detail": "Assist a goal by shovel-passing to a teammate shortly before they score",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/4f991498-3f96-4e9e-bec3-4a65f5cfe1d0.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-09-04T00:58:43Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "You'd Make a Fair Beater",
+          "detail": "Complete Beater Training",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/ce77c843-4a03-4679-a21c-5bd658c6777f.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-09-04T01:13:46Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Brilliant, but Scary",
+          "detail": "Eliminate the opposing Beater without getting hit by a Bludger",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/e25730de-19ce-49be-ad0f-9d0de8706156.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "Knock on Wood",
+          "detail": "Get an assist by stunning the enemy Keeper shortly before a goal",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/7774be32-0392-4411-a479-b3b110d0d5bf.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "The Keeper, That's Me...",
+          "detail": "Complete Keeper Training",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/94409537-87db-41a9-86ff-2814df60f8a3.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-09-04T01:06:45Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "A Superb Keeper!",
+          "detail": "Save a goal with your Power Save",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/ec5f4133-0990-4957-b09f-bb5f3298c4d0.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "silver",
+          "name": "Playcaller",
+          "detail": "Save a shot on goal from a Chaser you recently debuffed",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/dd698b71-2547-4990-8a6f-75a1c37f1678.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "The Youngest Seeker in a Century",
+          "detail": "Complete Seeker Training",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/0da83910-64cf-4c7f-8677-04676ec7f47f.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-09-04T01:22:17Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Roderick Plumpton’s Protégé",
+          "detail": "Catch a Snitch in less than 120 seconds",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/e84b2a12-8b20-44b2-a1b4-0f195a2dcf9e.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-09-04T01:26:43Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "Constant Vigilance!",
+          "detail": "Catch a Snitch without getting hit by a Bludger",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/afe45a48-13f6-4212-bec0-368eb879787f.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "It's Not Much, but it's Home!",
+          "detail": "Complete The Burrow Cup",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/973631b3-6f8f-43af-ae69-8c12788ef2a1.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-09-04T01:29:59Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Everyone Starts at the Beginning at Hogwarts",
+          "detail": "Win your first game",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/6398c17f-59a5-4a28-85a7-1398f1769cf3.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-09-04T23:57:54Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "gold",
+          "name": "Quidditch Champion",
+          "detail": "Win 100 Games of Quidditch",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/3ea73fff-28c6-45ed-850d-d491a07aca34.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "Mischief Managed",
+          "detail": "Stun a Player while they are highlighted for a score event",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/0f0d6ee8-46cb-4713-9ece-0496af2e1314.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Hogwarts Hero",
+          "detail": "Win the Hogwarts Interhouse Cup for the first time",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/e2ecfcb5-00e6-48e4-a202-e744488e07df.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "silver",
+          "name": "Triwizard Titan",
+          "detail": "Win the Triwizard Quidditch Cup for the first time",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/8e12d588-2370-487b-9826-1f9a8d10b4a4.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "World Cup Wonder",
+          "detail": "Win the World Cup for the first time",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/74acf494-80f0-43d3-81d9-fb252e4bd3fb.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "I Want a Nice, Clean Game",
+          "detail": "Play 5 PVP Matches",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/c35797d6-67ec-4895-a817-84a314d28e16.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Up!",
+          "detail": "Complete Chaser Training",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/7e340c26-554e-45e4-8bf9-ab99adee1dbf.png",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-09-04T00:52:30Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 67.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "silver",
+          "name": "Chasers With Extra Responsibilities",
+          "detail": "Intercept a shot on your goals",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR43648_00/730f28d7-52b0-4367-aa9a-25b9b5016372.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

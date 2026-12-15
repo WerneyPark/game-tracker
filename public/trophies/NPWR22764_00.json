@@ -1,0 +1,822 @@
+{
+  "generatedAt": "2026-12-15T01:49:52.447Z",
+  "npCommunicationId": "NPWR22764_00",
+  "npServiceName": "trophy",
+  "titleName": "ENDER LILIES : Quietus of the Knights",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/10CE23EFA4D046CCCDC53E8D903782B6AE82E3B7.PNG",
+  "definedTrophies": {
+    "bronze": 22,
+    "silver": 13,
+    "gold": 3,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 1,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "ENDER LILIES : Quietus of the Knights",
+      "detail": "ENDER LILIES : Quietus of the Knights",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/10CE23EFA4D046CCCDC53E8D903782B6AE82E3B7.PNG",
+      "definedTrophies": {
+        "bronze": 22,
+        "silver": 13,
+        "gold": 3,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "End",
+          "detail": "Earn all Trophies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/25B8FD204D218F9551F982E8F308A5B81290297E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Purification",
+          "detail": "Purify Guardian Siegrid",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/4976E6686A6C97F4A03A34FA1BA731342902E865.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2024-08-10T19:19:23Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 70.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Tenacity",
+          "detail": "Purify Guardian Silva",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/5590986DDBD3C420809E6F708CA313838533B00E.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Blight Throne",
+          "detail": "Purify Knight Captain Julius",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/93C07B1C13693A6EE722131C5D42521CB5C6A868.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Lamentation",
+          "detail": "Purify Dark Witch Eleine",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/4DD82B9A9F09678E8752A408525C414063B243DC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Fury",
+          "detail": "Purify Gerrod, the Elder Warrior ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/D1BE38B62A6975824B25E250D6D1AA69B865B627.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Resolve",
+          "detail": "Purify Hoenir, Keeper of the Abyss",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/32B059AB4F59822C8C670D6AFA8B0E2A5511489F.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Heroic Death",
+          "detail": "Purify Ulv, the Mad Knight",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/B0AA21F59CD3B204FA4E1AB70C3BC6838502B460.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Separation",
+          "detail": "Purify Faden, the Heretic",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/DFE6382ADE2B9E4DC168C8A0CCE81BB0AAFF7623.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "Truth",
+          "detail": "Purify every Blighted hero",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/C7CAE4A3CF648DCB5138C905E4ABA3825A882CA6.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Purging Glow",
+          "detail": "Obtain 5 Blighted Spirits",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/E9E0225FD60ED9F01715F7DAE98962EA6058E763.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Light",
+          "detail": "Obtain 10 Blighted Spirits",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/BA1A74E05FA2264345BB795CC9B5E7C585224C7B.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Liberator",
+          "detail": "Obtain 15 Blighted Spirits",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/B8ECBCE745E1C2B818E25C4D4B12F5AB282E2BD9.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "Savior",
+          "detail": "Obtain every Blighted Spirit",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/5A81BCC3C2A09469C2DFE58790ECBDE101E78763.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Taboo Blight",
+          "detail": "Fully enhance a Blighted Spirit",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/AD8B26B413F641116DF50F5054A9C8D972357FFD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "The Abyss",
+          "detail": "Fully enhance 5 Blighted Spirits",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/D33946B37051642DA8D09034D75266352203143D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Secret",
+          "detail": "Fully enhance the Umbral Knight",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/84ECA9539EF38A467CD46EAC8341B8D081EE82EE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Left Behind",
+          "detail": "Obtain a relic",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/5D375D86105414764F97A300CF18A814DCC81382.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 62.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Relic Hunter",
+          "detail": "Obtain 10 relics",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/8CAAF6AED397A3BA38C7D3632339E3C14152FAAD.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "Collector",
+          "detail": "Obtain all relics",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/59C08C2B1ACB6A9956843AD97FE20BA076E20802.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "Refurbishment",
+          "detail": "Attain maximum HP",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/3B0FAACB7AC2DD28C9D7A19B1D2A725DC7A028AE.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "Convergence",
+          "detail": "Attain maximum Prayer Potency",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/3C7FA42F156ACAC33CCF13FC065F9295518706F7.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "Carried Over",
+          "detail": "Obtain all Chains of Sorcery",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/DE15A9338C273B0F68DBF8173B99E05F8E57BDC3.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Fretia's Will",
+          "detail": "Obtain Findings 24-28",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/EAA544C3F2DFE3E7E7A2972139246B92696CCE85.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Newly Anointed",
+          "detail": "Obtain Finding 45",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/85847FB16595CA52C06A8BC0451B531E465D15D9.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "gold",
+          "name": "Exposé",
+          "detail": "Obtain all Findings",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/2052561F1C7A0A3CA0D60550E930FE38B8238CF2.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Lurking Filth",
+          "detail": "Reach level 10",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/588255795CC5BDF398B8FD2F627AFA15F3D28A2E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "silver",
+          "name": "Blighted One",
+          "detail": "Reach level 50",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/56713369A2D6E18AC542FDCD80ECA818455EAC4D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "gold",
+          "name": "Ruined One",
+          "detail": "Reach level 100",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/44AC97E9B4602F952EFE72242BBF78B422F5F5DC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Outset",
+          "detail": "Reach 10 Respites",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/9AE3C8CB3F045AB962473D8E5342010259888C7E.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "Memorial",
+          "detail": "Reach every Respite",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/31127E0C46015FB77A495D0EE5772DB2FE2ED824.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "silver",
+          "name": "Visitant",
+          "detail": "Journey to all maps",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/43027BC8ABC283AF19441171AC566E056F3ED5F2.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Latent Power",
+          "detail": "Enhance a Spirit for the first time",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/48F75A802FABD064CB3485CFF7655305FA86235B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "silver",
+          "name": "Benevolence",
+          "detail": "Witness Ending A",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/695FBE71EDFF6D6BF65CC208FF94A85FF2181B13.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "silver",
+          "name": "Journey's End",
+          "detail": "Witness Ending B",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/CAF6463FAE951C00C4DC143FC6B40F1E12557DDA.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "gold",
+          "name": "Dawn Prayer",
+          "detail": "Witness Ending C",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/AE1BD4A9E29DD91B28DE1A5B6C8DA67AFEF7A47B.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Impaling Lily",
+          "detail": "Unleash the Spectral Lance's full power",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/0F41E5083A24F57E878FDA7D1BE1457F9B135A90.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Falling Lily",
+          "detail": "Unleash the Giant's Hammer's full power",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/A05E71327AFC22331F14AF36D66B9973FCD8E3E6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "silver",
+          "name": "Rebirth",
+          "detail": "Restore power to the lost amulet.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR22764_00_006DE7078AD6A72B45D3C72816A4F31F826C349010/F5C2FA8744B378D7045008E7EF21E6C56F5B4593.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}
