@@ -1,0 +1,1042 @@
+{
+  "generatedAt": "2026-12-16T03:25:40.473Z",
+  "npCommunicationId": "NPWR13408_00",
+  "npServiceName": "trophy",
+  "titleName": "Uncharted: The Lost Legacy™",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/5B82A3F92DE117928614487FAE5CA140A7A26A81.PNG",
+  "definedTrophies": {
+    "bronze": 36,
+    "silver": 11,
+    "gold": 2,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 21,
+    "silver": 7,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Uncharted: The Lost Legacy™",
+      "detail": "Uncharted: The Lost Legacy™",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/5B82A3F92DE117928614487FAE5CA140A7A26A81.PNG",
+      "definedTrophies": {
+        "bronze": 36,
+        "silver": 11,
+        "gold": 2,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 21,
+        "silver": 7,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Don't Ruin The Moment",
+          "detail": "Collect all the Trophies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/BBB47E26CDA2FBCF70950B2A0ABAB47A46377CF4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "silver",
+          "name": "Legacy Found! ",
+          "detail": "Complete the Game",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/E30056400328F268C410C16570F757C31D0C050E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-19T16:21:42Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "gold",
+          "name": "Progress Demands Sacrifice",
+          "detail": "Complete the Game in Crushing mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/5224E76F9E52DA9CF71F3428D3CC1F110BAA7AD8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Casual Treasure Hunter",
+          "detail": "Find 5 treasures",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/D709AE41C951225E8FAA4D5D2AA1B39E3E53031B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-18T21:23:35Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 72.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Hardcore Treasure Hunter",
+          "detail": "Find 35 treasures",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/471A8DFE72438F50F20FEDAB087DE2B90C7BEA9B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-19T13:47:20Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Collector of Antiquities",
+          "detail": "Find all the treasures",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/291A2EB7840043D50A63022A6578B5477F855BE4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-20T07:29:54Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Shake For Your Fortune",
+          "detail": "Ask Skeleseer a question",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/49DFBA4BE93A112A649FB5F4A12AB0B257E804FE.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-20T07:44:09Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Token For Granted",
+          "detail": "Find a Hoysala token",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/0D2BE80F3C689FF5791AE03B1F453D67F9E7E34F.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-18T21:57:58Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 69.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "Yas Queen",
+          "detail": "Find all the Hoysala tokens and obtain the Queen's Ruby",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/4EF3B1AA88110A26C34F1EDFFDE7E14590051670.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-19T00:51:18Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Five Finger Discount",
+          "detail": "Open 5 lockboxes",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/1586D27A350632A3AEF0DC04244CC6697115B8C3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-18T22:37:37Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 63.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Picks or It Didn't Happen",
+          "detail": "Open every lockbox",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/BA76B0A64EEFA9C4157E2DE5C1C8413F52DCD590.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-20T06:52:31Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "#nofilter",
+          "detail": "Take a photo at 5 photo opportunities",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/6FCEF8DE892F351FF704CDF14A372B12AC906047.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-18T22:30:56Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Pics or It Didn't Happen",
+          "detail": "Take a photo at all the photo opportunities",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/97F20AE4235B822FAFD0F4857C39BD8907E6DA23.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-20T07:22:12Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "Getting to Know You",
+          "detail": "Listen to all optional conversations",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/3F6CE91EFCAF759E4E01388F15BBAEC309443533.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-20T07:39:23Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Si Vis Pacem Para Bellum",
+          "detail": "Use every gun in the game",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/C906A63A090C03524528FD7AC073AA716500A150.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-20T07:47:05Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Were You Counting?",
+          "detail": "Defeat an enemy with the last bullet in your handgun clip",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/5EE365B6C2C2FE2EC82EDB9C50E0BEC997F2E523.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-18T22:07:18Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 64.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "10 Up, 10 Down",
+          "detail": "Defeat 10 enemies with headshots in a row",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/A42D2162CD5296F25D0E6D07D2BDF3E43B9D945F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-18T23:03:56Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Frazer. Chloe Frazer.",
+          "detail": "Defeat 5 consecutive enemies with the silenced pistol without being detected",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/E61E714C1D6DF66C3625D488EEB8D2816CE2D5C0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-18T22:41:38Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Itchy Trigger Finger",
+          "detail": "Defeat 20 enemies firing from-the-hip",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/F0137C7FC64D47799AF8BE408EA8F30D83440ADC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-19T15:00:50Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Stay and Pray",
+          "detail": "Defeat 20 enemies blind-firing from cover",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/FD870EB08383BEFA4106C9ACBFC2FBF0A9482BF7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-20T04:39:49Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Tip of the Hat",
+          "detail": "Stealth take-down 10 armored enemies with melee by first removing their helmets without being detected",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/565323D479235221D93832F81FA5ED7410474A02.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Royal Demolitionist",
+          "detail": "Defeat 20 enemies with C4",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/B8FD147CA6DFC9963BF2D3F1D3781493EF4CE868.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "On the Grid",
+          "detail": "Mark 30 enemies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/933FD25416798FF3F7C11AEC0EA9802851868E10.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "I Was Never Here",
+          "detail": "Open a lockbox with enemies nearby",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/F69D31BAA31E6D7A3DC3014FB866259395381826.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-18T22:41:11Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 67
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "C-Phoria",
+          "detail": "Defeat 4 enemies with one C4 detonation",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/F212F11BD8CAF694F4251A0E44C25AF6584532DD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "Just the Wind",
+          "detail": "Stealth take-down 15 enemies in a row",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/947F56DC97C03B85700B7F0E239F07BD9D1BA884.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Now You See Me...",
+          "detail": "Break stealth and re-enter stealth successfully",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/BA929DFC20846127A4CC293CD92F32D45922789D.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-18T22:20:19Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 76.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Wingwoman",
+          "detail": "Perform 10 combo partner takedowns",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/975C0C7142F3898262205038A1E3BBD6030E2C58.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "gold",
+          "name": "The Way of the Warrior",
+          "detail": "Make it to the outskirts of Halebidu in Chapter 5 without using a firearm or explosive",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/CD589B28E80D4588E69E99B582E92AD5AF28FBFB.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "The Sampler",
+          "detail": "Defeat 5 enemies, each one taking damage from a handgun, long-gun, and melee",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/9BD0B52E5DC1ADF6CFF87AD925578D2F550082BD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-20T05:40:22Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "Make an Entrance",
+          "detail": "Defeat enemies with the vehicle, long-gun, melee, and grenade, in that order, in 20 seconds",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/D6DAF5EC422BD9C7FF5C368215A11EC9171C0A75.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "silver",
+          "name": "Bring in the Big Guns",
+          "detail": "Defeat 30 enemies with gold weapons",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/156AE8D5B47E67B3FBF19EF4B8FCE1CCC69B2AF5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-18T23:21:21Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "4x4x4",
+          "detail": "Defeat 4 enemies with the vehicle in 20 seconds",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/DC3832D9FFADDEB7B5DBEEF82500C3576704D5B3.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Drop Me a Line",
+          "detail": "Use all the zip-lines to traverse the city",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/8CB5D28045E9F51AB09D26FCE33ECAEDF9035C18.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-18T21:31:38Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Your Prize",
+          "detail": "Appreciate the view at the top of the Hoysala Empire",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/1D02C3D288F5B514BDB34A2841A8DC75EBDAA721.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Best Driver in the Business",
+          "detail": "Drive from the Ganesh mountain carving to the top of the waterfall at the Trident Fort and back in under 3 minutes",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/49A17735A8EE37FC2EAE5D6CD7A8496C4838F365.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Flawless Gauntlet",
+          "detail": "Get through all 3 Axe Fort trials without resetting any boards",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/872BE6A6A86B8B91C67EE71BC341C20120936656.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Quiet as a Mouse",
+          "detail": "After entering the Trident Fort, reach the door without being seen",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/22BEF5225F8D14CFF3DBCFD9F1F60DD27AA30D66.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Tarzana",
+          "detail": "Perform 5 grapple swings in a row without touching the ground",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/147A9057F43D0CD8AB41ABF51E2F84B1B5A9F837.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-20T04:31:03Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Stunt It!",
+          "detail": "Get 30 seconds of total airtime with the vehicle",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/66DBF24FA8977C0820FF12C8FC7B7799F4BCC0D1.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Shadow Theater",
+          "detail": "Complete the shadow puzzle in 10 moves or less",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/1379305291659BC0FE21793A702C941E9849315E.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Marco Po-No",
+          "detail": "Play in the water in the dam in Halebidu",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/9CD0E0BD3903F63EEF3F76E2D6783CC98E86AA86.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-19T12:30:55Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Fingersmith",
+          "detail": "Pick a three pin lock in under 15 seconds",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/AEE1E738A7B728AEC2C6AEA45E120818088F72DF.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-18T21:48:54Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "silver",
+          "name": "Overkill",
+          "detail": "Plant multiple C4 charges on the APC at the same time and destroy it with one massive detonation",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/B723AD8CC2A548844295E1CBBFB84981653B516F.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Cannonball!",
+          "detail": "Perform an impressive dive from the cliff near the old railroad tracks",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/712FAF7736392FE03B0F443A21D8C968128E7F24.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "silver",
+          "name": "Right Under Your Nose",
+          "detail": "Destroy the helicopter without defeating any other enemies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/C3D9427600ABC67E519C810597DD41B339799787.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Combat Racing",
+          "detail": "Ram 10 motorcycles",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/B87133BEA8066F1F47743BB54DC958BFC7D58744.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-19T15:38:26Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Backseat Driver",
+          "detail": "Commandeer 6 vehicles by jumping on them and kicking out the driver",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/6E2377A594A91ACECD294EB6CBEC5614B6C7DC3A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "Here, Catch!",
+          "detail": "Destroy a vehicle in Chapter 9 with an explosive",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/F69D8F7620544A3409D3E96E15FE8771BFD29069.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-19T15:47:05Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "Let's Not Get Caught",
+          "detail": "Drive over the edge in the Western Ghats",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13408_00_0048C6FBCAAB8AD3570530BDE9AF5F503C79A1985A/A5DBFBE2B519DA2C819FED367326A053A5BB833D.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

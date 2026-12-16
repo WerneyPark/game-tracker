@@ -1,0 +1,482 @@
+{
+  "generatedAt": "2026-12-16T03:27:23.080Z",
+  "npCommunicationId": "NPWR15280_00",
+  "npServiceName": "trophy",
+  "titleName": "Tetra's Escape",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15280_00_0045DD6E379A7A947C482F069D9323B830C15C17BE/35F213C10B929FB812C8CE2D0C5BA64A9BEF15A1.PNG",
+  "definedTrophies": {
+    "bronze": 4,
+    "silver": 9,
+    "gold": 8,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 4,
+    "silver": 9,
+    "gold": 8,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Tetra's Escape",
+      "detail": "Tetra's Escape",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15280_00_0045DD6E379A7A947C482F069D9323B830C15C17BE/35F213C10B929FB812C8CE2D0C5BA64A9BEF15A1.PNG",
+      "definedTrophies": {
+        "bronze": 4,
+        "silver": 9,
+        "gold": 8,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 4,
+        "silver": 9,
+        "gold": 8,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Job done !",
+          "detail": "Gain all other trophies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15280_00_0045DD6E379A7A947C482F069D9323B830C15C17BE/EB1ECA6574D9C10179B68ACD4016FD2B9E72F59D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-12-13T01:49:53Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 75
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "World 1",
+          "detail": "Complete the 1st world",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15280_00_0045DD6E379A7A947C482F069D9323B830C15C17BE/C83F11012C711A136EBFC1E453A03843BE0C0134.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-12-13T01:14:50Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "World 2",
+          "detail": "Complete the 2nd world",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15280_00_0045DD6E379A7A947C482F069D9323B830C15C17BE/F24A350C29B42888436B78196A64E9F52EB6AFAF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-12-13T01:20:22Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 82.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "World 3",
+          "detail": "Complete the 3rd world",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15280_00_0045DD6E379A7A947C482F069D9323B830C15C17BE/ACEB18BD24784E2AA54290E4786F132487B472F3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-12-13T01:26:26Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 78.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "World 4",
+          "detail": "Complete the 4th world",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15280_00_0045DD6E379A7A947C482F069D9323B830C15C17BE/9E76993CE6CC6AAE75FB40F38B4691F619F45711.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-12-13T01:32:08Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 76.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "gold",
+          "name": "World 5",
+          "detail": "Complete the 5th world",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15280_00_0045DD6E379A7A947C482F069D9323B830C15C17BE/FBAB20474D85D19A07A166B535E30848ACA42668.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-12-13T01:39:06Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 75.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "gold",
+          "name": "World 6",
+          "detail": "Complete the 6th world",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15280_00_0045DD6E379A7A947C482F069D9323B830C15C17BE/AE49D92851AB50C21CC29E6BA433E5512788A6A1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-12-13T01:43:32Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 75.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "Stars - 25%",
+          "detail": "Get a quarter of the stars",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15280_00_0045DD6E379A7A947C482F069D9323B830C15C17BE/1D24D3CF0A6DB759E778CC5DD34121FAE8BB6223.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-12-13T01:20:23Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 82.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "gold",
+          "name": "Stars - 50%",
+          "detail": "Get half the stars",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15280_00_0045DD6E379A7A947C482F069D9323B830C15C17BE/457DDEA86AB83458286B006C0169F608BC87E809.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-12-13T01:32:09Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 76.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "First cup",
+          "detail": "Get first cup",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15280_00_0045DD6E379A7A947C482F069D9323B830C15C17BE/E1AEA03BB8931B8D655E2ECC439E356EEC65EF43.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-12-13T01:11:44Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 96.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "Cups - 25%",
+          "detail": "Get a quarter of the cups",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15280_00_0045DD6E379A7A947C482F069D9323B830C15C17BE/AB7CF45EA40C809FB61D0FF6C5299D5A0D84BD46.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-12-13T01:21:16Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 81
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "gold",
+          "name": "Cups - 50%",
+          "detail": "Get half the cups",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15280_00_0045DD6E379A7A947C482F069D9323B830C15C17BE/BB3127B66DAB29727A1C1300C638343AAE86873D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-12-13T01:35:06Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 76.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "10 Tetras saved",
+          "detail": "Save at least 10 Tetras (sum)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15280_00_0045DD6E379A7A947C482F069D9323B830C15C17BE/A1058D11280CC9BF9371DD4DDD47A6CBFCDA012A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-12-13T01:12:51Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 96.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "100 Tetras saved",
+          "detail": "Save at least 100 Tetras (sum)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15280_00_0045DD6E379A7A947C482F069D9323B830C15C17BE/73DC2D821BE9AB6FE51C249DC378C05CC74C593A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-12-13T01:28:37Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 78.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "gold",
+          "name": "200 Tetras saved",
+          "detail": "Save at least 200 Tetras (sum)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15280_00_0045DD6E379A7A947C482F069D9323B830C15C17BE/C69C0DD1CC1AD116358CA563D08B38FE582AB5EB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-12-13T01:49:53Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 76.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "1000 moves",
+          "detail": "Walks over 1000 boxes (sum)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15280_00_0045DD6E379A7A947C482F069D9323B830C15C17BE/CADAAAFD640288DE739678447E7663E23A02DC68.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-12-13T01:27:07Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "gold",
+          "name": "2500 moves",
+          "detail": "Walks over 2500 boxes (sum)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15280_00_0045DD6E379A7A947C482F069D9323B830C15C17BE/8EE289DDF6FD3FDBC362FF0CF2E0A13641ED035C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-12-13T01:48:02Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 79.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "gold",
+          "name": "This is the game",
+          "detail": "First transformation into tetromino",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15280_00_0045DD6E379A7A947C482F069D9323B830C15C17BE/327A3AF2B532091B4CC7FD197C0337139ED1D806.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-12-13T01:11:54Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 97.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "gold",
+          "name": "Early death",
+          "detail": "Dead by fall before level explanation",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15280_00_0045DD6E379A7A947C482F069D9323B830C15C17BE/9F30C481C9B84732ABA89565189A06D02080DCFD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-12-13T01:13:26Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 81.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "And now ?",
+          "detail": "Change all Tetras in a level into tetrominos and lose...",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15280_00_0045DD6E379A7A947C482F069D9323B830C15C17BE/941DD465C10F7A0B7F27927C16B1F54750372A11.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-12-13T01:12:30Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 85.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "Forget something ?",
+          "detail": "Complete a level without any stars",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15280_00_0045DD6E379A7A947C482F069D9323B830C15C17BE/318AE8DD0432034CFA13C5DBDEA3EF5475BE602E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-12-13T01:21:37Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 76.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "Floor is Lava",
+          "detail": "Burn all tetras in the same level",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15280_00_0045DD6E379A7A947C482F069D9323B830C15C17BE/BC28FC3A8F9D80DEFDEACF4B648D277CA989F8F1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-12-13T01:39:47Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 75.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,542 @@
+{
+  "generatedAt": "2026-12-16T03:26:19.198Z",
+  "npCommunicationId": "NPWR19573_00",
+  "npServiceName": "trophy",
+  "titleName": "Invector",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19573_00_0014B0D7F0CEE906202DC8C071E60EF25F174F6D8C/AED40C336C07ED41563F47AAC1ED3CC14A40A54C.PNG",
+  "definedTrophies": {
+    "bronze": 8,
+    "silver": 10,
+    "gold": 6,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 8,
+    "silver": 10,
+    "gold": 6,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Invector",
+      "detail": "Collect 'em all.",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19573_00_0014B0D7F0CEE906202DC8C071E60EF25F174F6D8C/AED40C336C07ED41563F47AAC1ED3CC14A40A54C.PNG",
+      "definedTrophies": {
+        "bronze": 8,
+        "silver": 10,
+        "gold": 6,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 8,
+        "silver": 10,
+        "gold": 6,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Platinum Trophy",
+          "detail": "Collect 'em all.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19573_00_0014B0D7F0CEE906202DC8C071E60EF25F174F6D8C/7DDC4A99838966FE428BBEC527507EB2CEFAD75B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-07T11:03:07Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Upcoming DJ",
+          "detail": "Complete a song on any difficulty in single player.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19573_00_0014B0D7F0CEE906202DC8C071E60EF25F174F6D8C/94B7587F4CC0F962FE1CBEFF11BD07BEE469EAA5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-05T01:02:21Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 73.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Party Started",
+          "detail": "Complete a song on any difficulty in split screen.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19573_00_0014B0D7F0CEE906202DC8C071E60EF25F174F6D8C/C9466343BC8693053C75F564A6166C4B72176265.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-05T04:18:09Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "High Flyer",
+          "detail": "Hit all gates in a free-fly segment.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19573_00_0014B0D7F0CEE906202DC8C071E60EF25F174F6D8C/F52FF9BAFFE00CC294817FDF097D6CE14E0AE857.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-05T00:59:54Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 67.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Pretty Perfect",
+          "detail": "Land 5 Perfects in a row.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19573_00_0014B0D7F0CEE906202DC8C071E60EF25F174F6D8C/F0B629A1864058DD7C55FCA988F80F52E2515432.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-05T01:01:06Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 58.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Rhythm Novice",
+          "detail": "Get 25% Perfects on any song.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19573_00_0014B0D7F0CEE906202DC8C071E60EF25F174F6D8C/63C2FC9D5120E1FA3C2FD4E0EE847786B6359C11.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-05T01:02:21Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 63.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Class A",
+          "detail": "Get an \"A Rank\" on 5 levels.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19573_00_0014B0D7F0CEE906202DC8C071E60EF25F174F6D8C/17BC88215E4F86571884082A301F9D7FB8A1BC81.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-05T01:55:14Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Easy Completionist",
+          "detail": "Get 100% note completion on Easy.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19573_00_0014B0D7F0CEE906202DC8C071E60EF25F174F6D8C/56C22834801660A0D39A9794131C8D93D7ADA607.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-05T04:23:15Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Average Completionist",
+          "detail": "Get 100% note completion on Medium.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19573_00_0014B0D7F0CEE906202DC8C071E60EF25F174F6D8C/6CBF4628D1B0A9AB3C14DA68DF20E3D9DBB74DF2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-05T04:27:28Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "Ludicrous Speed",
+          "detail": "Boost without missing anything on Hard difficulty.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19573_00_0014B0D7F0CEE906202DC8C071E60EF25F174F6D8C/C5760F8353D52EBDE0965E039CA04BBFE5A3F7F5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-05T04:38:36Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "Perfect Combo",
+          "detail": "Land 10 Perfects in a row.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19573_00_0014B0D7F0CEE906202DC8C071E60EF25F174F6D8C/41ACF483721911B0557E7B171F4EE04EFB6A034F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-05T01:36:50Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Rhythm Pro",
+          "detail": "Get 50% Perfects on any song.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19573_00_0014B0D7F0CEE906202DC8C071E60EF25F174F6D8C/4AC19C98F157BE5370A057E2F74777E7AA1350C7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-05T12:39:38Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Double A",
+          "detail": "Get an \"A Rank\" on 10 levels.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19573_00_0014B0D7F0CEE906202DC8C071E60EF25F174F6D8C/45CB77B28209525EF90F649C38FB1728AB572284.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-05T02:26:25Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "Getting Started",
+          "detail": "Get an \"S Rank\" on 5 levels.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19573_00_0014B0D7F0CEE906202DC8C071E60EF25F174F6D8C/AC72DC7D85EE8084066D89ECCF708EB94A47173F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-05T13:39:17Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Super Easy",
+          "detail": "Get an \"S+ Rank\" on Easy.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19573_00_0014B0D7F0CEE906202DC8C071E60EF25F174F6D8C/4593BBB07775ECF4E5D701DE6E9DEA5FEB759721.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-05T09:08:11Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "Super Medium",
+          "detail": "Get an \"S+ Rank\" on Medium.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19573_00_0014B0D7F0CEE906202DC8C071E60EF25F174F6D8C/A93141F2B97210A5EDFE742FF2B74745F17AED6E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-05T13:39:17Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "Expert Completionist",
+          "detail": "Get 100% note completion on Hard.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19573_00_0014B0D7F0CEE906202DC8C071E60EF25F174F6D8C/8C21D242ABECD28092ED3B8CAFDC2F28873E4D57.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-05T04:31:19Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "Accumulator",
+          "detail": "Get a total score of 250 000 across all tracks and difficulties.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19573_00_0014B0D7F0CEE906202DC8C071E60EF25F174F6D8C/2A39E0D6405C5DD021103AF99F185673C6ACE7A2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-05T03:20:10Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "silver",
+          "name": "Veni Vidi AVICII",
+          "detail": "Complete all levels.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19573_00_0014B0D7F0CEE906202DC8C071E60EF25F174F6D8C/8869611562839E120D7A85C26A281E494BA1B160.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-05T04:11:40Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "gold",
+          "name": "Perfect Streak",
+          "detail": "Land 15 Perfects in a row.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19573_00_0014B0D7F0CEE906202DC8C071E60EF25F174F6D8C/ED6BBDBA3B1CFFFFB0172A596A89F45E936F1576.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-05T13:00:49Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "gold",
+          "name": "Rhythm Savant",
+          "detail": "Get 75% Perfects on any song.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19573_00_0014B0D7F0CEE906202DC8C071E60EF25F174F6D8C/291E3F76412FDB13573E6916BFAB6FBB56CA6118.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-07T11:03:07Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "gold",
+          "name": "Triple A",
+          "detail": "Get an \"A Rank\" on 20 levels.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19573_00_0014B0D7F0CEE906202DC8C071E60EF25F174F6D8C/6FB02AFA75B32BE7183649600FBE504B0700823B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-05T03:59:08Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "gold",
+          "name": "All Star",
+          "detail": "Get an \"S Rank\" on 10 levels.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19573_00_0014B0D7F0CEE906202DC8C071E60EF25F174F6D8C/FF39684317EE87E2D0EC2C4B553F03847B089F4E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-06T03:40:39Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "gold",
+          "name": "Super Hard",
+          "detail": "Get an \"S+ Rank\" on Hard.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19573_00_0014B0D7F0CEE906202DC8C071E60EF25F174F6D8C/CB4D23D2CF5D8F3FF76A6CA708173BCD25FE923F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-05T13:34:23Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "gold",
+          "name": "One Million",
+          "detail": "Get a total score of 1 000 000 across all tracks and difficulties.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR19573_00_0014B0D7F0CEE906202DC8C071E60EF25F174F6D8C/D2B77FA875900AAAEF0FDAF51BF1F953F61EB295.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-07-05T10:10:56Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

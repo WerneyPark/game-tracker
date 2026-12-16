@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T00:57:25.755Z",
+  "generatedAt": "2026-12-16T03:25:29.377Z",
   "npCommunicationId": "NPWR42963_00",
   "npServiceName": "trophy2",
   "titleName": "Vampire Survivors",
   "platform": "PS5",
   "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42963_00/afbd5d18-2e26-447f-a580-cf214d78d914.png",
   "definedTrophies": {
-    "bronze": 207,
+    "bronze": 219,
     "silver": 61,
     "gold": 15,
     "platinum": 1
@@ -1528,7 +1528,7 @@
           "rarity": {
             "code": 2,
             "label": "Raro",
-            "percent": 32
+            "percent": 31.9
           },
           "progress": {
             "current": null,
@@ -1648,7 +1648,7 @@
           "rarity": {
             "code": 2,
             "label": "Raro",
-            "percent": 26.6
+            "percent": 26.5
           },
           "progress": {
             "current": null,
@@ -1928,7 +1928,7 @@
           "rarity": {
             "code": 3,
             "label": "Comum",
-            "percent": 82.9
+            "percent": 82.8
           },
           "progress": {
             "current": null,
@@ -2548,7 +2548,7 @@
           "rarity": {
             "code": 2,
             "label": "Raro",
-            "percent": 39.9
+            "percent": 39.8
           },
           "progress": {
             "current": null,
@@ -2768,7 +2768,7 @@
           "rarity": {
             "code": 2,
             "label": "Raro",
-            "percent": 47.8
+            "percent": 47.7
           },
           "progress": {
             "current": null,
@@ -2868,7 +2868,7 @@
           "rarity": {
             "code": 2,
             "label": "Raro",
-            "percent": 21.3
+            "percent": 21.2
           },
           "progress": {
             "current": null,
@@ -3668,7 +3668,7 @@
           "rarity": {
             "code": 1,
             "label": "Muito Raro",
-            "percent": 7.8
+            "percent": 7.7
           },
           "progress": {
             "current": null,
@@ -3868,7 +3868,7 @@
           "rarity": {
             "code": 1,
             "label": "Muito Raro",
-            "percent": 9.4
+            "percent": 9.3
           },
           "progress": {
             "current": null,
@@ -4788,7 +4788,7 @@
           "rarity": {
             "code": 1,
             "label": "Muito Raro",
-            "percent": 11.4
+            "percent": 11.3
           },
           "progress": {
             "current": null,
@@ -4808,7 +4808,7 @@
           "rarity": {
             "code": 1,
             "label": "Muito Raro",
-            "percent": 11.4
+            "percent": 11.3
           },
           "progress": {
             "current": null,
@@ -4848,7 +4848,7 @@
           "rarity": {
             "code": 1,
             "label": "Muito Raro",
-            "percent": 6.3
+            "percent": 6.2
           },
           "progress": {
             "current": null,
@@ -5528,7 +5528,7 @@
           "rarity": {
             "code": 1,
             "label": "Muito Raro",
-            "percent": 6.7
+            "percent": 6.8
           },
           "progress": {
             "current": null,
@@ -5688,7 +5688,7 @@
           "rarity": {
             "code": 0,
             "label": "Ultra Raro",
-            "percent": 2.5
+            "percent": 2.6
           },
           "progress": {
             "current": null,
@@ -6289,6 +6289,266 @@
             "code": 0,
             "label": "Ultra Raro",
             "percent": 3.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "030",
+      "name": "Biggus Discus",
+      "detail": "",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42963_00/42f8dc23-70a7-4c7f-aa54-99adfcc62a4d.png",
+      "definedTrophies": {
+        "bronze": 12,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 284,
+          "type": "bronze",
+          "name": "EXTRA: Biggus Discus",
+          "detail": "Find 40 Gilded Clovers.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42963_00/567dc063-097a-42d7-bf4e-51448b8f2df2.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 285,
+          "type": "bronze",
+          "name": "EXTRA: Mart-Hello",
+          "detail": "Get Mart-Hello to Level 7.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42963_00/6ea91054-b9db-4551-ba79-24e8751ff786.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 286,
+          "type": "bronze",
+          "name": "EXTRA: Hammer-Dah",
+          "detail": "Evolve the Mart-Hello.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42963_00/baad0f6f-7ccb-439d-8d23-720324a694d3.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 287,
+          "type": "bronze",
+          "name": "EXTRA: Amberborne",
+          "detail": "Survive 20 minutes in Biggus Discus.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42963_00/6b70d797-5ac0-4adc-a67b-e183e832a74e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 288,
+          "type": "bronze",
+          "name": "EXTRA: XIV - Jaws of a Golden Sky",
+          "detail": "Remain invulnerable for 30 seconds with Amberborne.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42963_00/977e6496-2a63-47cd-8d1b-13e726e4904e.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 289,
+          "type": "bronze",
+          "name": "EXTRA: Antipyretic",
+          "detail": "Deal a lot of damage to the Wall of Greed to find the Antipyretic.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42963_00/a03ade2f-ef89-41b9-be15-0bcafe2dcae2.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 290,
+          "type": "bronze",
+          "name": "EXTRA: Amimic",
+          "detail": "Find an Amimic in Biggus Discus.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42963_00/eba6ccbb-a450-4007-bb8c-24a2e130c516.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 291,
+          "type": "bronze",
+          "name": "EXTRA: Garneton",
+          "detail": "Defeat 1999 self-destructing enemies.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42963_00/a9ee0190-1f32-4fe8-a1c8-8f7df7c9169b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 292,
+          "type": "bronze",
+          "name": "EXTRA: Cannone Ladonna",
+          "detail": "Evolve the Garneton.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42963_00/f92f742b-3248-4014-8bb1-d527bd23cd5a.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 293,
+          "type": "bronze",
+          "name": "EXTRA: VII - Colorful Wall",
+          "detail": "Deal a total of 1000000 damage with Cannone Ladonna's timed explosions.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42963_00/89284db8-0a9c-44d3-98a0-b404e7d2c622.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 294,
+          "type": "bronze",
+          "name": "EXTRA: MP Shout",
+          "detail": "Find the MP Shout in Biggus Discus.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42963_00/71b01d24-fa7b-40ac-acb9-91b31d944c08.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 295,
+          "type": "bronze",
+          "name": "EXTRA: Everything to Lose",
+          "detail": "Find the Haunted Treasury in Moongoright and raid it for 1000000 coins.",
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42963_00/2fa827d1-8a9f-47c6-beb5-c6a0694cac1b.png",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
           },
           "progress": {
             "current": null,

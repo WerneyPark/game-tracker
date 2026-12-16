@@ -1,0 +1,322 @@
+{
+  "generatedAt": "2026-12-16T03:27:02.690Z",
+  "npCommunicationId": "NPWR15712_00",
+  "npServiceName": "trophy",
+  "titleName": "FullBlast",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15712_00_00FE3002E21B9B0BB0ADDA1629AC75D9CAF7C64F2B/F70C9A4017EADF663E2C013A44A01E83EEF16D2F.PNG",
+  "definedTrophies": {
+    "bronze": 0,
+    "silver": 2,
+    "gold": 11,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 0,
+    "silver": 2,
+    "gold": 11,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "FullBlast",
+      "detail": "FullBlast",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15712_00_00FE3002E21B9B0BB0ADDA1629AC75D9CAF7C64F2B/F70C9A4017EADF663E2C013A44A01E83EEF16D2F.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 2,
+        "gold": 11,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 2,
+        "gold": 11,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Platinum Ship",
+          "detail": "Get all the trophies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15712_00_00FE3002E21B9B0BB0ADDA1629AC75D9CAF7C64F2B/79E4B585EDED0B59D1F9CECD86BC90E69B52F491.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-03-07T03:33:27Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 85.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "gold",
+          "name": "Starting",
+          "detail": "Complete Area 1",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15712_00_00FE3002E21B9B0BB0ADDA1629AC75D9CAF7C64F2B/FEEEA776CC6AF10BDF65CBD020D4EAABDA62FE9C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-03-07T03:21:31Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 89.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "gold",
+          "name": "Getting Better",
+          "detail": "Complete Area 2",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15712_00_00FE3002E21B9B0BB0ADDA1629AC75D9CAF7C64F2B/5B57B805CCC5182E7D04B21452512D3775FF6260.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-03-07T03:27:54Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 87.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "gold",
+          "name": "This is it, right?",
+          "detail": "Complete Area 3",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15712_00_00FE3002E21B9B0BB0ADDA1629AC75D9CAF7C64F2B/D74AADCBF503F3CBDAA9B80DF221BFA850FD7A70.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-03-07T03:32:53Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 85.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "gold",
+          "name": "This wasn't easy",
+          "detail": "Kill an Area Boss",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15712_00_00FE3002E21B9B0BB0ADDA1629AC75D9CAF7C64F2B/18EB567A53688A9C50378CE3D967586512521766.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-03-07T03:21:22Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "gold",
+          "name": "Shouldn't it be on the sea?",
+          "detail": "Kill a Manta",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15712_00_00FE3002E21B9B0BB0ADDA1629AC75D9CAF7C64F2B/0412AE676C36FA0DAC385D5F27F203CAAB1BA742.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-03-07T03:23:46Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "gold",
+          "name": "I think this one is old",
+          "detail": "Kill 100 Scorpions",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15712_00_00FE3002E21B9B0BB0ADDA1629AC75D9CAF7C64F2B/BB6441BE1CE599124203AC03E7CDF34DDD37EEFC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-03-07T03:15:47Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 95.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "gold",
+          "name": "Annoying as always",
+          "detail": "Kill 50 Mosquitos",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15712_00_00FE3002E21B9B0BB0ADDA1629AC75D9CAF7C64F2B/1B494F5FF142F332FDB33B141CC9B82B25086DFB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-03-07T03:33:27Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 89
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "gold",
+          "name": "They were cute",
+          "detail": "Kill 25 Butterflies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15712_00_00FE3002E21B9B0BB0ADDA1629AC75D9CAF7C64F2B/6709DAD0098877F63B32EAC9F784CFF3A7762EFD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-03-07T03:15:36Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 95.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "gold",
+          "name": "But not cute enough",
+          "detail": "Kill 50 Butterflies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15712_00_00FE3002E21B9B0BB0ADDA1629AC75D9CAF7C64F2B/74AD4EAC664DA5CDC86C43891234498B5064164F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-03-07T03:22:25Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 93.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "gold",
+          "name": "I hope this is it",
+          "detail": "Kill 25 Spiders",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15712_00_00FE3002E21B9B0BB0ADDA1629AC75D9CAF7C64F2B/DA301E0888058A7227BF38DD6472E9174AD4E9CA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-03-07T03:18:08Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 95.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "gold",
+          "name": "There were more...",
+          "detail": "Kill 50 Spiders",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15712_00_00FE3002E21B9B0BB0ADDA1629AC75D9CAF7C64F2B/FED275E4DD926A1D61D9231CE0BC75FB7BC2A340.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-03-07T03:24:02Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Nuclear Explosion",
+          "detail": "Use a Bomb Attack",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15712_00_00FE3002E21B9B0BB0ADDA1629AC75D9CAF7C64F2B/2B23083A6294123CDF67C4249F08EBF7A85CBA03.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-03-07T03:12:45Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 97.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "Powerful",
+          "detail": "Obtain a power-up",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15712_00_00FE3002E21B9B0BB0ADDA1629AC75D9CAF7C64F2B/159321F86570BDDD09A1E7E0DAD73324D91C7196.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-03-07T03:11:02Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 97.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

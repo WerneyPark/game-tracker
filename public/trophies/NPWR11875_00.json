@@ -1,0 +1,2862 @@
+{
+  "generatedAt": "2026-12-16T03:26:44.974Z",
+  "npCommunicationId": "NPWR11875_00",
+  "npServiceName": "trophy",
+  "titleName": "Cities: Skylines",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/E6509DC0F6B2528898C9CD48FCCD805FBCF3A0F5.PNG",
+  "definedTrophies": {
+    "bronze": 80,
+    "silver": 38,
+    "gold": 9,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 5,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Cities: Skylines",
+      "detail": "Cities: Skylines trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/E6509DC0F6B2528898C9CD48FCCD805FBCF3A0F5.PNG",
+      "definedTrophies": {
+        "bronze": 22,
+        "silver": 9,
+        "gold": 5,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Ultimate City Mayor",
+          "detail": "Acquire all the other Trophies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/E2D377BC957A635B79652F701FE1131258069A4E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Pioneer",
+          "detail": "Have a population of 40 in your city",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/1F24B67CEF85E3575704278BB322E256B459B368.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-05-06T17:51:22Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "SIMulated Town",
+          "detail": "Purchase a new map tile for the first time",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/8921CE21F6F47267C549C5B0F415943DA4D40BD3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Well Informed",
+          "detail": "Have a look at all the different info-view panels",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/E3B0B83F488E0377B57A8DC7312C0E4C39A03CAA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-05-06T17:52:47Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "City Planner",
+          "detail": "Use the district tool to draw 3 districts",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/8B3403B65CA484DB5F8A39BC92C5718960922D86.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Lawmaker",
+          "detail": "Apply a policy to a district you created",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/CC872680B246F76960026D8A5A71E7EC34A4F3FD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Power at Your Fingertips",
+          "detail": "Unlock all city services",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/1C96CFE1A0DF81E7AB182311E7ED2B569AA44B4B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-05-08T18:38:01Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "Heavenly City",
+          "detail": "Unlock Monuments",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/7750310DE7E77D77AF65D4A1D5E4582DC7487C5C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "gold",
+          "name": "Medic!",
+          "detail": "Build the Medical Center Monument",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/E5C1934BE1B63026049432D48632CA33C56EDC7D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "gold",
+          "name": "A Huge Hadron",
+          "detail": "Build the Hadron Collider Monument",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/5A148EE071A29E825018D4B19339ACC4378FEF19.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "gold",
+          "name": "Beam Me Up",
+          "detail": "Build the Space Elevator Monument",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/7D10592736B12C21F9E047A21B3CBCA3DD787F48.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "gold",
+          "name": "New Eden",
+          "detail": "Build the Eden Project Monument",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/ABDDE5ECC5D6CDA464AA24B7FCF396D31ACEE194.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "gold",
+          "name": "Short Fuse",
+          "detail": "Build the Fusion Power Plant Monument",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/7922537C258683B977AA63F24ED449D7BF7EAA7A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "I Want It All",
+          "detail": "Unlock every single building in the game",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/C5D85AD6E07CFC488EC2008372BC2E12199E7949.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Metropolis",
+          "detail": "Have a population of 100,000 in your city",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/BA478E2499786D68DC3D5CD720EFE302949ECE79.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Distroy",
+          "detail": "Have more than 10 districts with unique policies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/32573087508975EA2C6D912DE266A42D0A91F8D6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "City in Motion",
+          "detail": "Have 20 transport lines",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/AD84CBEB518AF134A5BED06F7282C37C00118A6B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "City in Motion 2",
+          "detail": "Have 50 transport lines",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/542DEE0426768D03E19384671D66FBE057DF803B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Climbing the Social Ladder",
+          "detail": "Have a Citizen educated to level 3 from 0",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/56DE68828617818DB66F11E397BFC14D09B6B719.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Unpopular Mayor",
+          "detail": "Have 15% happiness",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/19DA12578AB0D45D2257A917D6177185F0376ADE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "Rolling in Dough",
+          "detail": "Earn 15,000 per week",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/FCBC7C6EB4D10F4DCF6244D55D8B7C0454223DAB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Frenetic Player",
+          "detail": "Inspect a police building 50 times in a row",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/E3E1D8CADB2A5D266698742C197CE5D6E6EBA235.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "Happy Town",
+          "detail": "Have more than 95% city happiness for 5 years",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/A71D647517BA0CF933660F577138B6DEADD2303B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "Tough City",
+          "detail": "Have the city survive a crime rate of over 40% for 2 years",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/1CA8DB87FBD8EA638569A3363FF7CD1D0E62ED88.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Fire Watch",
+          "detail": "Have 5 Fire Stations",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/3A14DFA7A2544CB435E654611524A327C6DBB26E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "The Safest Town",
+          "detail": "Have 5 Police Headquarters",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/5EBCF9CC8E1FC67FD3A1647EEF3925F8D96C369B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Professional Dumper",
+          "detail": "Fill five landfill sites",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/3FB9E450A72461D25A23B18E14610B1C90DC18D7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "silver",
+          "name": "Earthloving City",
+          "detail": "No water or ground pollution in a city of over 10,000 residents",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/2AE778C39127FE5F039E7294CC554687E54F2917.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "Higher Education",
+          "detail": "Have over 70% of citizens highly educated in a city of over 10,000 people",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/39D566DB2C5212B3EB8DD07F16C8851AAB6C034E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "SIMulated City",
+          "detail": "Have an area the size of nine map tiles",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/9D36B07B837618BA15CD4764DA36F1DDB7D3D2EA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Safe City",
+          "detail": "Keep the crime rate under 10% for 4 years straight",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/C4635F4E55D3566E1C0E1FFDB36F27F9D5446A07.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Power to the People",
+          "detail": "Have the industry tax rate over 5% higher than either residential tax rate for one year",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/167581488BED6040D39D4ED9417F13F1D2318DC3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Make Them Pay",
+          "detail": "Have both residential tax rates over 5% higher than industry for one year",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/94E3D9A9CB8B8BCA7B406FB4C012F2C3D8AD7403.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "1001 Nights",
+          "detail": "Experience 1001 nights in the game",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/BCF7A85201ADD3AE6AE27E29AD1B19F6B5297D93.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Leisure Suites",
+          "detail": "Have 1000 squares of leisure specialized commercial zone",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/7A989C35F21482D54E133F97C8793738897A5BFA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Playing With the Boys",
+          "detail": "Have 1000 squares of beach specialized commercial zone",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/FAE6250907CF2DF091A7C07C4698F080762E33F1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Prison Break",
+          "detail": "Have 15 Prisons in the city",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/39194F8C58829D9F856DC636DE8F52DFAA870643.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Snowfall",
+      "detail": "Snowfall trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/EB42799A492E0BE3AB337EFF227379B6157DCA52.PNG",
+      "definedTrophies": {
+        "bronze": 5,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Are They Naked In There?",
+          "detail": "Build a sauna in the city",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/46BE6C11CCAAC647A2A7ADE1C5C0B6F4EA789820.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Get Your Snowshoes Ready!",
+          "detail": "Experience snowfall",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/BCA833E5FB84E685B488F3F7ECA0982DC71913FB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "It's Wintertime!",
+          "detail": "Change Chirper to a winter look",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/864032BA54E41BBC7CDA9E677BB6ED1EFBD55D09.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Here's A Tram",
+          "detail": "Have one tram line active",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/8D7C3D502D738259DF4B895A2336D87F1B366E33.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "silver",
+          "name": "I Love Trams!",
+          "detail": "Have 10 tram lines active",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/74C5DBDA2417BD6C4BD760EC85FCEF6887414FF0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "silver",
+          "name": "Speed up!",
+          "detail": "Boost 100km of streets with Road maintenance service",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/D584C6C1155200595849EFB1C0E0D2F89110E9C2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "silver",
+          "name": "The Plowmaster",
+          "detail": "Have snowplows collect 2,000,000 units of snow",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/F310A499287C27E35795E7EB8E9C40CD1D9C1509.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Foggy Weather",
+          "detail": "Experience fog",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/F82E2601786B40D75C09051CAEA5CC4838C75754.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-05-06T17:59:26Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "Natural Disasters",
+      "detail": "Natural Disasters trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/4DA037A94DDC0B4A40684CAF9F8E6106ECE309BF.PNG",
+      "definedTrophies": {
+        "bronze": 9,
+        "silver": 2,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Thunder and Lightning",
+          "detail": "Experience a Thunderstorm",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/143CAB2AF1B2448CDC5EA00C69D5082AF1EC5EC4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Twist and Shout",
+          "detail": "Experience a tornado",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/9FFA819EB943A38B55A454093A4B540CAA443FC9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Run, Bambi!",
+          "detail": "Experience a forest fire",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/7ECD10777A74F792D7AD600FC301357BA820D0A3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "Drop the Base",
+          "detail": "Experience a sinkhole",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/6EBFE7C54CD64A594706C49AB4D586B4AB8F4ACB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "It's heading right for us!",
+          "detail": "Experience a meteor strike",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/82D18D9AE49D76547F81FEA6348ED91B40F5C114.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "We Need Snorkels!",
+          "detail": "Experience a tsunami",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/C94B03F6DB06B1A492EEB88440D3561969AF6A68.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "Shake It Up!",
+          "detail": "Experience an earthquake",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/5A820E7743129C1F1B353322B54B65EC75276025.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "silver",
+          "name": "Invincible City",
+          "detail": "Have ten disasters hit the same city",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/9793917222C352F4C10EFA0FB0424FA476E6F667.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "The Underdog",
+          "detail": "Lose 5 scenarios",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/6FDA82DAF94B018288E59ADE505EA05F3A7615D4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "silver",
+          "name": "We Have A Winner!",
+          "detail": "Win 5 scenarios",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/1773996289D8BA9354D576BDAEF0C4FF0FF8118A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "What the...?",
+          "detail": "Experience a special disaster",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/CF155501DCAE7DE7C9E07B126A9FC9E8136F123F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "name": "Mass Transit",
+      "detail": "Mass Transit trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/8549B87DF0E7099DCFDF7F16637211811615152B.PNG",
+      "definedTrophies": {
+        "bronze": 13,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "Blimp? Blimp.",
+          "detail": "Have 3 blimp lines",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/77BCE73A69ADD9283A1A4A1CE3BE6D4CDF6D2A6C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "bronze",
+          "name": "Put Some Blimp in Your Blimp",
+          "detail": "Have 10 blimp lines",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/4AC51D8B2A1CD5528CC96493EBBAE2EFE4E2B0C4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "bronze",
+          "name": "Clark Cable",
+          "detail": "Transport 5,000 passengers with cable cars",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/6650D9D30A82F95E9C7B66F61AEC5430814CE8F8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 59,
+          "type": "bronze",
+          "name": "Cables Galore",
+          "detail": "Transport 20,000 passengers with cable cars",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/A49CA2591D957D6740EBDCE612FBDD31C5861929.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "bronze",
+          "name": "Rejoice and Be Ferry",
+          "detail": "Have 3 Ferry lines",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/DD8F8565C59179C11C05F8696357011C8828CE25.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 61,
+          "type": "bronze",
+          "name": "Ferry Faerie",
+          "detail": "Have 15 ferry lines",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/8E9F40177FD4BB75FB410E85C8C6DDE899BA843F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "bronze",
+          "name": "Triorail",
+          "detail": "Have 3 Monorail lines",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/92E84FD6A3AAE3B29387065F99095B2F070815A6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 63,
+          "type": "bronze",
+          "name": "Not So Mono",
+          "detail": "Have 10 Monorail lines",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/A9EF4D66F2778940546FB9BD9E0E87F075FA0DD8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 64,
+          "type": "bronze",
+          "name": "A Road Called Steve",
+          "detail": "Name a road \"Steve\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/1442C302738C88FAFD76D18C3D68A562D4B5F3E5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 65,
+          "type": "bronze",
+          "name": "Centurion",
+          "detail": "Name 100 Roads",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/6ED40EA656EEB95A11F7A3D15EDC068D5CCFA7DC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 66,
+          "type": "bronze",
+          "name": "Combo Breaker!",
+          "detail": "Have one Ferry and Bus Exchange Stop, Metro-Monorail-Train Hub, Monorail-Bus Hub and Multiplatform Train Station",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/0B49D18BC88CE4F9E0A3A0742731230FB5B07E3C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 67,
+          "type": "bronze",
+          "name": "Reporting!",
+          "detail": "Check a route of a citizen",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/7D19A39C4A69CBB781DA479EFA91F0C1BC76ADB2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 68,
+          "type": "bronze",
+          "name": "Totally in Motion",
+          "detail": "Win all 3 Mass Transit Scenarios",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/3E82C717A95D1AF716FCE28BA097B7BC866AAF13.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "name": "Green Cities",
+      "detail": "Green Cities trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/1EA37D3A36E85B4F0AC40ECF27E32AACEAE1AD4E.PNG",
+      "definedTrophies": {
+        "bronze": 6,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 69,
+          "type": "bronze",
+          "name": "Super Self Sufficient",
+          "detail": "Have all residential zones in your city be specialized Self-Sufficient Housing.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/CCCF46BA9FD6FD08EEC172E331D66D662BDB8DBF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 70,
+          "type": "bronze",
+          "name": "I To The T",
+          "detail": "Have all office zones in your city be specialized IT-Cluster.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/7C65C70F1363743E4BCFEF50F7D5E0D9AC0A4283.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 71,
+          "type": "bronze",
+          "name": "Organistic",
+          "detail": "Have all commercial zones in your city be specialized Organic and Local Produce.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/53EDBC79491EAA77E32FB63FAF61F711785E8F66.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 72,
+          "type": "bronze",
+          "name": "Green Energy",
+          "detail": "Produce all electricity without using raw materials.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/283A12C3D700C68D2B460DEE7BF0FDDC05CEBC60.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-05-07T16:44:45Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 73,
+          "type": "bronze",
+          "name": "Friendly Teaching",
+          "detail": "Build one of each eco-friendly schools: Community School, Institute of Creative Arts and Modern Technology Institute.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/8F53C5D7119D1DB3117AFE98048B21C78B46E6F2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 74,
+          "type": "bronze",
+          "name": "Greenest City",
+          "detail": "Have no polluting industry in your city, only Office Zone and specialized zones.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/580C4AB9B80B5F0C8035CEF797F0B507F2875B78.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "005",
+      "name": "Parklife",
+      "detail": "Parklife trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/28AABEDBD547C42AF69D057211713A69F1000958.PNG",
+      "definedTrophies": {
+        "bronze": 7,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 75,
+          "type": "bronze",
+          "name": "The Park To Rule All Parks",
+          "detail": "Have a maximum level park made with Park Tool.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/A4D7C5A7250146AD66EA0812C3259A9A3C93B1F3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 76,
+          "type": "bronze",
+          "name": "Parking Not Forbidden",
+          "detail": "Have 10 parks made with Park Tool.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/E7ABBE9195BBC61D24A4E70295D3B9D832E19E7F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 77,
+          "type": "bronze",
+          "name": "Z00",
+          "detail": "Have a park with all zoo buildings built in it.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/C65C1D1A2039703B88EC8B11A8565543F3475DC1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 78,
+          "type": "bronze",
+          "name": "Ambulare",
+          "detail": "Have 5 pedestrian Walking Tour lines.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/7FE9CB01FE82AB2E6F8A1BD46B0A8CAB6550FE12.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 79,
+          "type": "bronze",
+          "name": "Maintain That Park",
+          "detail": "Have a Park Maintenance Service and a Zoo, Nature Reserve and Amusement Park in your city.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/ED1578142A1F52D211E62891A479F12339733D65.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 80,
+          "type": "bronze",
+          "name": "Coaster Tycoon",
+          "detail": "Have a park with all Amusement Park buildings built in it.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/97FE2FDCDD2E3C5682782F85287BAE8D19766E90.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 81,
+          "type": "bronze",
+          "name": "Naturally",
+          "detail": "Have a park with all Nature Reserve buildings built in it.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/196A7F7416CF1104A5F15F7742276DE52C4725A9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 82,
+          "type": "silver",
+          "name": "Sights To Be Seen",
+          "detail": "Have 15 Sightseeing Bus lines.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/D8DCF3F31E47D50109385A0F7E2C6918F2F399D7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "006",
+      "name": "Industries",
+      "detail": "Industries trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/3EB9B79F5DB6ADE0FC2C6FFC15126D4059881AE2.PNG",
+      "definedTrophies": {
+        "bronze": 4,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 83,
+          "type": "silver",
+          "name": "Full Capacity",
+          "detail": "Level up an Industry Area up to Level 5",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/B1CE8221601192DEB322E588EAACBBFAD0796938.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 84,
+          "type": "bronze",
+          "name": "Serial Investor",
+          "detail": "Build 10 Industry Areas",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/0D8E33D70BBB2574C00C6E632883B04CC3EE17E7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 85,
+          "type": "bronze",
+          "name": "Offshore Assets",
+          "detail": "Build five Offshore Oil Drilling Platforms",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/91A391787BE92F7F769E41B1B6FA703BC5C580FD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 86,
+          "type": "silver",
+          "name": "Industry Tycoon",
+          "detail": "Build all Unique Factories",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/D35302A5FEA2CCD1336044876A9ABFE9DDF9DDC7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 87,
+          "type": "silver",
+          "name": "Postman",
+          "detail": "Deliver 1 000 000 units of Mail",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/62D0F94AB542C9F515A4A870BF11332A68BF06A4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 88,
+          "type": "bronze",
+          "name": "Just Tolling",
+          "detail": "Build one of each road Toll Booth buildings",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/15762510048F5FEEFCBD862737B0669E931A8BD7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 89,
+          "type": "bronze",
+          "name": "Scaling Up",
+          "detail": "Build 10 Warehouse buildings",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/15A29F015E5A993405B4839E28BD9706A904CB32.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "007",
+      "name": "Campus",
+      "detail": "Campus trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/DB12B4A2DBCBE38DFFFACDC2D000986A915650F4.PNG",
+      "definedTrophies": {
+        "bronze": 2,
+        "silver": 5,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 90,
+          "type": "bronze",
+          "name": "Student Housing Project",
+          "detail": "Build 10 Dormitories on campuses.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/D6EA32231167726344951B43B73F65224DB7D350.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 91,
+          "type": "silver",
+          "name": "Education Nation",
+          "detail": "Have 15 000 students studying on campuses at the same time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/835690D14B84034732DD695F29044864AB562712.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 92,
+          "type": "silver",
+          "name": "Distinguished Academics",
+          "detail": "Have one campus reach \"Prestigious\" in reputation.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/E3470EAFFB34DF8E4776B8FF39753B368C2C2C24.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 93,
+          "type": "bronze",
+          "name": "Varsity Sports Patron",
+          "detail": "Build all five varsity sports arenas on one campus in one city.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/419F632DA16EA97982EACD2BAEC4B274177A747B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 94,
+          "type": "silver",
+          "name": "Higher Learning",
+          "detail": "Build all Campus Area types with all of their respective campus buildings and faculties.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/BE4095AF2597EB8D0A060F5EAAB18C8E8D0C32F3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 95,
+          "type": "silver",
+          "name": "Academic Scholar",
+          "detail": "Create 100 academic works.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/A4787B8BF3D7F0C2DC137DEB67AD04EA9199A55F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 96,
+          "type": "silver",
+          "name": "For For-Profit Education!",
+          "detail": "Have one campus area with more than 5000 students and all upkeep costs covered by tuition fees.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/EECC3B8267AEB00A770013CA3332C0719BDF16DA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "008",
+      "name": "Sunset Harbor",
+      "detail": "Sunset Harbor trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/EADF3DEBA1E463A3B6164F198BF72829BE819867.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 4,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 97,
+          "type": "bronze",
+          "name": "Aquaculture",
+          "detail": "Farm 5 000 000 units of fish and sea plants.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/5016D3F0C1D09452A03A8C3F3C64EB8C45A5680B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 98,
+          "type": "silver",
+          "name": "Fisher King",
+          "detail": "Catch 10 000 000 units of fish.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/018B7F9A38D66D2BECA18AAC97BD417E0796A204.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 99,
+          "type": "silver",
+          "name": "Multidisciplinary Transport Tycoon",
+          "detail": "Build Metro-Intercity Bus Hub, Bus-Intercity Bus Hub, Train-Metro Hub, Metropolitan Airport and Bus-Metro Hub",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/405BB5EE5E0385F5DBDB735FEDEE8AC8AD84B7FB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 100,
+          "type": "bronze",
+          "name": "Trolleyface",
+          "detail": "Transport 35 000 citizens in trolleybuses.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/0FF58B5AF4E55F80CDAFCB4FEDA26759ED7EC64A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 101,
+          "type": "bronze",
+          "name": "World of Rotorcraft",
+          "detail": "Transport 15 000 citizens in passenger helicopters.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/56CC2AC12DAFF4C6C74335B632D94C9D6E3A1833.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 102,
+          "type": "silver",
+          "name": "Come Fly With Me!",
+          "detail": "Have 60 tourists visit the Aviation Club during one week.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/1F20155FA6E82D34A412755DCB97756FC58AADD5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 103,
+          "type": "silver",
+          "name": "The Waters of Our Lives",
+          "detail": "Treat 20 000 000 m3 of waste water using the Inland Water Treatment Plants.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/89289CB3DFF0CBF46D0F743D290E125D6D814A54.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "009",
+      "name": "Airports",
+      "detail": "Airports trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/7DEB0AD980D649198F99C841D431C4392328591F.PNG",
+      "definedTrophies": {
+        "bronze": 1,
+        "silver": 3,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 104,
+          "type": "gold",
+          "name": "Airline Tycoon",
+          "detail": "Have an airport area reach level 3.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/43BE0FDB3F9109BA13E9AF51ECA6BCC97BF9C878.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 105,
+          "type": "silver",
+          "name": "Airlifter",
+          "detail": "Have 10 000 total passengers travel through an airport area.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/1C04CA805C26D1EEF48D0A2466EAEC92356C5EE2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 106,
+          "type": "silver",
+          "name": "Airport Architect",
+          "detail": "Build an airport area with a terminal, a runway and an aircraft stand.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/94122B39311BCAAD497F4649A7BEAC5ABAF36E52.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 107,
+          "type": "silver",
+          "name": "Airfield Expertise",
+          "detail": "Build an airport area with an area of 25 000 cells.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/08C1CF92D256BFD29D06A31F23CB716F04707808.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 108,
+          "type": "bronze",
+          "name": "High-cost-carrier",
+          "detail": "Set the airline ticket price slider to the maximum price. ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/A3CCE7D03330A247D5E58A9A087BA37C697A5C9B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "010",
+      "name": "Plazas & Promenades",
+      "detail": "Plazas & Promenades trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/19EECBCB16F21D34A6F8A8A14507AA3DA93A4B54.PNG",
+      "definedTrophies": {
+        "bronze": 1,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 109,
+          "type": "bronze",
+          "name": "The Sweetest City",
+          "detail": "Build 10 ice cream stand plazas in one pedestrian area.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/E513F80B2D6326BF98CE82247275E2C7C3282BD5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 110,
+          "type": "gold",
+          "name": "Garbage Collection Issues",
+          "detail": "Have 5 garbage service points reach their capacity limit.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/81860FD68F581740AC40D4A563F9E74FF19585E3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 111,
+          "type": "silver",
+          "name": "Very Focused",
+          "detail": "Have one pedestrian area focused on residential, one in commercial, and one in workplace zones.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/9E7A3E2BC014C90393EAFAC6B26690BAB0286E18.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "011",
+      "name": "Financial Districts",
+      "detail": "Financial Districts trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/0A222281D6F048C80FD32423C6408D4907E111F7.PNG",
+      "definedTrophies": {
+        "bronze": 2,
+        "silver": 2,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 112,
+          "type": "gold",
+          "name": "Can't Buy Me Love",
+          "detail": "Earn $5,000,000 through investments.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/81F898D43AF82342D0EA195C6CF03B186AA68DB1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 113,
+          "type": "silver",
+          "name": "All In",
+          "detail": "Put all of your money into $1,000,000 of investments, then don't sell any for one month.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/2F8FCD6DDD04CD285DD23C3EFE3D1DD9FCE06CE2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 114,
+          "type": "bronze",
+          "name": "Cash Flow",
+          "detail": "Have a bank building get flooded.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/BBFCC1D41F3E06D8B9FFB41BC883B1532AB7D249.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 115,
+          "type": "silver",
+          "name": "So Much Cash!",
+          "detail": "Transport $2,000,000 using cash transport vans in one week.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/4E0ACB895E493AE68D07806669D11D093A33FBEB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 116,
+          "type": "bronze",
+          "name": "No risk, no fun!",
+          "detail": "Take a loan in order to make an investment.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/3EE59C017E33D8C16B75FBEF5BF6D8CA4036F2F5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "012",
+      "name": "Hotels & Resorts",
+      "detail": "Hotels & Resorts trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/C23E4A18B26E7601BB30A15F296D1B0115E97870.PNG",
+      "definedTrophies": {
+        "bronze": 1,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 117,
+          "type": "bronze",
+          "name": "Very Accommodating",
+          "detail": "Have a total of 500 weekly guests stay at hotels.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/79E380098F1B6DAF006E31E30BD3F73EE850D795.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 118,
+          "type": "silver",
+          "name": "Peak Season",
+          "detail": "Organize three hotel events.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/135B8D413AC7572C77D7A2A2F1A70813D5ACD1EA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 119,
+          "type": "gold",
+          "name": "Fully Booked!",
+          "detail": "Have the maximum possible number of guests stay at any 5-star hotel. ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/C7A2120369A9F7EC6C2060869E957F0F6B853D5F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "013",
+      "name": "Race Day",
+      "detail": "Race Day trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/83F06281DA9738DF8CB9E5EB90ACCBA2F40BA4E8.PNG",
+      "definedTrophies": {
+        "bronze": 4,
+        "silver": 4,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 120,
+          "type": "bronze",
+          "name": "Start Your Engines!",
+          "detail": "Host and complete a Motor Race event.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/DCE90B6FD9FD06BB7D81B7D8E39A01DE1E4317F3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 121,
+          "type": "silver",
+          "name": "Grand Circuit Pro",
+          "detail": "Build a 5km Motor Race Event route.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/01AB2D6575A669A9B07CB15B40597CF17C297A9B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 122,
+          "type": "silver",
+          "name": "I Run This City",
+          "detail": "Build a 3km Running Event route.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/F047B18046373CAB0EDF95755F3993AC5EAD19EE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 123,
+          "type": "silver",
+          "name": "Tour de Metro",
+          "detail": "Build a 4 km Cycling Event route.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/F9CADDD3642007569731068779E62CCF0574C4B6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 124,
+          "type": "silver",
+          "name": "Foot Traffic",
+          "detail": "Attract 1,000 spectators to an event.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/86DFD4F872F54B800EFF611731BBF8EDB003FC5D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 125,
+          "type": "bronze",
+          "name": "White Night",
+          "detail": "Hold a night time parade.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/67651F736F4BEBDDACC7D52A67FA645009E8421C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 126,
+          "type": "bronze",
+          "name": "He Did What in This Cup?",
+          "detail": "Host the highest tier of Motor Racing event.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/E5B4CC0413384790C8B7A9BD035ACB99A125F0FB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 127,
+          "type": "bronze",
+          "name": "Grande Parade",
+          "detail": "Host the highest tier of Parade event.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11875_00_006D9C5DE382A112E03F00C0BA21C35930C86EC8BB/E85542E042319A9A9CC1102E8D99971281091423.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

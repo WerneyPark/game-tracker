@@ -1,0 +1,622 @@
+{
+  "generatedAt": "2026-12-16T03:27:16.540Z",
+  "npCommunicationId": "NPWR12985_00",
+  "npServiceName": "trophy",
+  "titleName": "AereA",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/D86779BA56A17C402A1FF028C13B2A8EC6EDF910.PNG",
+  "definedTrophies": {
+    "bronze": 15,
+    "silver": 6,
+    "gold": 7,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 1,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "AereA",
+      "detail": "AereA",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/D86779BA56A17C402A1FF028C13B2A8EC6EDF910.PNG",
+      "definedTrophies": {
+        "bronze": 15,
+        "silver": 6,
+        "gold": 7,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Tutti",
+          "detail": "You are the true Grand Meastro",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/19FDF561313B39F7FDF88E38DC93E1CB42B549DC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Overture",
+          "detail": "Complete the prologue",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/E99A603440298D5D7A9264F65338FFA0D2434E85.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Prelude",
+          "detail": "Retrieve the Bagpipes",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/CE09BAAAAA6CD66D33B84C20E803F05DEFB1634A.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Hymn",
+          "detail": "Retrieve the Lyre",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/2D846175BCE0D362B2A4D207E3C6834FFE46A90A.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Continuo",
+          "detail": "Retrieve the Harp",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/A4BFCE9CAFE0353279B66B5837B6DC01085928D3.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Elegy",
+          "detail": "Retrieve the Accordion",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/15F0082889372C715E0216117E609CA05E03D6AC.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Impromptu",
+          "detail": "Retrieve the Sousaphone",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/557EA4B696CB874B0B3CBF5106C2AC9BD6651463.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Harmony",
+          "detail": "Retrieve the Bell",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/5F81517F31DAA7AD053F4F478CFE3F0B4D117A2C.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Symphony",
+          "detail": "Retrieve the Violin",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/BC72BE576AD3407B87EBED17CD6D09647DBBC39A.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Rondo",
+          "detail": "Retrieve the Drum",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/C2EE0C08C0D0B423D02B2C13C206938DB604216F.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "gold",
+          "name": "Finale",
+          "detail": "Retrieve the Baton",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/9F1DDB2CFE51EF7D59FB985E0F029F0CD80566B2.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Anthem",
+          "detail": "Reach level 10 with any class",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/E1CFD24DB8BA582748A4F5B4ECEF6ED9851C82CC.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Concerto",
+          "detail": "Reach level 30 with any class",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/8DEE0D2FC6B68710F639D56010FDE71D4A0A7157.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "gold",
+          "name": "Orchestra",
+          "detail": "Reach level 50 with any class",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/500B549D6AE1A3056699D27AB1B763581AFAF89E.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Legato",
+          "detail": "Buy all skills from all classes",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/88D5BBFFAC30F1D5EC4D9C38F846BD38C3DB737F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "gold",
+          "name": "Fortissimo",
+          "detail": "Upgrade all skills from all classes to level 3",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/7E5E5DF92427E26AF4DEDF8870578924AA7C5C5F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "gold",
+          "name": "Treppo",
+          "detail": "Use a skill 100 times or more",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/CAA25EEBDAD785563724F52A7F9DDF837ED2EC4E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "gold",
+          "name": "Repetoire",
+          "detail": "Collect all shop books",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/60B2CB66B5F3D128592DAE2E7150B374526D1808.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "silver",
+          "name": "Intermezzo",
+          "detail": "Poison an enemy",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/11BDA0EDB235D3FF0DB1496879A9030408F8A57B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "Acceso",
+          "detail": "Burn an enemy",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/453C1409461A36C437875881DACB9A54C639CC98.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "Lentissimo",
+          "detail": "Freeze an enemy",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/3F6AA73B4FA38A05C6272681BB1AA747064EF3D6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Accent",
+          "detail": "Hold 5.000 Clefines in your inventory",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/7EF7286BC1C991C0D25CA635AE803857DFE49BD9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "Accentato",
+          "detail": "Hold 10.000 Clefines in your inventory",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/E8AF7513A7BFFBE0B9DD2C5B360D9796D7859DD7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "gold",
+          "name": "Marcato",
+          "detail": "Hold 25.000 Clefines in your inventory",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/DA4E68F8EFC1FD52BD6F85E3CB930AE87EEF578F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Accompaniment",
+          "detail": "Complete a sidequest",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/FF2E75F09C56EAF8C9DDF33620B2F8816E25B7B0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-02-01T01:45:48Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "Variazioni",
+          "detail": "Complete 50% of all sidequests",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/809FF6C099AEBC9635CB0500F9E223EE1E739880.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "gold",
+          "name": "Improvvisato",
+          "detail": "Complete all sidequests",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/A83ACC1A3393364C50E58FA92A3A0E9766DC142D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Ensemble",
+          "detail": "Play with 2-4 players",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/46B0333DA631F317B317553D8DF82459D922E3E8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Da Capo",
+          "detail": "Revive a party member",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12985_00_00B1A9C598C8CBA0C3DBAEC24A659C4261A5F9F2A5/2A01F76ACFB433BACA5686834298D63F9D8019D4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

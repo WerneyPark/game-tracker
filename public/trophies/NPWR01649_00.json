@@ -1,0 +1,822 @@
+{
+  "generatedAt": "2026-12-16T03:26:12.201Z",
+  "npCommunicationId": "NPWR01649_00",
+  "npServiceName": "trophy",
+  "titleName": "FINAL FANTASY XIV: A Realm Reborn",
+  "platform": "PS3,PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/31CF7FED9BD3A2E7442553D01A54A4AA9883C993.PNG",
+  "definedTrophies": {
+    "bronze": 20,
+    "silver": 15,
+    "gold": 3,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 6,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "FINAL FANTASY XIV: A Realm Reborn",
+      "detail": "FINAL FANTASY XIV: A Realm Reborn",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/31CF7FED9BD3A2E7442553D01A54A4AA9883C993.PNG",
+      "definedTrophies": {
+        "bronze": 20,
+        "silver": 15,
+        "gold": 3,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 6,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "A Realm Restored",
+          "detail": "Obtain all available FINAL FANTASY XIV: A Realm Reborn trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/C511E7D25697CC466A3EB9435C3E949DB9C5CF9D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "To Crush Your Enemy",
+          "detail": "Defeat your first enemy.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/715AD4680F0B20E1560B965F58F224EDB7DE4EA1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-08-28T13:55:12Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "To Crush 10,000 Enemies",
+          "detail": "Defeat 10,000 enemies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/19F1EC99971D33987004A5C90FBD031CBC055D3B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Page One",
+          "detail": "Complete your first quest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/B9090D32D6EBA409FAE49FE21CBC14ECC222BAF1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-08-28T13:59:38Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 95.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "gold",
+          "name": "Warrior of Light",
+          "detail": "Complete the main scenario.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/03E622CE5A5CE7AC83D97BD7027072E9EBD60397.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "An Adventurer's Duty",
+          "detail": "Complete your first levequest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/C0426F820F798BE379F00607627467A008961F8A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-08-29T01:41:18Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 66.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "An Adventurer's Life",
+          "detail": "Complete 1,000 levequests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/47CCAFE4925FB2E5643F404BD63923058849011C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "For Glory",
+          "detail": "Complete your first guildhest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/EC72A72297E9B1806AFBBA8A8ECED0EA20B3F35D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-08-29T01:53:02Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "For the Realm",
+          "detail": "Complete 100 guildhests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/F2FF2B9E387DD65A8EF6E37C20641E5F1E6E332C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Meddler in Materia",
+          "detail": "Successfully affix materia to an item.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/F4A773373BF5F24DFE30CE072F67643608ADB525.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "Master of Materia",
+          "detail": "Successfully affix 100 materia.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/715516570BAD70F00D8F3EB0689D1473D5BB68DF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Dabbler in Carpentry",
+          "detail": "Synthesize an item as a carpenter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/AA2AC6202B6CE3BC99A8195418DA5BF878CA5401.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "One with Wood",
+          "detail": "Synthesize 1,000 items as a carpenter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/C4DF345189E1D46AE310F37F7DA3346A936CF4BB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Dabbler in Smithing",
+          "detail": "Synthesize an item as a blacksmith.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/73C4C103A344CA6E3BFC96451EBFCC32DF41ADB4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "One with Steel",
+          "detail": "Synthesize 1,000 items as a blacksmith.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/33A171CC6A2EA64B7B56DB4EBF2E5B25FC86C0F3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Dabbler in Armorcraft",
+          "detail": "Synthesize an item as an armorer.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/D66CCCE2FCD20F05679FA06EF7470F3C8F447407.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "One with Mail",
+          "detail": "Synthesize 1,000 items as an armorer.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/D4B07C8847E835B601021543F18087E745630674.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Dabbler in Goldsmithing",
+          "detail": "Synthesize an item as a goldsmith.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/393BF67100A5425E4F8386B3BA0361CF552FB876.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "silver",
+          "name": "One with Gold",
+          "detail": "Synthesize 1,000 items as a goldsmith.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/93CDED32880507FA389B633F24E32DF1E5541BAC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Dabbler in Tanning",
+          "detail": "Synthesize an item as a leatherworker.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/7035018CA80CB2267F8036B8155C764A70CE02A4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "One with Leather",
+          "detail": "Synthesize 1,000 items as a leatherworker.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/9122EB86C480922EAD0767E31349357B996E0B4B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Dabbler in Clothcraft",
+          "detail": "Synthesize an item as a weaver.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/9ED3BA606464030275F4ED3D15577460B654E33F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "One with Wool",
+          "detail": "Synthesize 1,000 items as a weaver.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/DCF788C7C7B50F65C229CB06766B31C297983774.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Dabbler in Alchemy",
+          "detail": "Synthesize an item as an alchemist.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/D36880B49A6D129EC48D68D05DDCC4E24B2DF9A7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "One with Ether",
+          "detail": "Synthesize 1,000 items as an alchemist.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/773A05AAF9B48814D0BE6D0DBFD11955110281E5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Dabbler in Cooking",
+          "detail": "Synthesize an item as a culinarian.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/A62F1160DF19C456D1D16FC6DFF6741877966360.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "silver",
+          "name": "One with Food",
+          "detail": "Synthesize 1,000 items as a culinarian.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/956DE866DA0DB15BA7E8F972F012E4C0F8D11B72.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Swing of the Axe",
+          "detail": "Mine a mineral deposit.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/B6AC321C5B6A0C1C9EE5D49F91D59023C97C1C96.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "Veteran Miner",
+          "detail": "Mine 1,000 mineral deposits.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/0FCE942F99DF6AD957DF7CF3ED4F74D655BB3810.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Swing of the Hatchet",
+          "detail": "Log at a mature tree.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/6FD6CECDB90C162B996D4C16794457E836BFD38E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "Veteran Logger",
+          "detail": "Log at 1,000 mature trees.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/2685861125B06DE15382CB5A9222EC436F3541A4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Swing of the Rod",
+          "detail": "Fish with your own rod and bait.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/4FEC8B8997D4494F8AE3A44377CC23731386737F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "silver",
+          "name": "Veteran Fisher",
+          "detail": "Fish 1,000 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/38741C963A372093805F4DA0870DB6F6E8577DE5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "In and Out",
+          "detail": "Clear your first instanced raid.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/9CD0054B469D8BEA6B88A0941C7EA28700D71ECA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-08-29T22:28:59Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "gold",
+          "name": "Repeat Offender",
+          "detail": "Clear 100 instanced raids.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/86F59A8B6C2FF473BB8E1857CB8FE0D7DD2EA8DE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Seeker of Truth",
+          "detail": "Clear the Binding Coil.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/3934697EB56CD2E133AB2EDCFFF6BEDC99A9A994.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Slay Thy Neighbor",
+          "detail": "Participate in PvP.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/206FFA5C7DF6E20D5A90E026AC4CA67716EEBB53.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Destiny's Child",
+          "detail": "Join a FATE.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/91D9A90E6D5915A5DD622338870441129FCACE9C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-08-28T14:12:04Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 83.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "gold",
+          "name": "Destiny's ",
+          "detail": "Complete 1,000 FATEs.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01649_00_0029302F962C0A4D96FF3E56FEF7AB9FDD9B3B17A4/4C7971F75EDCF29BCAA3887346A37915701E9CE3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

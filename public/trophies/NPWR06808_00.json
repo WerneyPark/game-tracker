@@ -1,0 +1,742 @@
+{
+  "generatedAt": "2026-12-16T03:26:25.335Z",
+  "npCommunicationId": "NPWR06808_00",
+  "npServiceName": "trophy",
+  "titleName": "Peggle 2",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/CAD91873B380B51F5018F742321EE9615C097103.PNG",
+  "definedTrophies": {
+    "bronze": 6,
+    "silver": 22,
+    "gold": 4,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 3,
+    "silver": 1,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Peggle 2",
+      "detail": "Trophy Pack",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/CAD91873B380B51F5018F742321EE9615C097103.PNG",
+      "definedTrophies": {
+        "bronze": 6,
+        "silver": 18,
+        "gold": 4,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 3,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Platinum Trophy",
+          "detail": "You've unlocked all of the trophies!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/DC96FBFD869A2CAE384EFC9A77D7E9348EEDDE90.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "silver",
+          "name": "Toured the Campus",
+          "detail": "Completed every level in the Peggle Institute",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/4EA0A96A9E13B277C1B0C6D469255F6EE34AC40E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-06-16T14:42:34Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 72
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Institutionalized",
+          "detail": "Completed every trial in the Peggle Institute",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/D46346BDCB8BB8B3EF1167DE2F20666E4AEE0200.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "Trolled",
+          "detail": "Completed every level in Mountain Highs",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/AF97A864C7929F8788F3011BB44737190D72193D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 58.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "Higher Ground",
+          "detail": "Completed every trial in Mountain Highs",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/16DF7517CB961B2C43C4A277E4A154BDA8B58370.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Found Frozen Friends",
+          "detail": "Completed every level in Winter Blunderland",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/29EBA3485F40A5DB8942FE7753C221042FC80572.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 50
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "SSSSlide",
+          "detail": "Completed every trial in Winter Blunderland",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/8666CF907C6E9FAB83181A01B190B8B03D04E195.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "Found So Many Contraptions",
+          "detail": "Completed every level in Gnorman's Gneighborhood",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/2E62C41402183ABB8387FEEF0716A035D928EA5F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "Grounded",
+          "detail": "Completed every trial in Gnorman's Gneighborhood",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/8C020EE16DD579F138A539BEEE0D706A0F41E819.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "Not Too Scary",
+          "detail": "Completed every level in Gravely Grove",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/078432D3C62310783DA5B8E17E72DD53707EC115.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "Trials and Some Tribulations",
+          "detail": "Completed every trial in the Gravely Grove",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/236D3AD7EC397DEADE2F4C890DCDA24F86E0D7DD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "gold",
+          "name": "Peggle Master",
+          "detail": "Completed every Celestial Realm level",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/6B954657C1AD8AA9ABE02915F8C6730A9E25D427.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "gold",
+          "name": "Cryptic Cryptid",
+          "detail": "Completed every Celestial Realm trial",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/C739DAA17BE27F15D1AB34CC9A5D954C66A2F86B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Opt-in",
+          "detail": "Completed 30 Optional Objectives",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/39F3185F0671920CCC89C6A6FDDBE01FAE62517C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Objection!",
+          "detail": "Completed 60 Optional Objectives",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/D3B127C3FCEB79A3A4F1D273F448E5939F9D3E40.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "Half-Way Yay!",
+          "detail": "Completed 90 Optional Objectives",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/D3A33F00B511455255674551469EB182E1B3C710.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "Extreme Objectification",
+          "detail": "Completed 120 Optional Objectives",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/E5CF6B45D08A3FE76D45335449B8899D9F64CB31.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "gold",
+          "name": "Ultra Extreme Objectification",
+          "detail": "Completed 150 Optional Objectives",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/6F394F35A62566BB24AB6253F57397EE35565B1F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "gold",
+          "name": "All the Cheevos!",
+          "detail": "Completed 180 Optional Objectives",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/17E02577FDA7FE1F05C5442AE90B0F166ADA4DBB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "Baller",
+          "detail": "Won a level with at least 12 balls left (Except Trials and Multiplayer)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/7C1584D9020CB023117D7ACAF34644DA7D654525.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Superior Shot",
+          "detail": "Earned 3 free balls on one shot (Except Trials and Multiplayer)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/EEAE23BBA77DDC306C45C79B6229A5922C15D7C8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 61.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Stylin'",
+          "detail": "Got 75,000 styleshot points in a shot (Except Trials and Multiplayer)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/24C1F721D4EF2502265B920C6B5CD016063E6BE4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-06-16T14:14:56Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 78.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "Coolest Clear",
+          "detail": "Won a level with the cool clear style shot (Except Trials and Multiplayer)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/84836B35F6B8E1283856FD32601F54594A6882D3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "Every Day I'm Pegglin'",
+          "detail": "Hit 10000 blue pegs",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/65CA6E589E5D59AEC1BD23E3162C6F5692E528AF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "Orange Crusher",
+          "detail": "Hit 5000 orange pegs",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/B686B242A7C7C27D7DFF2816ECE8DF8E7B7C2560.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "I'd Hit That",
+          "detail": "Hit 300 green pegs",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/6C46ADF443693E948801A7B4CF699ACAE3CDB527.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Ace'd!",
+          "detail": "Beat your first ace score",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/EC5D2B3EE2135D53833B0D7A6136CF8640B3AE19.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-06-16T14:17:03Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 76.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "silver",
+          "name": "Ultra Extreme Fever",
+          "detail": "Cleared all pegs in a level (Singleplayer Only)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/0FC2B7F2A944105DFE1951CFB88DBFC80E06056E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "I Got a Fever",
+          "detail": "Cleared all orange pegs in a level (Singleplayer Only)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/4963A119B19C252389FA46DD6CC30804F3444DBB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-06-16T14:14:02Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Windy the Fairy Master Pack\n",
+      "detail": "Windy the Fairy Master Pack\n",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/E1CDE0AE4D0E116EC3A84202116EAB17550C2411.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 2,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "Fairily Complete",
+          "detail": "Completed all Hallelujah Hollow levels",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/1FC34E1A903BA010D16F9557CF07295BC8955DB8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "Viva the Violet",
+          "detail": "Complete all Hallelujah Hollow trials",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/D9C380F1C8FD739B9626F966238043E9413A6927.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "Jimmy Lightning Master Pack\n",
+      "detail": "Jimmy Lightning Master Pack",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/6D7F1892D362A2A292C27A210BE42566CF646AAE.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 2,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 31,
+          "type": "silver",
+          "name": "Multiballular Madness!",
+          "detail": "Complete all Jimmy's Jammin' Jaunt levels",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/C8DC648991E5AC6B3EE44C8DA90292F68BD079E3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "silver",
+          "name": "Jump That Shark!",
+          "detail": "Complete all Jimmy's Jammin' Jaunt trials",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06808_00_004F9C3CDAA565DFE8D0ABAE650F20B6E579C84420/37EEA2B4F25AE41AF6C7D41E9013EC3402295CCA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

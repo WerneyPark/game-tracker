@@ -1,0 +1,762 @@
+{
+  "generatedAt": "2026-12-16T03:25:53.609Z",
+  "npCommunicationId": "NPWR09297_00",
+  "npServiceName": "trophy",
+  "titleName": "Don't Starve Together",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/051023496C9C5FBFFFDDD2C67C7AE192DD3516FA.PNG",
+  "definedTrophies": {
+    "bronze": 20,
+    "silver": 10,
+    "gold": 5,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 3,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Don't Starve Together",
+      "detail": "Don't Starve Together",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/051023496C9C5FBFFFDDD2C67C7AE192DD3516FA.PNG",
+      "definedTrophies": {
+        "bronze": 20,
+        "silver": 10,
+        "gold": 5,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Defier of Odds",
+          "detail": "You filled your trophy case to brimming.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/27EEB147C4F2F6E0FE3B3D6AADEB9246B5A77B5A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Not Dead Yet",
+          "detail": "Survived 20 consecutive days.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/7BB9C31731B9FD30E7C19B3D0144A9F818BE3A24.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Stayin' Alive",
+          "detail": "Survived 35 consecutive days.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/F98BF4DC9D49C24563765644F260A3FADE6DB4EC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "I Will Survive",
+          "detail": "Survived 55 consecutive days.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/1D1FF44B4F488A353A119CB87CA2ED6582B0256D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "gold",
+          "name": "I'm a Survivor",
+          "detail": "Survived 70 consecutive days.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/9F503A228E28EFE18D2E1AE2F6BDD8D85E627CF0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Bachelor of Science",
+          "detail": "Built a Science Machine.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/02D2FB84C50CDB2328091942FEFDE7CC6A1C4C2E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-11-14T02:56:05Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 54.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Master of Science",
+          "detail": "Built an Alchemy Engine.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/09BD0F847923AD7CCA643066E6762B19507B96B6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Doctor of Science",
+          "detail": "Built a Shadow Manipulator.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/263321A2EE7E9BBA63F63CA0E02AA2949A3ECF34.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Honorary Doctor of Science",
+          "detail": "Built a Prestihatinator.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/D9844B7C22A84AB6AE3B025E5564D3FDA2A2A144.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Worming My Way In",
+          "detail": "Willingly jumped down a gross hole.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/659DF10389EAA998994D3A9CBD027A7B3026F1D0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-11-14T02:11:47Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 62.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Make it Rain",
+          "detail": "Struck a deal with a large porky monarch.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/A14960DFD629265B7BE016C4812959DC23070FFC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "What a Lovely Day",
+          "detail": "Grew a pretty flower. Aw.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/72DCBA66FA93532D0CB1A053338292937992DCC6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Busy Bee",
+          "detail": "Harvested some sweet, sweet honey from an overflowing beebox.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/99E9D86714DFDF41F13EDA68B9CE80A8F804E808.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Quick and Thimble",
+          "detail": "Demonstrated your formidable sewing skills.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/30E3271E0554667CFA444727EA43759488178186.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Pig Pen",
+          "detail": "Had six simultaneous pigman followers. What a party!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/7BCA449DA4B711E92B2484A2B194A7061B040888.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Tough Crowd",
+          "detail": "Had four simultaneous rock lobster followers. Snappy!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/336803D303B6F327EB1017BF4E7909C3D0BADA37.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "Not Your Momma",
+          "detail": "Witnessed the miracle of Tallbird motherhood.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/92561732BF37102462CBEC8E2E526276BAA12264.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Tree Whisperer",
+          "detail": "Soothed an enraged tree.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/1CE7D2EDD033D313CA5875B6B310D6C621BF9D11.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Open Sesame",
+          "detail": "Found a hole in the ground. Wow!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/19A80F8319CA65A0A1B9552117E08C25AF3C26E8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-11-14T02:37:42Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 54.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Quakin' in My Boots",
+          "detail": "You felt the earth move under your feet and the sky tumblin' down.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/21E5A7277CCD0EC31260DA097E457CA7B0803E7F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Tentacle Express",
+          "detail": "Travelled in the exact opposite of style.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/2A9BBBF15C4BD82718160C3D3FD71F6E689A78EE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Turtling",
+          "detail": "Wore Snurtle Shell Armor and a Shelmet at the same time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/E95370942AC90F5CCD5EDBDAAA2F267022C48F83.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "We All Die Alone... Together!",
+          "detail": "Visited a public world.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/1893FB5A076D64B4A48DE81C3C32678834F6CC58.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "If You Build It They Will Come",
+          "detail": "Hosted a public world for 40 consecutive days.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/825C748BFCE130E36AE655224A22764872197D9A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "A Giving Heart",
+          "detail": "Brought a friend back from the dead.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/A2542FDA5158EAB014FCFEE2652E51EB5B297FA3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "These Kids are our Future",
+          "detail": "Give resources to a new player after establishing yourself for 20 days.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/474B8B21E9B11A9D9287FDB37FDC781382617B2C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Express Yourself",
+          "detail": "Showed everyone your true feelings with an emote.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/BC9E6306B0054E0C94263099E3950E3B0782E330.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Sunday Best",
+          "detail": "Donned a fashionable character skin.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/1DCE92DB9362982B714138D826F19613CA523806.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Shifty, but Thrifty",
+          "detail": "Crafted a new clothing item with the help of a mysterious Innkeeper.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/399E533068967E7C29F45BDED625311ECDE5D099.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "Death Perception",
+          "detail": "Defeated a Deerclops.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/D152FA8E991727BE8B0F2121FFCE740E56B2369D.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "Insecticide Regicide",
+          "detail": "Defeated a Spider Queen.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/6A2AC38090152E3A455349F4144FF80E282EBF41.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "silver",
+          "name": "Ancient History",
+          "detail": "Defeated an Ancient Guardian.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/CDB91AA918EF18BA6792261F776C0B24C562CE84.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "gold",
+          "name": "Gone South",
+          "detail": "Defeated a Moose. Or a Goose. Or both?",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/53361A9D09ECC1E72D41DAE967D3D903316E78A0.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "gold",
+          "name": "BEARserker!",
+          "detail": "Defeated a Bearger.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/B41ED62E40ECD12DCAF5DD7281F22C2F6E02BCB7.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "gold",
+          "name": "No Fly Zone",
+          "detail": "Defeated a Dragonfly.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/2CF69B1F3342A28FAF532C5E8FF87C879CE0D0AF.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "gold",
+          "name": "Beast of the Bottomless Stomach",
+          "detail": "Domesticated a wild beefalo.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09297_00_0005062ED466DF8F253F030F8720EA74A57252F6D4/5219471CF703AF0B13354AF9B8EB57CBE5D6A555.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

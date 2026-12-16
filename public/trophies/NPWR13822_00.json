@@ -1,0 +1,2062 @@
+{
+  "generatedAt": "2026-12-16T03:25:46.849Z",
+  "npCommunicationId": "NPWR13822_00",
+  "npServiceName": "trophy",
+  "titleName": "Assassin's Creed® Odyssey",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/DEE0D4E5A10A52EA06309E73E38FDA92B759C1DC.PNG",
+  "definedTrophies": {
+    "bronze": 75,
+    "silver": 15,
+    "gold": 3,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 75,
+    "silver": 15,
+    "gold": 3,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Assassin's Creed® Odyssey",
+      "detail": "Trophy set for Assassin's Creed® Odyssey",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/DEE0D4E5A10A52EA06309E73E38FDA92B759C1DC.PNG",
+      "definedTrophies": {
+        "bronze": 38,
+        "silver": 10,
+        "gold": 2,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 38,
+        "silver": 10,
+        "gold": 2,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Epic Cycle",
+          "detail": "Earn every trophy.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/B5B878FE7C5CBEE4A4139DD84633B106B105EF85.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-10T07:34:23Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "This is Sparta!",
+          "detail": "Complete the Battle of 300.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/4A3C36EBE6C1854AA323054BCFAD74DC35A1E8AA.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-07-31T02:17:28Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 93.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "An Odyssey in the Making",
+          "detail": "Complete Episode 1.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/01201C79A470ABD1098F2B97659CD4D09B0D6A2D.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-08-01T05:18:32Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 66.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Past Mistakes",
+          "detail": "Complete Episode 2.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/BAC48203F70EF9703D7CA688CE740FE08EA6E8DE.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-08-01T21:51:47Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 60.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Evil Unearthed",
+          "detail": "Complete Episode 3.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/CBC2F28F0E8492C6F2B098230FAD6384BE4E4797.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-08-02T05:13:46Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "The Bright Minds",
+          "detail": "Complete Episode 4.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/327C624CD277EEE3D1857FF9888D8558BECC93C5.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-08-03T16:24:34Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "From the Ashes",
+          "detail": "Complete Episode 5.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/048D6C1E88ABB1F1ADD19518D601BF9AE32E98B8.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-08-09T06:15:43Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Democracy Falls",
+          "detail": "Complete Episode 6.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/ABE1BB368849685EF3E420B70346081B91AD23FD.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-08-09T07:10:45Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Legend in the Making",
+          "detail": "Complete Episode 7.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/C37310EEA0FF80F0BCE90A36965A1D8C826A60E4.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-10T04:51:38Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "Taking Back Athens",
+          "detail": "Complete Episode 8.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/DA784EAF85B12BFEBEF3ADB376DE016310B75B55.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-10T06:22:01Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "gold",
+          "name": "Odyssey's End",
+          "detail": "Complete Episode 9 + Epilogue.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/5F71E90B1C46998E52792CEEE08D54E59BFA9576.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-10T07:12:07Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Child of Poseidon",
+          "detail": "Complete all underwater location objectives.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/8E6FEF81862096398743630491F7A9F5FEB37349.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-09T06:11:48Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Make It Your Own",
+          "detail": "Engrave your first item.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/6B1BA4B4052E3F63840648E927029E713DE5C99E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-08-09T21:57:15Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 57.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "You Work for Me Now",
+          "detail": "Recruit and assign a Legendary NPC for your ship.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/F1B5B26E376D6EDE5AFA0DE01B83D549F2C80072.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-05T18:07:07Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 52.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Shiny!",
+          "detail": "Acquire and equip your first Legendary item.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/B2EE087DAE4A77345EB9101CDD397B829A5DD00B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-08-01T21:53:48Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 73.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "I am Legend",
+          "detail": "Equip 1 Legendary melee weapon and 5 Legendary armor pieces.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/E4CF402924FF2E4F0F5C2B295B57D70E09D98ED2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-10T07:34:23Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 58.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "Are You Not Entertained?",
+          "detail": "Become Champion of the Arena.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/67C58BF98468DDA3127FE27F3BAF23CE662CBDC8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-06T19:33:24Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Demigod",
+          "detail": "Reach Level 50.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/54B1FE2AAC070ED6F42DB1E63C20312DECDC54CF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-06T19:10:06Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Godly Power",
+          "detail": "Acquire a Tier 3 active Ability.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/4147D4521479C7A6BBDC353411DC579C18BB170C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-08T07:49:30Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "Legacy Restored",
+          "detail": "Upgrade your Spear to Tier 6.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/3CFFCB3DF3BC9480CF14B676ACBB0B37241F331A.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-10T06:24:54Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Top of the Food Chain",
+          "detail": "Become the first Mercenary.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/5D474BB6100BE3632A23EA807B8AC107FFA31CD3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-06T19:24:55Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "The Cult Unmasked",
+          "detail": "Defeat all the Cultists of Kosmos.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/227DE62BA3AA54F420A6925774839E49737BF97C.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-10T06:39:18Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Stink Eye",
+          "detail": "Recover the Cyclops's eye from a goat on Kephallonia.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/1AA3EE57652980FC9C5C698685E50201BC461684.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-05T06:03:11Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Hermes's Homie",
+          "detail": "Unveil all sub-regions of Greece.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/C1C30480855A9ADD10A024040666450C90110135.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-09T06:00:12Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "In Perseus's Image",
+          "detail": "Defeat Medusa.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/4BE1E3B8B66330ADFB861413F7936E7ABC0A4313.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-09-07T02:40:29Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "A-maze-ing Victory!",
+          "detail": "Defeat the Minotaur.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/6F01895141A0E90EDC934FA4347990F53867D886.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-08-27T22:37:10Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Eye on the Prize",
+          "detail": "Defeat the Cyclops.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/ADAF764C73A5E654D3E489088F56445C70C57F16.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-09-05T04:15:54Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Riddle Me This",
+          "detail": "Outwit the Sphinx.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/969F6ACD830E9FDF163F252E55E8F85BB140942D.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-09-14T02:58:52Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "Lord of the Seas",
+          "detail": "Upgrade the Adrestia to Legendary Status.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/C3B86CD1DEF52EF2C0DE76250A1A1952B4BCD003.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-09T01:30:13Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "The Argonauts",
+          "detail": "Fully crew the Adrestia with Legendary Lieutenants.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/62B0ABE8584FB4212560B2A0D454ACC33CE361D4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-07T04:40:55Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Master of the Hunt",
+          "detail": "Complete the Daughters of Artemis questline.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/220141095CF418556304E7A0BD938C0887B6C029.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-09-07T03:38:20Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Everybody Benefits",
+          "detail": "Complete Markos's questline.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/F0F2BC1F92FC4A81FEA8796D463A462987A1BF00.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-09T20:39:07Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Trust Me, I'm a Doctor",
+          "detail": "Complete the Hippokrates questline.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/070E2D5A6701F74D5CC1551397B2A0C8B1EBA514.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-09T20:06:37Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "A Pirate's Life for Me",
+          "detail": "Complete Xenia's questline.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/FE25C46D956407DC0E83A71C743BCB36CC8F02D6.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-10T04:13:01Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "silver",
+          "name": "Going For Gold",
+          "detail": "Complete the Olympic questline.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/E6F6E49BD766F9C771D74DD322B77EBC8581395B.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-10T04:21:21Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Scourge of the Aegean",
+          "detail": "Sink your first Epic Ship.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/6160F263B9A256A4E2376D56B83ACB92FFFC70C9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-08-03T01:16:58Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 50.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Blood Sport",
+          "detail": "Defeat a Mercenary in the Arena.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/50559F9B1E342FAA32810F4CFEBFC6C68A778266.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-08-17T11:21:11Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Harder, Better, Faster, Stronger",
+          "detail": "Upgrade the Adrestia for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/1D3191BABD1D9FC5A660304C93EADF4457EDD748.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-08-01T23:04:04Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 58.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Fashion's Creed",
+          "detail": "Equip a Legendary Armor set.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/094C961EBFDE70B6EA61664C410FE0E452E0B3AB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-10T07:34:23Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Aphrodite's Embrace",
+          "detail": "Spend the night with another character.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/BD769915762280E5519F832DF23301B98B05C548.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-08-01T21:31:05Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "silver",
+          "name": "One Head Down…",
+          "detail": "Defeat a full cluster of Cultists of Kosmos.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/B8C6BED0214EEE4000376012C738DADFA0662CC6.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-09-06T04:35:33Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Birthright",
+          "detail": "Discover Atlantis and speak with Pythagoras.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/8DEB1DE5492784C21F544818B6D279BF2CF4CC1C.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-09-14T01:55:41Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Ramming Speed",
+          "detail": "Cleave a ship in half.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/3429C9BA646BE2BF231D3BC7D5603A45A579E381.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-05T03:55:03Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 59.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "I Have the Power",
+          "detail": "Perform an Overpower Attack with every weapon type.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/45A9F79AC30CD9B790E30570BACB0F1C16125EDE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-09T20:42:47Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "War Master",
+          "detail": "Kill the Leader of any Region with Low Resources, other than Megaris.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/06C1AED493CD76683B18FD0F2383C36151C9E800.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-08-05T02:10:07Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Misthios in Training",
+          "detail": "Complete 20 Bounties, War Contracts, or Naval Quests from Message Boards.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/8A0CF302425CCC7916092D3182F0A42B7FB5A23E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-04T23:25:35Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "gold",
+          "name": "Island Hopper",
+          "detail": "Complete 20 Quests on Pephka, Obsidian and Abantis islands.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/8796C6659E378C4BA7B5C297301BE2B88559F8B6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-08T01:33:49Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Infamous",
+          "detail": "Raise your Bounty to the maximum level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/2C779BD822F234D3ECAEEE4A5AF3668C4DDCA63C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-18T01:54:13Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "Hero for Hire",
+          "detail": "Win your first on land conquest battle in any region (excluding Megaris in Hero's Journey).",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/E304EBBE36E9A6BC28D96AE9F43B9643F3C24E7A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-05T00:22:12Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "Wrath of the Amazons",
+          "detail": "Cleave a ship while having an all-women crew.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/410A5ADBEEFF9B384750312611BDB8886E3776F0.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-09-05T03:54:46Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "The Midas Touch",
+          "detail": "Engrave a Legendary Item with a Legendary Effect.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/FE691ABA24A51463DE78CFE283FBB7BBCAD26830.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-05T19:09:31Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Assassin's Creed® Odyssey: Additional Feats",
+      "detail": "Trophy set for additional feats in Assassin's Creed® Odyssey",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/DE90C64D5C594FDC867E358F19BB0876A3FC6277.PNG",
+      "definedTrophies": {
+        "bronze": 13,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 13,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "The Show Must Go On",
+          "detail": "Complete The Show Must Go On.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/46E0C65854C76F5B97A74FCE5A2DE49171D076A4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-11T03:39:57Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "Lightning Rod",
+          "detail": "Defeat Steropes the Lightning Bringer.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/B38289F08889C6DF4A25B4F63CEA894400740C79.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-05T20:08:35Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "Divine Intervention",
+          "detail": "Complete Divine Intervention.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/E43D794846311481753F80675956A8790D570483.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-10T02:29:49Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "bronze",
+          "name": "Volcanic Sunscreen",
+          "detail": "Defeat Arges the Bright One",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/1B70541A23B996296CFB005F89ED28DDA4535716.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-07T22:05:10Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "The Image of Faith",
+          "detail": "Complete The Image of Faith.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/F2FD39AB21FF1889CD99279FAA38C55032B19992.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-11T02:02:59Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "The Daughters of Lalaia",
+          "detail": "Complete The Daughters of Lalaia.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/2657A409074EC63207D110A4A1D8DC80AA6E35FF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-08T03:10:50Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "bronze",
+          "name": "A Poet's Legacy",
+          "detail": "Complete A Poet's Legacy.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/1358EB4996533D8D05A5B3BF27BFD983EC1F98A2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-08T21:35:39Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "bronze",
+          "name": "A Brother's Seduction",
+          "detail": "Complete A Brother's Seduction",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/A6D95501AB05D28D9E7248735D3267335E2B7501.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-09T00:30:57Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 59,
+          "type": "bronze",
+          "name": "A Friend Worth Dying For",
+          "detail": "Complete A Friend Worth Dying For",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/9F539938602DD077A26FEF76759BB11D5EA667A6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-08-16T03:03:01Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "bronze",
+          "name": "The Heir of Memories",
+          "detail": "Complete The Heir of Memories",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/3F792C6F08A96D5DEF4C87EDFEA467F8228E8B55.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-10-24T20:11:51Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 61,
+          "type": "bronze",
+          "name": "One Really, Really Bad Day",
+          "detail": "Complete One Really, Really Bad Day",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/74DB0F05F04FD8C6AA62AF00B4ED2BC37CBCE795.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-08T20:44:35Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "bronze",
+          "name": "Every Story Has an Ending",
+          "detail": "Complete Every Story Has an Ending",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/1D2256EACBA215F474157CBEB528BF51406471B6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-10T07:33:41Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 63,
+          "type": "bronze",
+          "name": "Old Flames Burn Brighter",
+          "detail": "Complete Old Flames Burn Brighter",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/E4CA28B6E59A65FD87846074E01E7638E0C89CFE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-10T03:38:16Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "Legacy of the First Blade: Episode 1",
+      "detail": "Trophy set for Assassin's Creed® Odyssey: Legacy of the First Blade.",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/18D874A2452A919404A1BF61A8AB4CBD92B1BCDD.PNG",
+      "definedTrophies": {
+        "bronze": 4,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 4,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 64,
+          "type": "bronze",
+          "name": "Lone Lion",
+          "detail": "Kill the Makedonian lion.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/53D0C1BBA0552F8192964F4F494BF47E4E7FB2A9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-16T13:50:20Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 65,
+          "type": "bronze",
+          "name": "Without a Trace",
+          "detail": "Kill 10 enemies using the Death Veil ability.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/DA590CDF54851CFE4748E52EAAAE9D333A304728.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-08-03T14:54:57Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 66,
+          "type": "bronze",
+          "name": "The Start of a Legacy",
+          "detail": "Discover the truth about Darius's past.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/9A1EEED5246BE9D0A870AF465D11399F57FEDD02.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-09-16T02:34:04Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 67,
+          "type": "bronze",
+          "name": "Breaking the Limit",
+          "detail": "Land a Rush Assassinate that chains 4 times with the Pride of the Lion.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/BA84866AEB6FDE22BBE4D4A07B94040D31149D9D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-16T13:56:03Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 68,
+          "type": "silver",
+          "name": "Predator and Prey",
+          "detail": "Kill all of the Ancients in the Order of the Hunters in Makedonia.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/C531BE87DCC2A4BBDABE380475262942B8F12063.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-16T02:29:05Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "name": "Legacy of the First Blade: Episode 2",
+      "detail": "Trophy set for Assassin's Creed® Odyssey: Legacy of the First Blade.",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/C0C5048D009EBD9685054898655C4C971C7EFEE5.PNG",
+      "definedTrophies": {
+        "bronze": 4,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 4,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 69,
+          "type": "bronze",
+          "name": "Rain of Arrows",
+          "detail": "Kill 10 enemies using the Rapid Fire ability.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/6E3EF7647417C9D26259DCFA46C0B559277B0F32.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-19T23:31:17Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 70,
+          "type": "bronze",
+          "name": "Fire on Water",
+          "detail": "Set 10 enemy ships on fire.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/2F0C27B1CE741CB56344AA5C6C628E91E22AED52.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-19T03:11:09Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 71,
+          "type": "bronze",
+          "name": "Parry to Carry",
+          "detail": "Heal by parrying 10 times with the Judgment of the Lion.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/0864A3BD091BBFA9C3695CECAD406C2E4FDDC96E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-19T23:22:38Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 72,
+          "type": "bronze",
+          "name": "Blood of Leonidas",
+          "detail": "Continue the bloodline.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/F6423805202FA4D4BF2FE5B176BF149F80A726A7.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-09-19T23:53:32Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 73,
+          "type": "silver",
+          "name": "Stormculler",
+          "detail": "Kill all of the Ancients in the Order of the Storm in Achaia.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/B8A66C0B07B0C08E80FDBB69412E9B5A507784B0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-19T23:16:42Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "name": "Legacy of the First Blade: Episode 3",
+      "detail": "Trophy set for Assassin's Creed® Odyssey: Legacy of the First Blade.",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/B025F897BAEC6ABDD3DE9CD5CE2BE79C2BA1A98F.PNG",
+      "definedTrophies": {
+        "bronze": 4,
+        "silver": 0,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 4,
+        "silver": 0,
+        "gold": 1,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 74,
+          "type": "bronze",
+          "name": "Seeing Red",
+          "detail": "Kill 10 enemies using the Fury of the Bloodline Ability.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/BD0CDF285A5A7CF217DA1C3D442606A5B43537FA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-24T02:16:11Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 75,
+          "type": "bronze",
+          "name": "Bittersweet Beginnings",
+          "detail": "Secure your bloodline",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/402947A4E5AC79861BF95AA7F435C22AF79863CF.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-09-25T02:17:48Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 76,
+          "type": "bronze",
+          "name": "Surgical Sniper",
+          "detail": "Heal by getting 10 headshot kills while you have the Golden Harbinger equipped.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/4E2E42EBB3140D0AE27BADBFAAD548DF13060F75.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-24T03:37:21Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 77,
+          "type": "bronze",
+          "name": "Kingmaker",
+          "detail": "Acquire the Sword of Kings",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/6E77F9776FEFD068BA866B273ADDB5090A804BBC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-25T02:40:49Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 78,
+          "type": "gold",
+          "name": "For Love of Persia",
+          "detail": "Kill all the Ancients in the Order of Dominion in Messenia",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/03D598349111E4B2648886C6842DF2C87FC34138.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-09-24T04:09:06Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "005",
+      "name": "The Fate of Atlantis: Episode 1",
+      "detail": "Trophy set for Assassin’s Creed® Odyssey: The Fate of Atlantis",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/F1EA9FF6D9A0E20FB2978002531419852F7EFC0C.PNG",
+      "definedTrophies": {
+        "bronze": 4,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 4,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 79,
+          "type": "bronze",
+          "name": "No More Rulers",
+          "detail": "Kill all Overseers in Elysium.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/8757C3B159F3F66CFC1CF5D9F5E260D599AD3EE9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-11-08T15:22:21Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 80,
+          "type": "bronze",
+          "name": "In the Face of the Gods",
+          "detail": "Remember who you are.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/C49A0D09A2264C5FC535D4DE4DA4A0D5D8915942.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-11-29T23:52:42Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 81,
+          "type": "bronze",
+          "name": "Blasphemer",
+          "detail": "Destroy all of the Marble Maiden Tributes.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/51B6F9B6B4E82D605644A640F9608F66349843E5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-11-29T22:03:25Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 82,
+          "type": "bronze",
+          "name": "Gathering Strength",
+          "detail": "Collect all the Keeper's Insights in Episode 1.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/8A6648D74CCBEE9B7D7F29E667945A32CBCF930B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-11-29T22:21:38Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 83,
+          "type": "silver",
+          "name": "The Conqueror",
+          "detail": "Win the conquest of Elysium with freed humans from the 3 main regions.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/D0BD9908E2AA003566B808958CAC6BA89EF6EA87.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-11-30T10:21:35Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "006",
+      "name": "The Fate of Atlantis: Episode 2",
+      "detail": "Trophy set for Assassin’s Creed® Odyssey: The Fate of Atlantis",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/7D4320EEA95D299DFB6D4C98A788459798FB5CFD.PNG",
+      "definedTrophies": {
+        "bronze": 4,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 4,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 84,
+          "type": "bronze",
+          "name": "Bad Dog!",
+          "detail": "Defeat Cerberos.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/10035FF5364F5999A860B18DFEF3283C0FEA8E94.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-11-30T10:37:40Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 85,
+          "type": "bronze",
+          "name": "Guardian of the Underworld",
+          "detail": "Close all Tartaros Rifts.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/23D704149FEE143853534C5815048D3416DDD0C1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-03T05:45:50Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 86,
+          "type": "bronze",
+          "name": "The One",
+          "detail": "Defeat all of the Fallen.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/02591C161488E843E13AAC1E2A90FB33AA6105C0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-03T19:05:33Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 87,
+          "type": "bronze",
+          "name": "Gathering More Strength",
+          "detail": "Collect all the Keeper's Insights in Episode 2.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/DE25428FD3FE54A77878D2855CB89FFEE2C21D62.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-03T04:21:14Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 88,
+          "type": "silver",
+          "name": "A True Ruler",
+          "detail": "Dethrone the king.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/5011566AFB365E8382FDC8F6A1294758362674E9.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-03T19:29:35Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "007",
+      "name": "The Fate of Atlantis: Episode 3",
+      "detail": "Trophy set for Assassin’s Creed® Odyssey: The Fate of Atlantis",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/894A0F6F91C7833A5DBF872380B07585B4995BEA.PNG",
+      "definedTrophies": {
+        "bronze": 4,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 4,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 89,
+          "type": "bronze",
+          "name": "Your Own Medicine",
+          "detail": "Kill 10 Isu Soldiers with the Blessing of Kronos enhancement.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/97463FA3980E2FDA794D48DD9FDB6809BD3240BD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-04T19:53:41Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 90,
+          "type": "bronze",
+          "name": "Isu Bloodline",
+          "detail": "Completely fill the Knowledge Sequence.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/488921CE6A9C42CB88117369E707388E96386209.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-04T19:44:36Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 91,
+          "type": "bronze",
+          "name": "Hephaistos's Apprentice",
+          "detail": "Forge the 3 Legendary Weapons.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/AED08AA7E9C3D80074CD6B559DA9D6247CA9E0D6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-05T03:16:24Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 92,
+          "type": "bronze",
+          "name": "Gathering Full Strength",
+          "detail": "Collect all the Keeper's Insights in Episode 3.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/790F8E9643540D0417E31F1FA168AB96F176C9F5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-12-04T19:34:22Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 93,
+          "type": "silver",
+          "name": "1 Versus 100",
+          "detail": "Defeat the Hekatonchires.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13822_00_00E63FD8AB71E35431D284C875D26290C020A6ED1A/1E8259EA97CD22BC6F34B57B4B62D32DD3F35CD3.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-12-05T05:38:15Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

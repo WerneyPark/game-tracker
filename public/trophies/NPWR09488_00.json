@@ -1,0 +1,742 @@
+{
+  "generatedAt": "2026-12-16T03:27:14.382Z",
+  "npCommunicationId": "NPWR09488_00",
+  "npServiceName": "trophy",
+  "titleName": "Megadimension Neptunia VII",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/6763C4D1F9DA0E3100387E060D195846AD06A481.PNG",
+  "definedTrophies": {
+    "bronze": 17,
+    "silver": 13,
+    "gold": 4,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 12,
+    "silver": 5,
+    "gold": 2,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Megadimension Neptunia VII",
+      "detail": "Trophy Set for Megadimension Neptunia VII",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/6763C4D1F9DA0E3100387E060D195846AD06A481.PNG",
+      "definedTrophies": {
+        "bronze": 17,
+        "silver": 13,
+        "gold": 4,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 12,
+        "silver": 5,
+        "gold": 2,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Megadimension Master",
+          "detail": "Completed Neptunia VII!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/C96E61C93DD355AE5323135541913DE140764CC8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Neptune Activated",
+          "detail": "Started a New Game.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/27BBFA9C24579C15E94E94641B8CBDF2685D7EB1.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-01-01T14:03:17Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 95.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Zero Dimension Master",
+          "detail": "Cleared [Zero Dimension Neptunia Z: Twilight of the Desperate CPU].",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/E0BB56A6869716A7807A5502BC61979347789F6C.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-01-02T03:34:04Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "Hyper Dimension Master",
+          "detail": "Cleared [Hyper Dimension Neptunia G: The Golden Leaders, Reconstructors of Gamindustri].",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/60A3155101739F028D337E88B6E301BC05D92F80.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-01-12T02:12:27Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "Ascension Ending",
+          "detail": "Achieved Ascension Ending in [Heart Dimension Neptunia H: Into Legend].",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/F5667DB40028050FAB12FFFE7FD65552A5E392F7.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "gold",
+          "name": "Revival Ending",
+          "detail": "Achieved Revival Ending in [Heart Dimension Neptunia H: Into Legend].",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/530AF504060467E99752F8DE439760F405BB9884.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Slice Through!",
+          "detail": "Used Route Building for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/8A1A9FD27014F975E90BC920817C495194E441FD.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-01-01T20:49:39Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Investor",
+          "detail": "Invested for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/BF61C0ADC34EF2C16553D9B3F89C542C3A900C98.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-01-02T03:59:51Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "Owner",
+          "detail": "Invested in either Commerce, Industry, or Public Relations to max level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/7B418417C897C9B0451A70430B951F8CF9DBBDE5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-02-04T02:44:48Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "gold",
+          "name": "Mayor",
+          "detail": "Invested in Commerce, Industry, and Public Relations to max level for all cities.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/85EEE3ADF01BD923E44BB1D24EBECFD99B79F2EC.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-02-04T03:20:37Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Trader",
+          "detail": "Connected two cities and traded between them.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/1136AC472F0108464535131B5CBFD9FA37ABA52A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-01-11T19:54:37Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Lovey-Dovey",
+          "detail": "Maxed a Lily Rank.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/4ACA3EF42E9AED4577B6024CA5D4EB0AA57B01BB.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-02-04T00:55:37Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Harem",
+          "detail": "Maxed all Lily Ranks for a single person.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/87AC0EE349F871DB77315C1ED6F894BD0686E1DA.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Godly Game Creator",
+          "detail": "Produced 10 \"Godly Games\" within Disc Dev.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/7CC346AC40C8A140F4675A0BA3FC12079A63FFB3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Sucky Game Creator",
+          "detail": "Produced 10 \"Sucky Games\" within Disc Dev.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/F79155BA97C764334CC31034BAC83405B969D7E2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Got Rare Item!",
+          "detail": "Acquired a rare item for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/19D9C80C20CF6CF0D18519AB0856EFB6C6972CF0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-01-01T16:06:53Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Got Super Rare Item!",
+          "detail": "Acquired a super rare item for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/4F091DD45AF18BDCE95240949FECEF07579636C2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-01-11T18:03:10Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "Figure Collector",
+          "detail": "Collected all figurines from Chocolate Eggs.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/64ACEAB630C5E9230A53C941F5B4D0E810A3BF77.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "gold",
+          "name": "Card Master",
+          "detail": "Collected all cards from CPU Chips.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/97217FC8E722B2FE6A8C64578EF05076A24406A0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "Treasure Hunter",
+          "detail": "Found all of the hidden Treasure Boxes.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/B971967B1613D7092171518C5DC0CDBC990D344E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Scavenger Novice",
+          "detail": "Acquired 50 items from dungeon objects.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/824125DB65D22146E7B58D17C6C0C3BA5DBEED1A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "Scavenger Master",
+          "detail": "Acquired 100 items from dungeon objects.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/29E9FC14E7515F08A63ECAC2E8BC2F759A28B59A.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "Item Meister",
+          "detail": "Developed 100 different item types.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/5E2F290670DDA4A34A31E6D9088F7A74D6F5C801.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "Millionaire",
+          "detail": "Earned a total of one million credits.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/D0247C554F59D8AA5337826676E0D08D216ACBC8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-02-02T23:41:05Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Battle Veteran",
+          "detail": "Fought in 300 battles.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/32D40C8E60155E0064D4935414B9FDBADF25C924.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-01-05T20:05:18Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "Battle Master",
+          "detail": "Fought in 1000 battles.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/BBA882C7ED3550A6D6C89E8336E14ABB48560BB2.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Hit Combo",
+          "detail": "Achieved 100 Hits.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/1A0F62722025AC32B98CD808E68C6B3B3F7DD360.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-02-02T20:34:48Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Maximum Firepower",
+          "detail": "Achieved maximum damage of 100,000.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/A2486BDAFDD7F0524D842CEA1BA88D84C2934F95.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Ultimate Evolution",
+          "detail": "Changed into Next Form for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/DE367E0014313162772C3C194E067A1C2C969C22.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Pinch Coordination",
+          "detail": "Used a two person Formation Skill for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/BF50E5FB9EB6E22B265AACE45A9A34EB5300DAAA.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-01-02T18:57:23Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Surround Coordination",
+          "detail": "Used a three or four person Formation Skill for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/2CB98C81E64825CDD6DA72F3E8ACAC325F84D7CE.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-01-01T16:06:13Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "silver",
+          "name": "Coordination Expert",
+          "detail": "Used Formation Skills 100 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/C4CFB89DF22FDE62200052AE3464B5CB3A5CAE87.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "silver",
+          "name": "Parts Remover",
+          "detail": "Caused a Parts Break 100 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/8EF6224C9079B98EC42927BC5A688E19D05EFB39.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-01-02T23:15:12Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "gold",
+          "name": "Max Level Attained",
+          "detail": "Got one person to Level 99.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/67EEE0D0097B0950BB7029A0D2DEE63AC97F3272.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-02-01T03:48:08Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Quiz King",
+          "detail": "Answered all \"Quiz! Millionep\" questions correctly.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09488_00_0052DB4DDDDB655425418C63F54901901D5F1D4867/BA977F512118D38396AC4D0956A27731EB43507D.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-02-04T02:52:37Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

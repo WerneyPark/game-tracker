@@ -1,0 +1,1782 @@
+{
+  "generatedAt": "2026-12-16T03:27:12.236Z",
+  "npCommunicationId": "NPWR15895_00",
+  "npServiceName": "trophy",
+  "titleName": "Tom Clancy’s The Division®2",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/1171667E4233C7C2972D811CD7783B47A5FE4D62.PNG",
+  "definedTrophies": {
+    "bronze": 61,
+    "silver": 12,
+    "gold": 5,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 12,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Tom Clancy’s The Division®2",
+      "detail": "Tom Clancy’s The Division®2",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/1171667E4233C7C2972D811CD7783B47A5FE4D62.PNG",
+      "definedTrophies": {
+        "bronze": 33,
+        "silver": 5,
+        "gold": 4,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 11,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Platinum Agent",
+          "detail": "Unlock every Trophy in Tom Clancy's The Division®2.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/0009BC1A15B7B7CA9DAAFD77F4179986DA25F2D2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Checking In",
+          "detail": "Rescue Eleanor Sawyer from the Hyenas in the Grand Washington Hotel.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/3241C34A2C3CEABBA31B55D9F1065DE202DFA140.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-02-15T01:37:52Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 74.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Opening the Vault",
+          "detail": "Discover what the Hyenas stole from Air Force One.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/4E922007833D491DDB2DFA1DDFEC37FF9DF0BC46.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-02-17T02:19:01Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Bunker Buster",
+          "detail": "Recover essential SHD Network equipment from the Federal Emergency Bunker.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/E2AEC81897A60647D1E8C8665FC1A8E62FC2EECF.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Sick Note",
+          "detail": "Shut down Outcast activity at the DCD Headquarters.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/0722A34BB94B6FE7C0B7190111835200EAE8E610.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-02-15T03:51:50Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Jailbreak",
+          "detail": "Recover interrogation data from the American History Museum.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/F93C0C5D51BCEE31F589569A423212C465D867EB.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-02-17T00:47:00Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Global Communications",
+          "detail": "Reestablish the SHD Satellite Network at the Space Administration HQ.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/B01FB4C6DC12E7160326F4A32D6373301D0B1C2A.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Getting the Word Out",
+          "detail": "Seize control of the ViewPoint Museum from the True Sons.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/8C9AB6BF79A1E24A437CD03795C0FAD4089B8CE7.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2020-02-17T00:21:02Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Season Ticket",
+          "detail": "Eliminate the Hyena council in the District Union Arena.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/FF735C54959D96DE6C6707A6E001845924DA86F3.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Strategic Extraction",
+          "detail": "Capture the Outcasts' Chief Strategist at the Potomac Event Center.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/2BCA77E508C0FF82396B9D99880424D9914A7C88.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "Into the Wilderness",
+          "detail": "Take down the Outcast stronghold on Roosevelt Island.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/CB789655C80A0C3B1A41A288CCDC39BF2324C970.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "gold",
+          "name": "State of the Union",
+          "detail": "Drive the True Sons out of the Capitol building.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/8522A7968D81AA032856E461D486D4BEBEDFECFD.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "gold",
+          "name": "Hard as Nails",
+          "detail": "Finish all missions on hard difficulty or above.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/320C821A37A80D0EB6CD1DC3A0164BB6D18EA46F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Rebuilding DC",
+          "detail": "Fully upgrade all settlements.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/3112A27487D2626E29FC33B1953FD5FCFF097D47.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "gold",
+          "name": "Undressed to Kill",
+          "detail": "Destroy every piece of a tank's armor, then eliminate the tank.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/6682419FE24115375C23DB9984CFCC7729ECE5B9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Command and Control",
+          "detail": "Discover 20 control points in DC.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/9AABBA1891CCD6772A7746B72551F4DAF4F0DDE8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Group Therapy",
+          "detail": "Take over a control point in a group without anyone being downed.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/12640E60E2639AA75D680A8E70F59499DF04DE6E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-02-17T00:02:27Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "A Friend in Need",
+          "detail": "Respond to a call for help and revive the agent.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/38F43707710E1699DE5AF345F2E6A7EEA315FB63.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Help Me!",
+          "detail": "Put out a call for backup.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/9FB9EB722082A8C91812A673E12A9483AD199C13.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Suits You, Sir!",
+          "detail": "Collect any suit of cards in the open world.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/856A8064ED4A329970F7F1FF5B8E5AC3E8857F71.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "TV Cop",
+          "detail": "Perform a slide across the hood of a car.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/0F35371AFB08756AC4DB5A6922F2E777A0C46DC9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-02-15T00:08:29Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Negative Ramos!",
+          "detail": "Shock enemy medics by shooting their defibrillator.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/05722390E965ED53C17904D95F462DCE2FC1B110.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-02-17T02:18:06Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Patchwork",
+          "detail": "Get 10 patches from commendations.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/ECEC283AAD45E98EFEEC07A02657A8170AF7B193.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Resourceful Agent",
+          "detail": "Help friendlies in resource gathering.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/D7004D7C5DCC76DF50B6787B8CCA512513D3041C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-02-20T00:24:19Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Dark Zone: Safe House",
+          "detail": "Access a Safe House in a Dark Zone.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/9ADA170FBD26CB84A076C71D0C7613BC1BFFD35C.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Dark Zone: Extraction",
+          "detail": "Extract an item from each dark zone.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/D0D6039B7E95A6C6A7F980A32F9C9CFE9121121C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Dark Zone: Takedown",
+          "detail": "Eliminate a rogue agent in each Dark Zone.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/05D0ADE2F8C5BDBA761D94B013068257717585A0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "First Among Equals",
+          "detail": "Win a match of skirmish or domination.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/2EC378C3721776ABB5B4499B48DD668652C2AEBC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Clan War",
+          "detail": "With your clan, face off against another clan in conflict.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/0C0E22184C92733D87B80E560F923DA459F637BE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Big Game Hunter",
+          "detail": "Complete a bounty from each safe house.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/D613FCC0B5A8BF514D71C2496029C2737A6AFBA3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Autograph Hunter",
+          "detail": "Kill one enemy with each of the signature weapons (crossbow, sniper rifle & grenade launcher).",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/998EFA28A80D969BEA84C2414B57CDCE146876A4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Arrow to the Knee",
+          "detail": "Shoot 10 enemies in the leg with a crossbow.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/6568F1574DA945E7FEE2D5DD3472C4E2C2AD7A29.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "gold",
+          "name": "Next Level Operative",
+          "detail": "Reach Level 30.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/87D39640736CAA7508E1C1C5D8A323DCEEE4DCEF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Strength in Numbers",
+          "detail": "Create or join a clan.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/96649385ED9A76348D55F2B5999FE81901FFAEE6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-02-17T03:28:46Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "For Posterity",
+          "detail": "Photo mode: take a photo of a group of 4 agents.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/D62576DD7F00E2DD633C7B72B35D1060DD7956DA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Crafty Collector",
+          "detail": "Collect 20 blueprints.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/D96643E154AA8A96FA363EF4966223CBE1BD1AAC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-02-20T00:08:03Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "silver",
+          "name": "Taste of the Exotic",
+          "detail": "Craft an exotic weapon or item.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/95E79A495A7340A12451A34F1338A36288FAC3A4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Specialized",
+          "detail": "Equip your first specialization.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/DA682DE132B22785AD44130124639C0F426755B7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "silver",
+          "name": "Best of the Best",
+          "detail": "Invest in each type of upgrade available for a specialization.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/682CEDFB67091A9C5863628C034FCD4AFC4C858A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Project Management",
+          "detail": "Complete a project for both the Theater and Campus settlements.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/C7DDDE9685678D34B965DB592F2603FECB706BE8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "silver",
+          "name": "King of the Skill",
+          "detail": "Equip and use each skill.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/91E8AA2766B2F0D49382E87118BA96875D419D42.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Dress to Impress",
+          "detail": "Equip high-end gear (or above) in each slot.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/577081D858565B7535F9413388B0111D311B0665.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "silver",
+          "name": "Dark Zone: Occupied Hijack",
+          "detail": "Hijack an extraction in any occupied dark zone.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/07E750C74F6F6950AF2343BF4C0C37687C7DDC86.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Tom Clancy’s The Division®2 Operation Dark Hours",
+      "detail": "Tom Clancy’s The Division®2 Operation Dark Hours",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/9475033242E73A9B837360ED962084F97BCD0351.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 43,
+          "type": "silver",
+          "name": "Washington Raiders",
+          "detail": "Complete the full Operation Dark Hours raid in a group of eight players.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/3529BB2D3929E1C409B355BAC5DFFDB576A15403.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "Tom Clancy’s The Division®2 DC Outskirts",
+      "detail": "Tom Clancy’s The Division®2 DC Outskirts",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/ED852E9ACF390CE5BE7E184640A5FDAC109064A0.PNG",
+      "definedTrophies": {
+        "bronze": 2,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Caged Animal",
+          "detail": "Put an end to Emeline Shaw at the Manning National Zoo.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/D95E63B3D93050882158B70A5A2BD5C1EE3D0123.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Country Retreat",
+          "detail": "Take part in the operation at Camp White Oak.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/17F0B5070BB5D3B329D34BD883D8632FC6D89418.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-02-20T02:31:36Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "name": "Tom Clancy’s The Division®2 The Pentagon",
+      "detail": "Tom Clancy’s The Division®2 The Pentagon",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/28A19DCA8B60CB46CA0DF994E78A45782B3A65CA.PNG",
+      "definedTrophies": {
+        "bronze": 2,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Drilling Down",
+          "detail": "Discover the Black Tusk's purpose at the Pentagon and thwart it.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/68B3DC14EB778FEF4BA19AF393676671944D431D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Reactor Heist",
+          "detail": "Secure the perfusion bioreactor from the DARPA labs below the Pentagon.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/9F0F1F3E9341AA03BBD6146F8D4FFF37BAC07D71.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "name": "Tom Clancy’s The Division®2 Coney Island",
+      "detail": "Tom Clancy’s The Division®2 Coney Island",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/C60F218F5A2A6DFE098AA7CBF476CF51C2766563.PNG",
+      "definedTrophies": {
+        "bronze": 2,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "To Sum It All Up",
+          "detail": "Successfully extract Tchernenko after confronting and defeating Elijah Sumner.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/EA83CA71A5D91387792AE8AFB97BF83374FD24C1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "You Can't Have Him",
+          "detail": "Prevent Dolores Jones from capturing or killing the rogue Division agent Aaron Keener.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/93289CAECCE03A981AFED526D382400D790488F8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "005",
+      "name": "Tom Clancy’s The Division®2 Warlords of New York",
+      "detail": "Tom Clancy’s The Division®2 Warlords of New York",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/983DB5C4F7BB816E0F46F3B7EBF20F4D012DE9EB.PNG",
+      "definedTrophies": {
+        "bronze": 7,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "Jail Break",
+          "detail": "Survive all of Theo Parnell's traps and defeat him.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/9ED261ABEEED0BA4C36A4B142D91B162F1E7DB69.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "Deep Underground",
+          "detail": "Shut down the Cleaners' drill and eliminate Javier Kajika.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/820C319383C4C06A79A74CBE014522C3F48C1EF0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "Plummeting Stock",
+          "detail": "Defeat James Dragov at the NYC Stock Exchange.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/030BF3E9C4997A3AA50BB23B1CCD577778925882.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "Boiling Point",
+          "detail": "Shutdown the Cleaners' oil refinery and defeat Vivian Conley.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/8E6CA817A6B7E3C193B17B5672F607E4ECFC4EB7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "bronze",
+          "name": "Liberation",
+          "detail": "Prevent the missile launch and defeat Aaron Keener.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/0B83E9E69B865F6FCD2C567C613DFC41C1B4F536.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "Almost a band",
+          "detail": "Complete a Main Mission in New York with at least one directive active.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/DA3373E7CEABEED184F92E72D4E88C6741198387.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "silver",
+          "name": "Under Lady Liberty's Gaze",
+          "detail": "Complete the manhunt and eliminate Aaron Keener.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/24FF787B5EC82C296C8543110A6F320EA83F145B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "silver",
+          "name": "Extreme Manhunt",
+          "detail": "Complete a Seasonal Manhunt mission on Challenge difficulty or above.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/F91204B8E76E66A2E6AF527EAC4B7C8899F3F627.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "bronze",
+          "name": "Shut that door (again)",
+          "detail": "Shut two car doors while in cover.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/A8F377D14866BC0B0187B2F8AEBD8814504775AC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 58.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 59,
+          "type": "silver",
+          "name": "Over The Hill",
+          "detail": "Reach Level 40 with an agent.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/6C94028C3BB107FE337EA293DDDB5D2343577153.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "006",
+      "name": "Tom Clancy’s The Division®2 Operation Iron Horse",
+      "detail": "Tom Clancy’s The Division®2 Operation Iron Horse",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/287B245872720F5ECE9738F44D0E3DC9D76B9048.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 60,
+          "type": "silver",
+          "name": "Iron Breakers",
+          "detail": "Complete the full Operation Iron Horse raid in a group of eight players.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/4D8CDEA037A2E028E064532E3A22814B1A0E529F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "007",
+      "name": "Tom Clancy’s The Division®2 Battle for Brooklyn",
+      "detail": "Tom Clancy’s The Division®2 Battle for Brooklyn",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/8D68BF8AB3D6ABD651DE8C5EE9F9FAE10AE93A91.PNG",
+      "definedTrophies": {
+        "bronze": 6,
+        "silver": 0,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 61,
+          "type": "bronze",
+          "name": "Brooklyn Brains",
+          "detail": "Unlock and use the Smart Cover skill.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/6E895150A45676B71DDC7AEE0CEA5BABF281137B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "bronze",
+          "name": "Brooklyn Controller",
+          "detail": "Discover 4 Control Points in Brooklyn.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/2D6B7F1B010F81FF7E891C31511FD5F133EEC531.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 63,
+          "type": "bronze",
+          "name": "Brooklyn Bounty Hunter",
+          "detail": "Complete a bounty from each Safe House in Brooklyn.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/7F9E424337EA6B539169AA47EE7B3A3774385AFF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 64,
+          "type": "bronze",
+          "name": "Brooklyn Local",
+          "detail": "Access a Safe House in Brooklyn.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/D5722282607F33B4927E492398E47BCB90D2C494.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 65,
+          "type": "bronze",
+          "name": "Brooklyn Buddies",
+          "detail": "Put out a call for backup in Brooklyn.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/A23B8648702F7368C03DCF78D982B9A21CE2C481.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 66,
+          "type": "bronze",
+          "name": "Brooklyn Backup",
+          "detail": "Respond to a call for help and revive a fellow agent in Brooklyn.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/897E6AE06991C492C29031223DBC4EABA88648E5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 67,
+          "type": "gold",
+          "name": "Hometown Hero",
+          "detail": "Liberate all of Brooklyn's Main and Secondary locations.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/2A7AB8D90FDB910E4CE8392BBFD6380EE3B92957.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "008",
+      "name": "Tom Clancy’s The Division®2 Echoes of Central Park",
+      "detail": "Tom Clancy’s The Division®2 Echoes of Central Park",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/E8D4D51C56121AB1891C92E94865E4406D03C4B2.PNG",
+      "definedTrophies": {
+        "bronze": 9,
+        "silver": 2,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 68,
+          "type": "bronze",
+          "name": "All Along The Tower",
+          "detail": "Complete the intro mission in Upper West Side.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/120131DDE3C6EAFFC3A883D5129E3C5ED41382D3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 69,
+          "type": "silver",
+          "name": "The City Means Manhattan",
+          "detail": "Complete all the main missions in the Upper West Side.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/7D032B4C846B9E8B4A191833DA145C91C26C673B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 70,
+          "type": "silver",
+          "name": "I'll Be There For You",
+          "detail": "Complete all the side missions in the Upper West Side.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/650EFC56DF61095F5EB760AE939425A5D4EDBB24.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 71,
+          "type": "bronze",
+          "name": "Home Sweet Home",
+          "detail": "Access a safehouse in the Upper West Side.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/44806F9036D742B49C92ECF0D85690797D2154AA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 72,
+          "type": "bronze",
+          "name": "Who Are You Gonna Call?",
+          "detail": "Put out a call for backup in the Upper West Side.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/0D0CB899D854B9C28ECC0E178D95FC1B22448F35.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 73,
+          "type": "bronze",
+          "name": "Tools of the Trade",
+          "detail": "Equip and use your newly unlocked Howl skill.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/F86A3FDBCD6432F58040ECE97662531584167C05.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 74,
+          "type": "bronze",
+          "name": "Who Let The Dogs Out?",
+          "detail": "Complete the One Columbus Circle mission and defeat Cerberus and his Warhounds without using a single armor kit.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/274C08860E2122D95BF223143AA241378D321DB2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 75,
+          "type": "bronze",
+          "name": "Done Within a New York Minute",
+          "detail": "In The Majestic mission, defuse the bombs within a minute.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/0EF72DF4F27F0A6ED13DC9DB987AD72BC662C1A0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 76,
+          "type": "bronze",
+          "name": "From FiDi to SoHo...",
+          "detail": "Discover all Control Points in the Upper West Side.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/02D941DC4D4549868AB3D221F7ED86CDA2757FFD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 77,
+          "type": "bronze",
+          "name": "Full Potential",
+          "detail": "Unlock the last tier for one of your companions' signature abilities.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/955BAB59D745E36150314C1B06EE4F1B3E03EDC6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 78,
+          "type": "bronze",
+          "name": "Talent Show",
+          "detail": "Unlock all talents for one of your companions.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15895_00_006A250E088FDBA0DBBBF7E1289A630DDD59E23B3B/23E5678810AB8B5D42993E8E97A496CD85DC81D2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

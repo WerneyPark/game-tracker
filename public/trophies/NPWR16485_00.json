@@ -1,0 +1,742 @@
+{
+  "generatedAt": "2026-12-16T03:26:03.321Z",
+  "npCommunicationId": "NPWR16485_00",
+  "npServiceName": "trophy",
+  "titleName": "Hollow Knight",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/ABD7ED71241D7B65C6F212CA261E08831E9DB365.PNG",
+  "definedTrophies": {
+    "bronze": 18,
+    "silver": 11,
+    "gold": 5,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 0,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Hollow Knight",
+      "detail": "Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/ABD7ED71241D7B65C6F212CA261E08831E9DB365.PNG",
+      "definedTrophies": {
+        "bronze": 18,
+        "silver": 11,
+        "gold": 5,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Heart of Hallownest",
+          "detail": "Acquire all other trophies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/A753606F5CD292295DEC36298B69C070588E8244.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Falsehood",
+          "detail": "Defeat the False Knight",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/EB6A0336371B411C8D6E1F7D2143652D54438C99.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Test of Resolve",
+          "detail": "Defeat Hornet in Greenpath",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/B789D31714B798AFCB8DE38D41C2E9B37D1FF81A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Proof of Resolve",
+          "detail": "Defeat Hornet in Kingdom’s Edge",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/215CCC97C5478F090CB32D45AD7E692CA019E35C.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Watcher",
+          "detail": "Destroy Lurien the Watcher",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/3A182DF5FDA855E01963A802EE2707EA3594FF12.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Beast",
+          "detail": "Destroy Herrah the Beast",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/7DB0AE181E8DFE2D2871A50D9A40E21AF6D737AB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Teacher",
+          "detail": "Destroy Monomon the Teacher",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/830E9B83AC5F732AC210D30AE817984F0D6D488D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "gold",
+          "name": "The Hollow Knight",
+          "detail": "Defeat the Hollow Knight and complete the game",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/7F731E01BD04AC966040BF08281D370A4B241845.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Charmed",
+          "detail": "Acquire your first Charm",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/40C778C4D72BBE40B0E74C30E0058DAD119A37C6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Enchanted",
+          "detail": "Acquire half of Hallownest’s Charms",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/53F0A124FD920F05D6189A93E05E235FD1F6F025.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "Blessed",
+          "detail": "Acquire all Charms and receive Salubra’s blessing",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/5781D7432230265A5985AA4B9E3E3B2B47503D42.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Protected",
+          "detail": "Acquire 4 Mask Shards",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/A0DADE2950DAEFAF8B5EE4C7DE63433A5ADF9786.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Masked",
+          "detail": "Acquire all Mask Shards",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/66F838AB6B24E77CD2C39DD096F58ABF7ED2E770.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Soulful",
+          "detail": "Acquire 3 Vessel Fragments",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/57B8ED9B844F1789C4592286096E767E91056857.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Worldsoul",
+          "detail": "Acquire all Vessel Fragments",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/04DA64517505F890AE908ED5D7B9B89CC8C2DAA6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Connection",
+          "detail": "Open half of Hallownest’s Stag Stations",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/EC5710A5056848DB4E2C36FFC22C2C96A3D7F38B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "Hope",
+          "detail": "Open all of Hallownest’s Stag Stations and discover the Stag Nest",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/696FD16A633B9636490963B41F9635946E2DAE0E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Grubfriend",
+          "detail": "Rescue half of the imprisoned grubs",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/E7D4E334E4C6D8EBC97CBFB81C8763B19828BD2F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "silver",
+          "name": "Metamorphosis",
+          "detail": "Rescue all of the imprisoned grubs",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/88F820905FF9C94A39AC6450C555AB493553941A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "Cartographer",
+          "detail": "Acquire a map of each area",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/CDFB9808D22437811FF14707F0705F34F1970789.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Attunement",
+          "detail": "Collect 600 Essence",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/4729AC231CA94292AC08FB9E34624028A6B41E24.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Awakening",
+          "detail": "Collect 1800 Essence and awaken the Dream Nail",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/6699C60C2679B1D1128D1B2FD03935A715487997.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "Ascension",
+          "detail": "Collect 2400 Essence and hear the Seer’s final words",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/8C6F4D777216AA26754D01C9019B0A592DFD3D0D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Keen Hunter",
+          "detail": "Record all of Hallownest’s creatures in the Hunter’s Journal",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/009D069A6DDB08F8C886462D6C231C6D4D9D507C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "True Hunter",
+          "detail": "Receive the Hunter’s Mark",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/332C0E1908312F9C1C9382D3EEC6DC97F2493866.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Solace",
+          "detail": "Bring peace to the Grey Mourner",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/F424892518B393C157B4BE5DD4BB012F45B2A84B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Warrior",
+          "detail": "Complete the Trial of the Warrior",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/8A9538D1DA2D7783D381CD3E8F0169F819477BDD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "silver",
+          "name": "Conqueror",
+          "detail": "Complete the Trial of the Conqueror",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/EDC40BD4B616FFE94C731EAFA568D142EE964746.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "gold",
+          "name": "Fool",
+          "detail": "Complete the Trial of the Fool",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/3F4C910773EDF5DC47A92D0ED9F5B3D8B298682C.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Grand Performance",
+          "detail": "Defeat Troupe Leader Grimm",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/C4CD38760895EF5E37CF1C5A86C531BA5A437632.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "gold",
+          "name": "Nightmare’s End",
+          "detail": "Complete the tale of the Grimm Troupe",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/ADD346DAE1B585F520F8F04F8F7ABBA60DA9DCC6.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "silver",
+          "name": "Soul & Shade",
+          "detail": "Complete the Pantheon of the Knight",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/65CE474E7226D67FD740F4E9D06CD8B5550FF4FB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "gold",
+          "name": "Embrace the Void",
+          "detail": "Ascend the Pantheon of Hallownest and take your place at its peak",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/C05DB22BD7554B1E7AE79C94D47DDBCAD264A3F7.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "gold",
+          "name": "Pure Completion",
+          "detail": "Achieve 112% game completion and finish the game.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/DBB8C9BDED408F09601502894DC1CF5D5C4864E4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "silver",
+          "name": "Passing of the Age",
+          "detail": "Aid the Herald in moving on",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16485_00_00E103B3956DE82B6A07846BA046B2F2E31A463E1C/7E0471C91E29E239F8B6FDBB2AD7E3AFC9C3CB0C.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}
