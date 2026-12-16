@@ -1,0 +1,122 @@
+{
+  "generatedAt": "2026-12-16T18:39:28.522Z",
+  "npCommunicationId": "NPWR13530_00",
+  "npServiceName": "trophy",
+  "titleName": "It's Spring Again",
+  "platform": "PSVITA,PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13530_00_009D515BF4C94969ADE40BE9D5793A421FF1501851/98EBED9F0CA9907BD7F848DDFC3DF605FEF06FE4.PNG",
+  "definedTrophies": {
+    "bronze": 0,
+    "silver": 1,
+    "gold": 3,
+    "platinum": 0
+  },
+  "earnedTrophies": {
+    "bronze": 0,
+    "silver": 1,
+    "gold": 3,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "It's Spring Again",
+      "detail": "It's Spring Again",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13530_00_009D515BF4C94969ADE40BE9D5793A421FF1501851/98EBED9F0CA9907BD7F848DDFC3DF605FEF06FE4.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 1,
+        "gold": 3,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 1,
+        "gold": 3,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "silver",
+          "name": "Spring",
+          "detail": "Every year on your birthday, you get a chance to start new.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13530_00_009D515BF4C94969ADE40BE9D5793A421FF1501851/76C129E00C67678D5D2799E2757EA90CCF36D356.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-05-20T01:00:57Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 99
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "gold",
+          "name": "Summer",
+          "detail": "Health is the thing that makes you feel that now is the best time of the year.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13530_00_009D515BF4C94969ADE40BE9D5793A421FF1501851/A7C4A82BDC06B004701EA9F188B12B35ED7AE78B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-05-20T01:02:30Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 98.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "gold",
+          "name": "Autumn",
+          "detail": "Autumn is a second spring when every leaf is a flower.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13530_00_009D515BF4C94969ADE40BE9D5793A421FF1501851/E1C6E2D1238DE4A2A69621EDA6A17C68A45996BF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-05-20T01:03:55Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 98.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "gold",
+          "name": "Winter",
+          "detail": "The two most joyous times of the year are Christmas morning and the end of school.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13530_00_009D515BF4C94969ADE40BE9D5793A421FF1501851/6C927ACFFF0880D83BC78ED0BC22DBB1E27C6EF3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-05-20T01:05:46Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 98.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

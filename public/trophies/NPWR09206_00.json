@@ -1,0 +1,3062 @@
+{
+  "generatedAt": "2026-12-16T18:38:32.343Z",
+  "npCommunicationId": "NPWR09206_00",
+  "npServiceName": "trophy",
+  "titleName": "Gems of War",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/B6C850B2ECA4133D191505D6F6856AAA9F27BEEC.PNG",
+  "definedTrophies": {
+    "bronze": 93,
+    "silver": 23,
+    "gold": 4,
+    "platinum": 0
+  },
+  "earnedTrophies": {
+    "bronze": 26,
+    "silver": 3,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Gems of War",
+      "detail": "This is the trophy pack for Gems of War",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/B6C850B2ECA4133D191505D6F6856AAA9F27BEEC.PNG",
+      "definedTrophies": {
+        "bronze": 15,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 14,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "bronze",
+          "name": "Double Digits",
+          "detail": "Reach level 10",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/42FED7ADD7AAD7926B49C8744077264A7544753F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-03T05:17:27Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Silver Platter",
+          "detail": "Reach level 25",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/A6BE2D9D72B589A82DEFF7EB196DF98A7F11ECFC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-10T03:29:01Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Golden Jubilee",
+          "detail": "Reach level 50",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/341EADB5AA207E591A0F90819C20FBD7BFDB0C52.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-10-05T20:20:40Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Centurion",
+          "detail": "Reach level 100",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/406FF9CB4B241A13A02179DAD90B2C32AA1E6E2E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Robber Baron",
+          "detail": "Capture 2 Kingdoms",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/24333C8EBD5C138F266D39B44E43A3617210FA12.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-06T02:02:47Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Arch Duke",
+          "detail": "Capture 5 Kingdoms",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/2D7F4B8D1F5B478FE8E57895FADC2EC29CA722A0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-06T02:03:50Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Prince Regent",
+          "detail": "Capture 10 Kingdoms",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/E23213C2E4B9064C991B711BEFFEED426172D579.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-31T18:33:10Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "King of Kings",
+          "detail": "Capture 15 Kingdoms",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/863DC7E0916B55BE90100C34CBFA22F7DD6D8DB2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-09-20T02:57:52Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Rabble Rouser",
+          "detail": "Unlock 10 different Troops",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/F3C5C92448AD3B3603CE95DB4D80CF2CDC599016.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-04T20:56:35Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Raid Leader",
+          "detail": "Unlock 25 different Troops",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/0FFADF3568DDBECA08DF70B03C75F830FC022407.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-06T01:51:14Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "General",
+          "detail": "Unlock 50 different Troops",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/C90A3B4498C6C956056A9BD8AD67FEA60ABCBFAF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-10T22:37:47Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Student",
+          "detail": "Finish the Tutorial",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/48DAD3F4D8B6E2D1788502BF681A9560D9E3D3BA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-03T03:58:24Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 66.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Team Player",
+          "detail": "Join a Guild",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/A23180B53F520BDDF6AFA59447039CB06EBCB722.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-03T04:59:37Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Challenger",
+          "detail": "Complete your First Trial Battle",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/36C4926489A71E94CED03222AF0498D140FB02D7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-03T05:13:51Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Champion",
+          "detail": "Complete 2 Trial Battles in a Single Kingdom",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/017F207A05E4FF5CF2113D0FC2620608F0730D41.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-10T21:22:31Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Brawler",
+          "detail": "Successfully invade an enemy in PvP",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/6663EFC379006DD5152281F87D02179C2CB1968B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-03T05:26:15Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Fashionista",
+          "detail": "Change your hero's costume",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/9C9DB7A929052E159D71956183FF111670429945.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-09T23:33:41Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "Mentor",
+          "detail": "Train any troop to level 10",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/E3DA097879551AC630F0625D0245E50B6483AB74.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-09T23:19:50Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Crafting Update\n",
+      "detail": "Additional trophies for the Crafting Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/F4E0A5700F2E59E65225B88410ECE5E91EC3F1E1.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 2,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Treasure Hunter",
+          "detail": "Finish a Treasure Hunt with 2 or more Vaults",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/4CDE370C079DE600DD6DA8BFF678C866BE29C47A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Mythical Creature",
+          "detail": "Ascend a troop to Mythic ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/352A3EBC95AE3A2A415DF3FA028171DE4456992D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-31T19:16:11Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Power Up",
+          "detail": "Reach Kingdom Prestige Level 2",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/DB9BE09991F1C3DE665EC56D72913684066A59CE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-13T02:32:55Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "Hero Class Update",
+      "detail": "Additional trophies for the Hero Class Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/944E7EB1CB65892F488A1A034352CB33C66A56D5.PNG",
+      "definedTrophies": {
+        "bronze": 1,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "The Hero's Journey",
+          "detail": "Equip any hero class",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/D883F56AEF1231EC3655D31D894080BF83B1F7BD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-09T23:20:35Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "Professor Campbell Would Be Proud...",
+          "detail": "Reach 250 wins for a hero class",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/A851F408BF87539932572DBB32EF9F0922BB9835.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "name": "PvP Update",
+      "detail": "Additional trophies for the PvP Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/F7A306507198D5717BB4D04E45CDCC5B80F1147F.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Champion of PvP",
+          "detail": "Reach rank 15 in Weekly PvP Goals",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/C704D542CFC22614C491455A220D6149AD6AFD63.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Obtainer of Rare Antiquities",
+          "detail": "Explore any kingdom",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/89129F6C7A571FF907BAD4004ECAE950B8E694C8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-09T23:25:35Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Counselor",
+          "detail": "Train any troop to level 20",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/F9BC1F693552670E12696D846E705DB93F9665FA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "name": "Guild Update",
+      "detail": "Additional trophies for the Guild Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/3616FE43CEADFEE7607864F30E69D15C7A20D449.PNG",
+      "definedTrophies": {
+        "bronze": 1,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "The Emperor",
+          "detail": "Capture 20 kingdoms",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/EDC7A22A24E0507C6002626E8A56B87A720C00D8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "silver",
+          "name": "Team Synergy",
+          "detail": "Complete all guild tasks in a single week",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/9693E5377255627DD811A4331CE49E6CBBBBE218.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "005",
+      "name": "Event Update",
+      "detail": "Additional trophies for the Event Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/A6CE5008AD0E2BFBFFCFB16657B398B0147B3E79.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 2,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "I'm Not Scared Of The Boogeyman",
+          "detail": "Complete 10 Adventure Tasks found at the top of the Adventure Board",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/B1325A816E56E82BB471CF23F4A46718CE6F859A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-09-03T00:10:07Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Hordemaster",
+          "detail": "Unlock 100 different Troops",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/E10C5EA57B611DA22D63823F20B98AF0AAB55BC0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-13T01:29:45Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Game Breaker",
+          "detail": "Unlock the Troop \"Mongo\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/CAC980D43E148BF4911169D15CC581F88A1BA09C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "006",
+      "name": "Guild Wars Update",
+      "detail": "Additional trophies for the Guild Wars Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/04CA31FF9EC9E4F8BEE5038240E4E287E772E4BA.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "The Other Side of Dawn",
+          "detail": "Complete all of your Guild Wars battles in a single event",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/1F287B21BD20D4B2896C4611FA6ED01251886FBF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Sentinel Prime",
+          "detail": "Upgrade each of your Guild Wars Sentinels at least once in a single Guild War",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/6230DFE295F87FF6E8EB93DBA80801681A1372D1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Olympus Has Fallen",
+          "detail": "Defeat an opponent in the Palace in a Guild Wars Keep",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/1D36D98007098093F1F742A10E948D6D5F4DACCA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "007",
+      "name": "Quality of Life Update",
+      "detail": "Additional trophies for the Quality of Life Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/66B2DCBE5B8C4E9FE6227A0072A460213A6DF595.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Gladiator",
+          "detail": "Reach rank 5 in Weekly PvP Goals",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/9E63FF44D06BD8E0089F0C3A86D1B4EBE9CE4C38.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Reaver",
+          "detail": "Reach rank 10 in Weekly PvP Goals",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/FFE10107E126111FF6B273FA2A57CF129BFE4661.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Defender",
+          "detail": "Win a PvP Defence Battle in Central Spire",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/03D5CDC55694E30E2316DFFD342A6E0FC0567F35.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-09-11T22:55:17Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "008",
+      "name": "Soulforge Update",
+      "detail": "Additional trophies for the Soulforge Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/D94B3C2C6E3DE21DFAE6C579620D3D70CCD8F4BB.PNG",
+      "definedTrophies": {
+        "bronze": 1,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Soul Legion",
+          "detail": "Unlock 200 different Troops",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/E15480BCB845F2AF018F5251033CDA82DF87BB21.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-09-03T22:47:30Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "silver",
+          "name": "Dark Ritual",
+          "detail": "Unlock the Troop \"Xathenos\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/D2D6332AB37DC1D9F7838F791B3B148A6FD2E2BE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "009",
+      "name": "Visual Update",
+      "detail": "Additional trophies for the Visual Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/0F2BFC7F382158DF4C8F3586AFE93B20F5486801.PNG",
+      "definedTrophies": {
+        "bronze": 1,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Onwards and Upwards",
+          "detail": "Reach level 250",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/C62F0082F88785080CBE5C78CE057D9D28F85514.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "silver",
+          "name": "Master of Strength",
+          "detail": "Reach level 500",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/B2A6FF1C80F8662766E9D8336341DA7BFDBFA851.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "010",
+      "name": "Live Events Update",
+      "detail": "Additional trophies for the Live Events Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/C3191FE2F58F3740CAAD6856CAFDF8CE70839D8E.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Siegebreaker",
+          "detail": "Defeat 50 Towers in a single Invasion event",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/18FC31815FD922CA6732B33EE6BED8C618A8D976.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Godslayer",
+          "detail": "Deal 505 Damage to the Boss in a single Raid Boss event",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/A3EBA415D0ED841EBD9EE8E1BFF36C198859DC45.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Shiny Distraction",
+          "detail": "Win a Gnome Vault Battle",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/87B7F155472389303A47264FACD8D3E73B533E44.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-13T02:25:09Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "011",
+      "name": "Pet Update",
+      "detail": "Additional trophies for the Pet Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/1C7636792B47F8B68779DB74DC47223EE1DD086D.PNG",
+      "definedTrophies": {
+        "bronze": 1,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "A Friend in Need",
+          "detail": "Finish a Pet Rescue Event",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/6729B41129DD94D37EDBF4C4FA1C9164F4B3AD11.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "silver",
+          "name": "A Friend Indeed",
+          "detail": "Feed a Pet to Level 20",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/B3514B7B45C11B9CC44E1B3AFC870F8BA314231E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "012",
+      "name": "Hero Update",
+      "detail": "Additional trophies for the Hero Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/FAD6897D1AFA92FF4F85957F9CB1564A1551DF5C.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "I Have the Power",
+          "detail": "Reach Kingdom Prestige Level 5",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/1089D64D8B017726A80B0C271D863D64ED1EB0BD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Now This is a Knife",
+          "detail": "Use a Weapon's Spell with an Affix",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/BD07918B713663D3C257D3C5770337F077B1ED9D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "We are the Champions",
+          "detail": "Get to Champion Level 50 in a Single Class",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/71DAD7EB78FDEFAA65DED95A43EDCEC290D6EB4C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "013",
+      "name": "Underworld Update",
+      "detail": "Additional trophies for the Underworld Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/E01EBAC139E2BC4DA985508F61896641E05EFEB6.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "A Whole New (Under)World",
+          "detail": "Unlock a Faction",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/8998F9719DEF18CE526039755FB19F5BE5BBFED7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "Die Another Day",
+          "detail": "Complete a Delve with No Casualties",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/26DD3855B8C4A5491E8D2C9F80D98CE33FDEFBEE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "Kind of a Big Deal",
+          "detail": "Reach 1,000 Total Underworld Renown",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/B1B489A037E74B76D7617A6FD5406351BA6492A9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "silver",
+          "name": "Scrooge McMoa",
+          "detail": "Raise an Underworld Treasure Hoard to Level 50",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/C45796BE3649B8D414382361E444FAE653FAA3A4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "gold",
+          "name": "Exalted",
+          "detail": "Reach the Highest Renown Possible in a Single Faction",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/4F78520672F0A38601668B6DABCF42CF1A9A32E0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "014",
+      "name": "Tower of Doom Update",
+      "detail": "Additional trophies for the Tower of Doom Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/37890BA499200B86AB38D1BA91367C0A58F7B254.PNG",
+      "definedTrophies": {
+        "bronze": 1,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 54,
+          "type": "bronze",
+          "name": "IDDQD",
+          "detail": "Defeat 6 Dooms in a single Tower of Doom event",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/BF9E1BDD9BD2FC5524C72B85E339A92348BAC9B0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "silver",
+          "name": "Millennial",
+          "detail": "Reach Level 1000",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/ADC1D9F8BCDAEAB87287F70631F02F7E2B106021.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "015",
+      "name": "Guild Improvement Update",
+      "detail": "Additional trophies for the Guild Improvement Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/15F550762A806F6505CD8200117C39DA15E1E88F.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "Colonel Muster'd",
+          "detail": "Unlock 300 Troops",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/EC2834A2989BC552D2A5C2E4B52861991690CD1E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "bronze",
+          "name": "The Land Down Under",
+          "detail": "Unlock 5 Factions",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/704BD578F82473A06B85A6049AE971A1E18B183D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "bronze",
+          "name": "People Know Me",
+          "detail": "Reach 5,000 Total Underworld Renown",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/ADA70B20964ABB8F28A7A36F2DFA8CA269740446.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "016",
+      "name": "Social Update",
+      "detail": "Additional trophies for the Social Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/F5BCC2F810B000FEE352E6202E2AF54A8361AA2B.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 2,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 59,
+          "type": "bronze",
+          "name": "It's Been an Honor",
+          "detail": "Give Honor for the first time",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/AC213854169CFF0F92EEEEB4A1B179088FBA3F38.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-10T03:34:11Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "bronze",
+          "name": "Real Housewives of Krystara",
+          "detail": "Get a total of 100 Social Items (Emoji Packs, Portraits, or Titles)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/801ADF1BE36A9AD321B1C47E0588C0B1CE5F78B2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 61,
+          "type": "bronze",
+          "name": "The Real MVP",
+          "detail": "Receive the highest level MVP award",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/2717AD7FFEA2AD72972FC8648BD349A25E77FF11.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-03T05:37:46Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "017",
+      "name": "Team Sharing Update",
+      "detail": "Additional trophies for the Team Sharing Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/BEB3F98463C859E939E31763CAD8404A9CBEADAF.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 62,
+          "type": "bronze",
+          "name": "I'm Very Important",
+          "detail": "Gain 10,000 Total Underworld Renown",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/A4DFF85D4AFB2561D880CA3BEE8B449C740B4855.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 63,
+          "type": "bronze",
+          "name": "That Was Epic",
+          "detail": "Complete an Epic Battle",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/166FFC434B3AC782025D195E84B92FC42C93A1FC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 64,
+          "type": "bronze",
+          "name": "Fully Functioning Knee",
+          "detail": "Complete all Adventure Boards for a single day",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/728169AA315F6DEAE28B93F8D0D8B63D4593DB0E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-09-28T22:48:41Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "018",
+      "name": "Kingdom Update",
+      "detail": "Additional trophies for the Kingdom Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/F4C6850DD4ECFE4E5CF70D99BABC520EF5212C3F.PNG",
+      "definedTrophies": {
+        "bronze": 1,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 65,
+          "type": "bronze",
+          "name": "It's A Long Way To The Top",
+          "detail": "Complete a Tier V Trial in any Kingdom",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/EA47CFBBF5F23C91C6BAC112C8179D66D092DE64.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 66,
+          "type": "silver",
+          "name": "Dirty Deeds",
+          "detail": "Reach Kingdom Prestige Level 15 in any Kingdom",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/1539EE00CA1C5B7FAF148510FDD359BD86FD0CAE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "019",
+      "name": "Explore Update",
+      "detail": "Additional trophies for the Explore Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/B1625C07C1C23F5D58A43A55F085E7690A0B3EC8.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 67,
+          "type": "bronze",
+          "name": "Who's the Boss",
+          "detail": "Collect your first Boss Chest in Explore",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/C6B5148BD52236FEE739838C2180D6CD8E10834B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 68,
+          "type": "bronze",
+          "name": "Medal Not in the Affairs of Wizards",
+          "detail": "Equip your first Badge or Medal",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/2B12B5D7D59F61E86B9C3D05C7B894AED31FFFB2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 69,
+          "type": "bronze",
+          "name": "Full Medal Alchemist",
+          "detail": "Award your first Medal to a Troop",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/2FA27C7BBB0B46F8B3450924FF1B15C89B4CD9DA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "020",
+      "name": "Epic Guild Update",
+      "detail": "Additional trophies for the Epic Guild Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/235B7A513097B2D657946019BAC9AA3F5ADD8A98.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 70,
+          "type": "gold",
+          "name": "Try this one, Geoff",
+          "detail": "Use Medals to upgrade 100 Troops to the Gold Elite Level",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/C0E87AF58A2571F55EC13D2511E22D08E03C93B1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "021",
+      "name": "Medal of Seasons Update",
+      "detail": "Additional trophies for the Medal of Seasons Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/0AC4ED4F38022CB147F90C9F0D6B72FCDF0E9A25.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 71,
+          "type": "bronze",
+          "name": "505",
+          "detail": "Destroy more than 505 gems of a single color in a single battle",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/C7F8D22E57C68E2A3B7E9CDA6292C4AB8B0B7561.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 72,
+          "type": "bronze",
+          "name": "I have many Leather-Bound Books",
+          "detail": "Reach 20,000 Total Underworld Renown",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/D52B6CD1E9ACEE90D64C8DB922B6088D68495BD4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 73,
+          "type": "bronze",
+          "name": "'Tis the Season",
+          "detail": "Equip your first Medal of Seasons",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/CB8DCFD58AC2AFEAB3A6527AB9887A9BD6E6D402.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "022",
+      "name": "Daily Deals Update",
+      "detail": "Additional trophies for the Daily Deals Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/C47A14EF47323A01224A85E251E02DFB22DCEB07.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 74,
+          "type": "bronze",
+          "name": "Keeping up with the Krakens",
+          "detail": "Get a total of 200 Social Items (Emoji Packs, Portraits, or Titles)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/D78B052E2D5DAF73076E539ED0CFEDF5710528BE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 75,
+          "type": "bronze",
+          "name": "With Great Power, Comes Great Responsibility",
+          "detail": "Reach Kingdom Prestige Level 10",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/7041DBCEEFD153E81FDE2B8A225D68F3A29BC8E0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 76,
+          "type": "bronze",
+          "name": "My Kingdom Smells of Rich Mahogany",
+          "detail": "Reach 30,000 Total Underworld Renown",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/22CF95EF2DFE8AD13A8783B31D29F9777F8D551B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "023",
+      "name": "Campaign Update",
+      "detail": "Additional trophies for the Campaign Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/B23E4FF5FF6F119DD5B8F56C9B3C7BD303498CDF.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 77,
+          "type": "bronze",
+          "name": "You Just Have To Task",
+          "detail": "Earn 2 Stars in a single Campaign",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/831CD56AEE7EA1D3CD02DC21CBFB3FDD0B1FDED6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 78,
+          "type": "bronze",
+          "name": "This Journey Begins...",
+          "detail": "Get your first Artifact to Level 1",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/9124D608362603E9647F1BA322D716D74DF2575A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 79,
+          "type": "bronze",
+          "name": "Quarter Pounder",
+          "detail": "Earn 250 Stars in a single Campaign",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/AB6E25A66B98510058B715633F6FF3397E04D9F8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 80,
+          "type": "silver",
+          "name": "Hard Taskmaster",
+          "detail": "Earn 1000 Stars in a single Campaign",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/268BE53CC42588AED9A582E4E2122FFCD638D30B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 81,
+          "type": "gold",
+          "name": "...This Journey Ends",
+          "detail": "Get your first Artifact to Level 10",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/E488B0D5BB4A3211B899C033D8CD9C6463BE2CB2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "024",
+      "name": "Epic Vault & Arena Rework Update",
+      "detail": "Additional trophies for the Epic Vault & Arena Rework Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/9D9EC02345957DFF1B0F87900279EB622B62C071.PNG",
+      "definedTrophies": {
+        "bronze": 4,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 82,
+          "type": "bronze",
+          "name": "Sparkle Gnomies",
+          "detail": "Win a Epic Vault Battle",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/7B4E6D16A2686460C98CD8A216CDF828CEBE4737.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 83,
+          "type": "silver",
+          "name": "General Knowledge",
+          "detail": "Unlock 500 Troops",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/A71C70A670346178E14AA4D0727929379957B15D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 84,
+          "type": "bronze",
+          "name": "Crazy Pet Lady",
+          "detail": "Collect 10 Pets",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/C6D8DC4D84A4CB1EC31A9034E5F3728195756161.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 85,
+          "type": "bronze",
+          "name": "Are you not Entertained?",
+          "detail": "Complete an Arena Run with no losses",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/1472A143DD68914B3B832D18226F4F99A359F2CB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 86,
+          "type": "bronze",
+          "name": "The Better Part of Valor",
+          "detail": "Earn 100 Valor in a single Arena Event",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/FB96BB9B96A146874E9747E1E0ED66C4399C1963.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "025",
+      "name": "Warband & Shrine Update",
+      "detail": "Additional trophies for the Warband & Shrine Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/81F3E53F6727FF06D29D3B3D99DF7FF7C6C69484.PNG",
+      "definedTrophies": {
+        "bronze": 4,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 87,
+          "type": "bronze",
+          "name": "One Time at Warband Camp…",
+          "detail": "Unlock a Warband",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/3EAC262CB09C79AB59E82E6C2B40FE872BB33416.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 88,
+          "type": "bronze",
+          "name": "My Time to Shrine",
+          "detail": "Fill a Shrine completely",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/0691CAC6649F5C2020FC4A272FA31BFD4E550CC0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 89,
+          "type": "bronze",
+          "name": "Well, I’m very happy for you",
+          "detail": "Reach 40,000 Total Underworld Renown",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/79AC6972EC07FAA580190F3335D72711FC7B0D2B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 90,
+          "type": "silver",
+          "name": "I Believe in a Higher Power",
+          "detail": "Reach Kingdom Prestige Level 15 in 5 Kingdoms",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/72C2109D98DAFA60D9FA51FD19D56870F8C2E019.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 91,
+          "type": "bronze",
+          "name": "Social Climber",
+          "detail": "Get a total of 300 Social Items (Emoji Packs, Portraits, or Titles)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/97E84CE302EAAF7EADBE7BB733879919AFDC4872.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "026",
+      "name": "Heroic Gems Update",
+      "detail": "Additional trophies for the Heroic Gems Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/D5A29ADD58F6D17E439883A1608236B3B3AC2B55.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 92,
+          "type": "bronze",
+          "name": "Dooooooom!",
+          "detail": "Match 50 Uber Doomskulls Gems",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/6056314B219D167037AFF845583F0EE667D84C04.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 93,
+          "type": "bronze",
+          "name": "Bronzed and Beautiful",
+          "detail": "Earn 10 Stars in a single Campaign",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/C430CDCE9AC4E807774E0276FF3F54EBE2913DFE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 94,
+          "type": "bronze",
+          "name": "Lycan Subscribe",
+          "detail": "Match 100 Lycanthropy Gems",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/309CA0D45A5BA2ED44ECA933090C5F4A506E5173.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "027",
+      "name": "Gnome-a-Palooza Update",
+      "detail": "Additional trophies for the Gnome-a-Palooza Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/E1F5760A12C693DB072DA003BD96AE816665B3E9.PNG",
+      "definedTrophies": {
+        "bronze": 2,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 95,
+          "type": "silver",
+          "name": "The Rolling Gnomes",
+          "detail": "Craft a Gnome-a-Palooza Event.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/3ED49C79DFCD8E05EA19CEBED65E0624B0475E60.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 96,
+          "type": "bronze",
+          "name": "Mic Drop",
+          "detail": "Earn a Verse from a Mana Surge Band Gnome.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/8C1170662B960411CFD136C8ABF18ECD014A950A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 97,
+          "type": "silver",
+          "name": "By the beard of Zeus!",
+          "detail": "Reach 50,000 Total Underworld Renown",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/D15F84F2941D07FC6D94E646DC54AF44F31AA0B8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 98,
+          "type": "silver",
+          "name": "I Would Walk 20,000 Miles",
+          "detail": "Earn 20,000 Miles in a Journey event.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/82ABB49E08C33522F3C31F825C8C2B9A9D3C20A7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 99,
+          "type": "bronze",
+          "name": "It's Elementary",
+          "detail": "Match 100 Elemental Stars.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/08922E2695F875AA7C2BBF241850D5EB3FAD28F9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "028",
+      "name": "Dark Smith's Curse Update",
+      "detail": "Additional trophies for the Dark Smith's Curse Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/22B7A22D62430643C98799307A58148737D223F4.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 100,
+          "type": "silver",
+          "name": "It's all about Soul",
+          "detail": "Reach level 20 in the Soulforge",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/AE3F2B2A0E1E59C320A1808EAA0FE9807453F55E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 101,
+          "type": "bronze",
+          "name": "Curse Be Gone",
+          "detail": "Defeat 10 Cursed Gnomes",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/4B213FC1A5DB033B205E4FA5D53BF08A5D408A9B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 102,
+          "type": "bronze",
+          "name": "Mimic Menagerie",
+          "detail": "Defeat 3 Mimic Battles in Explore",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/B856DB872B88C3BB681D4328841F63A7238C962A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 103,
+          "type": "silver",
+          "name": "Lord of the Hoard",
+          "detail": "Gain a Hoard Mimic Troop Card from its Boss Chest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/6FEE726E44893A83C5FC06542EBE9E00686AD2F0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 104,
+          "type": "bronze",
+          "name": "Delved Too Deep",
+          "detail": "Complete a Deep Delve",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/0BECA1DDE88AC35A37D11792DC97FDE6262ABD2F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 105,
+          "type": "silver",
+          "name": "Power Overwhelming",
+          "detail": "Unlock a Potion of Power in a Treasure Hoard in 1 Faction",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/126C3BF545C70433EC5E1E782DD62E7682D69C03.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "029",
+      "name": "The Legends Reborn Update",
+      "detail": "Additional trophies for The Legends Reborn Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/2185D67CF31E388EBAA4D33050B104B51173EEE4.PNG",
+      "definedTrophies": {
+        "bronze": 2,
+        "silver": 2,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 106,
+          "type": "silver",
+          "name": "Kingdom Crusher",
+          "detail": "Reach Tier 5 in a single Legends Reborn event",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/2866CB8C75ABECF6FA1B398A72EAC951E10C96EC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 107,
+          "type": "bronze",
+          "name": "If I Were a Rich Man",
+          "detail": "Collect 300 Kingdom currency in a single Legends Reborn event",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/C12C7EB36D29D686A68757880B56D54029E417D0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 108,
+          "type": "silver",
+          "name": "Diamonds are Forever",
+          "detail": "Craft a Gem Dragon Egg in the Soulforge",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/4A3BEA9F476698DED6628870C1996D24CB88E597.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 109,
+          "type": "bronze",
+          "name": "Practice Makes Perfect",
+          "detail": "Get a perfect run in a Dungeon",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/03C9D442D2263CA54C9EFEBB3E05FB9BDC5908FC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "030",
+      "name": "The Lost Souls of Carmina Update",
+      "detail": "Additional trophies for The Lost Souls of Carmina Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/6E70D76F67ED4A95A7013DB887CE1B15B4F163D9.PNG",
+      "definedTrophies": {
+        "bronze": 2,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 110,
+          "type": "bronze",
+          "name": "Holiday Hero",
+          "detail": "Earn 100 Currency in a single Holiday Event",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/CDE3515DC38C89D8E74984D6800ED769343A0987.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 111,
+          "type": "gold",
+          "name": "Power Unlimited",
+          "detail": "Earn a Orb of Power from a Holiday Event",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/2DFD0A550C3B6C34F6DB2D5AFF9AC48DA2B04992.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 112,
+          "type": "bronze",
+          "name": "Dragonflight",
+          "detail": "Match 100 Dragon Gems",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/41B10C8726892BD524BDD475477AB24E1A7603A2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 113,
+          "type": "silver",
+          "name": "Gnomeo & Dragonet",
+          "detail": "Defeat 10 Dragonite Gnomes",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/EF8FA3F40B5E744EC235396E59DA2FE9C7439F6B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "031",
+      "name": "The Treasure & Temptations Update",
+      "detail": "Additional trophies for the Treasure & Temptations Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/24E1EF8273A022A583A44B1B3F3042558F0E709D.PNG",
+      "definedTrophies": {
+        "bronze": 6,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 114,
+          "type": "bronze",
+          "name": "What Can I Do You For?",
+          "detail": "Encounter the Merchant 10 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/E71D2E90637777BAB31FDF64EBB4174B9E59ED5D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 115,
+          "type": "bronze",
+          "name": "The Faustian Bargain",
+          "detail": "Encounter the Daemon 5 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/E8973A9838C138CFFFDF7F234E1B835DA9B145DB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 116,
+          "type": "bronze",
+          "name": "Touched By An Angel",
+          "detail": "Encounter the Angel 1 time",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/AF2C814A53F7AC6B9ABB7D5ED5B12BDA30FF6AC1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 117,
+          "type": "bronze",
+          "name": "The Midas Touch",
+          "detail": "Earn 50 Stars in a single Campaign",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/ACCF24386E929B6F5EA37B1A4ED04B249A4F101F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 118,
+          "type": "bronze",
+          "name": "Trials & Tribulations",
+          "detail": "Complete 5 Epic Trials",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/44DF87B3E1AF3881D32C1D88571F5CC839CAC44C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 119,
+          "type": "bronze",
+          "name": "Loot & Boot",
+          "detail": "Destroy 20 Booty Gems",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09206_00_002D0CF328AD1FE829D381416C244CC970B185FE18/76F5332153D654FE785633855B7F85FD00C6A720.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "generatedAt": "2026-12-16T18:39:25.990Z",
+  "npCommunicationId": "NPWR16079_00",
+  "npServiceName": "trophy",
+  "titleName": "Jack N' Jill DX",
+  "platform": "PSVITA",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16079_00_003F2CD4746FB09A7D61B5CA622EEE9DC4AA2107A3/DBB8A8B9FE220E6822BE1154D2E14BCA185A09D7.PNG",
+  "definedTrophies": {
+    "bronze": 0,
+    "silver": 0,
+    "gold": 11,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 0,
+    "silver": 0,
+    "gold": 11,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Jack N' Jill DX",
+      "detail": "Jack N' Jill DX",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16079_00_003F2CD4746FB09A7D61B5CA622EEE9DC4AA2107A3/DBB8A8B9FE220E6822BE1154D2E14BCA185A09D7.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 11,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 11,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Platinum Jack N' Jill",
+          "detail": "Get all the trophies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16079_00_003F2CD4746FB09A7D61B5CA622EEE9DC4AA2107A3/B7E2F63406E60DB2824520903C9A5C4AC6ED13EA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-05-20T01:39:56Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 96.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "gold",
+          "name": "I found you!",
+          "detail": "Find Jack or Jill",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16079_00_003F2CD4746FB09A7D61B5CA622EEE9DC4AA2107A3/4AE1740052B2C62AC49E297C2F298AA2C2A89536.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-05-20T01:28:05Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 99.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "gold",
+          "name": "See you in the next life",
+          "detail": "Die once while trying to find Jack or Jill",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16079_00_003F2CD4746FB09A7D61B5CA622EEE9DC4AA2107A3/F90EDA484510A4751E3F712EA91BF478821C9ED9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-05-20T01:29:55Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 99.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "gold",
+          "name": "You need to start somewhere",
+          "detail": "Complete a level",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16079_00_003F2CD4746FB09A7D61B5CA622EEE9DC4AA2107A3/95089E2A0F0FCAAE0B0A45A1E06825CDAADCB1E1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-05-20T01:28:06Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 99.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "gold",
+          "name": "I need a break",
+          "detail": "Complete a world",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16079_00_003F2CD4746FB09A7D61B5CA622EEE9DC4AA2107A3/2950B95C798EEE5596739CFD8FA2AC5D6A83E0D4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-05-20T01:37:47Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 97.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "gold",
+          "name": "It's Minigame time!",
+          "detail": "Unlock a minigame",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16079_00_003F2CD4746FB09A7D61B5CA622EEE9DC4AA2107A3/A245FDEEC596B713C58334FA92A24FE2EC62BB4A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-05-20T01:37:46Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 97.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "gold",
+          "name": "This is fun",
+          "detail": "Play a minigame",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16079_00_003F2CD4746FB09A7D61B5CA622EEE9DC4AA2107A3/75D6046D9DA2E4FDD7AE76B660247CC4CED113BD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-05-20T01:38:29Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 97.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "gold",
+          "name": "Is this money?",
+          "detail": "Get a shop ticket",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16079_00_003F2CD4746FB09A7D61B5CA622EEE9DC4AA2107A3/9C901740B1E3B0E8A778CA730A33851376753DC9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-05-20T01:39:42Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 97
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "gold",
+          "name": "There is too much stuff here",
+          "detail": "Buy something in the store",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16079_00_003F2CD4746FB09A7D61B5CA622EEE9DC4AA2107A3/C89F4CB2D7635667E8B7457C9040E0C8E0AAFD8C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-05-20T01:39:56Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 96.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "gold",
+          "name": "I'm a poor peasant",
+          "detail": "Get a coin",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16079_00_003F2CD4746FB09A7D61B5CA622EEE9DC4AA2107A3/79116E55C562372431767ABE9556FD3C159C09FE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-05-20T01:28:05Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 99.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "gold",
+          "name": "Am I rich now?",
+          "detail": "Get 250 coins",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16079_00_003F2CD4746FB09A7D61B5CA622EEE9DC4AA2107A3/CC973111D2A7ACD888AB0A68532FBAD1125AC593.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-05-20T01:33:43Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 98
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "gold",
+          "name": "This is bouncy",
+          "detail": "Bounce by squashing an enemy",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16079_00_003F2CD4746FB09A7D61B5CA622EEE9DC4AA2107A3/1CBEF9F0E0359638D717C297D6B5A58F0207B50C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-05-20T01:34:51Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 97.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

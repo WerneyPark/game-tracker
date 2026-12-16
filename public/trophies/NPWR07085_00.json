@@ -1,0 +1,1042 @@
+{
+  "generatedAt": "2026-12-16T18:39:42.173Z",
+  "npCommunicationId": "NPWR07085_00",
+  "npServiceName": "trophy",
+  "titleName": "IA/VT COLORFUL",
+  "platform": "PSVITA",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/011112D516E125B8F2D245812D5E0F261E744EED.PNG",
+  "definedTrophies": {
+    "bronze": 38,
+    "silver": 9,
+    "gold": 2,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 10,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "IA/VT COLORFUL",
+      "detail": "IA/VT COLORFUL",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/011112D516E125B8F2D245812D5E0F261E744EED.PNG",
+      "definedTrophies": {
+        "bronze": 38,
+        "silver": 9,
+        "gold": 2,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 10,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "プラチナトロフィー",
+          "detail": "全てのトロフィーを獲得する",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/CE18F98B55A604163B38CC5ABDD4D11FA8D0D87E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "WELCOME♪",
+          "detail": "チュートリアルを達成",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/D0C13A75F35B48BBDAFF0B7E0603BF8081CA1E12.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-03-13T00:28:27Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 96.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "EASYオールプレイ",
+          "detail": "EASYの楽曲をすべてプレイ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/CE65EDA117AECF42A4D76158F13EB99A45FD3C6D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "NORMALオールプレイ",
+          "detail": "NORMALの楽曲をすべてプレイ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/FBF71C68748E12EF8685687A4CC2349E161B8221.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "HARDオールプレイ",
+          "detail": "HARDの楽曲をすべてプレイ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/BFC50D82AF10CB890A2A8573031186F9C9E60041.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "gold",
+          "name": "IAオールプレイ",
+          "detail": "全難易度、全楽曲をすべてプレイした",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/D130A169E62B8FEA0094152E8A063C0F4DB99738.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "初めてのパーフェクト",
+          "detail": "曲や難易度を問わず、パーフェクトを達成",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/9967825D07FA1211F16DD15C60C90D3921ED7565.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "初めてのSランク",
+          "detail": "曲や難易度を問わず、ランクS以上を取得",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/21C18AB122F67CCC99CFC30984F54C1157EFB181.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-03-13T02:03:40Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 95.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "チェインビギナー",
+          "detail": "曲や難易度を問わず、100以上チェインをつなげてプレイ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/BA0F01B9B89243E191FF8581DF40A97C3C63B73B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-03-13T00:35:08Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 93.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "チェインプレイヤー",
+          "detail": "曲や難易度を問わず、200以上チェインをつなげてプレイ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/CBE70A557EEF304AD5FD44D845AC9E6E611BA70A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-03-13T02:03:42Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "チェインマスター",
+          "detail": "曲や難易度を問わず、300以上チェインをつなげてプレイ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/92529EE086B7C634ED950D76943422BE3D760B91.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 79.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "最高難易度の始まり",
+          "detail": "レベル10のリズムゲームを初めてプレイ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/4587CE66B135A52F8EACFD82FCF44BCFE04F7453.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Sランクプレイヤー",
+          "detail": "リズムゲームをプレイしてSランク以上を20個（チャート）達成した",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/859B7901962ABC50D274660F5C6AE61FBEDE749A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 60.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Sランクアタッカー",
+          "detail": "リズムゲームをプレイしてSランク以上を50個（チャート）達成した",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/5505AF83915F3C6B892CC775E843191B151CEF06.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Sランクマスター",
+          "detail": "リズムゲームをプレイしてSランク以上を100個（チャート）達成した",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/E7A5206A0F971D5D0A95EF2E2F04F95302A128CF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "クールマスター",
+          "detail": "曲や難易度を問わず、クールを300回以上記録してプレイ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/BA370BE347885D4EF02C9FB95E273C1E58551C57.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-03-13T02:03:43Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 85.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "何度も何度も",
+          "detail": "同じ曲でリトライを連続で5回行った",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/B2E7E3A842AEF4AF0720748E03B2BA97700AA87B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "初ステップアップ",
+          "detail": "ステップアッププレイのステップを1つクリアした",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/97B6EF7E00E193EE685FC9796F671EDEC4CEA697.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-03-13T02:23:41Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 70.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "初マイリスト",
+          "detail": "マイリストプレイで初めてリズムゲームをプレイした",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/C1A4B5C23C3FA0BC715F3BB0F0E23739AF05F346.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "オールSリスト",
+          "detail": "マイリストプレイで1つのリストをオールS以上でプレイした",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/1AD3358A01F1ECB38FA5FB534E0BC00FB121AF0C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "初デイリー",
+          "detail": "デイリープレイで初めてリズムゲームをプレイした",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/D1257F07DCC9E6790FACA515D823B5FD967A2C15.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-03-13T00:54:27Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 72.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "デイリープレイヤー",
+          "detail": "デイリープレイで4回リズムゲームをプレイした",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/FEE4A25B7D85702AF37F2321A1BCAE3989316E39.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "ウィークリープレイ",
+          "detail": "デイリープレイで7日間連続でリズムゲームをプレイした",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/3FCB880F919E6F483BB09CAC56FDC4B16B8A9CA2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "初コーディネート",
+          "detail": "初めて衣装を変更してプレイ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/EEDF9644F5DA968C0F097E62C8A85412B9AB1C13.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-03-13T00:48:33Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 60.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "初リズムスキン",
+          "detail": "初めてリズムスキンを変更して1曲通しでプレイした",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/C23F0662BFDA2086A1189813C6FFC8261EB14428.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "初UIスキン",
+          "detail": "初めてUIスキンを変更して1曲通しでプレイ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/86177DBC2CD8412A9FA3DEB18D620585DE7252FF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "コーディネートビギナー",
+          "detail": "5種以上の衣装でリズムゲームをプレイした",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/80B8BDACDB2A86E6B047A16BC82877B4C8A75178.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 71.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "コーディネートプロ",
+          "detail": "10種以上の衣装でリズムゲームをプレイした",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/4E65CDCA45815D94D225803F76F24DE99C0D8A6C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 56
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "コーディネートスペシャリスト",
+          "detail": "20種以上の衣装でリズムゲームをプレイした",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/A21FA47E25B0D9240C8900DAB6C204A035109924.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "gold",
+          "name": "コーディネートマスター",
+          "detail": "すべての衣装でリズムゲームをプレイした",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/3321B7A7616CD4E8BE82114ED813FF8F61A8A188.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "コスチュームコンプリート",
+          "detail": "すべての衣装が解放された",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/CA8D854A8203157DF2FF021D9B00650108BD9983.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "リズムスキンコンプリート",
+          "detail": "すべてのリズムスキンが解放された",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/E4D7A98D7AAB321047F6E42F3407B69EBE2EC6D7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "UIスキンコンプリート",
+          "detail": "すべてのUIスキンが解放された",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/88734C3F85BCB59996AA108061A98B7B8FB85FAF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "リズムスキンマスター",
+          "detail": "すべてのリズムスキンでリズムゲームを1曲通しでプレイした",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/E7F309D3E2B38C7F557A723333C937A15ED9D271.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "UIスキンマスター",
+          "detail": "すべてのUIスキンでリズムゲームを1曲通しでプレイした",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/31DD6252153D2261C64D5E4C431D67EFB4584C4F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "ボタン音マスター",
+          "detail": "すべてのボタン音でリズムゲームをプレイした",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/28A0473467DE76FCB35001B792ACFE68B23F01F6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "カスタムファン",
+          "detail": "リアルタイムステージの曲でスキンと衣装をすべて変更してのプレイを計5回行った",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/2334A03F5FD90CA97F766E7918E95B055BA19CF3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "silver",
+          "name": "パーフェクトアタッカー",
+          "detail": "リズムゲームをプレイしてパーフェクトを40個（チャート）達成した",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/884BF31C1A60FFA7E40C22F6957AB2569A0FBB3D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "silver",
+          "name": "パーフェクトマスター",
+          "detail": "リズムゲームをプレイしてパーフェクトを100個（チャート）達成した",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/2D10F735642A4FFAD12BBCD8BAA01DC9B99824AE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "silver",
+          "name": "オールパーフェクトリスト",
+          "detail": "マイリストプレイで1つのリストをすべてパーフェクトでプレイした",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/0D9A77DFF5CFA51D04C687818C10685FF7028729.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "レベル10達成",
+          "detail": "レベルが10以上に到達した",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/979302C6E55520C4CD7C895C3E9F4899A333C9D9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 69.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "レベル30達成",
+          "detail": "レベルが30以上に到達した",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/D37A62C512A62739B015B0E1BB55889E21F78F99.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 50.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "silver",
+          "name": "レベル50達成",
+          "detail": "レベルが50以上に到達した",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/97CFBD4A53A6173D2C0BAE2551AD5ECAD1D1AC63.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "スタートプレイヤー",
+          "detail": "モード問わず、リズムゲームを5回プレイした",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/57843507B26FB80E8224E0A2E3868B91027033E8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-03-13T00:54:30Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "ビギナープレイヤー",
+          "detail": "モード問わず、リズムゲームを10回プレイした",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/2F3386F1A9535DED393DB2F75A672E1802717DD9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-03-13T02:23:42Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 82.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "ノーマルプレイヤー",
+          "detail": "モード問わず、リズムゲームを50回プレイした",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/C7D088DE200243958133A1A9BBDC10C43422932A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 60.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "silver",
+          "name": "ベテランプレイヤー",
+          "detail": "モード問わず、リズムゲームを100回プレイした",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/E78D88A45E9722B2BB2773877954E4EAE2159838.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "気になる曲",
+          "detail": "特定の曲を5回以上プレイ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/EA1E051DBBCD987268949A88DEB4540B63AE5204.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 56.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "ヘビーローテーション",
+          "detail": "特定の曲を10回以上プレイ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/B5E5AB56EAC1D0099890E5C16E7498ADB7FCE151.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "マイフェイバリット",
+          "detail": "特定の曲を20回以上プレイ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07085_00_00FA81F6D97A6B5C7B86B0B210832A53083F311A0D/3891B845DA768CE3C98DA6E58C08B7FA076104F9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

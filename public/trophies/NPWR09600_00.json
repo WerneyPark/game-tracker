@@ -1,0 +1,442 @@
+{
+  "generatedAt": "2026-12-16T18:39:46.578Z",
+  "npCommunicationId": "NPWR09600_00",
+  "npServiceName": "trophy",
+  "titleName": "DRAGON QUEST BUILDERS",
+  "platform": "PS3,PSVITA,PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09600_00_00B64262FF6CA815779869D549A64A2BCAC93EE503/BB9663F59B46D1BD423D886240387AE84F5E00DC.PNG",
+  "definedTrophies": {
+    "bronze": 2,
+    "silver": 10,
+    "gold": 7,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 2,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "DRAGON QUEST BUILDERS",
+      "detail": "DRAGON QUEST BUILDERS",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09600_00_00B64262FF6CA815779869D549A64A2BCAC93EE503/BB9663F59B46D1BD423D886240387AE84F5E00DC.PNG",
+      "definedTrophies": {
+        "bronze": 2,
+        "silver": 10,
+        "gold": 7,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 2,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Perfectionist",
+          "detail": "Awarded for earning all of the other trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09600_00_00B64262FF6CA815779869D549A64A2BCAC93EE503/66372F90742CCF7621136158BE54916FEFCF1ADE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Escape Artist",
+          "detail": "Awarded for escaping from your tomb and heading out on your adventure.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09600_00_00B64262FF6CA815779869D549A64A2BCAC93EE503/DCDEAB7FE0D29194710ACB3A9319BE27ECD61566.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-03-10T18:46:00Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 93.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Beginner Builder",
+          "detail": "Awarded for building your first room.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09600_00_00B64262FF6CA815779869D549A64A2BCAC93EE503/E7D27B1CC3C33E305A32E82B3578004DC6AD19F9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-03-10T18:52:38Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "Custodian of Cantlin",
+          "detail": "Awarded for completing the Cantlin chapter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09600_00_00B64262FF6CA815779869D549A64A2BCAC93EE503/B03E48FD69D80D50A3FA0F3A40AB93870A7126E1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 54.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "Redeemer of Rimuldar",
+          "detail": "Awarded for completing the Rimuldar chapter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09600_00_00B64262FF6CA815779869D549A64A2BCAC93EE503/6147CE76C7004EB62A3FD060E636E192F73DA97D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Keeper of Kol, Guardian of Galenholm",
+          "detail": "Awarded for completing the Kol & Galenholm chapter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09600_00_00B64262FF6CA815779869D549A64A2BCAC93EE503/8C365FA5EAA56332EA85CEA481B76F513FE85AFD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "Torchbearer of Tantegel",
+          "detail": "Awarded for completing the Tantegel chapter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09600_00_00B64262FF6CA815779869D549A64A2BCAC93EE503/50189ACA5BB6CDE4AC28B087A24AEC41294B513B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "gold",
+          "name": "Conqueror of Cantlin",
+          "detail": "Awarded for completing every challenge in the Cantlin chapter.\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09600_00_00B64262FF6CA815779869D549A64A2BCAC93EE503/8E048B2F5CCE9AC8C0DA42DD4FC63D785853B74B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "gold",
+          "name": "Ruler of Rimuldar",
+          "detail": "Awarded for completing every challenge in the Rimuldar chapter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09600_00_00B64262FF6CA815779869D549A64A2BCAC93EE503/DA49E1C8F94018EB82A8CAAD0D3F1C343E5AA04C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "gold",
+          "name": "King of Kol, Grandee of Galenholm",
+          "detail": "Awarded for completing every challenge in the Kol & Galenholm chapter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09600_00_00B64262FF6CA815779869D549A64A2BCAC93EE503/02AAB19B5B0791D138AB41188854AB0FD85E9698.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "gold",
+          "name": "Titan of Tantegel",
+          "detail": "Awarded for completing every challenge in the Tantegel chapter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09600_00_00B64262FF6CA815779869D549A64A2BCAC93EE503/646D241CE15136B09620733FE049BDC1B1B12541.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Master Planner",
+          "detail": "Awarded for completing 10 blueprints.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09600_00_00B64262FF6CA815779869D549A64A2BCAC93EE503/14D05F0EFABF67A8860883CF29F221CB40048BA4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Handy Crafter",
+          "detail": "Awarded for using a crafting station 500 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09600_00_00B64262FF6CA815779869D549A64A2BCAC93EE503/AC0DE2698D044E98814C7C4F7CF329C94957E6E2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "Monster Masher",
+          "detail": "Awarded for defeating 2000 monsters.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09600_00_00B64262FF6CA815779869D549A64A2BCAC93EE503/12819CFE5E5C97B3DF97C41327A66F3DA0C68361.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Super Smasher",
+          "detail": "Awarded for smashing 3000 objects.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09600_00_00B64262FF6CA815779869D549A64A2BCAC93EE503/1E12844F3A012DEB87933AB4982F43294E222D15.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "Superior Decorator",
+          "detail": "Awarded for placing 3000 objects.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09600_00_00B64262FF6CA815779869D549A64A2BCAC93EE503/E5C118B8A2F80F53D953B80A187CF434D8F42090.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "Avid Accessoriser",
+          "detail": "Awarded for obtaining eight different accessories.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09600_00_00B64262FF6CA815779869D549A64A2BCAC93EE503/F9DD9147E42FEF2D2CBA7242146D9D6B061EB9AA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "gold",
+          "name": "Chamber Potty",
+          "detail": "Awarded for learning 50 different room recipes.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09600_00_00B64262FF6CA815779869D549A64A2BCAC93EE503/E98AF08784B40A564995CF2372884123BECC79EE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "gold",
+          "name": "Epic Epicurean",
+          "detail": "Awarded for eating 20 different foodstuffs.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09600_00_00B64262FF6CA815779869D549A64A2BCAC93EE503/26A084E299EA0F9A8109230B49A1184499F6F1D9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "gold",
+          "name": "Enemy Miner",
+          "detail": "Awarded for defeating eight enemies with a single wrecking ball.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09600_00_00B64262FF6CA815779869D549A64A2BCAC93EE503/76C80EFC1A79CB93365272E3572884FB24518F6F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

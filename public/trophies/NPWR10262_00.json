@@ -1,0 +1,622 @@
+{
+  "generatedAt": "2026-12-16T18:38:50.710Z",
+  "npCommunicationId": "NPWR10262_00",
+  "npServiceName": "trophy",
+  "titleName": "No Man's Sky Trophies",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/CC8E8D5518575F6B18E84FA391D963E211D4A80E.PNG",
+  "definedTrophies": {
+    "bronze": 10,
+    "silver": 9,
+    "gold": 8,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 6,
+    "silver": 3,
+    "gold": 2,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "No Man's Sky Trophies",
+      "detail": "No Man's Sky Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/CC8E8D5518575F6B18E84FA391D963E211D4A80E.PNG",
+      "definedTrophies": {
+        "bronze": 6,
+        "silver": 8,
+        "gold": 8,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 5,
+        "silver": 3,
+        "gold": 2,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Total Perspective Vortex",
+          "detail": "Platinum",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/AF6E80BAE5F9AC1999339C9AA7000B89646CD26A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "A Scanner Darkly",
+          "detail": "Attain ‘Naturalist’ status in Planet Zoology Scanned",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/2FA8E48E3F7795BF228CED933D642A55A76A9C62.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "The Stars, Like Dust",
+          "detail": "Attain 'Trailblazer' status in Space Exploration",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/62C3D088476A06EA9F98CFF0903A6D44D19EFD36.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-18T17:37:33Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Foundation",
+          "detail": "Attain ‘Entrepreneur’ status in Most Units Accrued",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/3460489A6BD4243A3FBAE95554541CF2C3357B23.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-17T20:41:10Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 58.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Babel-17",
+          "detail": "Attain ‘Confused’ status in Words Collected",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/04B8B36481A193B80AB1456662A3B044D841FC36.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-18T02:16:24Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 56.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Contact",
+          "detail": "Attain ‘Known’ status in Alien Colonist Encounters",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/C6FBD1237A2617808DA027B6D7EF9FD1D95ADDEE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-18T02:17:18Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 63
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Use of Weapons",
+          "detail": "Attain ‘Novice’ status in Ships Destroyed",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/3D70122D12B8FB2FC9096965E41C109232AE6376.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-18T22:46:20Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 50.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "The Star Beast",
+          "detail": "Attain ‘Archivist’ status in Planet Zoology Scanned",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/285211332C0EFED4C0C041A6FC0DED068679A23F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "The Longest Voyage",
+          "detail": "Attain 'Pioneer' status in Space Exploration",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/38A9148509B4D23E93649C7E7684437CB009B460.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "The Space Merchants",
+          "detail": "Attain ‘Trader’ status in Most Units Accrued",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/A7E337746F7C07CED2B5702A8E31C2D744B705FC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-17T20:41:28Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "The Languages of Pao",
+          "detail": "Attain ‘Interpreter’ status in Words Collected",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/962C1905AFDF09DD746DBBB11F579D0CB4E13E7E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-09-08T19:32:11Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Who Goes There?",
+          "detail": "Attain ‘Diplomat’ status in Alien Colonist Encounters",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/3284C5ADE0580DA3B022F026502D5CF20B790C62.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Pattern for Conquest",
+          "detail": "Attain ‘Notorious’ status in Ships Destroyed",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/AFEC5A473FCD7D1A98476792CC08C3AB2B1965D0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "Stranger in a Strange Land",
+          "detail": "Attain ‘Robust’ status in Extreme Survival",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/ED949C8764436CE7D5B1A11467C45C59FC168EE0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Symphony For A Lost Traveler",
+          "detail": "Attain ‘Nomad’ status in On-foot Exploration",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/34D7F3ED840DF36FCFBBBB34B8B25FE04A1F2019.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-18T18:43:30Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "gold",
+          "name": "Galapagos",
+          "detail": "Attain ‘Encyclopedia’ status in Planet Zoology Scanned",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/6C44A219B41F33A4288524BC20FAE74FF55CEAB1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "gold",
+          "name": "A Space Odyssey",
+          "detail": "Attain ‘Discoverer’ status in Space Exploration",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/4A55DBA29E0C5238750DBAA3605F6375C385BA50.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "gold",
+          "name": "The Diamond Age",
+          "detail": "Attain ‘Magnate’ status in Most Units Accrued",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/43DA3BE8E825872BE9E487BC8D930FA0C02B09C5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-17T20:41:28Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "gold",
+          "name": "Citizen of the Galaxy",
+          "detail": "Attain ‘Babelfish’ status in Words Collected",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/5DDABE825C035BB98A31B280D53E129A157CB9D6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "gold",
+          "name": "What Mad Universe",
+          "detail": "Attain ‘Ambassador’ status in Alien Colonist Encounters",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/E56BBC5B06F6DACEAF58E00A35D7F633393CB639.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "gold",
+          "name": "The Forever War",
+          "detail": "Attain ‘Legend’ status in Ships Destroyed",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/185EB07D94899A8C4955F793A5C353429014DA44.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "gold",
+          "name": "The Sentinel",
+          "detail": "Attain ‘Everlasting’ status in Extreme Survival",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/80E6B3BCCAC01533D1494FAC685F83C18B91E618.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "gold",
+          "name": "Have Spacesuit - Will Travel",
+          "detail": "Attain ‘Adventurer’ status in On-foot Exploration",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/61BB5827543BB7C4D6AFCAAECD367042DEEEFBFB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-09-09T01:49:09Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Path Finder Update",
+      "detail": "Path Finder Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/55CC9B8149B844BDAA8A0671F8339BDF95726EA1.PNG",
+      "definedTrophies": {
+        "bronze": 4,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Cradle",
+          "detail": "Claim a Base or Buy a Freighter",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/DE704CD8B86D6AA5D574758851C9C2E1B06A97C9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-17T17:09:13Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Navigators",
+          "detail": "Build an Exocraft",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/2A68DD4A9C186DD8145B7FC7D0E2DD036EF330D9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Reunion",
+          "detail": "Visit another Player's Base",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/F2DF8CECCD3C432945431AF3D9A15EEA79E5A797.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Take a Deep Breath",
+          "detail": "Reach the Centre of the Galaxy in Survival Mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/77115972552250272E684AAE896D01B3B6B907E1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "silver",
+          "name": "To Live Forever",
+          "detail": "Reach the Centre of the Galaxy in Permadeath Mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10262_00_00D5017B144B34E8009CBF0DD541CCC743605751EB/F986B104446F8C4E2A56640B992B4642434B6677.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

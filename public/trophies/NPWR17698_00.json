@@ -1,0 +1,162 @@
+{
+  "generatedAt": "2026-12-16T18:39:33.055Z",
+  "npCommunicationId": "NPWR17698_00",
+  "npServiceName": "trophy",
+  "titleName": "CARAVAN STORIES",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR17698_00_006ABFDCF94427A741009F6C2CA628A46DCE5264E9/3F34DA61CE2014FF328ED4A6B1A4382CC2F40790.PNG",
+  "definedTrophies": {
+    "bronze": 2,
+    "silver": 2,
+    "gold": 2,
+    "platinum": 0
+  },
+  "earnedTrophies": {
+    "bronze": 2,
+    "silver": 2,
+    "gold": 2,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "CARAVAN STORIES",
+      "detail": "CARAVAN STORIES",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR17698_00_006ABFDCF94427A741009F6C2CA628A46DCE5264E9/3F34DA61CE2014FF328ED4A6B1A4382CC2F40790.PNG",
+      "definedTrophies": {
+        "bronze": 2,
+        "silver": 2,
+        "gold": 2,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 2,
+        "silver": 2,
+        "gold": 2,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "bronze",
+          "name": "Proof of Travel",
+          "detail": "Unlocked 1 Caravan Post.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR17698_00_006ABFDCF94427A741009F6C2CA628A46DCE5264E9/F9B651345A57A12DFA62A1DDF1045D0A8F522310.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-04-12T23:38:41Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Beast Hunter",
+          "detail": "Turned 1 Beast into an Ally.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR17698_00_006ABFDCF94427A741009F6C2CA628A46DCE5264E9/D1619750BB6891ABF87023B6E2BF55CD588ECF40.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-04-12T23:22:37Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Battle Frenzy",
+          "detail": "Completed 10 battles.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR17698_00_006ABFDCF94427A741009F6C2CA628A46DCE5264E9/677540D334E32C283FB475090A01323ED014E4B9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-04-12T23:59:39Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "Collector",
+          "detail": "Gathered 10 materials.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR17698_00_006ABFDCF94427A741009F6C2CA628A46DCE5264E9/D38AABD5275A37399C893F845290E2FC51D5B1C8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-04-12T23:56:01Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "gold",
+          "name": "Quest for Companions",
+          "detail": "Turned 3 heroes into allies in story quests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR17698_00_006ABFDCF94427A741009F6C2CA628A46DCE5264E9/F25CA7749AB65AB155B9246B14302F544C22EBD2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-04-12T23:51:47Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 50.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "gold",
+          "name": "Researcher",
+          "detail": "Cleared 10 types of Quests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR17698_00_006ABFDCF94427A741009F6C2CA628A46DCE5264E9/51BB8C7B6165AC69BDE500B8400576920A4B3659.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-04-12T23:17:47Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 54.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "generatedAt": "2026-12-16T18:39:52.148Z",
+  "npCommunicationId": "NPWR14641_00",
+  "npServiceName": "trophy",
+  "titleName": "Midnight Deluxe",
+  "platform": "PSVITA",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14641_00_00BEC8E413B03509C398F4557927F18B1871D51C82/1C0B4B43E7F3EE62B7B7C200A21ED9961B3F1B51.PNG",
+  "definedTrophies": {
+    "bronze": 0,
+    "silver": 2,
+    "gold": 11,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 0,
+    "silver": 2,
+    "gold": 8,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Midnight Deluxe",
+      "detail": "Midnight Deluxe",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14641_00_00BEC8E413B03509C398F4557927F18B1871D51C82/1C0B4B43E7F3EE62B7B7C200A21ED9961B3F1B51.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 2,
+        "gold": 11,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 2,
+        "gold": 8,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Platinum Midnight",
+          "detail": "Unlock all the trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14641_00_00BEC8E413B03509C398F4557927F18B1871D51C82/BAFBE7D10B77F08B3D1809CA3C32BF000734DCF1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 85.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "silver",
+          "name": "Go into the light",
+          "detail": "Complete level 1.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14641_00_00BEC8E413B03509C398F4557927F18B1871D51C82/B6E18A5EFD85FF37B88EEC37CAB8D6BEBE875D56.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-03-03T15:38:49Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 96.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "gold",
+          "name": "Not overworking",
+          "detail": "Get 3 stars in one level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14641_00_00BEC8E413B03509C398F4557927F18B1871D51C82/18877DBFBA1A67DDDFB66889628BCB683C30FEC9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-03-03T15:39:37Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 94.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "Making friends",
+          "detail": "Bump into one of Midnight's friends.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14641_00_00BEC8E413B03509C398F4557927F18B1871D51C82/5C0FA74E356057D7CCF27474646BF065755439B2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-03-03T15:44:58Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "gold",
+          "name": "Not squared anymore",
+          "detail": "Die by a saw.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14641_00_00BEC8E413B03509C398F4557927F18B1871D51C82/657ABF602D61FD3461691CE29014A86CD80BDF99.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-03-03T15:58:00Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "gold",
+          "name": "Went to explore",
+          "detail": "Die by getting out of a level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14641_00_00BEC8E413B03509C398F4557927F18B1871D51C82/7DF5515C5059F73A9B73CACE7CC218F8817D4A3F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-03-03T15:42:15Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "gold",
+          "name": "Stabbed",
+          "detail": "Die by a spike.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14641_00_00BEC8E413B03509C398F4557927F18B1871D51C82/44773FEBE0CDD1EEA0A2EFE503B8A1F2CBC2478A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-03-03T15:50:11Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 89.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "gold",
+          "name": "Stunned",
+          "detail": "Die by a laser.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14641_00_00BEC8E413B03509C398F4557927F18B1871D51C82/5452897DE1150BB3735C9A4ED3EEC9B4DC0C85AC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 86.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "gold",
+          "name": "Starter",
+          "detail": "Complete 5 levels.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14641_00_00BEC8E413B03509C398F4557927F18B1871D51C82/32D06D7C3A8B5409CB9ED74FB2FB0B425EF04D4D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-03-03T15:47:29Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "gold",
+          "name": "Improving",
+          "detail": "Complete 10 levels.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14641_00_00BEC8E413B03509C398F4557927F18B1871D51C82/52FE5FC18CABCAC36ED88B30B6F7EA33B758C859.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-03-03T15:52:41Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 89.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "gold",
+          "name": "Professional",
+          "detail": "Complete 20 levels.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14641_00_00BEC8E413B03509C398F4557927F18B1871D51C82/CF839942282A9CC6BC2AC266FD8726B7BDD50A08.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-03-10T18:12:26Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 87.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "gold",
+          "name": "Expert",
+          "detail": "Complete 40 levels.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14641_00_00BEC8E413B03509C398F4557927F18B1871D51C82/D66AD1D78B5802EDEC52E77524D9946FF3EB2E12.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 86.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "gold",
+          "name": "Engineer",
+          "detail": "Pull a lever.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14641_00_00BEC8E413B03509C398F4557927F18B1871D51C82/B704C54CC312CF7195DC15745D32E6BE6311B47E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-03-03T15:47:50Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "gold",
+          "name": "You made it",
+          "detail": "Complete level 4 making Midnight's friend smile.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14641_00_00BEC8E413B03509C398F4557927F18B1871D51C82/7AFFF6817F6F9683C9F2A537E155AC6E4DECD73E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

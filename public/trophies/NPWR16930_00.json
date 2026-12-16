@@ -1,0 +1,682 @@
+{
+  "generatedAt": "2026-12-16T18:38:34.434Z",
+  "npCommunicationId": "NPWR16930_00",
+  "npServiceName": "trophy",
+  "titleName": "Youtubers Life",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/7B36F07D9278BE652713D95ABDE42FAD4711E965.PNG",
+  "definedTrophies": {
+    "bronze": 14,
+    "silver": 12,
+    "gold": 5,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 7,
+    "silver": 1,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Youtubers Life",
+      "detail": "The trophy set of Youtbers Life",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/7B36F07D9278BE652713D95ABDE42FAD4711E965.PNG",
+      "definedTrophies": {
+        "bronze": 14,
+        "silver": 12,
+        "gold": 5,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 7,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Masters of Youtubers",
+          "detail": "Masters of Youtubers",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/A57038B57D8E562AE29218697BC9DA361D0B0CF5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Bye Bye Mom",
+          "detail": "You've moved to the students flat",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/781A6F4C3EF5945C1630F306E990A4E27D4C05EF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-09-16T02:49:38Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 78.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "I'm living in the penthouse",
+          "detail": "You've moved to the luxury apartment",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/0288B4D92ED2AD4C419617911F9D642B36AFB9BA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-09-22T17:17:24Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "The last boundary",
+          "detail": "You've moved to the space mansion",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/D84626D829BF04C9B64FF1EDE97F0DD00947D45B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Love is in the air",
+          "detail": "You've got a boyfriend or a girlfriend",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/3E76DDF9233EC42FCD3C03E8E99DB6BF98272FEA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-09-16T03:42:15Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Too many haters around",
+          "detail": "You've got your first hater",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/85E3D075BF84C2B02D527EB411DBA79FCDCECA77.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "Everybody's watching me",
+          "detail": "Reach 100,000,000 views",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/812D304D223E803EDECBCE7FAF1B7F7928854408.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "gold",
+          "name": "Console collector",
+          "detail": "You've bought every console in the game",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/6FE991C95933C4F1DC4757FF46229CC7093C0D4D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "My big Youtuber wedding",
+          "detail": "You've married a Youtuber",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/4FA17B279A60BC65C0C0C46919D46C8CFB52EB73.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-09-22T15:47:15Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "I've got a Playstudios!",
+          "detail": "You've bought a Playstudios before being uncharted",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/BD8070961B7E75CE4CC9FA157CFB5B8F1D4E07C4.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Retro fan",
+          "detail": "You've bought a retro-console",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/5A5B298E58910E11B4480C7452B15AB2AE2A368E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-09-16T02:39:22Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "The best fair worldwide",
+          "detail": "You've attended the \"VG\" fair",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/21476872F5231F09A2072734A5A88996DFC89209.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Best gamer ever",
+          "detail": "You've finished Youtubers Life being a Gamer",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/769E304D4AAE667F67624FC6B235E093C16881CF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Sterling is that you?",
+          "detail": "You bought a violin",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/9AC2209B8B0F022400259F7A46876FCD45178338.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "gold",
+          "name": "The Lord of Instruments",
+          "detail": "Reach maximum level with every instrument",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/1789D2045B7C3174BC63837E38431786A74555A9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "gold",
+          "name": "Galactic show",
+          "detail": "You succeeded at the space show",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/5E0BBB545B58B90A85D548F7CD2C4EBCCA2E1591.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Best composer award",
+          "detail": "You wrote your first 5 star song",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/7E0B12DFED3DCF605BE80517E5821D9BF523A78E.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "There ain't no better musician",
+          "detail": "You've completed Youtubers Life as a Musician",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/F561B39D81FA864E3C1D9CF73E90C906E9ED3771.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "silver",
+          "name": "Chef's best table",
+          "detail": "You bought the best chef's table",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/A456D403BA9BAB64A08EBCC96D60330EDA481577.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "gold",
+          "name": "New Mister Chef",
+          "detail": "You won the Mister Chef competition",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/5443BEBA682D2BCB9438B273BAE2496538A75C13.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "gold",
+          "name": "Master Gastronomer",
+          "detail": "You mastered all the Gastronomies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/5D47A063E93B27196AB528AF5348ABD8C987F3F8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "A starred recipe",
+          "detail": "You created your first 5 star recipe",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/48461D614C71254763DA939DC686CF178B43A7EF.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "Best Chef ever",
+          "detail": "You completed Youtubers Life as a Chef",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/8AABC6C106F7B35C56709199EE87AAE6A1942AAD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "This computer rocks",
+          "detail": "Buy the best widgets for your computer",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/0CF0B012014CA559F1FCD6AEC11569416DF9F5A9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "An awesome apartment",
+          "detail": "You've moved to the double room loft",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/4D29F1F3FEF3B60C4AD7BE82CF451CF08DB482BB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-09-18T01:28:15Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "What a mansion!",
+          "detail": "You've moved to the mansion",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/3FF0B6875197FC6A91E14818DA3160D0EE107FDC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Bookworm",
+          "detail": "You've got an A in your test",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/A62678CDC835A94B972F77E01EEB8343632695D0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "I'm a super hero",
+          "detail": "Buy a superhero disguise",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/4B64B8AD48CF866D390187DA92B5D6EAF797CB69.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "You've let the Community down",
+          "detail": "You've been visited by Arrou",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/025A00C38953A18BBE248AD106F097F7C501AF9A.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "Subscribers growth",
+          "detail": "Reach 15,000,000 subscribers",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/6BFEE1A0B2C0A89D5746C803B36BC2CD8592D123.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Bread eater",
+          "detail": "You've eaten 10 pieces of bread",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/3B25F98E0D199C22B7E1E60B7C7B2BE4CC3EA108.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-09-16T04:24:53Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "First step to fame",
+          "detail": "You've uploaded your first video",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR16930_00_00700178BA733DE411A2EA1D130CD924F211ED2F76/56C7C3FB9A9C8FC595D6EAE020E3B6FCBF32396D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-09-16T01:17:23Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 94.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

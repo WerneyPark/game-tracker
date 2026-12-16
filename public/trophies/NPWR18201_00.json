@@ -1,0 +1,282 @@
+{
+  "generatedAt": "2026-12-16T18:38:52.816Z",
+  "npCommunicationId": "NPWR18201_00",
+  "npServiceName": "trophy",
+  "titleName": "Genesis",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18201_00_00CB84DE2DB44CAA04EA7FE06AB57B525137D78D65/FBC823F35A393FD936762B80847ACA9EDFA698F5.PNG",
+  "definedTrophies": {
+    "bronze": 7,
+    "silver": 4,
+    "gold": 1,
+    "platinum": 0
+  },
+  "earnedTrophies": {
+    "bronze": 1,
+    "silver": 1,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Genesis",
+      "detail": "Genesis Trophy",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18201_00_00CB84DE2DB44CAA04EA7FE06AB57B525137D78D65/FBC823F35A393FD936762B80847ACA9EDFA698F5.PNG",
+      "definedTrophies": {
+        "bronze": 7,
+        "silver": 4,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "gold",
+          "name": "Galactic Champion",
+          "detail": "Gain 6 titles in a single Quick Match",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18201_00_00CB84DE2DB44CAA04EA7FE06AB57B525137D78D65/364DEE89EE064A505C500AB5080996B8F02148BD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "silver",
+          "name": "Tactical Genius",
+          "detail": "Gain victory while behind in score in a Quick Match",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18201_00_00CB84DE2DB44CAA04EA7FE06AB57B525137D78D65/95439A3569E95B506A2D00F64ECA8FE6B8E859FD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-09-02T00:27:32Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 69.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Personal Favorite",
+          "detail": "Unlock all records of a hero",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18201_00_00CB84DE2DB44CAA04EA7FE06AB57B525137D78D65/C7DC161B8621FD3BF24277AF2391359201B731D5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Jack of all Trades",
+          "detail": "Gain a victory with each hero class in Quick Match",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18201_00_00CB84DE2DB44CAA04EA7FE06AB57B525137D78D65/49B704E413B09A88089188774205306845BB9B37.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "MVP",
+          "detail": "Gain the title of MVP in a Quick Match",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18201_00_00CB84DE2DB44CAA04EA7FE06AB57B525137D78D65/EB6F35BEC71F4F3824F96A0C30B585EA9540009D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-09-02T00:27:32Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 70
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Terminator",
+          "detail": "Get the last kill in a Quick Match",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18201_00_00CB84DE2DB44CAA04EA7FE06AB57B525137D78D65/C29657C664581C20617D26E428C8778ED1ACC444.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Bot Enthusiast",
+          "detail": "Beat stage 20 in AI Mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18201_00_00CB84DE2DB44CAA04EA7FE06AB57B525137D78D65/FDCDD196FF990993EEC0A23C572DCBDD02EB5C07.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Enhanced Arsenal",
+          "detail": "Reach Gear Enhancement level 5",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18201_00_00CB84DE2DB44CAA04EA7FE06AB57B525137D78D65/E8F42FDF75DE18A1BAC50DE8234602082DEFB4AB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "Master at Arms",
+          "detail": "Equipe 10 pieces of Epic or above gear ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18201_00_00CB84DE2DB44CAA04EA7FE06AB57B525137D78D65/3A586C1C5C67ED1ED99E5B80C8AACA31F0FE6C24.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Rookie",
+          "detail": "3-star Nemesis on Easy",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18201_00_00CB84DE2DB44CAA04EA7FE06AB57B525137D78D65/4CA10DE997EDCD7F27833C262BA8B411B9863D6B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Veteran",
+          "detail": "3-star Nemesis on Hard",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18201_00_00CB84DE2DB44CAA04EA7FE06AB57B525137D78D65/9244E12EF78DA4FACF8263D5A6322398F1EC1DC7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Legend",
+          "detail": "3-star Nemesis on Nightmare",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR18201_00_00CB84DE2DB44CAA04EA7FE06AB57B525137D78D65/838CF8C8BA10CF7915EC1539E9B5CC3153E63512.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

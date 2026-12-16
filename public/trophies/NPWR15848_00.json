@@ -1,0 +1,282 @@
+{
+  "generatedAt": "2026-12-16T18:38:09.099Z",
+  "npCommunicationId": "NPWR15848_00",
+  "npServiceName": "trophy",
+  "titleName": "Apex Legends Trophies",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15848_00_008BC9A05BFCFBD29B41A5754F800C13CEFABEF9A6/23AF0541103856EFD84691686E19081C4F3A20DE.PNG",
+  "definedTrophies": {
+    "bronze": 9,
+    "silver": 2,
+    "gold": 1,
+    "platinum": 0
+  },
+  "earnedTrophies": {
+    "bronze": 5,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Apex Legends Trophies",
+      "detail": "Apex Legends Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15848_00_008BC9A05BFCFBD29B41A5754F800C13CEFABEF9A6/23AF0541103856EFD84691686E19081C4F3A20DE.PNG",
+      "definedTrophies": {
+        "bronze": 9,
+        "silver": 2,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 5,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "silver",
+          "name": "The Player",
+          "detail": "Reach player level 50.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15848_00_008BC9A05BFCFBD29B41A5754F800C13CEFABEF9A6/25C9D1BE51E6EB8EB8EB98F2905AA8E5B6D2477D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Decked Out",
+          "detail": "Equip any 2 legendary equipment items at the same time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15848_00_008BC9A05BFCFBD29B41A5754F800C13CEFABEF9A6/08A0E54D4047BABCFD9F4405157E1D0BF029C47C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-10-12T03:45:36Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Team Player",
+          "detail": "Respawn a teammate",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15848_00_008BC9A05BFCFBD29B41A5754F800C13CEFABEF9A6/765B22333D6F0043D93AA80C000AD3D429C4624C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-10-12T04:17:32Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Fully Kitted",
+          "detail": "Equip a Fully Kitted weapon",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15848_00_008BC9A05BFCFBD29B41A5754F800C13CEFABEF9A6/B8F265B9D6285E004DF13D3610B3B713F065AE5D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Jumpmaster",
+          "detail": "Be the Jumpmaster 5 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15848_00_008BC9A05BFCFBD29B41A5754F800C13CEFABEF9A6/A36C1900135E0568070179965219CA6507217EB3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-10-09T00:18:58Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Well-Rounded",
+          "detail": "Deal 5,000 damage with 8 different Legends",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15848_00_008BC9A05BFCFBD29B41A5754F800C13CEFABEF9A6/47BED6CD270E5A642498446C505A444386ED1716.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Kill Leader",
+          "detail": "Become the Kill Leader",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15848_00_008BC9A05BFCFBD29B41A5754F800C13CEFABEF9A6/8C93B7B6C325A03690577F587BF2147317C27395.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Apex Assault",
+          "detail": "Win a game as an assault character",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15848_00_008BC9A05BFCFBD29B41A5754F800C13CEFABEF9A6/1C9AF39BC06938F3C24BEC1F964114F794491001.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-10-12T05:20:45Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Apex Controller",
+          "detail": "Win a game as a controller character",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15848_00_008BC9A05BFCFBD29B41A5754F800C13CEFABEF9A6/4B7380F3EE4F836B87C991CB9A2CC08A3B25F343.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Apex Support",
+          "detail": "Win a game as a support character",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15848_00_008BC9A05BFCFBD29B41A5754F800C13CEFABEF9A6/6AB72E754CB05115CB2FCC912E119A7825780AFC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Apex Recon",
+          "detail": "Win a game as a recon character",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15848_00_008BC9A05BFCFBD29B41A5754F800C13CEFABEF9A6/846AFE6D506217995972DA5522D4BCC147C49E3E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-10-12T03:29:11Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "gold",
+          "name": "Apex Legend",
+          "detail": "Win a game with 8 different Legends",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15848_00_008BC9A05BFCFBD29B41A5754F800C13CEFABEF9A6/E8CDD957C12582F635F43E6A177628412EAC6E1C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

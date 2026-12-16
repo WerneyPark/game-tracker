@@ -1,0 +1,922 @@
+{
+  "generatedAt": "2026-12-16T18:38:59.792Z",
+  "npCommunicationId": "NPWR13467_00",
+  "npServiceName": "trophy",
+  "titleName": "Fallen Legion: Flames of Rebellion",
+  "platform": "PSVITA,PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/78433881F17A4D06112027C6F3DF831F756D7BD4.PNG",
+  "definedTrophies": {
+    "bronze": 30,
+    "silver": 10,
+    "gold": 3,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 1,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Fallen Legion: Flames of Rebellion",
+      "detail": "Fallen Legion: Flames of Rebellion",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/78433881F17A4D06112027C6F3DF831F756D7BD4.PNG",
+      "definedTrophies": {
+        "bronze": 30,
+        "silver": 10,
+        "gold": 3,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Hero of the People",
+          "detail": "Congratulations! You obtained all of the trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/E42946E20E2C9740BE4BA3442F7854A8D41C0447.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "gold",
+          "name": "True Emperor",
+          "detail": "Complete One Life mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/04C61F64EE15F8FE046C2D7E1CE34D1FF3FE0D45.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Styricaem's Savior",
+          "detail": "Complete the first act.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/858C513F413EFE2DAE896D562569ED1E2865D1D6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Political Dissonance",
+          "detail": "Complete the second act.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/6BEC00C0FBC30E7F4AAB22198689E31A411EB063.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Castle Clash",
+          "detail": "Complete the third act.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/37E47D758F35023819E3B755A85456D158BD3143.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "A Lonely Throne",
+          "detail": "Unlock the epilogue.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/606D3623A6FA74428B09D8209DC19585659D315F.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Teamwork",
+          "detail": "Perform a link attack.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/96AB2B80B3B7244E8F8156795841483BEB6F98DB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 69.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Brace Yourself",
+          "detail": "Deflect an enemy attack with a perfect block.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/36B74F95A6CBCBF91BBA8296800E2E25862AE6DA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-08-05T00:22:07Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 56.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "Monster Combo",
+          "detail": "Complete a 50-chain combo.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/1781FEF8376650C8F4E9FF66F670B746C02538B8.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "gold",
+          "name": "Crazy Combo",
+          "detail": "Complete a 100-chain combo.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/45BD2616DD90BE530A55BB5475AAD367FB1F5954.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Treasure Hunter",
+          "detail": "Find a celestial gem or an arcane gem.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/ABB87B585FF9CC20B7C743490981119BB8F03A3B.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Manticore Mauler",
+          "detail": "Trigger break mode while fighting the Manticore.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/8FA8067999BA4D971ABD8281DB3A220D26B7A563.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Werewolf Tamer",
+          "detail": "Trigger break mode while fighting the Vandee Werewolf.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/7EDCD847930889A942BF6F1609275B61AE667D55.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "Summoner Dispelled",
+          "detail": "Trigger break mode while fighting Micena.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/5D6E9F63B25B551D42AB3B508AB8966FD694D6F9.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Crystal Cracker",
+          "detail": "Trigger break mode while fighting the Crystal Golem.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/DDEF81EF11255B3F21D53FF6E3C20020209DF26E.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "Aurelius Annihilator",
+          "detail": "Trigger break mode while fighting General Aurelius.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/993E7D87985EC6946F3AB2E62351521FE6AAFCBF.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "Foiled Fencer",
+          "detail": "Trigger break mode while fighting the final boss.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/7B640830FD2349F1E4311DDBAE4AAE6D80459114.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "It's Over 9000!",
+          "detail": "Inflict over 9,000 damage without breaking the chain meter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/A56B825338269052B2069FEE9B7DCBC0CDF75412.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Sensational!",
+          "detail": "Earn a S-rank in a stage.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/F87657FD542BFE39E43D6CE53BE2D12B611FF237.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "The Bloodstained Blade",
+          "detail": "Unlock Chaos Zulfiqar.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/A32A67E7F7E18376220D22283D4EDBEA04F4C370.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "The Unbreakable Guardian",
+          "detail": "Unlock Order Zulfiqar.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/5FE4BEC8D246496F8149C3A1A0293E90C0309BCE.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "The Vengeful Pike",
+          "detail": "Unlock Chaos Longinus.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/BB15D7297631F3B99EBC93ACBD3F72ECF42E3241.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "The Devoted Spear",
+          "detail": "Unlock Order Longinus.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/9E4CD46A8E5E1E83AD32A1F97A29A18E9866D652.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "The Voracious Hunter",
+          "detail": "Unlock Chaos Apollon.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/F75C31EF530D074A6C9336550F9EACA976EAE380.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "The Solemn Hermit",
+          "detail": "Unlock Order Apollon.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/9226FA13932F8F5B407D8E52B6BB0B957B5DE078.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "The Blind Arquebus",
+          "detail": "Unlock Chaos Winchester.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/47A00381C84BDC303B51B929BFB90AF6DCCB5544.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "The Restless Rifle",
+          "detail": "Unlock Order Winchester.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/284952598A117CC863B756C510AA77FE778BDDA6.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "The Wild Mallet",
+          "detail": "Unlock Chaos Mjolnir.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/9A9129F77AE0674FB527C16C01282E661E1F13D7.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "The Stout Sentinel",
+          "detail": "Unlock Order Mjolnir.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/22E322880DAA946F216DFF5020156B9D74185CA0.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "The Volatile Artillery",
+          "detail": "Unlock Chaos Dardanelles.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/83542DEE1F5AC2F6A43694071C14847B6C50591D.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "The Tactiurn Cannon",
+          "detail": "Unlock Order Dardanelles.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/46761EE68C9912BF4F579E97A7B72DD962DE8E27.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "gold",
+          "name": "Weapon Master",
+          "detail": "Master many deathblows.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/2614790383FCFA0697CF0146BC45B9E90CC9B207.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Two of a Kind",
+          "detail": "Use two of the same Exemplar in battle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/3CCD663790F1D9E6611481BAED27DC7634F44051.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Three's Company",
+          "detail": "Use three of the same Exemplar in battle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/100AE843D63E9DFEFD68B0EBAD2E67BF7326E303.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Aquila Alliance",
+          "detail": "Rescue Princess Agnes in her time of need.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/24952D4A4B9F08555E740C9246EE4015CD9EDE1F.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "A Noble Sacrifice",
+          "detail": "Discover the secret in Styricaem.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/70EF59574C44532B5F7DAA5E516E97227D45C735.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Spoils of War",
+          "detail": "Join a raid with Constantine.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/FA005DCC30E100459F04C63C8C6BC96F2E9EBBCF.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "silver",
+          "name": "Gauntlet Thrown",
+          "detail": "Face the Order of the Bleeding Axe.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/B53B516271AAA966CAD30F86E6AE7DD2589FEFC4.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "silver",
+          "name": "Tricky Tree",
+          "detail": "Defeat the Ouroboros Cypress.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/BF393909F56333B734B49AC69DCBEC00D3289F2B.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Prime Legion",
+          "detail": "Choose Prime Legion cards 25 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/8E5597B672D1B54A549F9A4E83299461508BDBC2.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Council of Princes",
+          "detail": "Choose Council of Princes cards 25 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/6BE1FF7EC8D841A1E83D0EEBFF54C29455AD91B0.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "March Congress",
+          "detail": "Choose March Congress cards 25 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/CC93D43FE63A63E563F98E303D6089BEA6EAE83B.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Phantom Parry",
+          "detail": "Use the White Staccato spell.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/81CD589FCC338D7A2658C66E77CEEF3727AD59D4.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Don't Fear The Reaper",
+          "detail": "Use the Psyche Devourer spell.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13467_00_0015B9552ADDD47B12EA324AFEF895B098267D8CBD/6109FD6CC9747641D7D0A59B11CC07D6D2FA66F3.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

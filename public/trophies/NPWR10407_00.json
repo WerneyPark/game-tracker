@@ -1,0 +1,262 @@
+{
+  "generatedAt": "2026-12-16T18:39:30.812Z",
+  "npCommunicationId": "NPWR10407_00",
+  "npServiceName": "trophy",
+  "titleName": "Touhou: Scarlet Curiosity ",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10407_00_0097D16721AD64B0332D54E9402FC18367A398CE04/D29A64249DDB5761F5FC607F6DFF9F482E8B0E3A.PNG",
+  "definedTrophies": {
+    "bronze": 5,
+    "silver": 5,
+    "gold": 1,
+    "platinum": 0
+  },
+  "earnedTrophies": {
+    "bronze": 1,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Touhou: Scarlet Curiosity ",
+      "detail": "Touhou: Scarlet Curiosity Trophy Pack",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10407_00_0097D16721AD64B0332D54E9402FC18367A398CE04/D29A64249DDB5761F5FC607F6DFF9F482E8B0E3A.PNG",
+      "definedTrophies": {
+        "bronze": 5,
+        "silver": 5,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "bronze",
+          "name": "Miss Understanding",
+          "detail": "Defeated Mokou.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10407_00_0097D16721AD64B0332D54E9402FC18367A398CE04/5B465571270303B5A67DF559724F972D5A6F9012.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Reimu's Clues",
+          "detail": "Spoke with Reimu at the Hakurei Shrine.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10407_00_0097D16721AD64B0332D54E9402FC18367A398CE04/7BC57695227355FE91C6450F7A3DC6E61B3DDC82.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Summer Festivities",
+          "detail": "Saw any of the endings.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10407_00_0097D16721AD64B0332D54E9402FC18367A398CE04/4A713EBD800A88606407954E76B9354E1B57B5CF.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "gold",
+          "name": "Happily Ever After",
+          "detail": "Saw the true ending.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10407_00_0097D16721AD64B0332D54E9402FC18367A398CE04/91CA7FA2EA76A2394AA1B748D95D4E6FB6A79A41.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "Ultimate Strike",
+          "detail": "Dealt over 10,000 damage in a single hit as Remilia or Sakuya.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10407_00_0097D16721AD64B0332D54E9402FC18367A398CE04/979CC4DF031CA82BEEB9CE600720B6BB372F5E6B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Health Nut",
+          "detail": "Raised Remilia or Sakuya's HP above 5000.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10407_00_0097D16721AD64B0332D54E9402FC18367A398CE04/B79456316D129D6154EEA2242C9F739ED1D1CBCC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "Overly Critical",
+          "detail": "Raised Remilia or Sakuya's critical hit rate to 50% or higher.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10407_00_0097D16721AD64B0332D54E9402FC18367A398CE04/387DF6FDCC1E68A1D05D28CC73759D79A401370E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "Drop It Like It's Hot",
+          "detail": "Raised Remilia or Sakuya's item drop rate to 300% or higher.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10407_00_0097D16721AD64B0332D54E9402FC18367A398CE04/19D89B466CEDDA584877216BC2CF87C39DA094CA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "C-C-C-Combo Maker",
+          "detail": "Landed a chain of 100 or more consecutive hits as Remilia or Sakuya.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10407_00_0097D16721AD64B0332D54E9402FC18367A398CE04/FC46CB360B8D245590D619264971FA1051BA77E4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-05-18T18:35:42Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 63.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Everyone's a Winner!",
+          "detail": "Bought a capsule toy at the Kourindou shop.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10407_00_0097D16721AD64B0332D54E9402FC18367A398CE04/240E94B3DA6D727C2D5680686A7469EC3710A6E2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "The Lap of Luxury",
+          "detail": "Have more than 300,000 coins in your possession as Remilia or Sakuya.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10407_00_0097D16721AD64B0332D54E9402FC18367A398CE04/FB3A62AE73B910D0F3754E00EA3B6AC8077E9C08.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,782 @@
+{
+  "generatedAt": "2026-12-16T18:39:08.435Z",
+  "npCommunicationId": "NPWR09742_00",
+  "npServiceName": "trophy",
+  "titleName": "Adventures of MANA",
+  "platform": "PSVITA",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/B3B0FFAB14464D154AFD6EDA6C638ACDA2F26938.PNG",
+  "definedTrophies": {
+    "bronze": 22,
+    "silver": 9,
+    "gold": 5,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 1,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Adventures of MANA",
+      "detail": "Adventures of MANA, Trophy sets.",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/B3B0FFAB14464D154AFD6EDA6C638ACDA2F26938.PNG",
+      "definedTrophies": {
+        "bronze": 22,
+        "silver": 9,
+        "gold": 5,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "The Hero of Mana",
+          "detail": "Obtain all trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/4A16E456DA3DF963C457FB9B2BBC77BBE261EBDC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Jackal Jaw-breaker",
+          "detail": "Defeat the Jackal.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/C5A2D532F173B01C8437299C265012AB86765A52.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-07-04T03:48:30Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 93.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Hydra Harrier",
+          "detail": "Defeat the Hydra.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/559B5399DF0C8FE0DD66CDAE6E63D7D1EC863E5E.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 61.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Vampire Vanquisher",
+          "detail": "Defeat the Vampire.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/BC8080E165CBFE70080B5E83759234908BEF959A.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 58.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Ankheg Annihilator",
+          "detail": "Defeat the Ankheg.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/CA437177ED67B26E478915B86409075888CFA7BD.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Medusa Marauder",
+          "detail": "Defeat Medusa.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/9980873AC2F1050CFB453575FA342BCD3D18A68E.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Flayer Finisher",
+          "detail": "Defeat the Mind Flayer.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/658D73E334294651984814AC8826332135D89C4B.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Crab Crusher",
+          "detail": "Defeat the Metal Crab.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/6E2BBE8345D4891A096E3BC44FEB036A77B19A7F.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Cyclops Slasher",
+          "detail": "Defeat the Cyclops.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/D29898007A024ABF92391B714178762AD33805F7.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Golem Grinder",
+          "detail": "Defeat the Golem.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/03545FD1FE6F1DBA17B58502F4AB3DD8807628CF.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Chimera Killer",
+          "detail": "Defeat the Chimera.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/A1AD288440EE30D5ED3958C4378FA547EC4ECDCD.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Dark Lord Dethroner",
+          "detail": "Defeat the Dark Lord.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/B2673F2D8C32E65029913FC423C369DAC410E01D.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Marilith Mauler",
+          "detail": "Defeat Marilith.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/53F6B8B8D928A613F66BC9671D9697D8F9BF84F8.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Kraken Cleaver",
+          "detail": "Defeat the Kraken.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/5F10E8C6B59F75B839E900C4A40FC598B3511EEF.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Ifrit Extinguisher",
+          "detail": "Defeat Ifrit.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/2FFB54730E7F7E178E9A809B815713990DA3ED71.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Lich Liquidator",
+          "detail": "Defeat the Lich.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/74FFE5DB2E7C04893FFA22334236D2FDCDE5BFDA.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Mantis Mangler",
+          "detail": "Defeat the Mantis Ant.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/43B2A8E441817218CC663C580D41767A8379B5ED.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Garuda Garrotter",
+          "detail": "Defeat Garuda.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/296269599FFB4DF8F21657993C230AE7801A3E65.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Dragon Drubber",
+          "detail": "Defeat the Dragon.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/370EB842A58EFFB293BCDD5ED7ACB44FC372C698.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Red Dragon Destroyer",
+          "detail": "Defeat the Red Dragon.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/CACA98FB83B360D7AD5508D5454C3E55DF37DDAB.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Zombie Dragon Devastator",
+          "detail": "Defeat the Zombie Dragon.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/422C8B64C521BD2EB059220ADA37EB60C40EC83A.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "End of the Line I",
+          "detail": "Defeat Julius in his first form.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/3606663A77367C2EFEFFAE6EFE6267C4EFBD09C7.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "End of the Line II",
+          "detail": "Defeat Julius in his second form.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/FA12D8EE0A32EB13E0A0306AAE23AF53C793193F.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "End of the Line III",
+          "detail": "Defeat Julius in his third form.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/C3BC9EEB74C5BF5175C53E49AE9288A89765AFE6.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "gold",
+          "name": "Duty and Honor",
+          "detail": "Finish the game.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/DA9B2D75709EAD9769DEBEF1F55F34A9226F4545.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "Gold Digger",
+          "detail": "Obtain 100,000 gold.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/8A7BA08F3FED8CA37DF605AE74C600D07AF45DEA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "silver",
+          "name": "Gemma Knight",
+          "detail": "Attain level 99.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/FAA5302661276AB5D1557FBE63F9283CFD77A826.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "gold",
+          "name": "Warrior of Warriors",
+          "detail": "Attain 99 STR.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/7011F401B74470CE816B4B3AEBE725FA28232B38.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "gold",
+          "name": "Mage of Mages",
+          "detail": "Attain 99 INT.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/EC4E16287BCE850834BB80E03DF80E803698212F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "gold",
+          "name": "Monk of Monks",
+          "detail": "Attain 99 VIT.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/2721CC9B094A03F9255953A5D7E7B9CC195B96C4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "gold",
+          "name": "Sage of Sages",
+          "detail": "Attain 99 MND.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/01586015CB977D9ABA4230B473104F85A2912295.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "silver",
+          "name": "Weapon Collector",
+          "detail": "Obtain all weapons.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/D29FBAB875EA98BF11A0504896EB8776BBC7C273.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "silver",
+          "name": "Spell Collector",
+          "detail": "Obtain all magic spells.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/B099674DB033E280B14E3246A7A7456A3933CFE8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "silver",
+          "name": "Item Collector",
+          "detail": "Obtain at least one of all items.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/4558F645847D9EA3413A5DF2AEDFBFBE347A574C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "silver",
+          "name": "Armor Collector",
+          "detail": "Obtain all armor.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/E4E1AA7A314F842515BFB2674AC325CA89E2197C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "silver",
+          "name": "Helm Collector",
+          "detail": "Obtain all helms.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/D99D97FA0930F4B234781DC316B4927358BC59C5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "silver",
+          "name": "Shield Collector",
+          "detail": "Obtain all shields.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09742_00_00D35A835857577A920810AF7D1CD989C9584CBD87/3FA47253A1B4A03F3B929AD0A2CB093BA9DEF7DB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}
