@@ -107,47 +107,75 @@ export async function resolveAccountId(auth, onlineId) {
   );
 }
 
+export function addTrophyTitleToMap(games, t) {
+  if (!t) return null;
+  const npComm = String(t.npCommunicationId || "").trim().toUpperCase();
+  const baseKey = norm(t.trophyTitleName);
+  const key = npComm || baseKey;
+  if (!key) return null;
+
+  games.set(key, {
+    name: t.trophyTitleName || npComm,
+    trophyName: t.trophyTitleName || npComm,
+    platform: t.trophyTitlePlatform || "",
+    progress: typeof t.progress === "number" ? t.progress : "",
+    playtime: "",
+    lastPlayed: "",
+    iconUrl: t.trophyTitleIconUrl || "",
+    coverUrl: "",
+    // PSN reports platinum as 0 or 1 — a title has at most one.
+    trophies: t.earnedTrophies || null,
+    definedTrophies: t.definedTrophies || null,
+    npComm,
+    npServiceName: t.npServiceName || "",
+    lastUpdatedDateTime: t.lastUpdatedDateTime || "",
+    // Games hidden on the PSN profile itself.
+    hidden: t.hiddenFlag === true,
+  });
+  return key;
+}
+
 export async function pullTrophyTitles(auth, accountId = "me") {
   const games = new Map();
   const limit = 100;
   let offset = 0;
-  for (let page = 0; page < 50; page++) {
+  let totalItemCount = null;
+  let hiddenCount = 0;
+
+  for (let page = 0; page < 100; page++) {
     const res = await getUserTitles(
       { accessToken: auth.accessToken },
       accountId,
       { limit, offset }
     );
-    const titles = res.trophyTitles || [];
-    for (const t of titles) {
-      const baseKey = norm(t.trophyTitleName);
-      if (!baseKey) continue;
-      const existing = games.get(baseKey);
-      const key =
-        existing && existing.npComm && t.npCommunicationId && existing.npComm !== t.npCommunicationId
-          ? `${baseKey}::${t.npCommunicationId}`
-          : baseKey;
-      games.set(key, {
-        name: t.trophyTitleName,
-        trophyName: t.trophyTitleName,
-        platform: t.trophyTitlePlatform || "",
-        progress: typeof t.progress === "number" ? t.progress : "",
-        playtime: "",
-        lastPlayed: "",
-        iconUrl: t.trophyTitleIconUrl || "",
-        coverUrl: "",
-        // PSN reports platinum as 0 or 1 — a title has at most one.
-        trophies: t.earnedTrophies || null,
-        definedTrophies: t.definedTrophies || null,
-        npComm: t.npCommunicationId || "",
-        npServiceName: t.npServiceName || "",
-        lastUpdatedDateTime: t.lastUpdatedDateTime || "",
-        // Games hidden on the PSN profile itself.
-        hidden: t.hiddenFlag === true,
-      });
+    if (typeof res?.totalItemCount === "number") {
+      totalItemCount = res.totalItemCount;
     }
-    if (titles.length < limit) break;
-    offset += limit;
+    const titles = res?.trophyTitles || [];
+    for (const t of titles) {
+      if (t?.hiddenFlag === true) hiddenCount += 1;
+      addTrophyTitleToMap(games, t);
+    }
+
+    if (typeof res?.nextOffset === "number" && res.nextOffset > offset) {
+      offset = res.nextOffset;
+    } else if (
+      res?.nextOffset === undefined &&
+      titles.length > 0 &&
+      ((totalItemCount !== null && offset + titles.length < totalItemCount) ||
+        (totalItemCount === null && titles.length === limit))
+    ) {
+      offset += titles.length;
+    } else {
+      break;
+    }
   }
+
+  console.log(
+    `PSN trophy titles: ${games.size} trophy list(s)` +
+      (totalItemCount !== null ? ` (API totalItemCount=${totalItemCount})` : "") +
+      (hiddenCount > 0 ? `, ${hiddenCount} hidden on PSN` : "")
+  );
   return games;
 }
 
@@ -200,55 +228,60 @@ export async function bridgeTitleIds(auth, titleIds, accountId = "me") {
   return found;
 }
 
-export async function enrichPlayed(auth, games, accountId = "me") {
-  let played = [];
-  try {
-    const limit = 100;
-    let offset = 0;
-    for (let page = 0; page < 50; page++) {
-      const res = await getUserPlayedGames(
-        { accessToken: auth.accessToken },
-        accountId,
-        { limit, offset }
-      );
-      const titles = res.titles || [];
-      played.push(...titles);
-      if (titles.length < limit) break;
-      offset += limit;
-    }
-  } catch (e) {
-    console.warn("Playtime pull skipped:", e.message);
-    return;
-  }
-
-  // Where the name already matches a trophy title there's nothing to resolve,
-  // so only the leftovers go through the bridge. That's usually a small
-  // fraction of the library and keeps the extra calls down.
+function buildTrophyLookups(games) {
   const byNpComm = new Map();
+  const byNormName = new Map();
+  const addNameKey = (name, key) => {
+    const n = norm(name);
+    if (!n) return;
+    if (!byNormName.has(n)) byNormName.set(n, []);
+    const list = byNormName.get(n);
+    if (!list.includes(key)) list.push(key);
+  };
+
   for (const [key, g] of games) {
-    if (g.npComm) byNpComm.set(g.npComm, key);
+    if (g.npComm) byNpComm.set(String(g.npComm).trim().toUpperCase(), key);
+    addNameKey(g.name, key);
+    if (g.trophyName && g.trophyName !== g.name) addNameKey(g.trophyName, key);
   }
-  const unmatched = played.filter(
-    (t) => t.name && !games.has(norm(t.name)) && t.titleId
-  );
-  const bridged = await bridgeTitleIds(
-    auth,
-    unmatched.map((t) => t.titleId),
-    accountId
-  );
+  return { byNpComm, byNormName };
+}
+
+function findDirectMatch(t, games, byNormName) {
+  const n = norm(t?.name);
+  if (!n) return null;
+  const candidates = byNormName.get(n) || [];
+  if (candidates.length === 1) return candidates[0];
+  if (candidates.length > 1) {
+    const playedPlat = platformFromCategory(t.category).toUpperCase();
+    if (playedPlat) {
+      const platMatches = candidates.filter((key) => {
+        const g = games.get(key);
+        const plats = String(g?.platform || "")
+          .toUpperCase()
+          .split(",")
+          .map((p) => p.trim());
+        return plats.includes(playedPlat);
+      });
+      if (platMatches.length === 1) return platMatches[0];
+    }
+  }
+  return null;
+}
+
+export function applyPlayedToGames(games, played, bridged = new Map()) {
+  const { byNpComm, byNormName } = buildTrophyLookups(games);
   const merges = [];
   const rejected = [];
-  // How many PlayStation entries fed each game, so a row built from more than
-  // one is visible rather than having to be inferred.
   const contributions = new Map();
+  let skippedNoTrophyList = 0;
 
   for (const t of played) {
-    let key = norm(t.name);
-    if (!key) continue;
-    if (!games.has(key)) {
+    let key = findDirectMatch(t, games, byNormName);
+    if (!key && t?.titleId) {
       // The same game under the store's name rather than the trophy set's.
       for (const npComm of bridged.get(t.titleId) || []) {
-        const existingKey = byNpComm.get(npComm);
+        const existingKey = byNpComm.get(String(npComm).trim().toUpperCase());
         if (!existingKey) continue;
         const target = games.get(existingKey);
         const targetName = (target && target.name) || existingKey;
@@ -257,21 +290,19 @@ export async function enrichPlayed(auth, games, accountId = "me") {
           continue;
         }
         merges.push([t.name, targetName]);
-        // Kept so a stale row filed under this name can later be traced back
-        // to the game it now belongs to.
         if (target) (target.aliases ||= []).push(t.name);
         key = existingKey;
         break;
       }
     }
-    const entry = games.get(key) || {
-      name: t.name,
-      platform: platformFromCategory(t.category),
-      progress: "",
-      iconUrl: "",
-      coverUrl: "",
-      trophies: null,
-    };
+
+    // Ignore apps and items without a linked trophy list (e.g. YouTube, Prime Video).
+    if (!key || !games.has(key)) {
+      skippedNoTrophyList += 1;
+      continue;
+    }
+
+    const entry = games.get(key);
     // When one game arrives under two names, show the plainer one. The trophy
     // set is often named for a mode or an edition ("Fortnite: Save the World",
     // "Control Ultimate Edition") where the store simply calls it "Fortnite".
@@ -279,10 +310,7 @@ export async function enrichPlayed(auth, games, accountId = "me") {
       entry.name = t.name;
     }
     // A game can arrive as several PSN entries — a PS4 and a PS5 edition, say —
-    // that all land on one row. Overwriting meant the last one seen won, so a
-    // brief PS5 launch could bury a hundred hours logged on PS4. Accumulate
-    // instead: hours and launches add up, first played is the earliest seen and
-    // last played the most recent.
+    // that all land on one row. Accumulate hours and launches across entries.
     const hrs = durationToHours(t.playDuration);
     if (hrs !== "") {
       const running = typeof entry.playtime === "number" ? entry.playtime : 0;
@@ -309,10 +337,62 @@ export async function enrichPlayed(auth, games, accountId = "me") {
     contributions.set(key, (contributions.get(key) || 0) + 1);
   }
 
+  return { merges, rejected, contributions, skippedNoTrophyList };
+}
+
+export async function enrichPlayed(auth, games, accountId = "me") {
+  let played = [];
+  try {
+    const limit = 100;
+    let offset = 0;
+    for (let page = 0; page < 100; page++) {
+      const res = await getUserPlayedGames(
+        { accessToken: auth.accessToken },
+        accountId,
+        { limit, offset }
+      );
+      const titles = res?.titles || [];
+      played.push(...titles);
+
+      if (typeof res?.nextOffset === "number" && res.nextOffset > offset) {
+        offset = res.nextOffset;
+      } else if (
+        res?.nextOffset === undefined &&
+        titles.length > 0 &&
+        ((typeof res?.totalItemCount === "number" &&
+          offset + titles.length < res.totalItemCount) ||
+          (typeof res?.totalItemCount !== "number" && titles.length === limit))
+      ) {
+        offset += titles.length;
+      } else {
+        break;
+      }
+    }
+  } catch (e) {
+    console.warn("Playtime pull skipped:", e.message);
+    return;
+  }
+
+  // Where the name already matches a trophy title uniquely there's nothing to
+  // resolve, so only the leftovers go through the bridge.
+  const { byNormName } = buildTrophyLookups(games);
+  const unmatched = played.filter(
+    (t) => t.name && !findDirectMatch(t, games, byNormName) && t.titleId
+  );
+  const bridged = await bridgeTitleIds(
+    auth,
+    unmatched.map((t) => t.titleId),
+    accountId
+  );
+
+  const { merges, rejected, contributions, skippedNoTrophyList } =
+    applyPlayedToGames(games, played, bridged);
+
   if (TITLE_BRIDGE_ENABLED) {
     console.log(
       `Title bridge: resolved ${bridged.size} of ${unmatched.length} unmatched ` +
-        `titles, merging ${merges.length} into an existing trophy set.`
+        `titles, merging ${merges.length} into an existing trophy set ` +
+        `(${skippedNoTrophyList} non-trophy item(s) skipped).`
     );
     for (const [from, to] of merges) {
       console.log(`  merged "${from}"  ->  "${to}"`);
@@ -363,6 +443,7 @@ export async function enrichPurchased(auth, games, accountId = "me") {
   }
 
   try {
+    const { byNormName } = buildTrophyLookups(games);
     const limit = 100;
     let offset = 0;
     for (let page = 0; page < 50; page++) {
@@ -372,34 +453,19 @@ export async function enrichPurchased(auth, games, accountId = "me") {
       );
       const titles = res.titles || [];
       for (const t of titles) {
-        const key = norm(t.name);
+        const key = findDirectMatch(t, games, byNormName);
         if (!key) continue;
         const existing = games.get(key);
-        if (existing) {
-          if (t.membership === "PS_PLUS") existing.plusClaim = true;
-          else existing.owned = true;
-          if (!existing.conceptId && t.concept && t.concept.id) {
-            existing.conceptId = t.concept.id;
-          }
-          if (!existing.coverUrl) {
-            const c = pickCover(t);
-            if (c) existing.coverUrl = c;
-          }
-          continue;
+        if (!existing) continue;
+        if (t.membership === "PS_PLUS") existing.plusClaim = true;
+        else existing.owned = true;
+        if (!existing.conceptId && t.concept && t.concept.id) {
+          existing.conceptId = t.concept.id;
         }
-        games.set(key, {
-          name: t.name,
-          platform: platformFromCategory(t.category),
-          progress: "",
-          playtime: "",
-          lastPlayed: "",
-          iconUrl: "",
-          coverUrl: pickCover(t),
-          trophies: null,
-          owned: t.membership !== "PS_PLUS",
-          plusClaim: t.membership === "PS_PLUS",
-          conceptId: t.concept && t.concept.id ? t.concept.id : null,
-        });
+        if (!existing.coverUrl) {
+          const c = pickCover(t);
+          if (c) existing.coverUrl = c;
+        }
       }
       if (titles.length < limit) break;
       offset += limit;
@@ -424,13 +490,32 @@ export function mapTrophyRareLabel(code) {
   }
 }
 
+function normalizePsnAssetUrl(url) {
+  if (typeof url !== "string") return null;
+  const s = url.trim();
+  if (!s) return null;
+  try {
+    const parsed = new URL(s);
+    if (parsed.protocol === "http:") {
+      const host = parsed.hostname.toLowerCase();
+      if (host.endsWith(".playstation.net") || host.endsWith(".playstation.com")) {
+        parsed.protocol = "https:";
+        return parsed.toString();
+      }
+    }
+    return parsed.toString();
+  } catch {
+    return s;
+  }
+}
+
 function pickAvatarUrl(avatars) {
   if (!Array.isArray(avatars) || avatars.length === 0) return null;
   const order = { xl: 4, l: 3, m: 2, s: 1 };
   const sorted = [...avatars].sort(
     (a, b) => (order[String(b?.size || "").toLowerCase()] || 0) - (order[String(a?.size || "").toLowerCase()] || 0)
   );
-  return sorted[0]?.url || sorted[0]?.avatarUrl || null;
+  return normalizePsnAssetUrl(sorted[0]?.url || sorted[0]?.avatarUrl || null);
 }
 
 export async function pullProfileSummary(auth, accountId = "me", onlineId = "") {

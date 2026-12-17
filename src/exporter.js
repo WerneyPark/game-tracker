@@ -95,8 +95,9 @@ export function buildGamesExport(
     const name = String(g.name).trim();
     const platform = g.platform ? String(g.platform).trim() : null;
     const npCommunicationId = parseNpCommId(g.npComm || g.npCommunicationId);
+    if (!npCommunicationId) continue;
 
-    let id = npCommunicationId || slugifyGameId(name, platform || "");
+    let id = npCommunicationId;
     if (usedIds.has(id)) {
       let suffix = 2;
       while (usedIds.has(`${id}-${suffix}`)) suffix += 1;

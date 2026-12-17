@@ -42,9 +42,13 @@ export const sameSeriesEntry = (a, b) => numbersIn(seriesTokens(a)) === numbersI
 
 export const norm = (s) =>
   romanToAscii((s || "").toString())
-    .toLowerCase()
     .replace(/[™®©:]/g, " ")
-    .replace(/[^a-z0-9]+/g, " ")
+    .normalize("NFKC")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .normalize("NFC")
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, " ")
     .trim()
     .replace(/\s+(trophies|trophy set)$/, "");
 
