@@ -1,0 +1,742 @@
+{
+  "generatedAt": "2026-12-17T04:25:07.375Z",
+  "npCommunicationId": "NPWR15324_00",
+  "npServiceName": "trophy",
+  "titleName": "Fallout Shelter Trophy Set",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/024D89E2CF8FD656CCD086909D9C2BF3D966DC63.PNG",
+  "definedTrophies": {
+    "bronze": 20,
+    "silver": 10,
+    "gold": 4,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 7,
+    "silver": 1,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Fallout Shelter Trophy Set",
+      "detail": "Fallout Shelter Trophy Set",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/024D89E2CF8FD656CCD086909D9C2BF3D966DC63.PNG",
+      "definedTrophies": {
+        "bronze": 20,
+        "silver": 10,
+        "gold": 4,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 7,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Platinum Trophy",
+          "detail": "Collect all other 34 Trophies for this Trophy.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/8865DDA9FBA6B348ADEDA7A790FC51D32143DA52.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Mattress Stuffer",
+          "detail": "Collect 1000 caps",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/20D4CC4C9ECB53BA911D44B034E1508E58DB2AE0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-06-16T00:22:46Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Hard Work is Happy Work",
+          "detail": "Successfully complete 50 Room Rushes",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/CA9A4198D4A9365FB12B4E1DB42F9001EBBB92EF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Vault-Tec Architect",
+          "detail": "Build 25 rooms",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/4DD9C2507CBF4E7583ABED67705E3DDB162641A1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-06-16T19:00:46Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "Vault-Tec Engineer",
+          "detail": "Build 50 rooms",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/98EC5D540AEBA3A397BF8B025D048D4D0412677A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "A Vault For My Vault",
+          "detail": "Collect 10,000 Caps",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/B6AC2107CAA87A4B6E3B80A37060861B50D87021.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-06-17T03:14:24Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Better Settler",
+          "detail": "Level up a dweller from Level 1 to 10",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/1EC31D3556B60AF2D8FAE1519514AA90FB49F933.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-06-16T21:23:23Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Higher and Higher",
+          "detail": "Level up a dweller from Level 1 to 25",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/482531B9182E6ABED85755A3D4A5CCF89A91E136.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "Overseer",
+          "detail": "Level up a Dweller from Level 1 to 50",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/B15606E25A3CDCF1E93D394DEF87FC14F8F38AC8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Home Sweet Home",
+          "detail": "Build 1 of every room type",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/F11E8C2AA22E71459B9E87FEEE2A36F27AB31523.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "gold",
+          "name": "Armed and Dangerous",
+          "detail": "Collect 20 Legendary Weapons",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/7675A86EB107A663035BA03A0EB02E07843C729F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "gold",
+          "name": "Fashion Statement",
+          "detail": "Collect 20 Legendary Outfits",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/668E57D40F70767DC06856E7DC323D9479DD1C76.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Get Off My Lawn",
+          "detail": "Successfully stop 50 Raider Attacks",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/1BE67EC5D3919FA35C238D7A4FCFCD1EBCE2EE52.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "Overachieve Much?",
+          "detail": "Complete 100 objectives",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/B3D1933BDFD661F1D1D514D60B141CA57CA31876.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Atom Splitter",
+          "detail": "Merge 3 Power Rooms",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/923613A41AF92A8C74B73EBA4914F861E14EDE66.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-06-16T00:24:00Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Dine and Dash",
+          "detail": "Merge 3 Food Rooms",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/EA038FAF949D53D9267A344FA9C5F5134B4E8497.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-06-15T23:44:58Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Project Purity",
+          "detail": "Merge 3 Water Rooms",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/4FA02ED90A816DFA2930DC667FD537C660936C0B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-06-15T23:25:26Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Prepared For The Future",
+          "detail": "Make 25 Babies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/48D3768614A4494D928E81AF7E60BF99E62F504B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-06-17T20:08:20Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "silver",
+          "name": "A Better Future, Underground",
+          "detail": "Upgrade 20 Rooms to Level 3",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/4D31D1B3BCCD34ECD706F524669DC2B71BF6817B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Smooth Talker",
+          "detail": "Make 25 Dialogue Choices on Quests",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/9E1ADDB5D64D199275A868EA7548BF70F2B42368.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "You're Fired!",
+          "detail": "Kill 10 Quest Bosses",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/10697136BC2DC030449C008A3A3C84B63639EBA5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Wasteland Wanderer",
+          "detail": "Complete 10 Quests",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/0589455B61D102F804494BE50C6E1D7BF9C0489F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Urban Ranger",
+          "detail": "Complete 30 Quests",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/5BBC0EC169C216DFA7FBA42149BA85BCA204F7DD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "Survivalist",
+          "detail": "Complete 60 Quests",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/985A5611C178005F2B187478763E6EED058E48D4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "gold",
+          "name": "Legend of the Wastes",
+          "detail": "Complete 100 Quests",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/85614AABB7E19DFAF8DA2230479DAE791F0D5E09.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Paint 'n Elbow Grease",
+          "detail": "Collect all Fragments of a Theme Recipe",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/A573B1DC5C1F9FDB2949E0F26D94C20F2EC59DC2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "silver",
+          "name": "Decorator",
+          "detail": "Collect all Fragments of 4 Theme Recipes",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/993F102EACEDD394C89348540FE3FB7A0EFF9C3B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Interior Designer",
+          "detail": "Craft every Theme",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/D751C8A733B9C64BF3A4D1FAF492F6564ADEB9BF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "Enemy of the Wastes",
+          "detail": "Kill 500 enemies on Quests",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/525A86E65CA4DBE876777C26161BF41AC10FA5A5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Big Pharma",
+          "detail": "Collect 100 Stimpaks and 100 RadAway on Quests",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/9A0AB73ADD7594E0E2A93B2C7A3417CC01A76CDA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "gold",
+          "name": "Scraptastic",
+          "detail": "Scrap 500 items",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/43B25C95AF3D8FEFC545DD8A031752504D30064F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Weaponsmith",
+          "detail": "Craft 10 Weapons",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/301785394881038A065B447F026FB93017738343.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Fashionista",
+          "detail": "Craft 10 Outfits",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/A1D475DBB284354742B068363034E9689604CC64.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "More Than Handy",
+          "detail": "Craft an Outfit, a Weapon, and a Theme",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/E50CFEAEF5015273B6B7FE7177E0B74642E248C2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "A Little Off the Top",
+          "detail": "Change the appearance of 10 Dwellers in the Barbershop",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15324_00_00EECBE1F82C7F6C3118AA1E8958C780BBAFBF8324/6FEAFBB629F56B4C8E197A1190FB461245A6CBBC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

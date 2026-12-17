@@ -1,0 +1,1122 @@
+{
+  "generatedAt": "2026-12-17T04:24:12.631Z",
+  "npCommunicationId": "NPWR05519_00",
+  "npServiceName": "trophy",
+  "titleName": "ソードアート・オンライン ―ホロウ・フラグメント―",
+  "platform": "PSVITA",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/6CCA6ABB1966B29F30EEF31C289261509F0C5950.PNG",
+  "definedTrophies": {
+    "bronze": 44,
+    "silver": 7,
+    "gold": 2,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 2,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "ソードアート・オンライン ―ホロウ・フラグメント―",
+      "detail": "ソードアート・オンライン ―ホロウ・フラグメント― のトロフィー",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/6CCA6ABB1966B29F30EEF31C289261509F0C5950.PNG",
+      "definedTrophies": {
+        "bronze": 44,
+        "silver": 7,
+        "gold": 2,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 2,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "全てのトロフィーを獲得",
+          "detail": "全てのトロフィーを獲得",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/AB4FB96B8375ACB79D98512CA8C75B0CED878039.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "ビーター",
+          "detail": "チュートリアルをクリアする",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/6E67F3A353852C892CAC12726AB9EE6197F1A4C5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-13T03:25:43Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 96.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "ガストレイゲイズ撃破",
+          "detail": "76層ボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/6E37D030D637827DED182C329E0D5B1F4A5F2287.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "クリスタライズクロウ撃破",
+          "detail": "77層ボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/52B689E14544DCC3F51642448D5765F165CBF583.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 57.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "マッドネスホーン撃破",
+          "detail": "78層ボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/183F362588930461878BB0F20E15AE13E9EFBAB1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 52.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "トライテンペスト撃破",
+          "detail": "79層ボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/7A7E39C8DE802F6CFD03590480872D6524FF23DF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "ギルティーサイス撃破",
+          "detail": "80層ボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/6ACCB8CF57DB26B9DF377332877AEBC40384AA8F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "ダークナイト撃破",
+          "detail": "81層ボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/B1FDEA21E0DBFD3F3D9ED2DF55D9C8CF631E21A1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "グランドレガシー撃破",
+          "detail": "82層ボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/8C13A4756F0BE108A51AE47A6D955500405C3BC3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "フューリオスホーン撃破",
+          "detail": "83層ボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/77262FEB490235162848A762CB3EEEC46AF34F86.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "アントクイーン撃破",
+          "detail": "84層ボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/2DEE174EC20885970355BAB2BDD8F24AC949C983.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "トライメイルストローム撃破",
+          "detail": "85層ボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/4F863D7652FE669B70CA215865D075B356C03B8E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "スケルトンキング撃破",
+          "detail": "86層ボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/BDD72714B2BFFE7DBE3006548C4D68A4D82293F7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "レイディアンスイーター撃破",
+          "detail": "87層ボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/E8F9BB7E600C1F3F8909E5131B30D5FE0785D692.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "リベリアスアイズ撃破",
+          "detail": "88層ボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/2C71B739AFED4D8D35E7695734274687F2C913FD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "マーダラーファング撃破",
+          "detail": "89層ボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/DCF84203983DCD02CC1BEFEFB234E29F29A6264F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "ブレイドルーラー撃破",
+          "detail": "90層ボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/A45F264B292AE2457EC59AB3EA40BDA7D9E1AEE8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "アブソリュートゲイザー撃破",
+          "detail": "91層ボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/5B6E4AD1CAFBF35E210F64685884A156F854BF81.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "カオスドラゴン撃破",
+          "detail": "92層ボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/818995FB5678FFFF0180C053212B10CF0E0BC786.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "ラーヴァクリーパー撃破",
+          "detail": "93層ボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/8DEE72206BD6A3E7504CC9DB1CBC3F081B2F995B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "ブレイジングナイト撃破",
+          "detail": "94層ボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/2F8C65317FE74CB1FD2410F5F22214D60A6A8E5C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "ジェノサイドアイズ撃破",
+          "detail": "95層ボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/3D12B152417A7E6644D440CBA92F9E49D04CB654.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "スローターファング撃破",
+          "detail": "96層ボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/30FAD95A1EB25A6009539A1058D2714D9FA5243E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "デスエンペラー撃破",
+          "detail": "97層ボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/AA8C4F854356647FA78DF8E8F2D08AB4BA59D10E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "カイザードラゴン撃破",
+          "detail": "98層ボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/D2718DD48015659DB481FC6B52D65A8AC76124B7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "地獄の支配者達",
+          "detail": "99層ボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/0B2EE4FF9D1459D9D5D6F46F7A0156B45397AED3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "おめでとうキリト君",
+          "detail": "100層ラストボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/AF1C268621217E9ED0B4219E77B5CCFDBF1B1592.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "silver",
+          "name": "βテスター",
+          "detail": "ラストアタックボーナスを全て入手する",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/D553F7585CA5800F43045E33FC51F865575D29B9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "誰も死なせやしない！",
+          "detail": "攻略組プレイヤーを一人も死なせずにゲームクリア",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/E1C52C726B6C90620D514BD95EE54FAE44A45B00.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "gold",
+          "name": "絶剣",
+          "detail": "ユウキを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/94E9D3979B4FDC90EA47BF0DFDDEEB3FADE29FD6.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "樹海エリアボス撃破",
+          "detail": "樹海エリアのボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/17FF77A7F3026C5529DF48CA0DD31E703543023F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "浮遊遺跡エリアボス撃破",
+          "detail": "浮遊遺跡エリアのボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/BC1F717161B10E50F8858AA0C518417218574398.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "入り江エリアボス撃破",
+          "detail": "入り江エリアのボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/424F5E368854954B3777B44047BA5FB1DACCD2B8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "大空洞エリアボス撃破",
+          "detail": "大空洞エリアのボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/2EE38A903835A642619B27C4EC84D70FFF78F0AD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "異界エリアボス撃破",
+          "detail": "異界エリアのボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/4E626CF6C31D7318C4C478BB8B4F5795B3785B8F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "管理区エリアボス撃破",
+          "detail": "管理区エリアのボスを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/C1AC058A3F64D3E1D5B64BFC3AA40BA2FB34334A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Ｗｏｗ…",
+          "detail": "PoHを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/B78ABF005C26A2C6318F5DE0C1A95000353B67A1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "影",
+          "detail": "ホロウキリトを倒す",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/B0A6937213FDD49BBEACE60921C0671D8C02DDCC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "silver",
+          "name": "デバッグ完了",
+          "detail": "ホロウミッションを規定数クリア",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/A5E7813CAF5E453B5996E01F2D4A3CF7BB87D563.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "silver",
+          "name": "高位テストプレイヤー",
+          "detail": "実装エレメント調査リストを規定数クリア",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/C07B8F93C9E80E3AA48E016F26395353DC36E354.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "リズベット武具店をよろしく！",
+          "detail": "武器の強化を200回成功する",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/119904086A0F8A9A8C19842AEC3EFE909E653DF4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "閃光",
+          "detail": "アスナの友好度をMAXにする",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/F6BBF34CB8E13700B184D1783F9660CF5B366ACD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "ビーストテイマー",
+          "detail": "シリカの友好度をMAXにする",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/79EBACA60EB32024914C92C426699E9D28223812.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "マスターメイサー",
+          "detail": "リズベットの友好度をMAXにする",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/052A6E4EB219C6ADF2E3ED5CA68C1E27B9B7E252.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "妖精",
+          "detail": "リーファの友好度をMAXにする",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/718FC24A2BD0C0225FACFEB13FB50BF8CE7E2355.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "スナイパー",
+          "detail": "シノンの友好度をMAXにする",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/3586563C51C85BE2A67258046F1139533128D2CD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "トレジャーハンター",
+          "detail": "フィリアの友好度をMAXにする",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/3BF877D9586C3346AC9138EEF1D7A771532790B9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2020-08-18T18:13:37Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "silver",
+          "name": "浮気は駄目ですよ、パパ",
+          "detail": "ヒロイン全員の友好値をMAXにする",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/6E999ED82731E3C7898EF5CE366848F4DF7CF1FB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "silver",
+          "name": "想い出",
+          "detail": "ギャラリーを全てコンプリートする",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/8A8F4E10F55528F83CC8F1D319D07CBD14A9425F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "silver",
+          "name": "それがレベル制MMOの理不尽さというものなんだ！",
+          "detail": "キリトのレベルを150以上にする",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/28128F32D237049D6B46BE6DD0C17A33FE82E842.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "億万長者",
+          "detail": "所持コルを一億貯める",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/61FA508F3EE33358B93FE2826B664075FB6F58B2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "Thank you for playing",
+          "detail": "プレイ時間が100時間を超えた状態でゲームクリア",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/E96C6967785FCBB724DEF5686052F2D252CBB6EC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "たまにはパーティプレイも悪くないな",
+          "detail": "通信プレイ総時間が20時間を超える",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/E9DAE09BA7276C2115D305AFACFB45A00FB41A6F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "gold",
+          "name": "これは　ゲームであっても遊びではない",
+          "detail": "通信プレイでHNM級モンスターを100体撃破する",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05519_00_002385040B5B19AF84C6EF3C3F5E5EF6D61DE1F7C6/5C7200EC9E93ADE706AA20AE806F482A0FBD1EB6.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

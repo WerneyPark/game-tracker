@@ -1,0 +1,322 @@
+{
+  "generatedAt": "2026-12-17T04:25:55.823Z",
+  "npCommunicationId": "NPWR14855_00",
+  "npServiceName": "trophy",
+  "titleName": "Slyde Trophies",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14855_00_008646ABE1B9E332CFD421F9141FBE1E76D339A462/75A452B0098BFEF9879A45A996A9D2F83BD2280B.PNG",
+  "definedTrophies": {
+    "bronze": 0,
+    "silver": 2,
+    "gold": 11,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 0,
+    "silver": 2,
+    "gold": 11,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Slyde Trophies",
+      "detail": "Slyde",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14855_00_008646ABE1B9E332CFD421F9141FBE1E76D339A462/75A452B0098BFEF9879A45A996A9D2F83BD2280B.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 2,
+        "gold": 11,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 2,
+        "gold": 11,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Hooah",
+          "detail": "In it for life.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14855_00_008646ABE1B9E332CFD421F9141FBE1E76D339A462/DA792932B50E5F61502D21AB789B98C93EC4B6FA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-03-29T23:29:41Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "silver",
+          "name": "Drafted",
+          "detail": "We are soldiers now.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14855_00_008646ABE1B9E332CFD421F9141FBE1E76D339A462/5EECC6386BD932B83E67A32B3FAF98B41E2FF210.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2018-03-29T23:29:24Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Boot Camp",
+          "detail": "Settle in, buttercup.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14855_00_008646ABE1B9E332CFD421F9141FBE1E76D339A462/5BF1D9268F8349C81000C576961845F5ED7B81FB.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2018-03-29T23:29:24Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "gold",
+          "name": "Deployed",
+          "detail": "See the world, they said.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14855_00_008646ABE1B9E332CFD421F9141FBE1E76D339A462/C96125C52E19650ADA722F544C239357C224F57B.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2018-03-29T23:29:25Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "gold",
+          "name": "Private",
+          "detail": "Everybody starts somewhere.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14855_00_008646ABE1B9E332CFD421F9141FBE1E76D339A462/472495CBA13E92D73BEE8AF0CAAF9FDDE8EF67CB.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2018-03-29T23:29:26Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "gold",
+          "name": "Private 2nd Class",
+          "detail": "Second comes first.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14855_00_008646ABE1B9E332CFD421F9141FBE1E76D339A462/9A7DE38C5E35007F83299F287A21D7A9296FD2D9.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2018-03-29T23:29:26Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "gold",
+          "name": "Private 1st Class",
+          "detail": "First at bat.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14855_00_008646ABE1B9E332CFD421F9141FBE1E76D339A462/2BD1C1982707125D51FB61E2A89DA9F888351F5B.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2018-03-29T23:29:33Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "gold",
+          "name": "Specialist",
+          "detail": "Well isn't that special.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14855_00_008646ABE1B9E332CFD421F9141FBE1E76D339A462/20C656A6DE359FA5571A025FB6D158A9B6481353.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2018-03-29T23:29:33Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "gold",
+          "name": "Corporal",
+          "detail": "Corporal diem.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14855_00_008646ABE1B9E332CFD421F9141FBE1E76D339A462/8F83FD5D48D39F9A851AC6001F2DEA7CA099141A.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2018-03-29T23:29:39Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "gold",
+          "name": "Sergeant",
+          "detail": "Don't call me sarge.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14855_00_008646ABE1B9E332CFD421F9141FBE1E76D339A462/6879B6A35DFE8B30FF66166FF501A032FA7ABD82.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2018-03-29T23:29:39Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "gold",
+          "name": "Staff Sergeant",
+          "detail": "Staffing up.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14855_00_008646ABE1B9E332CFD421F9141FBE1E76D339A462/7C7EFAF587F7A5AFF3A5CF89AE70E0689AA756B5.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2018-03-29T23:29:40Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "gold",
+          "name": "Sergeant First Class",
+          "detail": "Call me sarge.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14855_00_008646ABE1B9E332CFD421F9141FBE1E76D339A462/50289D42FBFD08F0152CEAA66CFA31BED0184126.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2018-03-29T23:29:40Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "gold",
+          "name": "Master Sergeant",
+          "detail": "Call me master.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14855_00_008646ABE1B9E332CFD421F9141FBE1E76D339A462/1A6622D1BE5F67ED050E919D007CAE978321897D.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2018-03-29T23:29:41Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "gold",
+          "name": "Sergeant Major",
+          "detail": "I majored in sargeantology.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14855_00_008646ABE1B9E332CFD421F9141FBE1E76D339A462/B27CA83FEAF82E9E78C9CEA59AA7261BE5F6978C.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2018-03-29T23:29:41Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

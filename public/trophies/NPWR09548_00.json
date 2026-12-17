@@ -1,0 +1,882 @@
+{
+  "generatedAt": "2026-12-17T04:24:25.760Z",
+  "npCommunicationId": "NPWR09548_00",
+  "npServiceName": "trophy",
+  "titleName": "蒼の彼方のフォーリズム",
+  "platform": "PSVITA",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/2E54CC41EEA986E60612957E791784551BF267AB.PNG",
+  "definedTrophies": {
+    "bronze": 33,
+    "silver": 4,
+    "gold": 4,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 33,
+    "silver": 4,
+    "gold": 4,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "蒼の彼方のフォーリズム",
+      "detail": "蒼の彼方のフォーリズム",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/2E54CC41EEA986E60612957E791784551BF267AB.PNG",
+      "definedTrophies": {
+        "bronze": 33,
+        "silver": 4,
+        "gold": 4,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 33,
+        "silver": 4,
+        "gold": 4,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "彼方の向こうに、何かが見える",
+          "detail": "全てのトロフィーを取得しました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/A9EDEC6799FE24F1F5C4C8CB9A52DEF3639699FF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T02:14:40Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 68.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "gold",
+          "name": "CGコンプリート",
+          "detail": "全てのCGをオープンしました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/E268CBFFB6BC89F3A8E9463A7D57E1CD9973A1CE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T02:02:41Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 77.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "gold",
+          "name": "REPLAYコンプリート",
+          "detail": "全てのREPLAYをオープンしました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/A4B31D2441AA732EA10EE34763BF892501654BF0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:51:01Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 78
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "gold",
+          "name": "MOVIEコンプリート",
+          "detail": "全てのムービーをオープンしました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/F1A70279C4CBBA9F6C1631C1C45806A0C1B90308.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T02:06:32Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 77.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "gold",
+          "name": "彼方の向こうに",
+          "detail": "グランドエンディングを見ました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/3EADE43A214A67D5B1E53566D42FF95BD69723DA.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T02:06:31Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 77.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "飛び方を、教えて下さい",
+          "detail": "第一話をクリアしました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/F02CA874B2D6B04BFDAC1D85FCD0CE6B3A8D730D.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:23:37Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 93.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "空の上のサーカス",
+          "detail": "第二話をクリアしました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/2F0D7A27F27946C5523959740F9E96D4F22C87D9.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:25:16Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "好敵手たち",
+          "detail": "第三話をクリアしました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/53BFB4A1A42067B0051E27B626C44C0E7DFE0C26.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:28:43Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "わたしだって、戦いたい",
+          "detail": "第四話をクリアしました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/D83E77C9E20C5B7B0F14EB8D642503567DCB9D28.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:30:17Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 89.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "嵐の前の",
+          "detail": "第五話をクリアしました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/804A05270CD83591EB9FF6A9CEFBBBEE2FE638CC.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:31:59Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 89.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "決戦、そして",
+          "detail": "第六話をクリアしました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/947ED70C6B8BB5F579BB64F31702D525B16EAACE.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:33:50Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "空を飛ぶ夢",
+          "detail": "明日香ルート第七話をクリアしました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/DFEFC7F22BAFC6BD69CD55988F29F4890D890EEE.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:34:52Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 83.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "蒼の彼方へ",
+          "detail": "明日香ルートをクリアしました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/D3EC7E3ED24378163F598EDEFD4A8F96BBD27CDB.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:37:55Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 82.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "あたし、FCをやめるから",
+          "detail": "みさきルート第七話をクリアしました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/E4BA08B22FA02952EA33A69CC7AD73EE51347DCB.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:50:08Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 82.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "届けたい気持ち",
+          "detail": "みさきルートをクリアしました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/73A3013AB3141678D7082A37BC57D8289460F5BD.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:53:14Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 81.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "小さくても勇気",
+          "detail": "真白ルート第七話をクリアしました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/AAB25E2D2FBFA4FDCBECA87BE601B33D4545BDD4.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:40:36Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 83
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "ありがと、先輩",
+          "detail": "真白ルートをクリアしました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/4AA03C4F97E47C0DC882134F1D8B2C351F4E4909.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:43:51Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 82.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "強がる優等生",
+          "detail": "莉佳ルート第七話をクリアしました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/32E64A301D9A22883A45838CBAFC1B9968C54658.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:46:04Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 81.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "silver",
+          "name": "変わらないもの",
+          "detail": "莉佳ルートをクリアしました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/F33257BDAFFA59639A06819D8C4F5E35E090BBD2.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:48:24Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 80.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "元気よく行きましょう！",
+          "detail": "明日香に起こしてもらいました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/EC90EA601308B20594BFF032F05A54D503DD5A8A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T02:12:15Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 71.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "おはようにゃん！",
+          "detail": "みさきに起こしてもらいました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/DB8F0BE0021F3BB5BB88080D3291294292576FDB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T02:09:30Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 71.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "ちょっと見直しちゃいました",
+          "detail": "真白に起こしてもらいました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/DCD068AC28E5EC82E06FDA9336C76153369AF48D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T02:13:12Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 71.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "それじゃ行ってらっしゃい！",
+          "detail": "莉佳に起こしてもらいました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/FC6A7B2B4B6361E17A33EE082DCB1B73042258A1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T02:14:40Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 71.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "天然ストレート飛行少女",
+          "detail": "倉科明日香が登場しました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/86C6CD7D35EC9BD5AEE79295BBFFF01CC4A558AF.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:18:09Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 97
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "完全フリーダム浮遊女子",
+          "detail": "鳶沢みさきが登場しました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/DF1A1663050AD1C0A6F1628BAFA358247E4638DD.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:20:49Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 96.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "先輩大好きゲーム好き小動物",
+          "detail": "有坂真白が登場しました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/5A7C5E720E968EE3EC89F60C6784208D5D12E10D.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:20:52Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 96
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "部活も勉強もしっかり優等生",
+          "detail": "市ノ瀬莉佳が登場しました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/C03DFC37F3B10866B9B30B5946FD453BA4C1692E.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:21:38Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 95.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "久奈浜FC部顧問",
+          "detail": "各務葵が登場しました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/FC6064D3000DC45FFE112AD53F134A202B6AB746.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:20:47Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 96.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "「勝てない」部長",
+          "detail": "青柳紫苑が登場しました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/025437CA48188AD366F58122FA33D6A5E24C3D74.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:22:22Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 94.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "久奈浜マネージャー",
+          "detail": "青柳窓果が登場しました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/CBBBC558EB9237D6191CB48FB16C3A8C33BE4BA7.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:20:50Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 96
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "飄々とした店主",
+          "detail": "白瀬隼人が登場しました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/F40C6EE67390FF4B7C97907BF1E7384E5DBED06A.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:24:16Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "あの子誰だっけ？",
+          "detail": "白瀬みなもが登場しました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/82C30B7AE675CFB45F62F97E08F507DD017DFCF3.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:24:15Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "最強選手",
+          "detail": "真藤一成が登場しました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/D3F476B415C74AA92DD9253228EE2CFCE94DB56E.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:25:32Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "自称お嬢様",
+          "detail": "佐藤院麗子が登場しました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/BC95A856CE037F2C511C647F7CB5C6AFB7826E08.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:22:21Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 94.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "暴走気味放送部員",
+          "detail": "保坂実里が登場しました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/A69DEF7583D85A7852AB3747571B6E5ABBDD06DD.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:25:38Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "いつもおっとりニコニコ",
+          "detail": "有坂牡丹が登場しました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/060BBC63186F1292EBC86B59ADE72E03FC4BC4EF.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:29:08Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "謎に包まれたFC選手",
+          "detail": "乾沙希が登場しました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/5B782670A9292A405DAFB1C1E51B9305127B6BF4.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:28:02Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "本物のお嬢様",
+          "detail": "イリーナ・アヴァロンが登場しました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/8FE54608FE7AF58E398F63F9D0AFE0212BCDD675.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:28:01Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "あっち側の「お姉さま」",
+          "detail": "我如古繭が登場しました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/EB701BA3EABFAA9F195016DEB6BF7874E6DFCAC9.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:29:36Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 89.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "あっち側の「妹」",
+          "detail": "虎魚有梨華が登場しました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/65ADD3866FBB9D27CE308AAE6165A0235A98DD14.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:29:35Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "謎のスカイウォーカー",
+          "detail": "覆面選手が登場しました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/153EE0001779C1A9D0100034D102CF679DAAAD08.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:32:06Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 89
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "目的不明＆理由不明",
+          "detail": "黒渕霞が登場しました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09548_00_009FA7ED871C276DA91FF0FC742A4E512F350BC6A9/C56E42E1FF9FFE0143FC4272191A4327C4FA1A1A.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-28T01:32:20Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}
