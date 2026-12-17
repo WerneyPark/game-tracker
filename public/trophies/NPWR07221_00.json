@@ -1,0 +1,822 @@
+{
+  "generatedAt": "2026-12-17T14:50:43.434Z",
+  "npCommunicationId": "NPWR07221_00",
+  "npServiceName": "trophy",
+  "titleName": "LittleBigPlanet™3",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/168C02CDB47A20E4BD583A2E0DDFEF8853173A71.PNG",
+  "definedTrophies": {
+    "bronze": 20,
+    "silver": 10,
+    "gold": 7,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 15,
+    "silver": 3,
+    "gold": 3,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "LittleBigPlanet™3",
+      "detail": "Play, Create, Share",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/168C02CDB47A20E4BD583A2E0DDFEF8853173A71.PNG",
+      "definedTrophies": {
+        "bronze": 17,
+        "silver": 8,
+        "gold": 6,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 15,
+        "silver": 3,
+        "gold": 3,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "100% Complete",
+          "detail": "Earn all LittleBigPlanet™3 trophies to unlock this platinum trophy",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/451049686EB6160B294BF5B449F1A20B9B883A6D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "One Odd Sock",
+          "detail": "Change into OddSock",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/7B18BA7A0DD7BB8242BA94B1795AE35C5B876BE3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-19T04:25:38Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Biggy and Smalls",
+          "detail": "Change into Toggle",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/97FA4445E788018BC6D6D7046FE00D424E0B83F7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-19T04:25:14Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Flapper",
+          "detail": "Change into Swoop",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/4A31B6BBB35AD2570B7DE26D037A4EA83A706278.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-19T04:25:51Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Moon On A Stick",
+          "detail": "Moons don't belong on sticks! Get rid of it!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/C4A664AFD04696012DF5EEDA028B08716516151B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-19T03:26:35Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "She's gonna blow",
+          "detail": "Max out the thermo in Create Mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/1F5DA7030538844C11925540792BCE8AB9B8C389.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-19T21:07:35Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "They can swim?",
+          "detail": "Dunk a sackbot in water... It's okay, really",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/A3C95E1D1C02CB1A10AEDCD0D114EF2716F033F0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-19T20:41:43Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Old School!",
+          "detail": "Use a power up from LittleBigPlanet™2",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/696D6263BB363EF3744443DD978160F9D02D01D5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-19T20:43:43Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "The best laid plans...",
+          "detail": "Win both Contraption Challenges",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/471D6A4CCC6DBB01576C1039414276B66BCB5452.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-19T22:00:08Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Mapper",
+          "detail": "Decorate an Adventure Map",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/2ED7A9FF0710ADC4F1250101B123EBCB922C04CD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-19T20:33:54Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "We have to go deeper...",
+          "detail": "Create a level that uses ALL 16 layers",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/464A305842022F25D5802C5FB69CB287528D0501.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-19T21:04:06Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "New School",
+          "detail": "Place a Hook Hat in your level",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/09A58CD9748146DBED70B2A22869A0D985F01624.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-19T20:44:44Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Curator",
+          "detail": "Create a playlist!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/4AB0ADC1EEEF1A0EF165207E3418D10178472100.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-19T20:27:21Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Let's go on an adventure!",
+          "detail": "Play a Community Adventure",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/1160758EB8C53722E78292009F0DD2015EB0FC91.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-19T20:24:07Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Adventurous",
+          "detail": "Heart a Community Adventure",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/5E3AC3412594E02A065D941BCD52E927ADB2373C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-19T20:26:02Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Hard Tryer",
+          "detail": "Complete Popit Academy Term 1",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/E0C9D39652E53D88BD52F53EDD453D3C36D1676B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "Graduate",
+          "detail": "Complete Popit Academy Term 2",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/B685939DFF8A4CFB9B1B6A61AE15C3D63EBF32D5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Slippery Slope",
+          "detail": "Create a slide",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/25887391690A84477471933DEB2EEFE3F356B6F3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-19T20:45:46Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "silver",
+          "name": "Ace Pilot",
+          "detail": "Ace the Cloud Caravan level",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/3332F5CD9EBD78C0333480493103867793247564.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-12-02T14:11:02Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "Free Bird",
+          "detail": "Destroy 25 or more of Newton's robots",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/DCB938F1FA6A0C04B6BD98A62043A67891C570D0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-19T19:44:23Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "Dinner at 8",
+          "detail": "Guide 8 Sacklings to the very end",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/8E6B355B7C84B3089BC251CAC716B963D90D4121.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Wonderplane Wanderer",
+          "detail": "Discover the TEAM PICKS portal in the Ziggurat",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/D70D8B355C4018192362E79BC8817E8D8286E01D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "I. AM. INVINCIBLE!",
+          "detail": "Use the Gameplay Tweaker to become invincible... And prove it!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/327FFC1C34BC78F013F2ED6727E3ED5578862D53.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-19T20:52:08Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "Freshman Creator",
+          "detail": "Ace Popit Academy Term 1",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/70CD1AC0DABAA52B4D71BA62B185023C542F2E55.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "Senior Creator",
+          "detail": "Ace Popit Academy Term 2",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/9F3DAE5C0C4C697A3D30DB2DE634D5B38469786D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "Graduation Day",
+          "detail": "Complete both Terms of the Popit Academy",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/99E0B177726A1DC09566A004023BC7AA59B8D0EC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "gold",
+          "name": "Don't go alone...",
+          "detail": "Complete all the Adventure levels with another Sack Thing",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/17353D3ECC52829B99EB7622314EC67496F78F7B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-19T19:37:59Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "gold",
+          "name": "Ace Adventurer",
+          "detail": "Ace all the Adventure levels",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/F94F674088CE2455F5AA4BC89E728FCDC264C0B6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "gold",
+          "name": "A guy called Quest",
+          "detail": "Complete all the Quests in LittleBigPlanet™3 Adventure Mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/1978C6D3DD7967811A02F43C956D0A6A766DB41C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "gold",
+          "name": "Put the Band Back Together",
+          "detail": "Revive all the Heroes of Legend",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/11AA1A48503477BC580B6831B868C33B2F964BB6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-19T18:29:05Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 15
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "gold",
+          "name": "Cartographer",
+          "detail": "Create an Adventure Map",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/03B6AC7843EC7F0397AF92EC525E16AF8387AB35.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-19T20:32:00Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "gold",
+          "name": "Back to School",
+          "detail": "Play any Popit Puzzle whilst wearing a Newton costume",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/163A0887AD9C47801D6D6B5C4F5ECC4916FECB95.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "LittleBigPlanet™3: The Journey Home",
+      "detail": "Trophies for the LittleBigPlanet™3: The Journey Home Premium Level Pack",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/CDABA0E0D60343313CD4F3B65C8E65B1A18B60D7.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 2,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 32,
+          "type": "gold",
+          "name": "That Party was Ace",
+          "detail": "Ace every Adventure level in The Journey Home.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/816DC62C8BA5D89D19364AB55C620B4FA39EC97C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "silver",
+          "name": "Collector Extraordinaire",
+          "detail": "Collect 100% of the Prize Bubbles in The Journey Home.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/B72D95F5A0181258CCE34A0E18F3DAD507D20CA4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "silver",
+          "name": "Sack the Postman",
+          "detail": "Post all 6 invitations for the party.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/16BC3D971C8A39C9714AE32605E01E528BB994B2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Finally Home",
+          "detail": "Complete every Adventure level in The Journey Home.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/66695A8B773D2077BA63F664FDD5B6C59F254620.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Two's Company, Four's a Party",
+          "detail": "Complete any Adventure level with 4 players.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/E27B4583D0696811C4CA52882ADB682C5BBBC0CB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Spring Roll!",
+          "detail": "Springinate 100 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07221_00_00016D6BCD432E0DD797AE186F2A4B94D441B8B9ED/982230A786DB1ACE140ABF2B0682EF2502CA0561.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

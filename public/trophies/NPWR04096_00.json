@@ -1,0 +1,142 @@
+{
+  "generatedAt": "2026-12-17T14:51:27.061Z",
+  "npCommunicationId": "NPWR04096_00",
+  "npServiceName": "trophy",
+  "titleName": "Aabs Animals",
+  "platform": "PSVITA",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04096_00_00C580F7A9F24EE690CA11A5924C02DAA0EF455DFF/B92EBAEF6E3CF0007194B24A007EC2D7EEACC747.PNG",
+  "definedTrophies": {
+    "bronze": 1,
+    "silver": 1,
+    "gold": 3,
+    "platinum": 0
+  },
+  "earnedTrophies": {
+    "bronze": 1,
+    "silver": 1,
+    "gold": 3,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Aabs Animals",
+      "detail": "Aabs Animals Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04096_00_00C580F7A9F24EE690CA11A5924C02DAA0EF455DFF/B92EBAEF6E3CF0007194B24A007EC2D7EEACC747.PNG",
+      "definedTrophies": {
+        "bronze": 1,
+        "silver": 1,
+        "gold": 3,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 1,
+        "gold": 3,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "bronze",
+          "name": "Kawaii",
+          "detail": "15 seconds to play",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04096_00_00C580F7A9F24EE690CA11A5924C02DAA0EF455DFF/53805EB109C69D1528E9BA1490BC06EC4F8C3E2E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-10-12T00:27:29Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 95
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "silver",
+          "name": "Charming",
+          "detail": "45 seconds to play",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04096_00_00C580F7A9F24EE690CA11A5924C02DAA0EF455DFF/65F4C9AADB7CE4775EABF2F85C7293508F2D91B7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-10-12T00:27:59Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "gold",
+          "name": "Cute",
+          "detail": "135 seconds to play",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04096_00_00C580F7A9F24EE690CA11A5924C02DAA0EF455DFF/3996D1A6292FABA8B197D0987C7866EEE2542776.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-10-12T00:29:29Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 79.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "gold",
+          "name": "Lovely",
+          "detail": "225 seconds to play",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04096_00_00C580F7A9F24EE690CA11A5924C02DAA0EF455DFF/6494356ADE7477CB486AD8D2A29425B961E7120E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-10-12T00:30:59Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 75.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "gold",
+          "name": "Pretty",
+          "detail": "315 seconds to play",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04096_00_00C580F7A9F24EE690CA11A5924C02DAA0EF455DFF/217DB5E96644CCC1AECC7D6796A4730564AD9D72.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-10-12T00:32:29Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 73.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,682 @@
+{
+  "generatedAt": "2026-12-17T14:51:32.857Z",
+  "npCommunicationId": "NPWR02453_00",
+  "npServiceName": "trophy",
+  "titleName": "CastleStorm - Complete Edition",
+  "platform": "PS3,PSVITA",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/82EFC59D8BA4971020858211116115D637D12D5C.PNG",
+  "definedTrophies": {
+    "bronze": 21,
+    "silver": 8,
+    "gold": 1,
+    "platinum": 0
+  },
+  "earnedTrophies": {
+    "bronze": 9,
+    "silver": 1,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "CastleStorm - Complete Edition",
+      "detail": "Trophies for CastleStorm",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/82EFC59D8BA4971020858211116115D637D12D5C.PNG",
+      "definedTrophies": {
+        "bronze": 11,
+        "silver": 2,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 9,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "gold",
+          "name": "All-Star",
+          "detail": "Reach 100% completition in Campaign mode by obtaining all the stars.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/F65838B085F600D0C8B3D22F7307C8C1646AE17B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "silver",
+          "name": "Peace... Forever?",
+          "detail": "Finish the Campaign mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/07B9444A94846DCE5F2841D24B0E1918B3DED040.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Upgrayedded",
+          "detail": "Upgrade a troop, projectile, spell or bonus room to its maximum level in any game mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/09BC27E9CD4A34A69EFF88F42B8440A665B2CE95.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-27T01:46:14Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Jewel Heist",
+          "detail": "Unlock 'Donkey Island' in the Campaign mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/14C642F3EBAA23F67607DECF1F7B0A35609B3517.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-10T00:23:38Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Rock Blocked",
+          "detail": "Unlock 'Mountain Passage' in the Campaign mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/E30FB8FC936BB8A4ECC66F440AD5E54B7C89735F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-27T01:57:13Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "A Fistful of Hammers",
+          "detail": "Unlock 'Norsheim' in the Campaign mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/FE6DD4A8F05723DACDEB97D57A6EF78B058CE590.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Dragon Slayer",
+          "detail": "Kill a dragon with any hero in any game mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/63109A8DAE77AB3291215CE491E9B662FB9C5DE9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Troll Hunter",
+          "detail": "Kill a troll in with any hero in any game mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/7CA468E323AA4565CC5814579209F6294B217D7C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-10T00:16:44Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Crowd Control",
+          "detail": "Score a x5 or higher multikill.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/6A9177DD47F3EBF5BE9C94120687C3958EA40556.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-05-20T20:19:01Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Dropping Like Flies",
+          "detail": "Score a x10 or higher killing streak.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/E26D043A3BFC19B92A28D54A87B0E91BFF19FDCD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-09T01:33:53Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 61.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Angry Demolition",
+          "detail": "Destroy 3 enemy rooms with one shot.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/6757E6E410BAA21816F40178656C265A72CE39B0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-09T01:16:26Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 66.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Fight in the Shade",
+          "detail": "Shoot at least 30 javelins within a shooting frenzy.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/21A6EA6EA168C489C042F70957B448B2F498F726.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-10T00:10:20Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Ten Heads",
+          "detail": "Make 10 headshot kills in a row in any game mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/C42BAB2427D26DE42772EE654AA41066C6AE2914.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-12-16T00:40:31Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Hard Hat Area",
+          "detail": "Kill an enemy troop by collapsing his own castle on him in any game mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/2724B2C1374CFE27EA180C5EED9E63F15DFC47EB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-09T01:15:45Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "From Outcast to Savior",
+      "detail": "Trophies for From Outcast to Savior additional content",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/B4968834DA3CB533BFD50780E33B1B20DA60E9E0.PNG",
+      "definedTrophies": {
+        "bronze": 5,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Chip Off the Old Block",
+          "detail": "Win the King's Tournament with the mystery knight.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/E242BB928F24FB61EC3CF4E5C5CA8425CAFBF909.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Princesslessness",
+          "detail": "Hold back all the attackers in the Shiny Forest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/5D8BC7F5454D5D81CC873011D37AABE6ECF27E17.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Princess Rescued",
+          "detail": "Rescue the Princess from the city of Stonecrest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/68B36C6345E6692B17A96BC4D35F3229F49F7902.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Flight to Vikingland",
+          "detail": "Secure the Royal Airport to get a flight to Vikingland.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/0B6BAB4B7AA61F612A0F6FF7745193059DD809A4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "LZ Secured",
+          "detail": "Capture the Skyship Harbor of Vikingland.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/491ECBCA3F5B00FBBA88FD1789815D94837C87A7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "Monster Killer",
+          "detail": "Kill the monster protecting Bladgard.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/4A8964837EFF6579232BBDD6029CB35B96393969.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "Royal Revenge",
+          "detail": "Defeat the final boss of the Royal Guard campaign.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/A561CC2C1D4C5671CE29240A35BE338E82AE6348.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "Superstar",
+          "detail": "Earn all the stars of the Royal Guard campaign.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/66012AAE6C6ED040A7172779A65688AC699FB6E6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "The Warrior Queen",
+      "detail": "Trophies for The Warrior Queen additional content",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/909E8B3CA9CA703A2EF49DAF5994214C54B33397.PNG",
+      "definedTrophies": {
+        "bronze": 5,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Prison Breaker",
+          "detail": "Escape from the prison of Vikingland.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/E7BD919E3FBD30D4C47F5771FFB59835C2202389.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "This is My Town!",
+          "detail": "Liberate Norsheim.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/6C1F4F92C87D3A94AB7975C2CF547150AC3EC4BF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Throwing Like a Girl",
+          "detail": "Prove yourself a worthy leader in the Battle Arena.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/E74CDB668F5392860A9016A07278C3B1EE000B24.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 15
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Unwelcome Arrival",
+          "detail": "Capture the Royal Airport.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/9527395A26326FA4DEE8791D9586F31871EE6D48.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "No Kingdom for the Old Man",
+          "detail": "Secure King Edgar's safety.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/9A5458787E5F02CAB6669544E00C7290DAEE9030.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "silver",
+          "name": "Fate of Traitors",
+          "detail": "Defeat the traitor's army at Stonecrest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/2F381DFAF6299CFA2E19C1FE2C434EDEB05C4D30.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "For My Father",
+          "detail": "Defeat the final boss of the Viking Elites campaign.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/43C1699C79807FEED243BD070EE0A695C17D5A5E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "Megastar",
+          "detail": "Earn all the stars of the Viking Elites campaign.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02453_00_00970F591B219643638358D9F2E4FE907F3B60EC8E/E71352C6F401B28C41E4D326B0A0C042E7D08B5F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

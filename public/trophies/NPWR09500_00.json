@@ -1,0 +1,842 @@
+{
+  "generatedAt": "2026-12-17T14:50:30.255Z",
+  "npCommunicationId": "NPWR09500_00",
+  "npServiceName": "trophy",
+  "titleName": "Lichdom: Battlemage",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/72A02C195C7552890475FBDA048DA63725C1E47C.PNG",
+  "definedTrophies": {
+    "bronze": 29,
+    "silver": 5,
+    "gold": 5,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 2,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Lichdom: Battlemage",
+      "detail": "Lichdom: Battlemage Trophy Set",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/72A02C195C7552890475FBDA048DA63725C1E47C.PNG",
+      "definedTrophies": {
+        "bronze": 29,
+        "silver": 5,
+        "gold": 5,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 2,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "I am the Battlemage",
+          "detail": "Unlock all the Lichdom Battlemage Trophies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/5BB5207D6FA89F42EDC2EFFB29BBF8D6C150FE78.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Pyrosmith",
+          "detail": "Level your Fire Sigil to 16",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/6D935C822F11FD338400DFA59AF2DFD862CE5BF1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Cryosmith",
+          "detail": "Level your Ice Sigil to 16",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/3913FC64881D8942498B58A9535068DB76E96FB3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Electrosmith",
+          "detail": "Level your Lightning Sigil to 16",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/2D35758C8D54A5124CB7BAFF4BFD7B5BD5730912.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Plaguesmith",
+          "detail": "Level your Corruption Sigil to 16",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/C864E4CA3B53E105E9FADE64F9FE4C3D2A51D1D8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Corpsesmith",
+          "detail": "Level your Necromancy Sigil to 16",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/6BC1B0EA2E7253426B860A6AAD5B5E9D23207DE2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Psychosmith",
+          "detail": "Level your Delirium Sigil to 16",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/846BC27503AC6BA8E86132F1C2323E663F2CF326.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Forcesmith",
+          "detail": "Level your Kinesis Sigil to 16",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/88F719C2656B3E8C2D3BE0C85A188D6626E59347.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Phasesmith",
+          "detail": "Level your Phase Sigil to 16",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/F6F2E0B354A5BDDC4DBF69C441A2FCA986D55C2E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Apprentice",
+          "detail": "Choose your first sigil",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/44C3443A9B1E25B25EDBC7B285DD7B3466D39B60.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-12T00:54:06Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 87.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "The First of Many",
+          "detail": "Rogiro and his undead beast are no more",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/F79F69E037BD3D65CD5FBD2ADEFC691A172C2F79.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Under the Rocks",
+          "detail": "Maelstrom's secrets revealed",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/8FF4195B7919C18B4632A11315B96E09C141F6C0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Get the Water Flowing",
+          "detail": "Zasad water source restored",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/2922118D9694E37C2BC3D794CAB192EB7FA7D7F2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Sacrifice",
+          "detail": "Sacrifice at Zasad",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/F66A3FAB7B27E081435E921E34655F8C3F8732C0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Bitter Victory",
+          "detail": "Back from the grave",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/BC470CEFBB46BAB025D9E69DA99890DB5A67DE46.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Into the Darkness",
+          "detail": "Complete Soddentrod Chapter",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/99560AB4474FF452CE9F23B6D6C72BBC1EAB3D8C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "I Am the Dragon",
+          "detail": "Finish the Game",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/C7E22D1E4585D2DC7728F90CE23A96E8681DD45C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Truly A Badass",
+          "detail": "Equip nine unique spells",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/AEF05A7E92E53CA51BDA703AF1B407BBBE1853E5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "This better be good...",
+          "detail": "Craft a Spell with a Unique Pattern and 4 Legendary Augments",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/DCB265C3FCC692BEDA72CF2D9BEDF455AFFD2A9E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "It's Comin' Outta Me Like Lava!",
+          "detail": "Fall in the lava in the Maelstrom",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/9D5A0974AC60238323BD239DBB307DC013F35D53.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "A Salt Shaker Half Full",
+          "detail": "Destroy the crates in Soddentrod",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/1E0A951765A85AC3E19F6C9C5BA8437C6A2E9E93.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Especially When It's Waving a Razor-sharp Hunting Knife In Your Eye",
+          "detail": "Blow up a crate, when an enemy is standing next to it",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/0DD01A98636BCDD195469AC0FAECC5F5746391B4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Artificer",
+          "detail": "Craft your first spell",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/7C021AE6CE759BDE1D27A55197EFFD564EA068D3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-12T01:24:31Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Newb Game Plus",
+          "detail": "Complete any Vortex Portal",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/C920678791E2FDED0DA35E4BADF13EE0B32621B8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Challenge Completed",
+          "detail": "Complete an entire New Game Plus sequence",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/54ADF0C7CCB661BFBF0569F4EB54745556E4F640.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Mouthful",
+          "detail": "Complete an entire series of Vortex Portals in one sitting",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/BC6EDE5CD019544D750B471863FFC191B7222B78.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Surf and Turf",
+          "detail": "Defeat Frostclaw",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/D5B99D8F08CA9EA884FE420401EE490D926E2503.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Dust In The Wind",
+          "detail": "Defeat the Ancient Golem",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/E70A726541475886B621D419015DAC4E790CCB1B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "Dust In The Wind (Badass)",
+          "detail": "Defeat the Ancient Golem on Badass Difficulty",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/D167A5788CCC0266813DDE73F7A4075F04442CD8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "gold",
+          "name": "Dust In The Wind (Battlemage)",
+          "detail": "Defeat the Ancient Golem on Battlemage Difficulty",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/59E503A58C5237A6F5E6CE6B2D3CC22FC8259A84.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "Surf and Turf (Badass)",
+          "detail": "Defeat Frostclaw on Badass Difficulty",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/964F7266928C6FE83C7E0678F9003032655CEB8E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "gold",
+          "name": "Surf and Turf (Battlemage)",
+          "detail": "Defeat Frostclaw on Battlemage Difficulty",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/105AFFAEBC5F3EC0E85BA6A8B8683EDE4BFB6139.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "silver",
+          "name": "The First of Many (Badass)",
+          "detail": "Defeat Rogiro and his Undead Hulk on Badass Difficulty",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/EDCDD3BF115F1775046C681712F4075EA53BB03F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "gold",
+          "name": "The First of Many (Battlemage)",
+          "detail": "Defeat Rogiro and his Undead Hulk on Battlemage Difficulty",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/34262EFBABC3BCEE4945BE8E53A50B417E823656.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "It does not get any better than this",
+          "detail": "Equip all tier 20 spells",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/1E7E2A506B18E076B36344F2DB36EB16E7455CA7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "A need to acquire every permutation",
+          "detail": "Craft every available synergy spell",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/481B72188E0E21F89F641910A06BA85A5A93F9BA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "silver",
+          "name": "I Am the Dragon (Badass)",
+          "detail": "Finish the game on Badass difficulty",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/CD0CA3CEB664AE2D3E97B69B576BCCC45E3E8B76.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "gold",
+          "name": "I Am the Dragon (Battlemage)",
+          "detail": "Finish the game on Battlemage difficulty",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/96757E299E68B2CF43671959B88795C2FDEFFB9D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "silver",
+          "name": "Bitter Victory (Badass)",
+          "detail": "Back from the grave on Badass difficulty",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/50641EBA1EE6083DC6299EFD752F4DD0A0B5F591.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "gold",
+          "name": "Bitter Victory (Battlemage)",
+          "detail": "Back from the grave on Battlemage difficulty",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09500_00_00A229148E6190DF1D55847AB9D9C59C36F4139D70/73C269AC6627ED1B2F4B3C0B44375D105D191305.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

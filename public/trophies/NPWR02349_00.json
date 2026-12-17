@@ -1,0 +1,282 @@
+{
+  "generatedAt": "2026-12-17T14:50:38.647Z",
+  "npCommunicationId": "NPWR02349_00",
+  "npServiceName": "trophy",
+  "titleName": "Bejeweled 3",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02349_00_005DE506BCDF1A7FE1DEAE3B4CD84875E8670CFD00/099C75EF746A772798176067E8D43C0CC3FBEC8B.PNG",
+  "definedTrophies": {
+    "bronze": 7,
+    "silver": 4,
+    "gold": 1,
+    "platinum": 0
+  },
+  "earnedTrophies": {
+    "bronze": 7,
+    "silver": 4,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Bejeweled 3",
+      "detail": "Trophies for the PS3 release of Bejeweled 3",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02349_00_005DE506BCDF1A7FE1DEAE3B4CD84875E8670CFD00/099C75EF746A772798176067E8D43C0CC3FBEC8B.PNG",
+      "definedTrophies": {
+        "bronze": 7,
+        "silver": 4,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 7,
+        "silver": 4,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "bronze",
+          "name": "Friendly Fire",
+          "detail": "Detonate a Flame Gem.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02349_00_005DE506BCDF1A7FE1DEAE3B4CD84875E8670CFD00/AFDAA9BF20D2D2F8411A269523908911F52AA812.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-29T01:08:03Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 95.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Game in Hand",
+          "detail": "Unlock all 8 game modes in Bejeweled 3.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02349_00_005DE506BCDF1A7FE1DEAE3B4CD84875E8670CFD00/61DA42650EE481A515F1F234237A0E82F728BED2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-30T17:00:31Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Skull Crusher",
+          "detail": "Destroy a skull in Poker mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02349_00_005DE506BCDF1A7FE1DEAE3B4CD84875E8670CFD00/10B3B678FE4BFF9301298FC2CCCB1DDA2A14792C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-30T17:06:12Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "Diamond Miner",
+          "detail": "Reach a depth of 200m or lower in a Diamond Mine game.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02349_00_005DE506BCDF1A7FE1DEAE3B4CD84875E8670CFD00/BAB59EBF05B275E1DD7336C85C94FAA1F0B2769A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-09-01T00:14:41Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "Cold Feat",
+          "detail": "Get a x5 multiplier in Ice Storm.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02349_00_005DE506BCDF1A7FE1DEAE3B4CD84875E8670CFD00/9CC255737D9E4F6A293DE5AA5B3D54B84AD4B9B1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-09-01T00:26:11Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Butterfly Guardian",
+          "detail": "Save 100 butterflies in a Butterflies game.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02349_00_005DE506BCDF1A7FE1DEAE3B4CD84875E8670CFD00/1647FC3854039010D8E895896887B9FC24CF96E2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-09-01T00:37:27Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Elite Gem Wielder",
+          "detail": "Complete one of the Elite Bejeweled 3 badges.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02349_00_005DE506BCDF1A7FE1DEAE3B4CD84875E8670CFD00/B4C520146C80FA9D66BED87423C3EE28ED3E02C7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-09-01T00:49:55Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 57.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Lightning Storm",
+          "detail": "Get a x5 multiplier in a Lightning game.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02349_00_005DE506BCDF1A7FE1DEAE3B4CD84875E8670CFD00/94C7390BC3EC9DA3776CCC04B0CB8FF9FA4C5115.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-29T02:13:58Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Supercharged",
+          "detail": "Detonate 2 Star Gems in one move.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02349_00_005DE506BCDF1A7FE1DEAE3B4CD84875E8670CFD00/75D444AB45586443465D52CA5104ACF421E3D5E0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-29T02:05:02Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 75.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "Blazing Speed",
+          "detail": "Obtain Blazing Speed in a Lightning game.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02349_00_005DE506BCDF1A7FE1DEAE3B4CD84875E8670CFD00/C6B4D18D96D076C65370C7643C2FBDB2763166FE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-12-03T01:17:22Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Relics Revealed",
+          "detail": "Unlock all 5 relics in Quest mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02349_00_005DE506BCDF1A7FE1DEAE3B4CD84875E8670CFD00/651E81E3715CB77AD4D3FDB0D7EFFCBB0630EE1E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-09-01T02:27:42Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "gold",
+          "name": "All That Glitters",
+          "detail": "Complete all non-Elite Bejeweled 3 badges to Gold level or higher.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02349_00_005DE506BCDF1A7FE1DEAE3B4CD84875E8670CFD00/7A6C40A8D8ADC1FD5A0554CCCCD5FABC5731CD02.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

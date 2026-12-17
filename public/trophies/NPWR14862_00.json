@@ -1,0 +1,822 @@
+{
+  "generatedAt": "2026-12-17T14:50:28.150Z",
+  "npCommunicationId": "NPWR14862_00",
+  "npServiceName": "trophy",
+  "titleName": "Yonder: The Cloud Catcher Chronicles",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/24CF4F18FEABB52D015B39B65D7E5E35C844DAB9.PNG",
+  "definedTrophies": {
+    "bronze": 24,
+    "silver": 10,
+    "gold": 4,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 24,
+    "silver": 10,
+    "gold": 4,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Yonder: The Cloud Catcher Chronicles",
+      "detail": "Yonder: The Cloud Catcher Chronicles",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/24CF4F18FEABB52D015B39B65D7E5E35C844DAB9.PNG",
+      "definedTrophies": {
+        "bronze": 24,
+        "silver": 10,
+        "gold": 4,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 24,
+        "silver": 10,
+        "gold": 4,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "A walk in the park",
+          "detail": "100% completion of all trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/2DEE726C88B335F3F1EEA4DD35144648E1F61079.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-21T01:18:19Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Greener Pastures ",
+          "detail": "Found your way to Gemea.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/517281DD2088AEFD48D529E34C5D6A524116BD22.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T12:16:48Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 93.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Green Thumb",
+          "detail": "Plant a tree.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/455B2DBE8892C3CEB967BA7A2F94C1F51DDB9CEE.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T12:20:05Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 71.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "Supercalifragilisticexpialidocious",
+          "detail": "Glide with umbrella open for 15 seconds.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/4E2822EF46670C7052EDFD06FD9303608FE30140.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-21T01:18:19Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Old MacDonald",
+          "detail": "Build your first farm.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/74B648FE38A650EDB2C9A78F82CABD9898B7C5DE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T12:27:46Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 69.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Brown Thumb",
+          "detail": "Clean up 100 poops in the farm.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/F7913F3E05D4BA2B6812B3BEDA4FD847F8D1C86C.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T22:50:09Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Treasure Island",
+          "detail": "Open 15 Treasure Chests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/5DFA2D9F6E640DE47DC1B722FD45FCA7D20179F8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T13:28:17Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Bad hair day",
+          "detail": "Swap shampoo 10 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/04AC7C7DC4A99CD4BF14E16F7B32E8DA84AEFD68.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T14:15:50Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "BFF",
+          "detail": "Adopted an animal.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/5735F71D3ECEDC64D17DD332013C8BE2899B103B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T12:32:37Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 62.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "A Spritely Adventure",
+          "detail": "All Sprites found.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/63342EC41B3F88499A8D535FF2A4B8AFB9B1BE7A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T22:48:12Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "This ain't no drill",
+          "detail": "Obtained all tools.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/82FDA40960887E03FA0EC51AA4752C534268892F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T13:39:00Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 54.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Hoarders Anonymous",
+          "detail": "Filled your backpack.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/3673F2F1EE69385AAA5BB4A7CC2B520877315B75.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T20:29:40Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "It's not a sprint",
+          "detail": "Travel the length of a marathon.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/12C626241CA9FAE4100632A2647A62D3C2F133CE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T15:46:03Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Happy Happy",
+          "detail": "First Biome is Happy.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/9D72DBCA5CEAAB7F4136FF59CB8729F8877C07D8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T14:48:39Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Mad Catter",
+          "detail": "Collect 50% of Cats.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/0B59EC8B4B2922400EAEE8EC74A2F2E28CD8E314.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T19:58:26Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "A Fishy Collection",
+          "detail": "Catch all fish types.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/D42FF5DE57B4649272F42469FEC1B95D4DD84962.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-21T01:15:42Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "The Apprentice",
+          "detail": "Joined a Guild.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/9E57C391828AE5E22DE0AFB43005785665A6678E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T12:57:50Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 50
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "Master Class",
+          "detail": "Completed a Master Guild quest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/0CC897B3FF17D84F3E3825A9AAF26D546E9E42F4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T19:23:40Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "silver",
+          "name": "Mad Skills",
+          "detail": "Completed all the Master Guild quests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/08A5B6D0E575ED98CFB6D3ADFD1EB71C896A9B29.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T22:22:58Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Artisan",
+          "detail": "Become a Master Craftsman.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/2CC41DAE33883E5CA564E92B74EC66465706BFF4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T21:44:52Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "Critter Crazy",
+          "detail": "Adopt every type of animal in the game.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/87E927C4623637224C123BFAF24D41DBBB74C4C4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T21:43:17Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Twinkle, twinkle",
+          "detail": "Unlock all the constellations.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/40E8F7BDF6881FFCB406FAB4AF952932B6418DF2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T22:39:17Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Heavenly Creatures",
+          "detail": "Completed Kozi's Astounding Animals.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/419CE5871C6805B85672BCAC32CFB1A93F1EB148.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T22:34:45Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Cute Overload",
+          "detail": "Completed Kozi's Lovely Creatures.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/84EDEB6FDC28981CA6ABB7873098B94338BA79E7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T21:00:43Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Helping Others",
+          "detail": "Completed Lauren's Lost Lamingtons.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/1A6096BF8D8260CC23AC49BB3FCAF448632E6A40.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T17:28:33Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "The Bearded Lady",
+          "detail": "Completed The Great Beard Off.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/A7BCA0786A8950F1CB8F8007DDDD18BFD28819EB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T22:06:33Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "I'm your #1 fan!",
+          "detail": "Violet finds her Epic Joke.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/B33FCC5A58179441D99B77D9DAC8416E3345CE43.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T22:09:48Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "That's my Bambex!",
+          "detail": "Completed That's not my Bambex!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/1132A4D9132BC47E2ACAD223757A5579A073F95F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T22:30:56Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "Cat-tastic",
+          "detail": "Completed The Cat Lady and Her 55 Cats.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/84B6D668ABB51E29A42717CC350C807892C3F7B3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T22:34:06Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Fashionable Fixie",
+          "detail": "Completed the Fashionable Scarecrow.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/B1A654858AA05F0CBCBEFCB6CC6AC585082564DB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T20:40:40Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Fishy Love Story",
+          "detail": "Completed A knack for Nackle fish!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/14860526EC5BB3A91A7F2120E7234F492A2FC495.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T17:36:59Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "I'm Board",
+          "detail": "Completed 10 Quest Board missions.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/E7F76E89E029141B570CED62E1A8D61C32D19FD2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T22:19:06Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "silver",
+          "name": "Rock of Sages",
+          "detail": "Unlock all the Sage Stones.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/07482336FABDB6A0198570AFC21B8D4D109BE419.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T20:36:55Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "gold",
+          "name": "That was easy",
+          "detail": "Complete the main story quest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/2BB964262A60907FE3CBEA0A20B9989A8A0D1053.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T19:50:02Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "It's not a competition but I'm winning",
+          "detail": "Win a fishing competition.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/E6CCCA684236C4FF55F25D9AAF3925665E7DC8D4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T21:34:59Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "I ain't got time",
+          "detail": "Hire a friend to help out on the farm.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/BFC67B5131A41DAFD5125765BFDCB00DD4698D08.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T14:12:05Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "gold",
+          "name": "Ice to meet you",
+          "detail": "Find the Arcadian Ice to fix the Cloud Catcher filter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/D098D885BB038C2F763D8A6000D100FDBCE1901B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T13:50:40Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "gold",
+          "name": "Let's go sailing",
+          "detail": "Obtain the sails required to repair the Cloud Catcher.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/14F3B9830001914E50A1820F93B74D9E210E2E3F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T19:18:29Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "gold",
+          "name": "Motor On",
+          "detail": "Obtain Spare Parts to repair the Cloud Catcher motor.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR14862_00_006CD0C1CF92579A6397D5C82DE924FFB5BF64BB77/F04EAF52A093F88FC6B6AE3FFDCCD767B516E91A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-20T18:36:54Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

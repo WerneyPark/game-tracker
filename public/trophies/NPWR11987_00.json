@@ -1,0 +1,402 @@
+{
+  "generatedAt": "2026-12-17T14:50:51.928Z",
+  "npCommunicationId": "NPWR11987_00",
+  "npServiceName": "trophy",
+  "titleName": "Lara Croft GO",
+  "platform": "PSVITA,PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11987_00_00BB5A4D22C1B2938A65354EA462361C7691962994/2C5AA5F87CC47A9BEC05D369A674EEFF98759FB7.PNG",
+  "definedTrophies": {
+    "bronze": 3,
+    "silver": 5,
+    "gold": 9,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 3,
+    "silver": 5,
+    "gold": 9,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Lara Croft GO",
+      "detail": "Lara Croft GO",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11987_00_00BB5A4D22C1B2938A65354EA462361C7691962994/2C5AA5F87CC47A9BEC05D369A674EEFF98759FB7.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 5,
+        "gold": 9,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 3,
+        "silver": 5,
+        "gold": 9,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "A true adventurer",
+          "detail": "Collect all trophies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11987_00_00BB5A4D22C1B2938A65354EA462361C7691962994/ED48B22A12BE38ED69979E20CE73C6190AF9C3BE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-03T22:24:46Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "gold",
+          "name": "Key of Snakes",
+          "detail": "Collected the Key of Snakes",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11987_00_00BB5A4D22C1B2938A65354EA462361C7691962994/EB0046058949AC24076BE656E7559562FD985891.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-02T16:36:21Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 87
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Key of Stones",
+          "detail": "Collected the Key of Stones",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11987_00_00BB5A4D22C1B2938A65354EA462361C7691962994/ACECF6B364664CEED4FCF67DA475A4A72F26B526.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-02T17:24:02Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 75.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "Key of Spirits",
+          "detail": "Collect the Key of Spirits",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11987_00_00BB5A4D22C1B2938A65354EA462361C7691962994/486D8FB5ABA4D86E1221E37910D58BB8D01590F1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-02T19:12:53Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "Atlas of Beyond",
+          "detail": "Discovered the Atlas of Beyond",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11987_00_00BB5A4D22C1B2938A65354EA462361C7691962994/631A9103938B79D47D683F76D1FDA4DFBEB6A1EE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-03T20:24:03Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 59.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Archaeologist",
+          "detail": "Find a Relic Fragment",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11987_00_00BB5A4D22C1B2938A65354EA462361C7691962994/05C3C012FB72540CDC6FA7C043867BF731A497A2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-02T16:25:22Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 93
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "gold",
+          "name": "Historian",
+          "detail": "Complete a Relic",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11987_00_00BB5A4D22C1B2938A65354EA462361C7691962994/450C78B254A576E25EA7A399F54BA40CF26DDA8F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-02T16:31:34Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "gold",
+          "name": "Preservation Society",
+          "detail": "Destroy all Vases",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11987_00_00BB5A4D22C1B2938A65354EA462361C7691962994/10C22C066F32262079A662310DE3216AA2ED49DD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-03T22:16:41Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "gold",
+          "name": "Curator",
+          "detail": "Complete all Relics",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11987_00_00BB5A4D22C1B2938A65354EA462361C7691962994/53617A7947AE62BD46A1083BC6971422179C16DE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-03T22:04:41Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "gold",
+          "name": "Ophidiophobia",
+          "detail": "Kill the Queen",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11987_00_00BB5A4D22C1B2938A65354EA462361C7691962994/62C48136F6AE64B87E9E07601DB75F855C71D990.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-11-03T20:22:41Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 59.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Getting crafty",
+          "detail": "Stack two Pillars",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11987_00_00BB5A4D22C1B2938A65354EA462361C7691962994/89BE46FE6C388B4491F5B19298887F0E6862B249.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-02T18:10:08Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 68.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Master Builder",
+          "detail": "Stack three Pillars",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11987_00_00BB5A4D22C1B2938A65354EA462361C7691962994/D9B89A6C3A156C87F47B823C6331FEF8095843AD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-03T22:24:46Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 50.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Gathering moss",
+          "detail": "Get crushed by a Boulder",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11987_00_00BB5A4D22C1B2938A65354EA462361C7691962994/99B80C58430BF997DCDA37FE931BE16FFCD0B95A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-02T18:44:21Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 66.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "Into the abyss",
+          "detail": "Kill a creature by making it fall to its death",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11987_00_00BB5A4D22C1B2938A65354EA462361C7691962994/8E890EE874B12EFC9DC36BB581B945DB6EAF316B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-02T17:05:19Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 77.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "gold",
+          "name": "Put this apple on your head",
+          "detail": "Throw a spear six nodes or farther",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11987_00_00BB5A4D22C1B2938A65354EA462361C7691962994/3E3F781AA69F93EDDE4A638A0D6C2957A16A11E5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-03T22:18:33Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "gold",
+          "name": "Immortal no more",
+          "detail": "Unearth the Shard of Life",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11987_00_00BB5A4D22C1B2938A65354EA462361C7691962994/9AEFB7C869959DA88E56EBF244A557BB8B7572FB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-03T21:14:34Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "gold",
+          "name": "Déjà-vu",
+          "detail": "Slay the same creature four times in a row",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11987_00_00BB5A4D22C1B2938A65354EA462361C7691962994/FCE4B6E19E53946E9AB9DC72AEF481A6D479D101.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-03T20:45:14Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 56.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "gold",
+          "name": "Back to reality",
+          "detail": "Return from the Mirror of Spirits",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11987_00_00BB5A4D22C1B2938A65354EA462361C7691962994/A0F38A951CE88A443F1E1226824DD638DADDECAC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-11-03T22:06:03Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

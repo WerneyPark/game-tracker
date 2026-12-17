@@ -1,0 +1,422 @@
+{
+  "generatedAt": "2026-12-17T14:51:46.187Z",
+  "npCommunicationId": "NPWR13544_00",
+  "npServiceName": "trophy",
+  "titleName": "Energy Cycle",
+  "platform": "PSVITA,PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13544_00_00C433FA00F515A6086B9C618F739FBF2D0ACB3572/6F4BEA8E6FE443500D048FFBF0BFAF699518E4FB.PNG",
+  "definedTrophies": {
+    "bronze": 4,
+    "silver": 6,
+    "gold": 8,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 4,
+    "silver": 6,
+    "gold": 8,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Energy Cycle",
+      "detail": "Energy Cycle",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13544_00_00C433FA00F515A6086B9C618F739FBF2D0ACB3572/6F4BEA8E6FE443500D048FFBF0BFAF699518E4FB.PNG",
+      "definedTrophies": {
+        "bronze": 4,
+        "silver": 6,
+        "gold": 8,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 4,
+        "silver": 6,
+        "gold": 8,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Energy Cycle Platinum",
+          "detail": "Good job! Completed all tasks!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13544_00_00C433FA00F515A6086B9C618F739FBF2D0ACB3572/31B3FB4D9D4C3D113A2D54F6AABEB0FBB5BE33CC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T16:45:57Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Level 3 Completed",
+          "detail": "Part of the cycle is complete",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13544_00_00C433FA00F515A6086B9C618F739FBF2D0ACB3572/C940EFD176313ECFE4CE8190B551FDC979EC4951.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T16:23:48Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 95
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Level 6 Completed",
+          "detail": "Part of the cycle is complete",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13544_00_00C433FA00F515A6086B9C618F739FBF2D0ACB3572/804B3069ECDFA9D3151EB288390758CD34F30950.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T16:26:11Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 93.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Level 9 Completed",
+          "detail": "Part of the cycle is complete",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13544_00_00C433FA00F515A6086B9C618F739FBF2D0ACB3572/9E599D28D995821116101D1AF4D60D69EDDCA2A2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T16:28:31Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "Level 12 Completed",
+          "detail": "Part of the cycle is complete",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13544_00_00C433FA00F515A6086B9C618F739FBF2D0ACB3572/38AD35DE75ECD3F0F116A5A6EA40982834F16785.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T16:34:51Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Level 15 Completed",
+          "detail": "Part of the cycle is complete",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13544_00_00C433FA00F515A6086B9C618F739FBF2D0ACB3572/A58B7861AF1FEBC55A12B074B140D492C25E235A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T16:36:45Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "Level 18 Completed",
+          "detail": "Part of the cycle is complete",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13544_00_00C433FA00F515A6086B9C618F739FBF2D0ACB3572/36A6BF8E8B822CB15C83FF6959611064D3D27E0F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T16:37:59Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "gold",
+          "name": "Level 21 Completed",
+          "detail": "Part of the cycle is complete",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13544_00_00C433FA00F515A6086B9C618F739FBF2D0ACB3572/2BD0EE1B14767B5FE9900FAB599B5E64E29AC99B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T16:39:27Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "gold",
+          "name": "Level 24 Completed",
+          "detail": "Part of the cycle is complete",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13544_00_00C433FA00F515A6086B9C618F739FBF2D0ACB3572/EF6E82A4B79E68F0D3AC977515B509F9AEB3FD8C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T16:40:58Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "gold",
+          "name": "Level 27 Completed",
+          "detail": "Part of the cycle is complete",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13544_00_00C433FA00F515A6086B9C618F739FBF2D0ACB3572/2E04A1965C94AD0467C44048A954720E44230953.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T16:42:17Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "gold",
+          "name": "Game Completed",
+          "detail": "Energy Cycle is complete",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13544_00_00C433FA00F515A6086B9C618F739FBF2D0ACB3572/0F555C2E5BA3CD3CB03A19BFA19D9DDCA2E2D78B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T16:42:46Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Time Attack Layer #10",
+          "detail": "Passed through layer #10 in Time Attack mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13544_00_00C433FA00F515A6086B9C618F739FBF2D0ACB3572/5DBCA6CAAB952A7441F23338130CE2F96854AC64.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T16:44:20Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 93
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "gold",
+          "name": "Time Attack Layer #20",
+          "detail": "Passed through layer #20 in Time Attack mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13544_00_00C433FA00F515A6086B9C618F739FBF2D0ACB3572/0BB95A9D64A41909B6A6C53AF1918B4F3518F000.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T16:44:25Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "gold",
+          "name": "Time Attack Layer #30",
+          "detail": "Passed through layer #30 in Time Attack mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13544_00_00C433FA00F515A6086B9C618F739FBF2D0ACB3572/89095C691D27C50942380F0BD1B24D83D05DF0CE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T16:44:31Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Infinity Layer #10",
+          "detail": "Passed through layer #10 in Infinite Play mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13544_00_00C433FA00F515A6086B9C618F739FBF2D0ACB3572/83898404F6B98A3F477020888788F354FB1C8D08.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T16:45:35Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 93.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "Infinity Layer #20",
+          "detail": "Passed through layer #20 in Infinite Play mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13544_00_00C433FA00F515A6086B9C618F739FBF2D0ACB3572/4C04FC6DA1E49399D48DAC773332263D5F1DBFDB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T16:45:40Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "Infinity Layer #30",
+          "detail": "Passed through layer #30 in Infinite Play mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13544_00_00C433FA00F515A6086B9C618F739FBF2D0ACB3572/5B84972A85E100F1F93BBC875B163F9C239730F8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T16:45:46Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "gold",
+          "name": "Infinity Layer #40",
+          "detail": "Passed through layer #40 in Infinite Play mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13544_00_00C433FA00F515A6086B9C618F739FBF2D0ACB3572/0D013080D55D1B635D33E983658537851DE8F546.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T16:45:51Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "gold",
+          "name": "Infinity Layer #50",
+          "detail": "Passed through layer #50 in Infinite Play mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13544_00_00C433FA00F515A6086B9C618F739FBF2D0ACB3572/3427C2A644F97584635C92F74B5AF5D7A9AF6798.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T16:45:57Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

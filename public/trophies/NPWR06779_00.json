@@ -1,0 +1,662 @@
+{
+  "generatedAt": "2026-12-17T14:52:05.563Z",
+  "npCommunicationId": "NPWR06779_00",
+  "npServiceName": "trophy",
+  "titleName": "The Legend of Korra",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/E160BB29A1B64A1C72B3CBBF5E0039E2BF9CDA1F.PNG",
+  "definedTrophies": {
+    "bronze": 12,
+    "silver": 14,
+    "gold": 4,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 12,
+    "silver": 14,
+    "gold": 4,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "The Legend of Korra",
+      "detail": "The Legend of Korra Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/E160BB29A1B64A1C72B3CBBF5E0039E2BF9CDA1F.PNG",
+      "definedTrophies": {
+        "bronze": 12,
+        "silver": 14,
+        "gold": 4,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 12,
+        "silver": 14,
+        "gold": 4,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Video Game Bender",
+          "detail": "Got all other trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/AA7B4689CBD325B674E30F227DD097F3E1B23E76.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-15T04:46:17Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Down and Out",
+          "detail": "Completed Chapter 1.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/43508196F4ACA9B784EBA33F5BC5D16E7AEE3AA3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-06T22:57:38Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 80.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Escape from the City",
+          "detail": "Completed Chapter 2.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/C3F99053A0158F32427B4CFC94B7448EB27406BE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-06T23:15:16Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 74.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "The Power of Water",
+          "detail": "Completed Chapter 3.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/022B6FA920A54280CB47897302F201E286D5326A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-06T23:44:03Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "To the South!",
+          "detail": "Completed Chapter 4.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/C65A5E1117FD92259FB62B1056B5E9E2E876CDC2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-07T00:38:46Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Nowhere Else to Go",
+          "detail": "Completed Chapter 5.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/8D88CFDC9ACC33E3C7EF8EBF6EFEF9C1A4C25C66.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-07T01:36:30Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Sure, Come On In",
+          "detail": "Completed Chapter 6.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/06C1FE0E435D77CC707348BC078CFCB49727EEA3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-07T02:30:30Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "That Escalated Quickly",
+          "detail": "Completed Chapter 7.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/9AAAB8F63AD2407A9D454C6D9DBA35E00B26D8DA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-08T02:28:17Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "The Aftermath",
+          "detail": "Completed Chapter 8.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/07BF0DB282A7B2C6B55756E4E3D1AE3F2C246DC7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-08T02:46:32Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "gold",
+          "name": "Extreme Avatar",
+          "detail": "Completed the game on Extreme difficulty.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/E4AAA24A4C208E1058CD4E25BE81EB3FA786FCFD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-09T23:47:22Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "More than Hot Leaf Juice",
+          "detail": "Bought your first item at the shop.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/A2FEB7699CBB56FDC1A023B70D161871B8953722.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-06T23:16:42Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 70.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Ready for Battle",
+          "detail": "Equipped your first item on the Korra's Room.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/70EE831229F6845F5F6AD7B67E1070CAD9A098A7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-06T23:18:53Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 68.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Zhu Li! Do the Thing!",
+          "detail": "Used your first equipped item.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/C32C4E41986A48732330E0C1BBE4FDACA1A01597.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-07T02:54:55Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 64.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Ooooh, Shiny!",
+          "detail": "Entered the Collection Screen for the first time after finding a treasure.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/AE077217B22AC3B84858AE35AF98CA5E4D8D0E34.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-06T23:20:11Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 50.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Combo Master",
+          "detail": "Obtained all combos.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/1105EA92ADF4353887C8A2B27ECE8D4EA46A460F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-08T02:48:41Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "Full-Baked Avatar",
+          "detail": "Maxed out all bending types.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/E42BC6AFC0FE217D5E4E92BA5B0F23F324A4CBE4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-09T01:38:26Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "gold",
+          "name": "Talisman Collector",
+          "detail": "Purchased 12 talismans.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/174884E0ADCBDB7119E3F725B985F2272874E6AA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-09T01:44:53Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "gold",
+          "name": "Biz-Bender",
+          "detail": "Collected every treasure item.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/E09808CEF3D8FC55CE9D22E7252602D8F0A74DFF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-15T04:43:11Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "silver",
+          "name": "Be the Leaf",
+          "detail": "Dodged 100 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/F7219F1E4C95A96C563A9D645F9185CFE875FAF8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-07T02:55:20Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "Right Back at Ya!",
+          "detail": "Countered 100 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/D8165AE27019F2EC3517CC63C9B668E9D568E2D8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-08T14:24:58Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "Kung Fu Master",
+          "detail": "Went into Clash Mode 10 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/D710B47A323E1B29C6A5FD349BCC108EF799D1E8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-07T00:24:31Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "Buh-Bye!",
+          "detail": "Performed 100 Finishing Moves.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/C689E7B0CFE9EF423F18A2D87DEFAE28EECA7C95.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-09T23:08:06Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "Go in Peace",
+          "detail": "Spirit-bended 200 dark spirits.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/50685EDAF8E8C0976CD08295077489340D0D4B87.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-08T19:55:23Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "Not a Booster Rocket",
+          "detail": "Went into Avatar State 10 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/BCA42EB46F17BB49835972EF52CB9276576F4A89.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-13T01:04:27Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "Good Girl!",
+          "detail": "Completed a Naga Running sequence without hitting anything.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/D6A1B179F834E1B4879EB302B8811B76F25C3047.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-06T23:15:04Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "Knockout!!",
+          "detail": "Got 10 knock-outs in Pro-bending matches.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/7F105628D9A8F38DB853673691346CD9A0B29FE2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-08T14:09:38Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "silver",
+          "name": "Face-Off",
+          "detail": "Won a Face-Off in a Pro-bending match.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/9719A3933B448F1D92490FAF28B16603CD6A23A3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-08T14:46:11Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "gold",
+          "name": "The Fire Ferrets Strike Again!",
+          "detail": "Completed the highest difficulty of Pro-bending.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/A0BC0121EF068AB7845F196F1A814F403061599E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-11T02:49:43Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "Jill of all Trades",
+          "detail": "Completed all tutorials.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/3A26FCC727E9E51508636A3631401C54B399C54C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-15T04:46:17Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "My Cabbages!!",
+          "detail": "Collected 10 cabbages.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/D664D108544AB37BA249FEA179F2A6FDA2CC9B33.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-15T04:42:53Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "Hop Hop Hoppity",
+          "detail": "Jumped 100 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06779_00_00BBA2933C201DA58215C1594FCB0A0E28A05637E8/055F08562F306769DFD35A83CB55453398971F2C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-07-06T23:54:32Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 70.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

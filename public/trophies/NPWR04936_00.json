@@ -1,0 +1,1302 @@
+{
+  "generatedAt": "2026-12-17T14:51:52.092Z",
+  "npCommunicationId": "NPWR04936_00",
+  "npServiceName": "trophy",
+  "titleName": "Destiny",
+  "platform": "PS3,PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/9CD8E0B93D98952CB73788200BEAD1341913827F.PNG",
+  "definedTrophies": {
+    "bronze": 40,
+    "silver": 18,
+    "gold": 2,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 17,
+    "silver": 4,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Destiny",
+      "detail": "Your triumphs in Destiny.",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/9CD8E0B93D98952CB73788200BEAD1341913827F.PNG",
+      "definedTrophies": {
+        "bronze": 26,
+        "silver": 13,
+        "gold": 2,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 16,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Guardian Lord",
+          "detail": "Obtain all trophies in Destiny.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/6AE11B3F91D5FBC98DA7B2A9805BA6E9AE8FFFBD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Change of Heart",
+          "detail": "Reverse a decision you made in an upgrade grid.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/7F44606A39BAECFEFAB3909EECF8FA90217EEFB2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-12T21:32:52Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 69.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Ship Rite",
+          "detail": "Rebuild a Jumpship.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/EC2ED5F95F9F224666F97A0822C73A342F5D984F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-12-28T21:04:31Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Bane of the Emperor",
+          "detail": "Kill 25 Cabal with precision shots in 1 mission without dying.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/56C55061D3ED341F22A2582F59E83DA28A60917A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Decryptologist",
+          "detail": "Decrypt 25 Engrams.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/18DEC1C4E82A6685AB3E45D4C10645CBB2AB3163.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-17T22:23:29Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Use of Weapons",
+          "detail": "Dismantle 50 pieces of armor or weapons.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/DEF02DB89CD07B430371DEC0FD42DCAE779D9450.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-13T02:07:06Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 58.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "The Life Exotic",
+          "detail": "Obtain and equip a piece of Exotic gear.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/20C967666387C4DC3DD9759B4FC18EB1158BA438.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-08-24T01:04:06Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "A New Steed",
+          "detail": "Obtain and equip a new personal vehicle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/346EFA8DCD7D5CAE62AE8784916270E405F5CA7D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-01-02T20:55:41Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 79.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "Suited for War",
+          "detail": "Have all armor and weapon slots equipped with Legendary or Exotic gear.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/A03A87B3668650E9F112F1BFA7D3AD658F1A8F15.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Bane of the Kell",
+          "detail": "Kill 25 Fallen with precision shots in 1 mission without dying.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/6781961A9F321215FF6AE0B2413CBA1B49F8D76D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-01-11T00:35:09Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Lucky 7s",
+          "detail": "Attain a Grimoire score of 777.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/A384A911CA922D1E13CB323CECFF6C5670DA4547.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-18T22:44:40Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 54.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Bane of the Dead",
+          "detail": "Kill 25 Hive with precision shots in 1 mission without dying.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/76D7BDDE57FD7232B86C5D86C703C571166CBD24.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-17T21:55:08Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Inspector",
+          "detail": "Inspect another player.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/A0B731366976B554EE4FE40D84F4974119877CD8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-13T03:08:06Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 56.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Blink of an Eye",
+          "detail": "Kill 5 enemies in 3 seconds.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/3CB56E827767ECF950CEDBB433672B509728B042.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-12T22:37:56Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 80
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Valorous",
+          "detail": "Earn Vanguard Rank 1.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/E7F9C86B5E560DC782499620AD54FCBD493A0B28.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-19T22:50:00Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "Notorious",
+          "detail": "Earn Crucible Rank 1.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/1A446455972EDA88A77B6FC6957EB13B040BA4C6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Public Defender",
+          "detail": "Earn the highest tier of completion in 10 public events.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/E84ECFB0322960B52F71B297DFDEF953F398F0F8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-08-13T19:25:47Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Finders Keepers",
+          "detail": "Assist in capturing 50 capture points in Control.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/A07E8C598E77B20ED4FF35777F0DBBB765643D32.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Relic Hunter",
+          "detail": "Assist in capturing 20 capture points in Salvage.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/B0AAD701B06C6658F4D3EB3B99AC6CB7B62F8989.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Hunter Killer",
+          "detail": "Kill 100 Hunters in PvP.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/4B4078185E338D73194DEBEF93BF2B9F4D1616AC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Giant Slayer",
+          "detail": "Kill 100 Titans in PvP.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/D594621C8E2AF2A32CA9D3E7E67E354DC2BC6516.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Witch Hunt",
+          "detail": "Kill 100 Warlocks in PvP.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/87BAB34213C48615600FA6E072ADE39B3A280505.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Ask Questions Later",
+          "detail": "Earn a first strike kill in PvP.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/ADF1130B39C9A9ACCA1D53D7BD0AD03F993291E3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Excessive Force",
+          "detail": "Register 25 kills in PvP with heavy weapons.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/E0F2038DCFD64C6BCC52055AE28094FAF8C4FD9F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "Triple Play",
+          "detail": "Kill a Hunter, Titan, and Warlock without dying in a PvP match.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/4281E7B3D700E771572741803EB43B27F9244152.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "Raider",
+          "detail": "Complete a Raid.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/D96E4AE2B3EC648D494FA88743277D86A5C8CC0E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "silver",
+          "name": "Raiding Party",
+          "detail": "Complete a Raid with a full fireteam consisting of only your clan members.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/FAB45DAE7C6AB8CE85A360C77B81E381CBA8A22E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "gold",
+          "name": "Epic Raider",
+          "detail": "Complete a Raid on hard difficulty.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/66FD2287520219D1C6AD04BE300A44B568388DD8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "gold",
+          "name": "Flawless Raider",
+          "detail": "Complete a Raid without anyone in your fireteam dying.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/44158B15EB08887EF2EBE3E093D6C4820EBAA275.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Vanguard Honor",
+          "detail": "Attain Vanguard Rank 3.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/C8A8085F756EA17C3B5713156732AC6B62F50317.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-02T04:18:58Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "A Friend Indeed",
+          "detail": "Resurrect 5 fallen players.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/83FDD3A851D919973821C71631727674D8FA5AA3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-19T00:01:04Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 56
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Rising Vanguard",
+          "detail": "Complete a Strike.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/29D0A23A2632B6E02251183D74ED964404C6903C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-13T02:04:00Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 57.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "silver",
+          "name": "Strength of the Pack",
+          "detail": "Complete a Strike with a full fireteam consisting of only your clan members.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/C11A457B03FCF2B1E07E915EE88D9E9A436F0B09.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-17T23:18:43Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Flawless Striker",
+          "detail": "Complete a Strike without anyone in your fireteam dying.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/B628568E9B10E9555BF5E258CE2CEF7763AECB49.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-18T00:38:10Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Ghost Hunter",
+          "detail": "Discover 50 dead ghosts.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/CAB78AA86A84BBD7AAD958D9EB6F7729002B0D78.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Dragon Slayer",
+          "detail": "Kill a champion of the Dark.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/3627C775BCFEC6625A6EF428C0E1E3C5E37BE17F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-12-28T21:43:15Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 83.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "silver",
+          "name": "Hunter Mastery",
+          "detail": "Fully upgrade a Hunter Subclass.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/5FCAAEF86C653658818BC79AB283067AEB57FA7A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "silver",
+          "name": "Titan Mastery",
+          "detail": "Fully upgrade a Titan Subclass.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/49727BA1B4F5C373BDB7DEC6C968218E6F803DA1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "silver",
+          "name": "Warlock Mastery",
+          "detail": "Fully upgrade a Warlock Subclass.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/D43542A5AC4B82EB74DA75A722B55FE4627C80C4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "silver",
+          "name": "Packing Heat",
+          "detail": "Fully upgrade an Exotic weapon.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/6858CF708888433F4299B29252FC1FAD07008898.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "silver",
+          "name": "Fully Weaponized",
+          "detail": "Fully upgrade a Legendary weapon.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/13009924C67A6FBB36FBAADD0674EE6E58BE9224.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Bane of the Machines",
+          "detail": "Kill 25 Vex with precision shots in 1 mission without dying.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/8C764A5893998F4D1EEDB6922E29F2849995BE23.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Destiny: The Taken King",
+      "detail": "Your triumphs in Destiny: The Taken King.",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/F93A61A92F4B80634237D9DD743B26FE4D9BB86E.PNG",
+      "definedTrophies": {
+        "bronze": 8,
+        "silver": 2,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 42,
+          "type": "silver",
+          "name": "The Taken King",
+          "detail": "Complete \"The Taken King\" quest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/D52813FEF573B7CDEE6746B0E6634068C5802279.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-08-22T01:03:23Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Night Court",
+          "detail": "Complete \"The Court of Oryx\" quest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/8E2F29103797663C46A946124743C16E590C0DDD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Hunger Pangs",
+          "detail": "Complete \"The Old Hunger\" quest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/1D442A84E927B2E9E18F39FB1770B84F642CABA2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Second Wind",
+          "detail": "Complete the \"Echoes of Oryx\" quest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/0C5943ADC35A18C5FC640DCD4275D2043B52E626.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Stormcaller",
+          "detail": "Complete \"The Stormcaller's Path\" quest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/79155124B1D97C76CC9ECB6E98E7F71D070B8A4F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-04-29T01:50:25Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Sunbreaker",
+          "detail": "Complete \"The Sunbreakers' Challenge\" quest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/B57CCEB43A1EEF504B14EEFFB68B8A10AB6CC922.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "Nightstalker",
+          "detail": "Complete \"The Nightstalker's Trail\" quest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/0BA031728AEC156272749BE7F7591E97375F0341.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "Still Got Wolf Problems",
+          "detail": "Complete \"The Wolves of Mars\" quest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/40E9CD95BDD8CFBBD221CBDE9CCC0B8DF95F1179.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "The King is Dead",
+          "detail": "Complete the King's Fall Raid.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/4B639143759BDC114561DE8CB56C638BACE27F7E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "silver",
+          "name": "Long Live the King",
+          "detail": "Complete the King's Fall Raid (Heroic).",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/AF4D7DD977433B745EF489F86A9331B147D3EDEB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "Destiny: Rise of Iron",
+      "detail": "Your triumphs in Destiny: Rise of Iron.",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/8B0634093A64212DD3A23DF9174EE27388383AA8.PNG",
+      "definedTrophies": {
+        "bronze": 6,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "Mountain Climber",
+          "detail": "Complete the \"King of the Mountain\" mission.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/84CF9A3ED5A4AC2D0C03C2BFC83E3B3011CA5856.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "silver",
+          "name": "The Young Wolf",
+          "detail": "Complete the \"Rise of Iron\" quest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/6D0CDA1D7F3AC5479AE9AB836C844336AE827023.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "silver",
+          "name": "Student of History",
+          "detail": "Activate all Iron Lord Artifacts.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/C85C9A0021711BCE05D214911529DDDCE595D0F9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "Sing the Iron Song",
+          "detail": "Play the Rise of Iron theme on the bells in the Iron Temple.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/663148893E2205AF994D9A04A376420FB10833A9.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "Supremacy",
+          "detail": "Complete the \"Glory and the Taking of It\" quest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/9E033D46BBB2F9A3CC652796619DA0FD0DFD4C9E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "bronze",
+          "name": "Eye for an Eye",
+          "detail": "Complete the \"Kovik's Sin\" quest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/48CA1CEBE980CF088115AA87E1CCE18976B2ED20.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "bronze",
+          "name": "Forging Ahead",
+          "detail": "Complete an encounter in the Archon's Forge.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/16D30B2CC640A1A881690B06446F4D785E585713.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 59,
+          "type": "bronze",
+          "name": "Spliced",
+          "detail": "Complete the \"Wrath of the Machine\" raid.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/B2D9194F52EBDE6807013503D8AD7CC019DAB0F0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "silver",
+          "name": "Splicer God",
+          "detail": "Complete the \"Wrath of the Machine\" raid on heroic difficulty.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/CFEAEC8404BF1FF03544C27C2877016F9924F907.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

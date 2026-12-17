@@ -1,0 +1,462 @@
+{
+  "generatedAt": "2026-12-17T14:51:41.718Z",
+  "npCommunicationId": "NPWR09963_00",
+  "npServiceName": "trophy",
+  "titleName": "ARCADE GAME SERIES: DIG DUG",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09963_00_007A0A8ECAB398BFB792710CCEE7DAEFA07DA0DEF9/8D217FC0E383C715B891CB262FEF167EE572F60C.PNG",
+  "definedTrophies": {
+    "bronze": 6,
+    "silver": 5,
+    "gold": 9,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 6,
+    "silver": 4,
+    "gold": 5,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "ARCADE GAME SERIES: DIG DUG",
+      "detail": "ARCADE GAME SERIES: DIG DUG　Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09963_00_007A0A8ECAB398BFB792710CCEE7DAEFA07DA0DEF9/8D217FC0E383C715B891CB262FEF167EE572F60C.PNG",
+      "definedTrophies": {
+        "bronze": 6,
+        "silver": 5,
+        "gold": 9,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 6,
+        "silver": 4,
+        "gold": 5,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Retro Gamer",
+          "detail": "Earn all other trophies!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09963_00_007A0A8ECAB398BFB792710CCEE7DAEFA07DA0DEF9/C5C096515B02E7C6E81CF4A96B297A463C8F3F55.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Carrot",
+          "detail": "Obtain the Carrot that appears after dropping 2 rocks in a certain Round.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09963_00_007A0A8ECAB398BFB792710CCEE7DAEFA07DA0DEF9/CBA5B3EA4ED3CAF11CE2686C2D3145F61199BE15.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T22:41:04Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Turnip",
+          "detail": "Obtain the Turnip that appears after dropping 2 rocks in a certain Round.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09963_00_007A0A8ECAB398BFB792710CCEE7DAEFA07DA0DEF9/73A91FC08E96A59AEC795939B1A8EAED1F7EF49D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-17T17:21:33Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "Mushroom",
+          "detail": "Obtain the Mushroom that appears after dropping 2 rocks in a certain Round.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09963_00_007A0A8ECAB398BFB792710CCEE7DAEFA07DA0DEF9/64EC632CAE68C276F77EAB6545C238098460F940.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T22:45:19Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "Cucumber",
+          "detail": "Obtain the Cucumber that appears after dropping 2 rocks in a certain Round.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09963_00_007A0A8ECAB398BFB792710CCEE7DAEFA07DA0DEF9/26C5C4589077F207804E8BE3D88819FD747D531F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-17T17:23:49Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Eggplant",
+          "detail": "Obtain the Eggplant that appears after dropping 2 rocks in a certain Round.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09963_00_007A0A8ECAB398BFB792710CCEE7DAEFA07DA0DEF9/509AB9D4D42724D99080288A4DC23204CD5779DC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-17T17:34:24Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "gold",
+          "name": "Green Pepper",
+          "detail": "Obtain the Green Pepper that appears after dropping 2 rocks in a certain Round.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09963_00_007A0A8ECAB398BFB792710CCEE7DAEFA07DA0DEF9/5A19BF16EFAF78A6876B42F7801B3331AAAD49DF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-17T17:35:38Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "gold",
+          "name": "Tomato",
+          "detail": "Obtain the Tomato that appears after dropping 2 rocks in a certain Round.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09963_00_007A0A8ECAB398BFB792710CCEE7DAEFA07DA0DEF9/12CCDB09DFB5DA27D5E55265BFFF3208EE003DD5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-17T17:36:30Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "gold",
+          "name": "Watermelon",
+          "detail": "Obtain the Watermelon that appears after dropping 2 rocks in a certain Round.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09963_00_007A0A8ECAB398BFB792710CCEE7DAEFA07DA0DEF9/882B939BED556BE39875599F1AC310CA2836A0FE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-17T17:43:10Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "gold",
+          "name": "Pineapple",
+          "detail": "Obtain the Pineapple that appears after dropping 2 rocks in a certain Round.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09963_00_007A0A8ECAB398BFB792710CCEE7DAEFA07DA0DEF9/5A509E35B0B286B4EB0D6E1DA45B3DB4626E2449.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-17T17:59:55Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "2 Enemies",
+          "detail": "Crush 2 enemies with one rock!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09963_00_007A0A8ECAB398BFB792710CCEE7DAEFA07DA0DEF9/620092E717589D2CC4204B7B5CA5FDFCF2950E91.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T22:51:38Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "gold",
+          "name": "4 Enemies",
+          "detail": "Crush 4 enemies with one rock!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09963_00_007A0A8ECAB398BFB792710CCEE7DAEFA07DA0DEF9/1985ABBF36952B8867222E0168E6CDE8947490C1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-17T18:02:33Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "gold",
+          "name": "Rock And Roll",
+          "detail": "Defeat all enemies in a Round using rocks!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09963_00_007A0A8ECAB398BFB792710CCEE7DAEFA07DA0DEF9/5FE36711756B6159A97B29E54670A0F5BDD2EEF3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "Clean Harpoon",
+          "detail": "Clear any Round without digging!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09963_00_007A0A8ECAB398BFB792710CCEE7DAEFA07DA0DEF9/147AB88A388F017CF762BF5250AF73A3E6A97C29.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "gold",
+          "name": "Dig",
+          "detail": "Dig through the entire area on any Round!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09963_00_007A0A8ECAB398BFB792710CCEE7DAEFA07DA0DEF9/8C5E372C74466E242355100C2A3CE71AD9A9CDA4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "gold",
+          "name": "Rambler",
+          "detail": "Dig 1000 spaces! (1 space is the same size as 1 character)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09963_00_007A0A8ECAB398BFB792710CCEE7DAEFA07DA0DEF9/62E9831D7EB775B352819E61A6C5F04049CC3F10.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Just Passing Through",
+          "detail": "Pass through an inflated enemy!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09963_00_007A0A8ECAB398BFB792710CCEE7DAEFA07DA0DEF9/241222D7070E6A80B19A40A1E64D872A75F5EC40.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T22:50:44Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 68.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Surface Assassin",
+          "detail": "Defeat an enemy on the surface.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09963_00_007A0A8ECAB398BFB792710CCEE7DAEFA07DA0DEF9/AED45B6C3FFAD42CC792955BC652F9AB30246739.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T22:55:24Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 68.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "gold",
+          "name": "Centurion",
+          "detail": "Defeat 100 enemies on a single playthrough!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09963_00_007A0A8ECAB398BFB792710CCEE7DAEFA07DA0DEF9/F1F684B7E9A115968F78DE19137208EB6AF90BE5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Round 1 Cleared",
+          "detail": "Clear round 1!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09963_00_007A0A8ECAB398BFB792710CCEE7DAEFA07DA0DEF9/9ABF94FF22B5BCD9601E14499061C18FD93DBA8A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T22:42:12Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 82.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Round 2 Cleared",
+          "detail": "Clear round 2!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09963_00_007A0A8ECAB398BFB792710CCEE7DAEFA07DA0DEF9/4BD229E7E160BF23BF86E8EA37606B8FF3EF1853.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T22:44:13Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 70.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

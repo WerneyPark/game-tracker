@@ -1,0 +1,722 @@
+{
+  "generatedAt": "2026-12-17T14:51:48.412Z",
+  "npCommunicationId": "NPWR12624_00",
+  "npServiceName": "trophy",
+  "titleName": "Mr. Massagy",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/860C00E76A8E00F00CB7C0200E6EA4432EAF0AFE.PNG",
+  "definedTrophies": {
+    "bronze": 16,
+    "silver": 12,
+    "gold": 5,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 16,
+    "silver": 12,
+    "gold": 5,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Mr. Massagy",
+      "detail": "Trophies for the glorious Mr. Massagy",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/860C00E76A8E00F00CB7C0200E6EA4432EAF0AFE.PNG",
+      "definedTrophies": {
+        "bronze": 16,
+        "silver": 12,
+        "gold": 5,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 16,
+        "silver": 12,
+        "gold": 5,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "I am the glorious Mr. Massagy!",
+          "detail": "Unlock all the trophies!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/FCCD8B66B3DAEA15F28C488B3374F659A8311F5D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T02:28:15Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 77.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Nope!",
+          "detail": "Reject a date on Linger!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/1267292C05419F3A6F643CD42F7C8ACBB99E638A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T01:51:07Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 96.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "gold",
+          "name": "Moooom! Somebody likes me!",
+          "detail": "Match a date on Linger",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/195FFB50E64335CC321B3CE58C286B863E08331C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T01:52:55Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 97.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "Proud of your job!",
+          "detail": "Discover Johnny's true job in Sarah's date.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/8D3DEB8174BB78D644A85A2AD7B33976095C0590.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T02:18:03Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 79
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Average Joe",
+          "detail": "Finish with a two-star date 5 times with any character.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/92927C3458A12941930F69B0597FE32190E32892.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T02:00:33Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "gold",
+          "name": "Smooth Criminal",
+          "detail": "Get three stars with all dates!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/CE0485828B94180FB19DE70A2EA629109AA49AD1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T02:22:54Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 81.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Expert Datemeister",
+          "detail": "Date all dates!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/5E6D1E2EC06A72DA64EF041441947239BE9FC9D5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T02:22:58Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 84.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "You beat the Tuto-Rial!",
+          "detail": "Get three stars with Rial",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/1DC236D3D46F0A90A1ECC7E823ED593146FD439E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T01:54:57Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "Awoo!",
+          "detail": "Get three stars with Nicole",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/E5209EF3A03E5B4A2221CBB2B93F76418262B109.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T01:58:15Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 84.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "Mother trucker!",
+          "detail": "Get three stars with Martha",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/149B4EC3B2AC4C20FAB48D2695733F6637184D80.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T02:16:08Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 84.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "Sugar daddy time!",
+          "detail": "Get three stars with Sarah",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/87F6D75B20D555D7E6F310D61C827E2F9595F460.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T02:19:36Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 87.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Watch the cholesterol",
+          "detail": "Get three stars with Mayo",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/1FBC73568E2E66FD0DBEE0CCE91490ED2AD6441C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T02:09:30Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Don't put your massage in crazy, man",
+          "detail": "Get three stars with Janein",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/C5DC303325C4BB0E8AE5D550DDA97DE79C28AFC6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T02:07:00Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 84.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "Moooossagy!",
+          "detail": "Get three stars with Dorothy",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/7B562DF0888DABBF9899581810335E290CC59371.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T02:11:04Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 85.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "I hope that's ectoplasm",
+          "detail": "Get three stars with Anne",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/1E124ED1746A51E0B81A5834B23812D9709B742D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T02:12:55Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 83.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "Real people are overrated",
+          "detail": "Get three stars with Papu-Aiye",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/9BE29F514D1C1740A7BA126F94FDB56D057B7653.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T02:22:48Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 83.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Tutorial with a happy ending",
+          "detail": "Get a massagy with Rial",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/7D35400613734548B679A7DD8D4F78850DBBFE17.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T01:55:03Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 95.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Careful with the claws",
+          "detail": "Get a massagy with Nicole",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/7EB1BD50ACF222401B9B0CAF03D24DAA8C190809.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T01:58:18Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Gotta love these app features",
+          "detail": "Get a massagy with Martha",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/382134D752FA7290FB82262642B83E5FEC4DD8E1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T02:16:10Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 87.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "That's… a lot of toys",
+          "detail": "Get a massagy with Sarah",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/2DBC9F06D78CF20BA061B36BCAA870B802A6FB48.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T02:19:41Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 86.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Slippery everywhere",
+          "detail": "Get a massagy with Mayo",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/E4CEC76D0B4802FCC9996FB76C060C04A273A306.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T02:09:33Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 87.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "It hurts so gooood...",
+          "detail": "Get a massagy with Janein",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/D9E2F080619147A33A1D814D37157B6D63A9C5B9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T02:00:45Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 89.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "What a dairy experience",
+          "detail": "Get a massagy with Dorothy\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/E69FDDB64F37BBBDAA0E05CA11116AE4DB8B8433.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T02:11:08Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 86.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Who you gonna massage?",
+          "detail": "Get a massagy with Anne",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/5C329E4375E291A6FF773DA342946BBB0600AC1D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T02:13:01Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 86.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "How does this even work?",
+          "detail": "Get a massagy with Papu-Aiye",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/A07516C40E1CAF3EC42DD272B3474B988CEE57D5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T02:22:58Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 85.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "You win some, you lose some!",
+          "detail": "Fail 5 dates.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/9CCADDCAF76F570C56EB8931CB552718FD7BD1D5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T02:02:10Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Yo, where's your mojo?",
+          "detail": "Fail 10 dates.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/12E8D7D05F408D443823EB12297B48A391161758.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T02:03:05Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 83.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "gold",
+          "name": "You'll be alone forever...",
+          "detail": "Fail 20 dates.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/0AFC773271816CE39A75B373BCD859B190FEFD96.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T02:05:10Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 79.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "Duck killed!",
+          "detail": "Get killed by Nicole",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/60002EACF6754B3C71774C871FD6E60EE55013B2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T01:56:45Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 87.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "You blew it!",
+          "detail": "Fail any date",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/01AB782B419AFCE98D61506F27C86453D257FED4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T01:56:49Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 95.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "It's something...",
+          "detail": "Get two stars in any date.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/1F18E0F0FCC8B181405D02F78E3B557D788C8078.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T01:59:34Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 95.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Poking around",
+          "detail": "Tap the Mayonnaise",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/C505264F62E86A755DA21B5D52D051E1B60BC4CC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T02:09:33Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 84.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "gold",
+          "name": "Hackerbruh!",
+          "detail": "Get three stars with S.O.N.I.A",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/1D9DFC15F6E423A228E174F4DE933841D3522313.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T02:27:45Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 80.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "gold",
+          "name": "Bytes all over you!",
+          "detail": "Get a massagy with S.O.N.I.A.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12624_00_004F81DB70BFDFC010FBAACB19B756F90B02D0FB3E/8A30AB79630249F439E67E11D265FFDD5948E850.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-16T02:28:15Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 80.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

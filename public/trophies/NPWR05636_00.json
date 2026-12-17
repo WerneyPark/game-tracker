@@ -1,0 +1,2122 @@
+{
+  "generatedAt": "2026-12-17T14:51:17.929Z",
+  "npCommunicationId": "NPWR05636_00",
+  "npServiceName": "trophy",
+  "titleName": "Minecraft: PlayStation®3 Edition",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/281283171C7DC79AEAAACDB6BB91D6861FF8821F.PNG",
+  "definedTrophies": {
+    "bronze": 50,
+    "silver": 32,
+    "gold": 11,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 25,
+    "silver": 12,
+    "gold": 2,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Minecraft: PlayStation®3 Edition",
+      "detail": "Minecraft Trophy Set",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/281283171C7DC79AEAAACDB6BB91D6861FF8821F.PNG",
+      "definedTrophies": {
+        "bronze": 11,
+        "silver": 11,
+        "gold": 6,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 11,
+        "silver": 9,
+        "gold": 2,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Awarded all trophies",
+          "detail": "All trophies have been awarded.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/325FDE99118E8E0ADCC781A60AE3ED31156403D3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Taking Inventory",
+          "detail": "Open your inventory.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/38445A47BD3DF272A4434DFFB939F005BB5884AC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-13T23:38:26Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 82.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Getting Wood",
+          "detail": "Punch a tree until the block of wood pops out.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/E60EA0749C98AA75FE716DBBFE4C3624E0A8BCA5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-13T23:37:04Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 78.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Benchmarking",
+          "detail": "Craft a workbench with four blocks of wooden planks.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/342F35F8BBA2C09B57209C067C7E95292A191128.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-13T23:37:35Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 73.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Time to Mine!",
+          "detail": "Use planks and sticks to make a pickaxe.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/FB0E3C2D8271AF609B78D90931D7B9CA9428F2FB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-13T23:38:07Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 67.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Hot Topic",
+          "detail": "Construct a furnace out of eight cobblestone blocks.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/149C67001B4CEF2DDAA21978DF9AC97B1013B32C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-13T23:43:52Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 61.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "Acquire Hardware",
+          "detail": "Smelt an iron ingot.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/3BA76A085521BA6D86997DCFEF3811B4889E504E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-04T21:53:57Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 52.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Time to Farm!",
+          "detail": "Use planks and sticks to make a hoe.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/D68BB86C0AEB2E78233C81038BF469268F1BF66F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-04T22:23:15Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "Bake Bread",
+          "detail": "Turn wheat into bread.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/5D251E5BBE09C9286722F4734F95B5A88EB8AC6E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-07T00:56:39Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "The Lie",
+          "detail": "Bake a cake using wheat, sugar, milk and eggs!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/F2330502E614C745BA63EEA94249E31A7AD095C2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-10-08T17:45:03Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Getting an Upgrade",
+          "detail": "Construct a better pickaxe.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/6FFFB93C3E532F579382C9816C3EFF843747C1F6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-14T00:22:22Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 62.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Delicious Fish",
+          "detail": "Catch and cook a fish!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/11F137357E3461232DECD80D14483EFB07556EDF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-10T23:53:46Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "gold",
+          "name": "On A Rail",
+          "detail": "Travel by minecart to a point at least 500m in a single direction from where you started.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/51B7ACDF407063C01AD9F884891BC0BE8C3A2A41.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-17T03:58:04Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Time to Strike!",
+          "detail": "Use planks and sticks to make a sword.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/8A9D896A70F421D0F68710C46E44442FE692B3BD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-04T21:24:53Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 60.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Monster Hunter",
+          "detail": "Attack and destroy a monster.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/C0B5C457E43E308CFF439D3C21A8C1654DA69C1A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-14T00:01:38Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 66
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Cow Tipper",
+          "detail": "Harvest some leather.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/CEB075E82275C11B06884606E93303DBF94BC2E0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-14T00:18:02Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 66.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "gold",
+          "name": "When Pigs Fly",
+          "detail": "Use a saddle to ride a pig, then have the pig get hurt from fall damage while riding it.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/F65F324900737D214313E44A9D262B96B4564EE5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "Leader Of The Pack",
+          "detail": "Befriend five wolves.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/B75E4A6807A67F09B204CFBDCFB609EA2DC812EE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "MOAR Tools",
+          "detail": "Construct one type of each tool (one pickaxe, one spade, one axe and one hoe).",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/9C6E27FBD601D314C09C2FF792FDA62540001C6A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-04T22:23:25Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "Dispense With This",
+          "detail": "Construct a Dispenser.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/8B0BBC46287CA704FC1298724CCBECF959D9ACBB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-10-08T18:15:45Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "Into The Nether",
+          "detail": "Construct a Nether Portal.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/3A7998C6747F59B728CB198080FABEA1A376F844.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-10T20:28:26Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "Sniper Duel",
+          "detail": "Kill a skeleton with an arrow from more than 50 meters.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/5074022BB440AF7E0F7D7001C4C0AA631A129499.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "gold",
+          "name": "DIAMONDS!",
+          "detail": "Acquire diamonds with your iron tools.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/CF84C712A629EB7DB7B19B42CC84F7BB0D2D97AE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-06T02:28:27Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "gold",
+          "name": "Return to Sender",
+          "detail": "Destroy a Ghast with a fireball.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/7EB4A7FA192D835E5F99FE169E52A132E89F69F7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "Into Fire",
+          "detail": "Relieve a Blaze of its rod.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/D7B841596E355DC06F87B845C8EF4C4906F5B44C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-10T22:19:10Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "Local Brewery",
+          "detail": "Brew a potion.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/25A64D5348F21064697C8CB0C7B64611DCD9363A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-10-08T17:25:34Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "gold",
+          "name": "The End?",
+          "detail": "Enter an End Portal.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/BD3F1DD345B5568378ADB95A9D0C9AA3A9C3CE4A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "gold",
+          "name": "The End.",
+          "detail": "Kill the Enderdragon.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/2A3F65E4750DE14A2A2C0DC9A8AA910BE672B53B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "Enchanter",
+          "detail": "Construct an Enchantment Table.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/7BEDBA693DF2991FEEA43DB750DB50DF2FD22A5C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-10T20:53:43Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Expansion Pack 1",
+      "detail": "Expansion Pack 1",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/884FB0FCF9850EE0A322D398A901B97A60A4805D.PNG",
+      "definedTrophies": {
+        "bronze": 7,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 6,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Overkill",
+          "detail": "Deal nine hearts of damage in a single hit.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/C9665535DBB57483AF7EA1E5E7407C8D931161B9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Librarian",
+          "detail": "Build some bookshelves to improve your enchantment table.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/B472DBB5D9EE1C588E7D9798C26E7B079216A892.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-10T20:55:19Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "silver",
+          "name": "Adventuring Time",
+          "detail": "Discover 17 of 40 biomes.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/1EEB1ACF3AAC01E9F2A44593501303BE63ED0C37.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-10T20:47:13Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Repopulation",
+          "detail": "Breed two cows with wheat.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/11AE7A2F15D573DF85D6CDC37E2106981060E0D9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-07T17:53:36Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Diamonds to you!",
+          "detail": "Throw diamonds at another player.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/C48793E5A8F1FF481CAB71AD5CB178FF9CDA1449.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-17T14:36:15Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Pork Chop",
+          "detail": "Cook and eat a pork chop.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/2FB4354E19B06523134BF7ECBBB2D17F99118CD9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-04T21:23:38Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Passing the Time",
+          "detail": "Play for 100 days.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/E074A2FC9A2A1A2610FF68546FE85CA3A2328155.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-10-07T22:12:45Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Archer",
+          "detail": "Kill a creeper with Arrows.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/A612729F9C631AF68AB5DA966C971A13F66BCAE6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-17T02:26:45Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "Expansion Pack 2",
+      "detail": "Expansion Pack 2",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/C3D54A5E268FF323C7654DFA22A83CED8B6009D4.PNG",
+      "definedTrophies": {
+        "bronze": 5,
+        "silver": 2,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 2,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 37,
+          "type": "silver",
+          "name": "The Haggler",
+          "detail": "Mine or purchase 30 Emeralds.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/F05925D911121FF00387CFAEA970ED9CDAD0D893.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-10-07T23:11:24Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Pot Planter",
+          "detail": "Craft and place a Flower Pot.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/BD48839BD7646F5627D90CFAB9DD66B399846320.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "It's a Sign!",
+          "detail": "Craft and place a Sign.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/F577BBAC6F186C5784370512BEBF264548C64942.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-06T00:25:58Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Iron Belly",
+          "detail": "Stop starvation using Rotten Flesh.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/CD85ACB25410AE6467EE2795F4F9AFDC1F564144.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Have a Shearful Day",
+          "detail": "Use Shears to obtain wool from a Sheep.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/2B83E7FEC5AFE6DA08B3E5F6394A8449D772C938.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-11T00:10:05Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "silver",
+          "name": "Rainbow Collection",
+          "detail": "Gather all 16 colours of Wool.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/38057721322D32B8E9A08B4F0C39DE9A7B930215.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Stayin' Frosty",
+          "detail": "Swim in lava while having the Fire Resistance effect.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/992205B26A947405952A530D2ACEBED65DC24E36.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "name": "Expansion Pack 3",
+      "detail": "Expansion Pack 3",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/3A674187DCDAA23144ED59F3FBCD7AA914B92B1F.PNG",
+      "definedTrophies": {
+        "bronze": 6,
+        "silver": 0,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 4,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Chestful of Cobblestone",
+          "detail": "Mine 1,728 Cobblestone and place it in a chest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/065C668CAF5B9AAE9626F408E07548D8B4C74669.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-06T00:55:56Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Renewable Energy",
+          "detail": "Smelt Wood Trunks using Charcoal to make more Charcoal.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/19B3F01601AF2521A8CD94DCDD25820764D68D83.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-17T01:45:20Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Music to my Ears",
+          "detail": "Play a music disc in a Jukebox.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/7D96F0146EFEEBBF99F559748FC4E68AD4C753D9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Body Guard",
+          "detail": "Create an Iron Golem.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/510F91F3A60B69AB45A003CB29FA8421DD31D78B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-10-08T01:35:15Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "Iron Man",
+          "detail": "Wear a full suit of Iron Armour.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/B8FDEB43DCC47FAB8E4F690DE803D1BB6D740F28.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-04T22:22:55Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "gold",
+          "name": "Zombie Doctor",
+          "detail": "Cure a Zombie Villager.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/A7AB154C152673735A956BCC4224C055C5DB0060.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "Lion Tamer",
+          "detail": "Tame an Ocelot.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/A9486030A67D2E78DDFB9AD146069CFE2BF89671.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "name": "Expansion Pack 4",
+      "detail": "Expansion Pack 4",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/E9EE7B115D314A6E2A778DB2316611BA9563F76C.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 2,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "The Beginning?",
+          "detail": "Spawn the Wither.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/F154876CF3D292E93F392E02FD97F14B1B298289.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "silver",
+          "name": "The Beginning.",
+          "detail": "Kill the Wither.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/D31B9484FB7DF78A902F8A2EE916D145983186EE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "gold",
+          "name": "Beaconator",
+          "detail": "Create and fully power a Beacon.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/52FC7DDFDBBEA1C35F49CD506FF6B9F194F4ABB0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "silver",
+          "name": "Overpowered",
+          "detail": "Eat a Notch Apple.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/004924536748F4EE568D0A0E516D95CEE734F2C9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "Tie Dye Outfit",
+          "detail": "Dye all 4 unique pieces of Leather Armor.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/0CFA3C6D89D627771FEB67DB1C3B781A47CD5644.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "Trampoline",
+          "detail": "Bounce 30 blocks upward off a Slime Block.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/0986D0CF9B540B79D416BFA68CE17AADFA136C85.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "005",
+      "name": "Expansion Pack 5",
+      "detail": "Expansion Pack 5",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/42CDF1F6C664536E3E2D40BF2C19227536E45F6E.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 2,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 57,
+          "type": "silver",
+          "name": "The Student...",
+          "detail": "Win a public Battle mini game.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/FA1CB9BB6146EF3518D1C2CB9D556E62C431ABD4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "gold",
+          "name": "...has become the Master",
+          "detail": "Win 3 public Battle mini games in a row.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/4D8A11023D98985CFE0ABF5090DF2FDD72969D96.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 59,
+          "type": "silver",
+          "name": "'Tis but a scratch",
+          "detail": "Take 100 damage in a round of a public Battle game.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/1420039E7DCEFD31C707C9F4615646C3A299652E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "bronze",
+          "name": "Cupid",
+          "detail": "Kill 2 players in a round of public Battle mini game using a bow and arrow.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/22199C909EEAB047A135482C5881AE903A07B2CE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 61,
+          "type": "bronze",
+          "name": "Hunger Pain",
+          "detail": "Kill a player while you are starving in a Battle mini game.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/29373B078368DDD35DDAF46B7FDFD358D20D852E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "bronze",
+          "name": "Mine!",
+          "detail": "Open every chest in a Battle mini game arena in one round.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/953ACDE056F9A04594F4DA576E476B739654BFE2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "006",
+      "name": "Expansion Pack 6",
+      "detail": "Expansion Pack 6",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/D7F860781CD71B06457E41F424E089BC7E4466A7.PNG",
+      "definedTrophies": {
+        "bronze": 1,
+        "silver": 2,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 63,
+          "type": "silver",
+          "name": "The End... Again...",
+          "detail": "Respawn the Enderdragon.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/F15BA29C19C1CC0F1EFF1BCE5AC984FEED0CF7CA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 64,
+          "type": "silver",
+          "name": "You Need a Mint",
+          "detail": "Collect Dragon's Breath in a Glass Bottle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/7221247358582534814FE92852F39565808688E2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 65,
+          "type": "gold",
+          "name": "Super Sonic",
+          "detail": "Use an Elytra to fly through a 1 by 1 gap while moving faster than 40 m/s.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/E69963E7548AED28A112D0746440625CD5F109A3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 66,
+          "type": "bronze",
+          "name": "Dry Spell",
+          "detail": "Dry a Sponge in a Furnace.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/0B15BE65A8BCB9F05042CB87FD674FE1DCD62668.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "007",
+      "name": "Expansion Pack 7",
+      "detail": "Expansion Pack 7",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/6C0415C7E7528D9A076BD6120A590AC54C3639D0.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 4,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 2,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 67,
+          "type": "silver",
+          "name": "Free Diver",
+          "detail": "Stay underwater for 2 minutes.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/8390CFABAD344CFEDBE1C9E5AD695EA69AA2570B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 68,
+          "type": "bronze",
+          "name": "Super Fuel",
+          "detail": "Power a Furnace with Lava.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/F354EC72AC553CA0B890CC2D2DFB37D64FA1B3D7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-09-11T01:10:56Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 69,
+          "type": "bronze",
+          "name": "Saddle Up",
+          "detail": "Tame a Horse.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/F42E9170AD76349C87F0E2E1ECE94BA1DA7FED12.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-10-07T23:09:08Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 70,
+          "type": "silver",
+          "name": "Taste of Your Own Medicine",
+          "detail": "Poison a Witch with a Splash Potion.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/86A14107F1286A2BB30CED82FE7FDDB8966CEEDE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 71,
+          "type": "silver",
+          "name": "Beam Me Up",
+          "detail": "Teleport over 100 meters from a single throw of an Ender Pearl.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/2BB2BB7598E403830748B9199F66B0D26A2EBA66.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 72,
+          "type": "silver",
+          "name": "Map Room",
+          "detail": "Place a fully explored Map into an Item Frame.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/13761619F90D462ADD4D170FFA1C02770A8902EB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-10-07T23:01:12Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 73,
+          "type": "bronze",
+          "name": "Camouflage",
+          "detail": "Kill a Mob while wearing the same type of Mob Head.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/FF27B0940D1ED59A2893A3383BB01A3D6E0F45B8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "008",
+      "name": "Expansion Pack 8",
+      "detail": "Expansion Pack 8",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/1F194433B39DFBE614A2307FDC0CAEE2F69AA98F.PNG",
+      "definedTrophies": {
+        "bronze": 4,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 74,
+          "type": "bronze",
+          "name": "Back from the Dead",
+          "detail": "Win 3 rounds in a row after one of the opponents has won 2 rounds.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/7621ACDF4AC9A55BC4783E8E901F753BA34A7633.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 75,
+          "type": "silver",
+          "name": "S-No Throw",
+          "detail": "Win a single round of Snowball Tumble without throwing any Snowballs.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/6340EF3247D9FB9E833C301038B762CB40DB47E2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 76,
+          "type": "silver",
+          "name": "Snow Storm",
+          "detail": "Hit a single Player with 25 Snowballs in a single public round.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/D796EF3EC104000249164DB20234A209508C0DAC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 77,
+          "type": "silver",
+          "name": "Hotshot",
+          "detail": "Hit a Player with a Snowball while falling into the Lava.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/C33297DF00EC6A49DEDEFB3E4D02FF4335240277.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 78,
+          "type": "bronze",
+          "name": "Snowplough",
+          "detail": "Push three Players into Lava using Snowballs in a single public round.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/F847D0B51A6C21BBC896E50AC55BD97E74A9339E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 79,
+          "type": "bronze",
+          "name": "Overlord",
+          "detail": "Stay on the top layer while winning a round in a Snowball Tumble Mini Game.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/C4E3E7849219B6A0C174D830A9D45A235CC08BA5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 80,
+          "type": "bronze",
+          "name": "Underdog",
+          "detail": "Win a Tumble game whilst on the lowest layer in a Snowball Tumble Mini Game.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/15176FC4B8E1103A499EA83C3A81B3B8B27417C8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "009",
+      "name": "Expansion Pack 9",
+      "detail": "Expansion Pack 9",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/1A5C8FAF582663B921E355F5AD0CBBB42C10B168.PNG",
+      "definedTrophies": {
+        "bronze": 4,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 81,
+          "type": "silver",
+          "name": "The Deep End",
+          "detail": "Defeat an Elder Guardian.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/94F3B30C17AF795B9337F80AF0C18525BB5EABA2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 82,
+          "type": "bronze",
+          "name": "Great View From Up Here",
+          "detail": "Levitate up 50 block from the attacks of a Shulker.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/219EE4475D1341099FBF500BCED1891CD8AC795A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 83,
+          "type": "bronze",
+          "name": "Change of Sheets",
+          "detail": "Dye your bed a different color.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/EEEFD8C69BC488DD49791F9B1F3AB1515911E196.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 84,
+          "type": "silver",
+          "name": "Cheating Death",
+          "detail": "Use the Totem of Undying to cheat death.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/2E2431C3269FED67465F7054C169F18C75D24D94.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 85,
+          "type": "bronze",
+          "name": "So I got that going for me...",
+          "detail": "Lead a caravan containing at least 5 Llamas.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/78D7D41656ED5CD6A0603B03F646BCD1DB043EBF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 86,
+          "type": "bronze",
+          "name": "Let it go!",
+          "detail": "Walk across the surface of a deep ocean by freezing the water with Frost Walker boots.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/B09B3E4C63F8B5F768C0C2D6F2C367009CC15BB8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 87,
+          "type": "silver",
+          "name": "Feeling ill",
+          "detail": "Defeat an Evoker.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/D69BD427A149CA25892F3507D2EC91FF5F624688.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "010",
+      "name": "Expansion Pack 10",
+      "detail": "Expansion Pack 10",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/5630ACEA8B52648285CF1BE926AD1FBB72110DD7.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 2,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 88,
+          "type": "bronze",
+          "name": "One Pickle, Two Pickle, Sea Pickle, Four",
+          "detail": "Place four Sea Pickles in one block.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/B512344AD39BDE1D89B49B9BC5A6D905216BF305.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 89,
+          "type": "bronze",
+          "name": "Alternative Fuel",
+          "detail": "Use a Dried Kelp block as fuel in a furnace.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/4EDF8D98D11BC1797A5EEB2505FAA02FDE63B6A5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 90,
+          "type": "gold",
+          "name": "Moskstraumen",
+          "detail": "Activate a Conduit.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/8B8404DA122003ABC81C23A4284F719D2FEC8F1D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 91,
+          "type": "bronze",
+          "name": "Castaway",
+          "detail": "Eat nothing but Kelp for 3 days.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/00A4337160C422567EE94A15C2CF7E16F0D7F3FF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 92,
+          "type": "silver",
+          "name": "Sleep with the Fishes",
+          "detail": "Stay underwater for one full day without using potions.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/238F6BB4C6102C2D37CEB304978832F0C02C41A9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 93,
+          "type": "silver",
+          "name": "Echolocation",
+          "detail": "Bribe a Dolphin.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05636_00_00D566F7DF58F1F72419CBC61A037D6C66314804BF/97A785CDCDC6322E11127C758FE69544AC5AE201.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}
