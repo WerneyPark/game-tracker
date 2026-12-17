@@ -1,0 +1,1062 @@
+{
+  "generatedAt": "2026-12-17T23:40:41.193Z",
+  "npCommunicationId": "NPWR05458_00",
+  "npServiceName": "trophy",
+  "titleName": "Tomb Raider: Definitive Edition",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/300269CC413F7596682F157CCF1BD6BE82F101AB.PNG",
+  "definedTrophies": {
+    "bronze": 41,
+    "silver": 7,
+    "gold": 2,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 41,
+    "silver": 7,
+    "gold": 2,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Tomb Raider: Definitive Edition",
+      "detail": "Tomb Raider: Definitive Edition",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/300269CC413F7596682F157CCF1BD6BE82F101AB.PNG",
+      "definedTrophies": {
+        "bronze": 41,
+        "silver": 7,
+        "gold": 2,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 41,
+        "silver": 7,
+        "gold": 2,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "True Survivor",
+          "detail": "Unlock every Tomb Raider: Definitive Edition trophy.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/A606E999CE03D84AEDB6FEB13FAA1BF3704250BC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-17T19:58:38Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Bookworm",
+          "detail": "Find 25% of all documents.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/E39FB99193A11F3F958EB36C9A6D4628154B2E6F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-09T00:25:43Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Historian",
+          "detail": "Find 75% of all documents.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/199E3751668B89C42981F8C5A312A2334CEB87E4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-10T23:07:54Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Relic Hunter",
+          "detail": "Collect 25% of all relics.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/306F5C0D2D1028B2FFB932C24877706A1FEBF353.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-09T00:42:16Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Archaeologist",
+          "detail": "Collect 75% of all relics.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/5124BECF575513AEAD5449C1A64A7926A5A66BD8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-10T03:29:01Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Looking for Trouble",
+          "detail": "Find 25% of GPS caches.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/409CCED3633C7C94248521F8C3881CF41ECA59B1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-09T00:34:00Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Bag Full O' Cache",
+          "detail": "Find 75% of GPS caches.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/CD8E428DE9D1E642063A1B338AFE6B60CEC7DA02.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-10T03:17:42Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "gold",
+          "name": "No Stone Left Unturned",
+          "detail": "Find all documents, relics and GPS caches.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/4196E73E10D98E7351A3C011433AFCE1C323FA34.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-11T04:05:48Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Scrounger",
+          "detail": "Collect 5000 pieces of salvage.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/3E3F390620E395B8D5A7854A93A0D73EB587B07D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-09T23:17:44Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Picky",
+          "detail": "Loot 200 enemies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/88FEC7A07AD7B61E9BF2520859B6402DAAB7ACDF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-10T01:03:32Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "Clever Girl",
+          "detail": "Purchase all skills in one category.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/58E86059FFF1FCC994691C11E2BCBA1624D7942C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-10T00:25:04Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Lethal",
+          "detail": "Purchase all skills in all categories.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/109F10482DC69C70A1A2D645E0D0949535C3103E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-11T03:39:24Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Now We're Getting Serious",
+          "detail": "Fully mod and completely upgrade any weapon.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/92177EE12FEFAA8171ADAA1F2C3F8549E093B390.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-10T23:30:54Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "The Professional",
+          "detail": "Fully mod and completely upgrade all weapons.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/3A446A1A8CF93FABA1C040C9B79833190A9DB4CB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-11T01:08:31Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Big Game Hunter",
+          "detail": "Kill and loot 10 large animals (deer, boar, wolves).",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/8B6D5ED3F2BE30F6C3F999E293ECBAEF8ACCFAD6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-08T22:54:10Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Tastes Like Chicken!",
+          "detail": "Kill and loot 10 small animals (rabbits, chickens, rats).",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/621E748E2743B59AA8BB7DBC2DB78E7134E20B47.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-10T03:21:54Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Feather Duster",
+          "detail": "Kill and loot 10 flying animals (crows and gulls).",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/F2C8AEB685074B1F30BD6A092176E4EC53761BFC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-14T14:58:17Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Sharp Shooter",
+          "detail": "Perform 50 headshot kills in the single player campaign.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/B11C970BD5D46BFB850EC4AF4E2BC59277F2526D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-14T14:48:25Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 50
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Predator",
+          "detail": "Kill 50 enemies with the bow.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/5FC14108C0FDD4952C1F5A9A25FCE2527604E585.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-09T01:44:28Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 54.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Equalizer",
+          "detail": "Kill 75 enemies with the rifle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/95D8C36E8ADD1FAA4E4F38F75BE05566BC452119.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-10T02:35:04Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Widowmaker",
+          "detail": "Kill 40 enemies with the shotgun.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/34697B4DF28362C47BCF40B91EE710F8166E9647.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-10T00:17:39Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Gunslinger",
+          "detail": "Kill 35 enemies with the pistol.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/DBED556B5D8E64CB1E96767D05D143FBDE4B917F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-10T02:35:13Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 50.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Epic Fumble",
+          "detail": "Force an enemy to drop dynamite that kills two people when exploding.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/DF2DBCE7E73E047F41C81586141AB3EF413A48D2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-10T01:02:54Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Get Over Here!",
+          "detail": "Rope pull 5 enemies off edges.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/178620EC934D17E670A155566C43303A782EEC49.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-17T19:47:57Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Opportunist",
+          "detail": "Kill 25 unaware enemies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/9345291C592806D6D2BDA01303F0878E7EDC3A8C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-10T03:02:49Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Down and Dirty",
+          "detail": "Perform 15 finishers.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/17FC345122C8A5062A3C9066DEB90B47260722F9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-10T00:37:28Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Deadeye",
+          "detail": "Shoot 10 enemies off zip lines.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/1E39521BE823A1FA220AA44BAB16DFC748A2E449.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-10T00:17:47Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Former Adventurer",
+          "detail": "Incapacitate 25 enemies with dodge counter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/7745DE08F59D1E1DAAAFA8717C477D5BE6A07201.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-14T15:11:58Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "One Smart Cookie",
+          "detail": "Complete one optional tomb.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/E1B718030B6BAFC8716D15841E0E3390C89A90F6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-08T22:39:30Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 60.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "gold",
+          "name": "Intellectually Superior",
+          "detail": "Complete all optional tombs.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/7E84E3238BC027F6AE2C3C414F2CFF222F2E3365.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-11T00:09:07Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Unfinished Business",
+          "detail": "Complete one challenge.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/73264F6AEE7688C917F9EAB5144212E89C2E847A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-08T23:12:55Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "silver",
+          "name": "Inconceivable!",
+          "detail": "Complete all challenges.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/98700E16F6D265553F24B8D2D91865CCC1065B95.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-11T02:04:45Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "silver",
+          "name": "A Survivor Is Born",
+          "detail": "Complete the game.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/9752B9115B5623F6D2EAC95AA47C946DA3CFC668.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-11T04:05:48Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Boom Goes the Dynamite",
+          "detail": "Shoot a bundle of dynamite out of the air.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/F0BB662AEA4043583A52EB14C3D8651207F7CA45.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-12-17T19:58:38Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Crab Cakes",
+          "detail": "Kill FeeFee the crab.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/685CC171A75303621A8B773D456F26A270579E58.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-11-10T02:57:07Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Chatterbox",
+          "detail": "Complete all conversations with the Endurance crew.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/F3133267DA2347D1E1BE0B3E9FE8EA1C036EC613.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-11-10T23:34:26Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Adventurer",
+          "detail": "Complete a match in all multiplayer modes.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/F61FFDC0A1A5CD0D3DB9E8F05BC540086AF775D3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-23T00:30:39Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Artilleryman",
+          "detail": "Kill 20 enemy players in multiplayer using a turret.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/E903ED3B08E5FC07DFCF11959373A9564EF2CDE0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-17T01:13:20Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Down Boy!",
+          "detail": "Kill a zip-lining enemy player in multiplayer.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/139A6A8270C1BAEDE08229B97084F6A0B6994AC7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-07T23:44:39Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Entrapment",
+          "detail": "Catch a player in a snare trap in multiplayer.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/6AE62349148FED793C240121F291D267BE8DF0CF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-19T01:38:29Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Escapist",
+          "detail": "Survive 10 explosions in multiplayer.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/6C7CEAFF52F59B745B4EBB77B9A76B1392DC6046.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-14T22:18:15Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Good Samaritan",
+          "detail": "Revive a teammate in a multiplayer match.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/7B1E12CC99C58C68F58D18F5AAFE9E697787D2FD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-17T00:03:28Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "silver",
+          "name": "I'm all that!",
+          "detail": "Win a ranked match in every multiplayer mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/8FE94CC2EE23884A5F7FFCF6D253ADD51E46DAAF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-07T23:45:45Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Sole Survivor",
+          "detail": "In multiplayer, be the only player on your team that isn't dead or downed.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/2416D896F87D5A1FE68A8A32B6EC8434247620B5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-17T00:01:26Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Lights Out",
+          "detail": "Kill 10 multiplayer enemies using your melee attack.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/89958FCFAF4535494C8DDE039822E359D9424369.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-16T23:46:26Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Master Blaster",
+          "detail": "Kill 2 multiplayer enemies with a single explosive.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/93B7184A0006DCBAE5D556BEF0E5698437338A0E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-16T23:47:03Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Monkey Around",
+          "detail": "In multiplayer, escape death 3 times by using the rope ascender.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/D2075957D3B6D84C49C919F59B2D95D0FD61BC1C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-14T22:58:22Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Narcissistic",
+          "detail": "Purchase a new multiplayer character.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/E73D2C9C27F2AC357B952085B5AD4F9A11D25AAB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-16T23:57:17Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "On My Way Up",
+          "detail": "Reach level 10 in multiplayer.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/008ACE83C57E1C8AD1861857DAF1BEF772F5FA9D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-14T20:56:46Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "Shopaholic",
+          "detail": "Buy every upgrade and character in multiplayer.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/100A69D6532271F7FCD80F9FB7125F087A95AE73.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-17T16:47:18Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "silver",
+          "name": "True Commitment",
+          "detail": "Reach level 60 in multiplayer.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/68337C66AF27EA33088165A2F3B1CBEE0BC231AC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-17T16:45:41Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

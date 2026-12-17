@@ -1,0 +1,282 @@
+{
+  "generatedAt": "2026-12-17T23:41:08.099Z",
+  "npCommunicationId": "NPWR09169_00",
+  "npServiceName": "trophy",
+  "titleName": "PieceFall",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09169_00_0053B67DE47B09535F8AB105036FD5926333156A0F/75EF735246271677D5337E780C20CFC1624E3DA0.PNG",
+  "definedTrophies": {
+    "bronze": 8,
+    "silver": 3,
+    "gold": 1,
+    "platinum": 0
+  },
+  "earnedTrophies": {
+    "bronze": 8,
+    "silver": 3,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "PieceFall",
+      "detail": "Completing PieceFall's puzzles will unlock trophies; but only a masterful player will obtain them all.",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09169_00_0053B67DE47B09535F8AB105036FD5926333156A0F/75EF735246271677D5337E780C20CFC1624E3DA0.PNG",
+      "definedTrophies": {
+        "bronze": 8,
+        "silver": 3,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 8,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "gold",
+          "name": "Nerves of Steel",
+          "detail": "Complete the entire game in Expert mode in under 10 minutes",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09169_00_0053B67DE47B09535F8AB105036FD5926333156A0F/4E9B4DFA38893A987416172511356F0AE730C7DD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "silver",
+          "name": "Piece of Mind",
+          "detail": "Complete the game without failing a puzzle",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09169_00_0053B67DE47B09535F8AB105036FD5926333156A0F/CEE9C930EB0674E57B883C017CD5A1D61061F295.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-19T04:17:52Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Natural Puzzler",
+          "detail": "Complete an entire run of Expert mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09169_00_0053B67DE47B09535F8AB105036FD5926333156A0F/6DDF821151BE979F418C089C4E27076A64DBECD9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-18T04:23:35Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "Hu's the Boss?",
+          "detail": "Complete the Zen island",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09169_00_0053B67DE47B09535F8AB105036FD5926333156A0F/D68A765FB142DB9B85B40DE6594C96DD3127E0D4.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-11-18T02:37:32Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Ice QUB3D",
+          "detail": "Complete the Polar island",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09169_00_0053B67DE47B09535F8AB105036FD5926333156A0F/1C619AADEAAABFBEBF636CC57CFDD047A8797A32.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-18T01:32:19Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Anubliss",
+          "detail": "Complete the Mirage island",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09169_00_0053B67DE47B09535F8AB105036FD5926333156A0F/F7B41146B69097723D08A510945C89CF25FCE648.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-18T01:13:36Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Legendary Farming",
+          "detail": "Complete the Farm island",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09169_00_0053B67DE47B09535F8AB105036FD5926333156A0F/A1F9063EB17A9C840D0D74DDAEDC3DEC2EE45912.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-18T01:01:51Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 74.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Instant Replay",
+          "detail": "Complete an island a second time through level select",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09169_00_0053B67DE47B09535F8AB105036FD5926333156A0F/FF60873AB93978907461FE04AFF925FF2398E26B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-18T02:49:05Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Front Flip for Style",
+          "detail": "Place a piece after rotating it at least 12 times ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09169_00_0053B67DE47B09535F8AB105036FD5926333156A0F/2B334FB3F7A87A16B55D8EB10FB3F475FCF24F18.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-18T00:57:53Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Bounce back",
+          "detail": "Pass a puzzle after failing it 5 or more times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09169_00_0053B67DE47B09535F8AB105036FD5926333156A0F/BA31F1FD2A2ABB61E143072FAB0F6FDCFE29AC5B.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-11-18T01:07:44Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 68.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Cube Companion",
+          "detail": "Complete the game without using hints",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09169_00_0053B67DE47B09535F8AB105036FD5926333156A0F/16FB9EE213FE8319C4A0F186FB484A9AE254BEC5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-18T02:37:29Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Credit Card",
+          "detail": "View the credits screen after playing the game",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09169_00_0053B67DE47B09535F8AB105036FD5926333156A0F/E0633997A5D8E3A2B382407C59846199DD096828.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-11-18T02:42:14Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

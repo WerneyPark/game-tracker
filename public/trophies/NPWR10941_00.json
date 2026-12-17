@@ -1,0 +1,842 @@
+{
+  "generatedAt": "2026-12-17T23:39:15.652Z",
+  "npCommunicationId": "NPWR10941_00",
+  "npServiceName": "trophy",
+  "titleName": "Shu",
+  "platform": "PSVITA,PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/9FD48982CAE23371584EE846983032B873379E2A.PNG",
+  "definedTrophies": {
+    "bronze": 24,
+    "silver": 9,
+    "gold": 5,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 12,
+    "silver": 2,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Shu",
+      "detail": "Trophy set for Shu",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/9FD48982CAE23371584EE846983032B873379E2A.PNG",
+      "definedTrophies": {
+        "bronze": 23,
+        "silver": 8,
+        "gold": 5,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 12,
+        "silver": 2,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Platinum Trophy",
+          "detail": "Collect all trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/88063D747D7FD663A327EA14E370D7686DD6014D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 64.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "The Journey Begins",
+          "detail": "Complete a level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/7B836195E450F18BDD4ECF289ADAEE26EFF1C97B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-06-17T04:01:37Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Coasting Through",
+          "detail": "Complete world 1.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/F44E0C853E5E89C4EEDC72C41D3ECCCB498C6EF4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-06-17T04:26:43Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 80.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Tree-mendous",
+          "detail": "Complete world 2.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/0BB9FBB39D511B06E97EC4221CE2004E971849FC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-06-18T22:11:05Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 74.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Canyon Warrior",
+          "detail": "Complete world 3",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/AD18717855403680977D996B6C5862825D4C63A1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-06-19T00:51:09Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 73
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Whirlwind",
+          "detail": "Beat one of Goo Shu's top times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/7687615E802FD765DDD597D4753DDD9E092F3171.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Carer",
+          "detail": "Save your first Babby.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/5D51AFE3B2594FABD3291B05C85A8AB8EB4F48BC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-06-17T04:01:47Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Guardian",
+          "detail": "Save all Babbies in one world.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/064174336295FBCACF3B1CC7F6105738C0AC282E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 69
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Sapling",
+          "detail": "Complete a level without dying.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/980569CF0C85C434D14C39530DDA89C72806E74B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-06-17T04:42:04Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 71
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "Sage",
+          "detail": "Complete a world without dying.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/8BC5B7A95C279086C0FB3B196354F62AD8919241.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 66.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Bryn's Corner",
+          "detail": "Visit all of Bryn's corners.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/239E9EBA84278563623979C9D97EE67F0B8E237D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Faster Than Light",
+          "detail": "Don't get struck by lightning.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/9A3D63154901E77F0E16D3976FDF2E6D3DD4A51E.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 66.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Sink or Swim",
+          "detail": "Leap out of Okoro water at the last second.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/68828F3ED98C7FAD42182C93152409851AFACBC4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 77.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Learn to Fly",
+          "detail": "Glide for a combined 100 seconds.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/30B0B3630F58A1470F978411D1A1EE489BA8EAA8.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-06-17T03:59:16Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 89.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Just One More Go!",
+          "detail": "Replay any level more than twice.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/A6361603CAF2031F04828E65E77904F580A604CF.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-06-17T04:42:02Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 71.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Piece by Piece",
+          "detail": "Collect a mural piece.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/CCFDE0E42EF32DE852751C2B94A4E96535DED090.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-06-17T04:27:00Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 83.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "gold",
+          "name": "Historian",
+          "detail": "Collect all mural pieces.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/7C759BD0FA0897838F07DFAD8037BFC71F4F6CC4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Challenge Accepted",
+          "detail": "Set a time on all levels.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/5E0307AB7F67F9E192BDBE9314A5BA0330772E1F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 64.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Don't Give up!",
+          "detail": "Died more than 10 times on the same level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/D64228AED70080BE37ADB8858FD6382B2B472B69.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-06-17T04:21:58Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Slow and Steady",
+          "detail": "Take over 8 minutes to finish a level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/FB9DF42AD0292F8DAF86AB65C524F17505DD921F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-06-17T04:01:37Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 87.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Trick Shot",
+          "detail": "Collect 20 butterflies without landing.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/67A81BA43FD41C587C1AC753A42DE59C2B8D3E49.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-06-17T04:07:25Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 85.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Bull Fighter",
+          "detail": "Ride the bull without dying.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/9CB58B81DEE5F90A92782299F31054F5DB9D8038.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 67.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Think Fast!",
+          "detail": "Avoid the airstream death trap in \"Breathless at the Precipice\".",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/5B0C68FD17E2A269A36F972741B3BB84FEEF5541.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 69.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Time Killer",
+          "detail": "Get killed by a time slowed hazard.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/4AB19EE3CA8A4DE0A90CC203D262B4F1848F8D20.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 70.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Once More for Good Measure",
+          "detail": "Smash through a pane of glass with Lombo in both directions.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/3617363B2299E9B12394F9E3D6B51D6B8C6F59BB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 70.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Getting the Band Back Together",
+          "detail": "Meet all villagers.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/617E2C06C0E2BB98F4D6E1B3606EBF1BE2F2C0B4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 70.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "silver",
+          "name": "Cool Ruinings",
+          "detail": "Complete world 4.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/AFA4CD008633A363E1804FCC0E29EF269E38DE34.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 70.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "silver",
+          "name": "Saviour",
+          "detail": "Save all Babbies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/71430CC5F0138F5AD044D792D9BB713CD03B1FD8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 64.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "gold",
+          "name": "Great Sage",
+          "detail": "Obtain \"No Deaths\" badge for all levels.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/77EEB6FCA6AD39FEE114ACFBC3756BCE2C7C3C17.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 64.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "Entomologist",
+          "detail": "Obtain gold butterfly tier on any level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/BDE5E2722D775345A9E4A0B619AA5E01D5160C58.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-06-17T04:01:47Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "Can't Catch Shu",
+          "detail": "Outrun the storm without dying.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/F0B65F0DEE8B00E2C179960EA6E4CDE3B3E25FE5.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 67.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "silver",
+          "name": "Towering Over the Competition",
+          "detail": "Beat Goo Shu's tower time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/83DC720C31B089A161EF8E640FFF3ED306382B17.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 64.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "silver",
+          "name": "Freeze Frame Finish",
+          "detail": "Slow down time and dash past the finish line.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/4AF7F8F146A6162DD1C246541635940E9CF97C4E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 66.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "silver",
+          "name": "Hang Time",
+          "detail": "Chain 3 airstreams in a row.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/FF6F06BCFC31010220496D09EA8F65B569EBA4A9.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-06-17T04:07:24Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 86
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "gold",
+          "name": "At Journeys End",
+          "detail": "Complete the game.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/6DDFD493DDB600133FE9052B9F3ABB5689EBECA1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 68.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "gold",
+          "name": "Lord of the Butterflies",
+          "detail": "Obtain all gold butterfly tiers.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/4E601D3A5E149C1E89D547DE92034256A3D19DFA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "gold",
+          "name": "Give it your All",
+          "detail": "Obtain 100% Medal on all levels.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/F81C76C664D624901C8D3B81156F42E9887A2D28.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 64.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "World 6 Trophies",
+      "detail": "Trophy set for Shu additional levels",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/07936D01C4628BD1A0A0DD284FD2426DFD462159.PNG",
+      "definedTrophies": {
+        "bronze": 1,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Spelunker!",
+          "detail": "Complete world 6",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/1567BD87E68F16D54B041D8EC0A66C48A01CFC6B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 64.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "silver",
+          "name": "Conquered the Caverns",
+          "detail": "100% all world 6 levels",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10941_00_00C2D2F5BC6578D7B9773E44D38106E6B06014356C/E9B053409FB294081D9141CFCF9B594D18DA0143.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 63.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

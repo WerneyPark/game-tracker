@@ -1,0 +1,862 @@
+{
+  "generatedAt": "2026-12-17T23:39:22.271Z",
+  "npCommunicationId": "NPWR10533_00",
+  "npServiceName": "trophy",
+  "titleName": "The Incredible Adventures of Van Helsing",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/DC5E42E6CD6AAD0406667DA03794B3B00D7A86F2.PNG",
+  "definedTrophies": {
+    "bronze": 26,
+    "silver": 10,
+    "gold": 4,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 8,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "The Incredible Adventures of Van Helsing",
+      "detail": "The Incredible Adventures of Van Helsing",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/DC5E42E6CD6AAD0406667DA03794B3B00D7A86F2.PNG",
+      "definedTrophies": {
+        "bronze": 26,
+        "silver": 10,
+        "gold": 4,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 8,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "The Incredible Monster Hunter",
+          "detail": "Unlock all trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/03ACD63BFF2BBE23B25AC73BD2ED9A3C04C0160A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Manservant",
+          "detail": "Gain entrance to the village of Markovna with the help of Lady Katarina.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/1F9ADFC3EB2987AF9176C7107D8E70F44B74F8A5.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-05-20T03:34:45Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 85.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Worm Slayer",
+          "detail": "Fight your way trough the Orichalcum Mines and defeat the Drill Worm.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/E41B619D69175CFE5C93E1CE9101BF325927D696.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Coil Collector",
+          "detail": "Complete the Start the Generator quest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/3A9F875D4EF2CE1B2EE8B1582BEEFA4650D1BAC2.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Defender of the Lair",
+          "detail": "Defend the Lair and defeat Breda.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/706FE99B316F75FCFC49B00BC95F2EA90EB5AB32.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Unfulmigator",
+          "detail": "Eliminate Fulmigati's doomsday machine.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/FF1E433368F61BD0CF47E7B76EB43936BA65EF33.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Misfit",
+          "detail": "Kill 50 enemies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/4EE6C9876B15DD354F73E06B4CBB5FE211BE6829.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-05-20T03:19:42Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Butcher",
+          "detail": "Kill 500 enemies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/D991E5AB51915A614B961C749E319786B73A128C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-05-20T17:51:40Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 58.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "Monster's Bane",
+          "detail": "Kill 5000 enemies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/7740D060885A971ECDB431275D8A9D62808F8216.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "gold",
+          "name": "Satan's Lil' Helper",
+          "detail": "Kill 50.000 enemies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/0A5079EAE07AF809274B350DC6A3791062BBF05D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Tourist",
+          "detail": "Visit 3 different locations.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/962B8B4BCF5174721AFAB98DA80067250A75CC12.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-05-20T03:48:12Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 75.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Explorer",
+          "detail": "Visit all locations.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/5AC261F1D4BAE315CB82C14B6BDC753ED0E07723.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Novice Treasure Hunter",
+          "detail": "Loot 50 chests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/0F6E9148CCCCA342F73CEF5753D06A6EE462539C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-05-20T03:59:34Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 60.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Journeyman Treasure Hunter",
+          "detail": "Loot 100 chests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/43145B84D5402B5964BA2AE097A09BC1E79D6CC4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-06-15T02:05:56Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 50.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Expert Treasure Hunter",
+          "detail": "Loot 200 chests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/12D3F3822E2239204FF62FF34025DC5328A489CB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "Treasure Hunter Extraordinaire",
+          "detail": "Loot 500 chests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/C075A1F5394B677F3FC63FC0735B32B30B93D0C2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Ink Walker",
+          "detail": "Visit an Ink location.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/A94707135FE36A6BE59E37BB0DD90003DC55D89C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-05-20T04:06:20Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 58.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Ink Master",
+          "detail": "Visit 7 Ink locations.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/F322E181C734C7F91AFDA4546D27210F84FCB2D3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Smuggler",
+          "detail": "Complete The weapon shipment quest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/DB4A80EF9C9E4C9614C26E001D94A0DCC996FC0E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Hijacker",
+          "detail": "Complete the orichalcum shipment quest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/8E0991379847B3CC98D1319B6B2B2D1D17FD79C7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Let loose the Ghost of War",
+          "detail": "Let Lady Katarina kill a Boss.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/5703921199E069A34D9905857F1C64F4DBE8CAE3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Escort Master",
+          "detail": "Escort the Traveling Merchant to the Romany Camp with him taking no damage.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/10A5B8C069E376AD82D25EEF1D794B524251FE00.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Hero of the Day",
+          "detail": "Solve every side-quest in Markovna.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/881A64F287480B9FE85F77D61BBBFA191CDFEA44.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Viva la Resistance!",
+          "detail": "Solve every side-quest in the Secret Lair.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/743E5D988142347607DB650DC55E3B43BE1CD807.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "gold",
+          "name": "Spotless Defense",
+          "detail": "Defend the Lair without a single enemy getting in.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/E74147C9AE210D540C75CC66CA50E0275AADE7D7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Explosives expert",
+          "detail": "Finish the Salvage Mission quest without setting of any explosives.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/ED3EB1EF77388AE54AB6B0131FF86B8D86FF4095.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Riddle me Wisp",
+          "detail": "Answer all the Riddle Wisps correctly (so you don't have to fight them).",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/F96E90BB94B1846E2E7074BEF0B5B1717089FA6A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "silver",
+          "name": "What's in the bag?",
+          "detail": "Take at least 20 pieces of loot from the Domovoy on the Gorgon Pass with a single character.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/9262C2A9FBD88B4C9BC7C85D412C837E9601B138.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "gold",
+          "name": "I'm so Hardcore!",
+          "detail": "Finish the game with a Hardcore character!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/45970AF90F0CE9B7C47E4F3E472B4A9139CD77B3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "But they are so cute!",
+          "detail": "Finish the game without killing a single Igor. (You know, those cute little guys with the flamethrowers!)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/F572E8E5DDB2EF7A9DF1027E37BC398DAE5B63E2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Frenzied Forest Spirit",
+          "detail": "Defeat the Frenzied Forest Spirit in Gallowsbog.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/5C1A8A15C48070F875A0BF0835A7A39003559723.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "silver",
+          "name": "Highly Educated",
+          "detail": "Auras and Tricks can come in handy in many situations. Learn as many as you can!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/6B960EF80159687DCF003998751942FFA5E0F282.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "The Wingless Messiah",
+          "detail": "Defeat the Wingless Messiah.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/95458DF74CA666C8586534F07F90264566B89070.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-05-20T04:07:48Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 50.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "gold",
+          "name": "Fortune's Child",
+          "detail": "Gather a Critical Hit chance of at least 50%.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/7F21DC243D571F0266922D6C7CFC523DF581C37E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "silver",
+          "name": "Who needs machines when you've got SWAG!",
+          "detail": "Defeat the Drill Worm without the help of the Elyctric Discharger.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/316327F56BBEC4E37473956DB05937152556470F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Bunnyslayer",
+          "detail": "Defeat the Rabbit with the Bunnyslayer.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/F6AB5F06326585A5C98175F960C257AFF4069D91.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "silver",
+          "name": "Brute Force",
+          "detail": "Defeat Professor Fulmigati with all of his Towers, etc. still intact.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/BE6FCF8DD8BA134E245B519A22FE2D3EFFE10D60.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "silver",
+          "name": "Rightful Heir",
+          "detail": "Retrieve King Borislav's Royal Scepter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/0B72E9E17319C9C074B81968ADC2C5976EF51260.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Sword in the Stone",
+          "detail": "Pull out the Excalibur from the Stone.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/84A0C140BF3570658D8284A52D58BC5F1C75F6EC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Junky",
+          "detail": "Swim through 20 Garbage Containers.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/55A50780C523073F9CC2D128AE1CD5095460C397.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Chicken Runner",
+          "detail": "Kill a chicken with a sword!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10533_00_00E7E989D1292659AABE450F8FD34BB7E2FE864485/059AA88BBF8046BCF2C1B3227F8F562ED0431AAF.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

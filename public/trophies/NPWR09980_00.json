@@ -1,0 +1,202 @@
+{
+  "generatedAt": "2026-12-17T23:39:18.187Z",
+  "npCommunicationId": "NPWR09980_00",
+  "npServiceName": "trophy",
+  "titleName": "Dreamals",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09980_00_00B0C79E162183AEAB22D8CD69FD8A4D1ABEB862B8/0138AF35598878E2F928469D1CAD2C80F3A539D1.PNG",
+  "definedTrophies": {
+    "bronze": 3,
+    "silver": 3,
+    "gold": 2,
+    "platinum": 0
+  },
+  "earnedTrophies": {
+    "bronze": 3,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Dreamals",
+      "detail": "Trophy list of Dreamals. Please Enjoy!",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09980_00_00B0C79E162183AEAB22D8CD69FD8A4D1ABEB862B8/0138AF35598878E2F928469D1CAD2C80F3A539D1.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 3,
+        "gold": 2,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "bronze",
+          "name": "Forest Explorer",
+          "detail": "Clear all the Forest stages.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09980_00_00B0C79E162183AEAB22D8CD69FD8A4D1ABEB862B8/C28E8FA4D19836D9CEA9B41FE016891CA56BEE96.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-06-18T18:59:42Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "silver",
+          "name": "Jungle Explorer",
+          "detail": "Clear all the Jungle stages.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09980_00_00B0C79E162183AEAB22D8CD69FD8A4D1ABEB862B8/AB0C7229097FDAAF60253A4CFF9CAFCBE303B7B5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Desert Explorer",
+          "detail": "Clear all the Desert stages.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09980_00_00B0C79E162183AEAB22D8CD69FD8A4D1ABEB862B8/0CCC495DDD6BBA5D4CEAD6EFB895EAE214A66E3F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "gold",
+          "name": "Chaos Explorer",
+          "detail": "Clear all the Chaos stages.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09980_00_00B0C79E162183AEAB22D8CD69FD8A4D1ABEB862B8/10B9A76C58DF7727F8503FC4F01B5AD2EFADE1F3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "First Star",
+          "detail": "Get 1 Star.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09980_00_00B0C79E162183AEAB22D8CD69FD8A4D1ABEB862B8/45DB83985342D2B54543B8084B814D7164B35511.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-06-18T18:31:53Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 83.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Star Explorer",
+          "detail": "Get 4 Stars.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09980_00_00B0C79E162183AEAB22D8CD69FD8A4D1ABEB862B8/8489D2E72DF294DF80F5A1153512ACFDE085FDDB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-06-18T18:59:29Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "Star Collector",
+          "detail": "Get 8 Stars.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09980_00_00B0C79E162183AEAB22D8CD69FD8A4D1ABEB862B8/FC6F8DFD1CEFE389B92742B3789EDABF4DA02DE5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "gold",
+          "name": "Master of Star",
+          "detail": "Get 16 Stars.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09980_00_00B0C79E162183AEAB22D8CD69FD8A4D1ABEB862B8/7038504A8954A0B483179A03A48A0133BD3E6E75.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

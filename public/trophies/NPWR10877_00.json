@@ -1,0 +1,2162 @@
+{
+  "generatedAt": "2026-12-17T23:40:36.409Z",
+  "npCommunicationId": "NPWR10877_00",
+  "npServiceName": "trophy",
+  "titleName": "FINAL FANTASY XV",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/FDBCF6150029EF2D74AB2F5ED6686AEF9715B1E1.PNG",
+  "definedTrophies": {
+    "bronze": 77,
+    "silver": 11,
+    "gold": 9,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 42,
+    "silver": 5,
+    "gold": 3,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "FINAL FANTASY XV",
+      "detail": "FINAL FANTASY XV",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/FDBCF6150029EF2D74AB2F5ED6686AEF9715B1E1.PNG",
+      "definedTrophies": {
+        "bronze": 42,
+        "silver": 5,
+        "gold": 3,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 42,
+        "silver": 5,
+        "gold": 3,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "The World Wanderer",
+          "detail": "Collected all trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/076017B564CBDA6EC369010AAD154B0B4540E7A3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-01-11T21:27:03Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Insomnia's Waking Nightmare",
+          "detail": "Completed the Prologue.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/4C918815BCACE42F33F8BEA568B0C786E9033EFA.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-12-09T01:35:12Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 88.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Departure",
+          "detail": "Completed Chapter 1.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/EEFA9FE9DEDFC330E794B80D4BD05C27F175D140.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-12-10T01:27:47Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 67.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "No Turning Back",
+          "detail": "Completed Chapter 2.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/49812620BA87DC312F3A72B14DEAED67727A61BD.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-12-11T21:49:35Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 60.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "The Open World",
+          "detail": "Completed Chapter 3.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/57613FF111346C0BD6B2CBAA4028519730841348.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-12-17T00:28:47Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 50
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Living Legend",
+          "detail": "Completed Chapter 4.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/F01FEB8510641B9830B90168C84DC07E24D0581A.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-12-18T20:12:09Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Dark Clouds",
+          "detail": "Completed Chapter 5.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/6DB89D53DA03BECEA15E11F47B93AEFC4E157C9C.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-12-18T23:00:58Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "A Way Forward",
+          "detail": "Completed Chapter 6.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/332BA1C63FD84E05EDC8E69B95A11972DEA5C312.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-12-24T21:40:17Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Party of Three",
+          "detail": "Completed Chapter 7.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/1D3E74C50EF35C7867E7B7CF66042104C9AB589F.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-12-24T22:35:19Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Seaworthy",
+          "detail": "Completed Chapter 8.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/D0B7C01DA782EE498ADA8600F076F207DAC747EC.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-12-26T22:27:03Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Callings",
+          "detail": "Completed Chapter 9.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/5EC0A3350D7372293D0A9DF5C5DF5934A5F5833A.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-12-27T23:08:13Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "The Heart of a King",
+          "detail": "Completed Chapter 10.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/C7F84B5885033FC0681408EFBF9B632E30E60F9B.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-12-28T00:31:23Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "In the Dark",
+          "detail": "Completed Chapter 11.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/263633085347D7E62847887479E7D0BD15AD8AA2.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-12-28T00:47:35Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "End of Days",
+          "detail": "Completed Chapter 12.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/6603DB79BE8648B87F48BB91BC4671014F24C838.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-12-28T01:52:18Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Redemption",
+          "detail": "Completed Chapter 13.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/99869A0215DCF6C70C31CF26859254DB4E5C9056.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-12-28T04:22:20Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "Homecoming",
+          "detail": "Completed Chapter 14.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/DF33B164C76CE256E482AB94483DF524E64A9EDD.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-12-28T05:47:25Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "gold",
+          "name": "Chosen King",
+          "detail": "Defeated Ifrit on Normal difficulty.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/8AA956E463C0363AF5AADAB5B917777C7B95A36C.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-12-28T05:27:29Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Learner's Permit",
+          "detail": "Drove the Regalia.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/C4AD45A6A5CF63B6C1B921F7600D75A2C2622923.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-09T22:48:27Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 75.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Chocobo Jockey",
+          "detail": "Rode a Chocobo.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/9B2CA6E2CED3BC8C0C4D74B37146FFFC8970989F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-12T01:54:31Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "Regalia Pilot",
+          "detail": "Flew the Regalia Type-F.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/BBF37D3B70511A70D73A05D65B126CB0B2C1A05C.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-01-01T02:17:34Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Quadruple Threat",
+          "detail": "Equipped four weapon slots.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/5D28C05C4902B7495B1C2D8EDDD9286D7E256C43.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-09T01:48:21Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 73
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "Faithful Heir",
+          "detail": "Collected thirteen royal arms.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/FA4095EDECF9DC282B9B8F093B9F193927CB779B.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-01-10T23:44:35Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "New Power",
+          "detail": "Learned first ability.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/EC3CCDBAF79C9A612F76CB4D5EC57E76B00BBF55.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-09T02:35:37Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 74.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "Self-Improved",
+          "detail": "Activated 20 ability nodes.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/7AAE8EC4EB7E10F3A7E18A776574186CC30BE35A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-12T02:03:08Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 50.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "gold",
+          "name": "Self-Mastered",
+          "detail": "Activated 50 ability nodes.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/DEAB848180638F0681384C74A1E77CE9E0461341.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-01-07T12:33:47Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Angling Rookie",
+          "detail": "Improved fishing level for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/7FDE65137F3AE72F4FE89D5F37414C1F8E6E05BA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-10T00:08:39Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Survival Rookie",
+          "detail": "Improved survival level for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/FBE3F10DE5457B162568D475D7D32D545DD43390.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-09T21:52:23Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 70.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Photo Rookie",
+          "detail": "Improved photography level for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/922929A50BA3730A5C1FE8E553BF3336D3EA958A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-09T21:52:22Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 74.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Cooking Rookie",
+          "detail": "Improved cooking level for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/3D15B7FB3E28010150FCE20D05A53E4DB51C910C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-11T23:55:58Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 60.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Angling Expert",
+          "detail": "Reached maximum fishing level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/A25A18EA7305E7E792AF0C0CA987882D99401DFF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-01-10T23:52:38Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Survival Expert",
+          "detail": "Reached maximum survival level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/169963C503D48682F86062E2377A4B510AE9C907.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-01-11T21:27:03Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Photo Expert",
+          "detail": "Reached maximum photography level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/E9C6378E4444A5FF14F10D3017484603FA214C28.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-28T00:31:50Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Cooking Expert",
+          "detail": "Reached maximum cooking level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/A7CFFF6E65F37DD6049ACBE8EB57A85F535EDF4E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-01-11T00:04:50Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Just Hangin' Around",
+          "detail": "Performed first point-warp suspension.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/CD2ECB9B33FA0564C08CB704B349EDD9934AE584.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-09T02:04:47Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 80.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Brother-in-Arms",
+          "detail": "Issued first ally command.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/E12FA22ABA95059D61F3C1A1ED9628892C221E4D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-09T02:16:12Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 79.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Blind Spot",
+          "detail": "Performed first blindside link.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/94EF23FCD2E2C4E2F7D09D6F18D1EDF3FE7D5255.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-09T01:50:17Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 84
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Noct You Like a Hurricane",
+          "detail": "Initiated first link-strike after parrying an attack.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/A1106FFDAB73806B232792970747266CCFF385A6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-09T02:15:35Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 74.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "The Power of Kings",
+          "detail": "Called forth the Armiger for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/36C7C9D03D8216C8D646310F17634552C641AA4F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-17T22:09:07Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Magical Worker",
+          "detail": "Crafted a spell for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/AA60A84D3F712EB1B7B4A2412EA3E8F7300EA995.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-09T02:37:03Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 62.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Black Mage",
+          "detail": "Used magic for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/25A789484FA057E16243ACD110D3130446D1D630.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-12T01:02:43Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Divine Intervention",
+          "detail": "Summoned one of the Six for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/384824F222455759EBA4FA9EB073EABE30FF87C2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-28T04:37:47Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "High Five for Justice!",
+          "detail": "Played JUSTICE MONSTERS FIVE for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/6D1EE303A1AFF24E7DF9A72DE4203C6BF6158455.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-09T23:24:54Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Immortal Photobomb",
+          "detail": "Caught an image of Gentiana in a photo.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/E3716449B69F01428A639FDCD91CE932DFC7F3F5.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-12-18T23:01:20Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Spinning a Yarn I",
+          "detail": "Completed first sidequest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/133FECFA784F92C2FE93008EF5B75C0AD0B1139E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-09T23:36:57Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 68.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Spinning a Yarn II",
+          "detail": "Completed 5 sidequests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/30D644587CAAF280AB07D5BA77B60EABA37FB0C8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-11T20:23:20Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 56.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Spinning a Yarn III",
+          "detail": "Completed 10 sidequests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/0C52CDBF167FABCB07E7F1C3CF3567FAD99023DD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-11T22:55:28Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 50
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Spinning a Yarn IV",
+          "detail": "Completed 20 sidequests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/4390E2C473EA0126D0C238774552DC24F159C3D4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-12T23:08:09Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Spinning a Yarn V",
+          "detail": "Completed 40 sidequests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/A87288C5492FEA5E57C9EBA322D54F5864CF4783.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-17T22:13:45Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "silver",
+          "name": "Weaving a Tapestry",
+          "detail": "Completed 80 sidequests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/99CFE5184860401E290BCD3C65A3B1F0DF668726.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-01-04T01:12:14Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "My First Hunt",
+          "detail": "Completed first hunt.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/A3C24F0F0906B23B2C3B9B48EB0CE4AC3F5262E7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-12-09T02:01:51Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 66.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "gold",
+          "name": "Tortoise Toppler",
+          "detail": "Defeated the adamantoise.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/BB50AD5CADE61DD485BA8228803B3AC0EA33C9AD.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-01-02T23:46:23Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "FINAL FANTASY XV: EPISODE GLADIOLUS",
+      "detail": "FINAL FANTASY XV: EPISODE GLADIOLUS",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/AD2341CC968B331B4D39B9C95A669ABDCAF006D1.PNG",
+      "definedTrophies": {
+        "bronze": 5,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "Picker-Upper",
+          "detail": "Picked up all items.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/824D373DBD7E69E756DB1B7C2ED8F3165D189DC1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "Column Colossus",
+          "detail": "Uprooted all columns.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/8CCEF3EEF471A37D32F4E2DC1FB753FEA26CC783.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "Master and Pupil",
+          "detail": "Performed 5 link-strikes with Cor.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/692FCC2D05B29D219B71DDDC3FE56599C759EC76.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "bronze",
+          "name": "Shield of the Chosen King",
+          "detail": "Completed the trials on Normal.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/F6DDC8438850F3792C84A39D10CAEB53F8967690.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "silver",
+          "name": "Transcendence",
+          "detail": "Defeated Cor.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/78450CE06D47C330AC9AFC8B4929414BC8423BC6.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "No Pain, No Gain",
+          "detail": "Scored 500,000 or more points in Score Attack.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/A872B02772C55FDF2B675070B73A477FC00F660C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "gold",
+          "name": "A New Blademaster",
+          "detail": "Scored 1,000,000 or more points in Score Attack.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/6AC5F4CBA85E6E34E53D30E418BD2A542BE3A15A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "FINAL FANTASY XV: EPISODE PROMPTO",
+      "detail": "FINAL FANTASY XV: EPISODE PROMPTO",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/2015AAE4EA731607D4608B5EC5307E78CF0590C7.PNG",
+      "definedTrophies": {
+        "bronze": 5,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 58,
+          "type": "bronze",
+          "name": "Unseen Assassin",
+          "detail": "Stealth-killed 3 enemies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/071E2CD1778E2895A6B350BAC35299B2D3B2285A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 59,
+          "type": "bronze",
+          "name": "Sharp Shooting",
+          "detail": "Took down 30 enemies with crackshots.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/34B6188ECB2F2CBD6EC3C737397465011CA6D647.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "bronze",
+          "name": "Field Photographer",
+          "detail": "Took 10 photos mid-battle using Selfie Shot.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/5B72D66AB70B0DA233FE0BEE99C45D044812051C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 61,
+          "type": "bronze",
+          "name": "Unbreakable Bonds",
+          "detail": "Completed EPISODE PROMPTO on Normal.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/F0D247D48A0F57A9A84D804BA3C97CD3DF57B3C7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "silver",
+          "name": "An Emperor Deposed",
+          "detail": "Defeated the kaiser behemoth.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/5D54D8937AF5CE65D0406F0E69151F6CAB38911E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 63,
+          "type": "bronze",
+          "name": "The Dragoonslayer",
+          "detail": "Completed Aranea's intensive training.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/90A2331DACC94054EC20DE357958DC3E41B97F01.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 64,
+          "type": "gold",
+          "name": "Dogged Rider",
+          "detail": "Earned the top ranking on all three Time Trial courses.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/1B94D479D6A0CAC183E9A9C98064840311AEDC68.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "name": "FINAL FANTASY XV: July 2017 Update",
+      "detail": "FINAL FANTASY XV: July 2017 Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/B73534B408398B96AA7EA490192F9571E7AA74C8.PNG",
+      "definedTrophies": {
+        "bronze": 2,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 65,
+          "type": "bronze",
+          "name": "Seize the Moment",
+          "detail": "Performed 10 full-hit cross chains.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/144E791C19D38D060033331140E9785DF50D8B4F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 66,
+          "type": "bronze",
+          "name": "Love Turned Tragic",
+          "detail": "Defeated Melusine.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/3A3FD223DF1F30629D42B6B8F66DE55DA81CB77F.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "name": "FINAL FANTASY XV MULTIPLAYER EXPANSION: COMRADES",
+      "detail": "FINAL FANTASY XV MULTIPLAYER EXPANSION: COMRADES",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/346DF2C705D478D404620429CC51E2DF83E8166A.PNG",
+      "definedTrophies": {
+        "bronze": 5,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 67,
+          "type": "bronze",
+          "name": "Beacon of Hope",
+          "detail": "Powered up all facilities in Lestallum.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/D3B93AE1B339647328D96A75344EFD39530BAB3F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 68,
+          "type": "bronze",
+          "name": "Kingly Blessing",
+          "detail": "Received a Royal Sigil.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/AAB8DF639C17BC8C5C7DE62BFEFFD6B0EC524693.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 69,
+          "type": "bronze",
+          "name": "One with Your Blade",
+          "detail": "Crafted a weapon of Level 30 or higher.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/56CBF77EC615277289AA40573E24C94B20A09F4D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 70,
+          "type": "bronze",
+          "name": "Come Back, Kenny!",
+          "detail": "Met the owner of the Crow's Nest Diner.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/E68F9758C5FC4EA70567DC8D401F8C3E4D1E3465.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 71,
+          "type": "bronze",
+          "name": "Royal Retinue Rumble",
+          "detail": "Bested the Chosen King's companions.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/162EF8A90F7F1ABB4E4E16EC58F4DCDA2B87CEB8.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 72,
+          "type": "silver",
+          "name": "Cleaving a Path",
+          "detail": "Witnessed the awakening of King Noctis.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/19E6F1648B16CBDCBBF322A13F472CFC1C79F23B.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 73,
+          "type": "gold",
+          "name": "Let There Be Light",
+          "detail": "Amassed an output of 999,999 kW.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/6D832C4F791588330AF9245B45C1EE97CF2A9825.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "005",
+      "name": "FINAL FANTASY XV: EPISODE IGNIS",
+      "detail": "FINAL FANTASY XV: EPISODE IGNIS",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/DE75E1A695BED4BEFC58EC01A6D2A23F53438576.PNG",
+      "definedTrophies": {
+        "bronze": 5,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 74,
+          "type": "bronze",
+          "name": "Hidden Power",
+          "detail": "Took down 10 enemies using the spelldaggers.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/3828F521B45F7F381497302FE146B2F120FE9922.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 75,
+          "type": "bronze",
+          "name": "Swift Retaliation",
+          "detail": "Took down 10 enemies with counterstrikes.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/D5AD808AB63EE0E915CA15E96717AA8F7AFCC54D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 76,
+          "type": "bronze",
+          "name": "Master of the Elements",
+          "detail": "Took down 100 enemies using Total Clarity.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/8396A15596517DC8D1B74D1C789F6CD72439B3A6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 77,
+          "type": "bronze",
+          "name": "A Noble Sacrifice",
+          "detail": "Completed EPISODE IGNIS on Normal.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/5A0A27491F064923A60486C38744AB4F3B742FA2.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 78,
+          "type": "silver",
+          "name": "Altissian Ambassador",
+          "detail": "Collected all documents.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/A5D6F03724C12D81080AE46FDC0742FF18AA3C72.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 79,
+          "type": "bronze",
+          "name": "Another Path",
+          "detail": "Defeated Ardyn in Chapter 3, Verse 2.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/F05FBF0C54B394D03386A89F13E34C659EB0A8E9.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 80,
+          "type": "gold",
+          "name": "A New Protagonist",
+          "detail": "Earned the top ranking in the Friendly Match.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/13A24EACAEE624572B776505C1C3E85913E78C0B.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "006",
+      "name": "FINAL FANTASY XV: ROYAL PACK",
+      "detail": "FINAL FANTASY XV: ROYAL PACK",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/0F1281E94907208FB1F1D928EBBE4BC6190F8DAD.PNG",
+      "definedTrophies": {
+        "bronze": 5,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 81,
+          "type": "bronze",
+          "name": "Maiden Voyage",
+          "detail": "Captained the royal vessel.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/ECCE38AB74A095217F02F5612795140601A75757.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 82,
+          "type": "bronze",
+          "name": "Narwhal Watching",
+          "detail": "Encountered Bismarck.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/2837482BDF14A15498EB2FDA19156485B6CB22A0.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 83,
+          "type": "bronze",
+          "name": "Pursuit of Knowledge",
+          "detail": "Filled 80% of the Datalog.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/59B655EE1CE7ACE798BB08D3D520C1EA7BCDC64B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 84,
+          "type": "bronze",
+          "name": "Speed Daemon",
+          "detail": "Posted excellent times in all cross-country test drives.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/4F732D63639CC100F9BF131A9A54525FED793329.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 85,
+          "type": "silver",
+          "name": "The Power Within",
+          "detail": "Awakened to the True Power of Kings.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/5E4BD1AEE83A161F3EF6DC8B4DFACCEB65EB58FB.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 86,
+          "type": "bronze",
+          "name": "Tri-Headed Triumph",
+          "detail": "Defeated Cerberus.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/52FB0EC1F306F22737C18ECF8E7B477EE8130E07.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 87,
+          "type": "gold",
+          "name": "Through the Dimensional Rift",
+          "detail": "Defeated Omega.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/B0679EEA5613FD449E0FB1A94A8A40EB494F22E3.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "007",
+      "name": "FINAL FANTASY XV MULTIPLAYER EXPANSION: COMRADES March 2018 Update",
+      "detail": "FINAL FANTASY XV MULTIPLAYER EXPANSION: COMRADES March 2018 Update",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/9610CB4D2AEE10E6967E20816E86AB6D655CA5A9.PNG",
+      "definedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 88,
+          "type": "bronze",
+          "name": "Blessed by All",
+          "detail": "Collected all the Royal Sigils.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/21B643416DD04D5F1D574BF846820FEF2A1A2B28.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 89,
+          "type": "bronze",
+          "name": "Chocobreeder",
+          "detail": "Raised a chocobo to Level 99.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/90B062DD26EDCDF4C6997F8A9663F835DBAFC0E3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 90,
+          "type": "bronze",
+          "name": "Beacons of Hope",
+          "detail": "Completed the Comrades quest with all four characters.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/DE16D7B02283B1CA6D039D409A088E938D6BF0CC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "008",
+      "name": "FINAL FANTASY XV: EPISODE ARDYN",
+      "detail": "FINAL FANTASY XV: EPISODE ARDYN",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/C7A7D6D6778642118AB7FB23E36B839B01CD460F.PNG",
+      "definedTrophies": {
+        "bronze": 5,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 91,
+          "type": "bronze",
+          "name": "Fallen Savior",
+          "detail": "Unleashed a spectral assault 10 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/552373CB1F88B6C1C51354EB2BCD9602F2037ED4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 92,
+          "type": "bronze",
+          "name": "The Pyreburner's Keeper",
+          "detail": "Used Ifrit's techniques 10 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/7D45004A853E53A826344073033E0FC6DE71D308.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 93,
+          "type": "bronze",
+          "name": "King of the Daemons",
+          "detail": "Daemonified 100 enemies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/B9582898E4DF5F21B040845973BE9A680A4B0797.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 94,
+          "type": "bronze",
+          "name": "The Nightmare Ends",
+          "detail": "Completed EPISODE ARDYN on Normal.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/B3C9A203B7147E55EC7038DECB3355813FCAD0EE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 95,
+          "type": "silver",
+          "name": "Mastering the Darkness",
+          "detail": "Unlocked all of Ardyn's abilities.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/586700EE48BDA761DCDA4F1EC15C18485F1E9F12.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 96,
+          "type": "bronze",
+          "name": "Insomnia Insurgence",
+          "detail": "Overtook all sectors of Insomnia.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/6B64A4E4223EA5886F905E5A787F023E1223D41D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 97,
+          "type": "gold",
+          "name": "Return of the Founder King",
+          "detail": "Earned the top ranking.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10877_00_00DD1A23FA873DDA9A58A6C6D3032764E77E2BDD65/65DED7648E3F7E95278090A784EB5DF8082D862F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

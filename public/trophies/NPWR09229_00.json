@@ -1,0 +1,1782 @@
+{
+  "generatedAt": "2026-12-17T23:40:02.058Z",
+  "npCommunicationId": "NPWR09229_00",
+  "npServiceName": "trophy",
+  "titleName": "Goat Simulator",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/80A2FFBE208F77346A5CEC1C31B99A98D83E8005.PNG",
+  "definedTrophies": {
+    "bronze": 62,
+    "silver": 15,
+    "gold": 5,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 10,
+    "silver": 11,
+    "gold": 2,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Goat Simulator",
+      "detail": "Goat Simulator",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/80A2FFBE208F77346A5CEC1C31B99A98D83E8005.PNG",
+      "definedTrophies": {
+        "bronze": 10,
+        "silver": 15,
+        "gold": 5,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 10,
+        "silver": 11,
+        "gold": 2,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "All The Goat!",
+          "detail": "Unlock all the Goat Trophies! ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/0B0D778FC8048C90438B22558074AB8CF0172B62.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "silver",
+          "name": "GoatQueen",
+          "detail": "Become the Queen of GoatVille",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/246F3E79AE6B7289E41B323985C11A239FEB0562.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-20T00:19:15Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Alexander Goatstafsson",
+          "detail": "Win the title bout!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/AD773E5147BCEE8E043C76D6C5C14B4FC16EF424.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-19T03:36:18Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "What is its purpose?",
+          "detail": "Thrash the Goathenge",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/8708CDC7029A738A5D234444D5634D4D94FBCA07.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-19T03:37:17Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Angel Goat",
+          "detail": "Do no evil",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/64D0EC7280B3EE52674C06DF32B9815C93F08C8E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-19T03:03:51Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Boulder of Death",
+          "detail": "Hit the party with the Boulder of Death",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/C207537946A88ADBF41F73315713BA268109BFBE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-20T00:21:28Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "Demogoat",
+          "detail": "Have 10 gas canisters explode at the same time",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/0CD842D5B1918401CBCEDBD78E5896E41CFEEDE3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-20T00:23:59Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "Devil Goat",
+          "detail": "We are each our own devil, and we make this world our hell",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/025F2447A95D403066123BD19492F3E1E1946252.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-20T00:25:48Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "LOEK master",
+          "detail": "Find the Sanctum 2 Walker Statue",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/9E7F3A74BFDE6BF2154FBC0350687E9FB51562C6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-20T00:27:35Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Pedestrian",
+          "detail": "Find the Sanctum 1 Walker Statue",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/F1650C6D5B2C5633402A105CB711A94E8F2F6625.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-20T00:29:36Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Goats 'n' Stuff",
+          "detail": "Hold your own concert",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/FB718F5797F44877CD8B2E046B6787347142A37D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-20T00:36:00Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "gold",
+          "name": "Rymdskepp i Rymden",
+          "detail": "Travel to space!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/3D1BDDB762774CB8BEA0DD5532303EA92F5DF10F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-20T00:41:38Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "A story about my goat",
+          "detail": "I'm sorry about my goat",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/C2F93DCBFCD8F69D3F03E2940DC7CAC977895FF4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-20T00:49:57Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Disgusting",
+          "detail": "Why did you step in that? Yuck",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/3F7E8ACF8AF09BDD207A012FE89593A65CCF0068.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-20T00:51:32Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Ling Ling into battle go",
+          "detail": "Fight the turtle",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/25C10543FF481A78A88B6B763FD1791C635AE23A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-20T00:51:54Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Dodge This",
+          "detail": "Make sure the Hillbilly never drives again",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/27DCC386C4D38B16E5897852D2B403DA1761C4CA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-20T00:56:12Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "gold",
+          "name": "Mile High Club",
+          "detail": "Lick the Hanging Glider",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/D03D862B7008EBFD06AD004E957BA6A7CC5B1BE1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-20T01:12:23Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Goat of the hill",
+          "detail": "Everything the light touches is your kingdom",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/05AD196F97DA629D59E8BAAB15B43A2EC9014F06.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-20T01:18:16Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "silver",
+          "name": "A Story about my elevator",
+          "detail": "Get up on the skyscraper without using the elevator",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/65E481FF09E3889C8922185FA03C6CB46F2B41AD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-22T02:07:09Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "Mattress Madness",
+          "detail": "Bounce 100 times on mattresses within 30 seconds",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/9D4A0690A527F1770A0A42B9F29861FD34640B1F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-22T02:11:19Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "Trying to bring forth Sanctum 3?",
+          "detail": "Sacrifice the 3 Sanctum items",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/A9A4211881D2FBA2324CF3109605D4C7C7513919.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-22T02:17:11Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "Around the World in 5 Jumps",
+          "detail": "Visit 5 trampolines in one jump, bouncing on each trampoline once",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/3DCD12AB7BEC7B95C8277FE89E1510DB9CB81560.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-22T02:44:33Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "Try Hard",
+          "detail": "Find all the trophies in Goat Ville!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/42B45437F3B83506C98B2D23CB6DDFEED76624A2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-22T03:14:15Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "Tony Goat",
+          "detail": "Finish all manual quests",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/B0403C2D94419F46BBAE80593D8C5C00B0AF72FB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-02-22T03:19:47Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "The Flapmaster",
+          "detail": "Score 10 points in Flappy Goat",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/C214E0A5ED641A36B0879B6DD956AFADAFC42E53.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "Valkyrie",
+          "detail": "Go on the catapult with a rider on your back",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/30C4FC79DC96762D778C91E74CE99D5F3741DA95.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "gold",
+          "name": "One Ball",
+          "detail": "Ride a bike for 60 sec",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/D204EB15BB37F3BD6DD1DE7EC0BE1546D2EB87CD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "gold",
+          "name": "Builder Goat",
+          "detail": "Find all the blocks",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/C44E3A7438C7CC2E15FD7FFF716E9D20C95E77B9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "Is that a goat?",
+          "detail": "Lick the rollercoaster with 6 batteries attached",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/DFC34AE20D20B8B811EE31AA62CCC8C6098F8C41.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "Hat Simulator",
+          "detail": "Buy all hats",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/12B8536BA9F530C1BC2AF675ECFC66DDE87A1CE9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "gold",
+          "name": "I freaking love goats",
+          "detail": "Find all collectibles on level 2",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/770A8AE4D97D3B50798C164F979F3361EAD5E671.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "GoatMMO",
+      "detail": "GoatMMO DLC Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/F16EC4B35AA068722388B6E6BF29D9E5C84162C8.PNG",
+      "definedTrophies": {
+        "bronze": 13,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Boat Ride",
+          "detail": "Enjoy your trip",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/6E9E04C0A68AB888CD952A1039101CC5E15D6F3D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Elf Street Boys",
+          "detail": "Baa with the choir",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/9EDD2C9D8778691B4881695A7FC352A4218D9D83.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Excaligoat",
+          "detail": "Unlock the ExcaliGoat mutator",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/F33546679A0A4A6C6E427389A6A4352022BBF43A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Jörgen",
+          "detail": "Jörgen",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/071C2F707E02F68DC41F21411C4D1F4A1C45AE22.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Love or Hate?",
+          "detail": "Find all the trophies on the MMO Level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/A58267F33FC0A40FADEF2415BDE5732A8D6AA2F4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Mermaid Goat",
+          "detail": "Unlock the mermaid mutator",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/B4EF4DDF678775FFDC3E5042453DD61BAE00DF74.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Music Non Stop",
+          "detail": "Jump on the launchpad",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/AC87C3D23F369212337605C20B5CD1D87AD2D91E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Not Again",
+          "detail": "Get deviously trapped again",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/743E638DAC7F82184FC78D7C7BA2988026D996A8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Old Goat",
+          "detail": "OMG IS THAT WHAT I THINK IT IS?",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/A0EE8F9B6CCB640401A3BADC2190875C768BBAF6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "The Charter Trip",
+          "detail": "Visit all zones on the MMO level",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/021F74687A16D2FF7F398F2BD1AB40ADA544352F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Voluntary QA",
+          "detail": "Trash the server room",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/B4ACAF80EACB320F06D40360DCF6E242E9ABEDDE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Wheel Goat",
+          "detail": "Unlock the wheel of time mutator",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/25EE7B2AC3B9386D4828F4D4A36EFA5CF361AAC9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Butthurt",
+          "detail": "Do a lot of hurt. With your butt.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/5ADC053B2B46E70FF276A12DFD1CDC2783D1521E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "GoatZ",
+      "detail": "GoatZ DLC Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/2197E8FB59F00E728613DEB5DEB48428F3A2C54D.PNG",
+      "definedTrophies": {
+        "bronze": 13,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "The Goa'th Ammendment",
+          "detail": "Craft all the weapons in one game",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/C74E7B3E1D5669686C2BB15A465119F317B352EE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Survivalist",
+          "detail": "Craft all items in one game",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/69881087A30B73BD77678CD5B487B85F63DB52DC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Survive for your Life",
+          "detail": "Survive 10 days",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/1EB524D1DFE92E281FF2D595D62B1B7C296C1F3D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Masterchef",
+          "detail": "Make the stew taste as good as HUMANLY possible",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/8F0C30C0FFE8CD9C82016443A4154543A6530575.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "A New Challenger Has Appeared",
+          "detail": "Clear 25 survival quests in one game",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/E23378A8AC25BC73A3E0591B820EDC57456910D0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "Warm Bath",
+          "detail": "Use the slippery slide to land in the kiddie pool",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/9C8EEEEC470C4D49782E0D959BB4713CB0CBAE1E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "Too Much Fun",
+          "detail": "Kill 7 zombies with one minifun",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/13706C7DEC47D365CFB41CB3583405FC787AE968.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "Goat From Above",
+          "detail": "Hit 5 zombies in one bullet dive",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/855C97340ED58EB35A4B8AE4C71DD6C4FB6468A6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "Look at it Go!",
+          "detail": "Hit 4 at once with a voodoo bomb",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/4AFDE613C34680C3A1A9F4D191924E5DCE5262E7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "Shattered Dreams",
+          "detail": "Crystallize and break 30 zombies in one game",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/AB03CF820E7522A1D129A07F983374978A7B8303.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "bronze",
+          "name": "Don't Starve",
+          "detail": "Eat 50 food items in one game",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/9F8B3258D5E1603AC77E61F35C13EA9515D87A76.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "Hang Tight",
+          "detail": "Paraglide in the air for 1 minute",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/118984222FBAD10D4619F872288CA95BF0EFB783.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "Big In Japan",
+          "detail": "Beat the whiplash course without getting wet",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/29D68D29AF6C9B624D69F89CFA79A2312AB3A53C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "name": "Goat Simulator: Payday",
+      "detail": "Goat Simulator: Payday Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/D84293A8B5378ECB78BD5ECD7B6D31376926744B.PNG",
+      "definedTrophies": {
+        "bronze": 13,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 57,
+          "type": "bronze",
+          "name": "You Raise Me Up!",
+          "detail": "Use Dolph Spaghetti to lift a crewmember on top of the tallest building.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/F753263E94DB4DB4D95971C4B6725DE38BD59765.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "bronze",
+          "name": "Goatipede",
+          "detail": "Lick all crew members together to form a Goatipede.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/17149F9E20B4D2DB785C904063D81B1A1CBFDB9A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 59,
+          "type": "bronze",
+          "name": "Bounce It!",
+          "detail": "Enable the hydraulic cars.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/A1B313BEDBF034D6F896FF5890F7217EFE8C4563.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "bronze",
+          "name": "Goatfellas",
+          "detail": "Gather the crew for some drive-in movies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/D1082333296A6BD18DE01CFC3A4E06DBFC33985B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 61,
+          "type": "bronze",
+          "name": "Retirement",
+          "detail": "Just finish that one LAST job.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/346EF3A4885244B05D8ED510553FE39770D81822.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "bronze",
+          "name": "Le Voyage Dans la Lune.",
+          "detail": "A Trip to the Moon.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/18A901497FEC1F0E88E6740363161C9CF72567D8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 63,
+          "type": "bronze",
+          "name": "GoatBall",
+          "detail": "Show off your vehicle air control skills in the desert.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/21FB039ABC77C7E3403A80EE3A55B8E429A6B57C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 64,
+          "type": "bronze",
+          "name": "What’s The Count?",
+          "detail": "Win 3 hands at a Blackjack table.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/06EC565A3998ABED1A8EE234DC031E46CCEA7B60.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 65,
+          "type": "bronze",
+          "name": "Itsamee!",
+          "detail": "Use a cannon to travel to the Island in the Sky.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/779CB904FCE22DF7CC4BE645245177315FCB6A02.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 66,
+          "type": "bronze",
+          "name": "Plentiful Masquerade",
+          "detail": "Wear 30 masks at once.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/876DCD0949F3CC00E7FEF0E63E8B4263C147546D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 67,
+          "type": "bronze",
+          "name": "The Song Of My People",
+          "detail": "Listen to the whole pan flute song.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/948A96B6247A96256E60653DA2B4FCB251AAE97B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 68,
+          "type": "bronze",
+          "name": "The Big Score",
+          "detail": "Find all the trophies on the Payday Level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/DF964AA78899568ECBC97003A5A6B563C50F45E3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 69,
+          "type": "bronze",
+          "name": "Dastardly",
+          "detail": "Place a Hogtied NPC on the train tracks and wait for the train to arrive.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/B15C726ED84F6FA0C5BF51A0D42390A6DC678619.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "name": "Goat Simulator: Waste Of Space",
+      "detail": "Goat Simulator: Waste Of Space Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/B31BBF3C83AA96EC6259440B882880726B48FDF2.PNG",
+      "definedTrophies": {
+        "bronze": 13,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 70,
+          "type": "bronze",
+          "name": "Use The Sword, Goat",
+          "detail": "Pickup A Photon Sword As Father Or Good Goat",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/93B11E747D292566DE0A4FC4217660F9D228C1FF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 71,
+          "type": "bronze",
+          "name": "Be Not Afreight",
+          "detail": "Destroy All Freighters",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/8F4FF9E1B4925FA9CDAAA14B1640215312B95A69.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 72,
+          "type": "bronze",
+          "name": "Ruler Of the Seven Skies",
+          "detail": "Blow Up All Pirate Ships",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/385E2F908FABD6ED3B159EA0A3AEC19E27FDB820.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 73,
+          "type": "bronze",
+          "name": "Bacon Marauder",
+          "detail": "Shoot Down 30 Police Ships",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/CA852EF87F259CA660CDB6E05A19438EE6F55F0A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 74,
+          "type": "bronze",
+          "name": "What Came First? The Alien Or The Egg?",
+          "detail": "Headbutt All Alien Eggs",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/43FAA21585CCFC08804E2305CD0B272FD23B2EAF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 75,
+          "type": "bronze",
+          "name": "NERD!",
+          "detail": "Find All Collectibles",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/4FEF6FA6662800FCEBDF2311C94A1CDB1B302A6D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 76,
+          "type": "bronze",
+          "name": "I Wanna Be A Baahlionaire",
+          "detail": "Gather $1000000",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/3A75F4CA06CE687C9EDE42C1341E079D0B2DE247.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 77,
+          "type": "bronze",
+          "name": "My Little Brony",
+          "detail": "Find All The Pony Horses",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/A1C1AE1E7E5C4428EDA4D68368C51B857FB2ED25.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 78,
+          "type": "bronze",
+          "name": "Testaholic",
+          "detail": "Complete Test Chambers",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/7F29CFA8DE90F88CDEAECEF245286299D63E4CAD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 79,
+          "type": "bronze",
+          "name": "It's Working... IT'S WORKING!",
+          "detail": "Run Wild With The Podracer",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/F82DB1507C2F8C4F42D5BAE6C53F300ABB6FAF88.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 80,
+          "type": "bronze",
+          "name": "Fund This!",
+          "detail": "Headbutt Lawrence S.Windler in his lair",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/667A4DE4AE2193E17C7CFAEB5DB472E8FCAAB9C1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 81,
+          "type": "bronze",
+          "name": "Splishy Splashy Wibbly Wobbly Timey Wimey",
+          "detail": "Visit The Badehaus",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/D95DA967E599458C60751E562FF636A5F437EA52.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 82,
+          "type": "bronze",
+          "name": "The World Is Your Canvas",
+          "detail": "Tag 10 Walls",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR09229_00_0083DE905271C970376786195C3A87FD9FB5AEAF16/0BE46E816DAA05B5F84C34344702547F4840A296.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

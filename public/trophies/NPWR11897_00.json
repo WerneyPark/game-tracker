@@ -1,0 +1,822 @@
+{
+  "generatedAt": "2026-12-17T23:40:14.017Z",
+  "npCommunicationId": "NPWR11897_00",
+  "npServiceName": "trophy",
+  "titleName": "RWBY: Grimm Eclipse",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/DF485BBE965DB73162792D49BF31F095BE99D7C9.PNG",
+  "definedTrophies": {
+    "bronze": 18,
+    "silver": 13,
+    "gold": 6,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 11,
+    "silver": 5,
+    "gold": 2,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "RWBY: Grimm Eclipse",
+      "detail": "Trophy Pack for RWBY: Grimm Eclipse",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/DF485BBE965DB73162792D49BF31F095BE99D7C9.PNG",
+      "definedTrophies": {
+        "bronze": 16,
+        "silver": 9,
+        "gold": 6,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 11,
+        "silver": 5,
+        "gold": 2,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Platinum Trophy",
+          "detail": "Unlock All Trophies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/37D11FC66473683AA6F1AA8D8FBD690E45BAAA46.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Ticking Time Bomb",
+          "detail": "Complete Mountain Glenn Part 2 with 3:00 minutes or more left on the clock.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/2660190F8E984D53C87F34E576086A2B6FAA8739.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 15
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Go Team RWBY!",
+          "detail": "Play in an online match with all four team RWBY members present.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/53B29F04F0B27CB67249A5A84CB4F2E6048F80D1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-01-20T01:26:28Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "Going Solo",
+          "detail": "Complete the campaign in single player",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/2C9F7445C0C8D13819CBA3C4289AF83BC79EABF1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-01-29T23:08:33Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 15
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "Keep it 100",
+          "detail": "Reach 100 hits on the combo counter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/17B29761510DEBA1163D819D213D426251433DE8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Team Player",
+          "detail": "Execute a Team Attack.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/6E54B0E70E5C6F81FE7F28D2153289072B0A6396.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-01-20T01:41:08Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Field Medic",
+          "detail": "Revive a teammate after purchasing Quick Revive. ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/859D0A5C69DD115A506CB0731FCDBA1347CEAC1E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-01-20T02:11:38Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Butter and Butter",
+          "detail": "Do Blake's taunt right after killing the Mutant Deathstalker",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/8C5B28DD80333360CAAB4DC542375D61EF811CF0.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "gold",
+          "name": "You da Real MVP",
+          "detail": "Get Wave MVP five times in a waved encounter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/F74FDCDA9190DF30728AAC0BBDFA1447BA1E65DD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-01-20T23:32:54Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "gold",
+          "name": "Crazy Science Machine",
+          "detail": "Get four flawless waves in a waved encounter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/499463AF9DAD2E56604EDD57C29AA62E8FC6D41A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Ruby Rose",
+          "detail": "Complete the campaign using Ruby",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/684641558D069F7784D47C16A19D02077AC5C773.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Blake Belladonna",
+          "detail": "Complete the campaign using Blake",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/F074985EF48532023C564A2F715C940FBB97E7FC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Weiss Schnee",
+          "detail": "Complete the campaign using Weiss",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/F0DA22E6DA93BA92A5176B0911E6F33DA38B4083.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Yang Xiao Long",
+          "detail": "Complete the campaign using Yang",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/3CC010E46A58CBD5C75681D7594D569C164D7134.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-01-29T23:08:32Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "It Belongs in a Museum",
+          "detail": "Collect 10 artifacts during a single play session.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/4E7164EE7CA161E930FED62A227A50DC1CDEB47F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-01-29T00:03:07Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "Momentum Shift",
+          "detail": "Kill a Mutant Beowolf while your Aura is depleted.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/7B8159708843007E2AD7633CEBB07453B9176B7B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-01-21T21:37:00Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "Unscathed",
+          "detail": "Complete any level without taking damage.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/6E66E513FD3A954A057A65F214D0973BFFFED0FD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-01-29T09:47:03Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "gold",
+          "name": "Beacon Graduate",
+          "detail": "Reach rank 10 with any character.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/50B111949E6587DEAACBEC592F929F8BDD7831A0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "silver",
+          "name": "The Ultimate Ultimate",
+          "detail": "Kill 10 enemies with a single Ultimate attack",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/877E185ECABDA5DBA02E33D4D1555971EE1FBF62.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Cleverly Disguised Jumping Puzzle",
+          "detail": "Collect the artifact at the end of the jumping puzzle in Forever Fall.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/92D39CDA2A010508113E6109D38A70C9AD3F24CD.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-01-28T23:18:12Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "A Little Respec",
+          "detail": "Refund all of your Ability Points",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/41DF929457360A3076A730E643D82AEA73DE621A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-01-20T01:19:00Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "Top Score",
+          "detail": "Get the highest score in a four player online match on a single level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/A234782A0BB93551D189E0813929DD7FD697A0FE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-01-20T23:32:54Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Mutant Hunter",
+          "detail": "Get an assist on a Mutant Beowolf",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/3CE2F4397520E3A061B220932AF074031C3A7DB5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-01-20T01:31:07Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Sister Synergy",
+          "detail": "Do a Team Attack with Ruby and Yang",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/8FEC4D79CC00645CD02545D1EED391DCB79099AA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-01-21T21:39:52Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "Team DUST",
+          "detail": "In a four player online game, each player deposits at least one dust crystal. ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/6FFA03E18F480B4A505EC1F357E8093EEEACB502.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "It's Also a Gun",
+          "detail": "Complete any level by only using ranged attacks.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/D3A62B9C9245845303E99608822DC8FD7711DF2A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Automated",
+          "detail": "Kill 35 enemies with turrets during a single horde match.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/F61E5DD3CCEA616187A23FC91D7CE6024038FF88.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-01-20T23:32:18Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "gold",
+          "name": "The Old Fashioned Way",
+          "detail": "Beat any horde map without building a turret.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/2CFEB8CB4B95F5ED5B2C7552EC2258AE8BAFC6FE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Turrets Times Ten",
+          "detail": "Have 10 active turrets at once during a horde match.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/A336E60E7E477CB5EC0BD547DA3392BE01FD9C95.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-01-20T01:34:20Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "gold",
+          "name": "Horde Master",
+          "detail": "Win any Horde map with all security nodes at 85% health.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/EFD318B004A009BDFF48AFBCF22D3161C6760771.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "gold",
+          "name": "Horde Hero",
+          "detail": "Beat any Horde map solo.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/55D8C1C9575C34E07566664179030C7F62280D5E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-01-29T21:11:44Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "silver",
+          "name": "Loaded with Lien",
+          "detail": "Collect a total of 20,000 Lien during any Horde match.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/6925D2453E73B5B0F575A9BB6896DE966ECA0DEE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-01-20T23:31:54Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "JNPR",
+      "detail": "Go Team JNPR!",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/E1CBCD142BA0897EFF77D1A428973243E7071A0D.PNG",
+      "definedTrophies": {
+        "bronze": 2,
+        "silver": 4,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Go Team JNPR!",
+          "detail": "Play in an online match with Jaune, Nora, Pyrrha, and Ren.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/42AF2ABB834111EEC66FE42488FE174327A6EE66.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Spoiler Alert",
+          "detail": "Go Team RNJR! Play in an online match with Ruby, Nora, Jaune, and Ren.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/47DF7BE3CDF594D805D9B1B76E81FE803F1F8D08.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "silver",
+          "name": "Lie Ren",
+          "detail": "Complete the campaign using Ren.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/FEADB0297866819DDBEAF3F45B086EC5C39E0B2B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "silver",
+          "name": "Jaune Arc",
+          "detail": "Complete the campaign using Jaune.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/DB5F3D241F4B98743C35AFF85997A6F25C2DCBD9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "silver",
+          "name": "Nora Valkyrie",
+          "detail": "Complete the campaign using Nora.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/CD516BF6CB3D94D88D13C05865D63059000CEAB5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "silver",
+          "name": "Pyrrha Nikos",
+          "detail": "Complete the campaign using Pyrrha.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR11897_00_00D4EC4328A52D8A662C58A848E79867655031AD4D/14C9AF4DE6E4E1F2332A23A300AFFC5D87C7D9BB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}
