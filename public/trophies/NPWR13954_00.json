@@ -1,0 +1,702 @@
+{
+  "generatedAt": "2026-12-17T03:28:38.261Z",
+  "npCommunicationId": "NPWR13954_00",
+  "npServiceName": "trophy",
+  "titleName": "ONRUSH™",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/5FBCB95B787AE68E8DD62975590516DEC703E1EF.PNG",
+  "definedTrophies": {
+    "bronze": 19,
+    "silver": 7,
+    "gold": 6,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 14,
+    "silver": 3,
+    "gold": 1,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "ONRUSH™",
+      "detail": "ONRUSH Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/5FBCB95B787AE68E8DD62975590516DEC703E1EF.PNG",
+      "definedTrophies": {
+        "bronze": 19,
+        "silver": 7,
+        "gold": 6,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 14,
+        "silver": 3,
+        "gold": 1,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "ONRUSH",
+          "detail": "Obtain all trophies in ONRUSH™",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/2937F957ECE429DF61C3D154D2E0122BB21B5054.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "What does this button do?",
+          "detail": "Use boost for the first time",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/0535C97EAFB8BC96EA821285EF80F8B20EC227C5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-17T21:58:33Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 99.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "No Hard Feelings",
+          "detail": "Introduce yourself to the fodder",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/C57F92708EBF252B4C0F394BBC7D402C8A9F3CAE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-17T21:59:04Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 99.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Stay on Target",
+          "detail": "Takedown an opponent!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/8BDDC52E0CD886B52FDA97608A44D578BD3CE2EE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-17T22:01:00Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 98
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Ready for the RUSH",
+          "detail": "Rush for the first time",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/9A6BE0E346645F31F81765DC444132A110B8D4C8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-17T22:01:49Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 97.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Origins",
+          "detail": "Superstar - Start 'Origins'",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/B9DDA3F1F919C261DEBF330796D81E51296C7E81.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-17T22:42:28Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 73.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Off the GRID",
+          "detail": "Reach player level 5",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/CC0D5DC8A99F4BC53796ADBBB02FDC0252525F50.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-18T00:56:49Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Ground Pound",
+          "detail": "Perform a 'CRUSHED!' Takedown",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/DD3499B0AE819D41604018B839E1509C14E956AB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-17T22:45:08Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Paying your disrespects",
+          "detail": "Smash 5 Tombstones in a single match",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/7AECF7B90BFC3D5A44BD39FAB619E29D1659EC0B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-17T22:10:02Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 80.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Uprising",
+          "detail": "Superstar - Unlock 'Uprising'",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/DEC7AF6927D6DA4877E4D0D418070A55EF7908BA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-17T22:58:19Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Which way is up?",
+          "detail": "Perform a 'VOMIT COMET' action",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/C7CCE723D6115272DFF71C85A3FC66FB6C550E4F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "#Crashtag",
+          "detail": "Earn 10 Crashtags",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/29ACB4044492C0F9317D5A2A98B5E966C85077AB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-18T01:09:28Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Fashion Victim",
+          "detail": "Personalise all 12 Characters",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/59818AAE873FB790320B437C6BAD0E69D7D6CF7A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Classy",
+          "detail": "Personalise all 8 Classes",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/474D38C5BF7C6133418E58A3643418EE5DA3C6F4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-17T22:34:45Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Stampede!",
+          "detail": "Play 10 OVERDRIVE Matches",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/290AE452D17CF4BFB5F2CE3CF3D3317B5FE39213.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-19T00:58:57Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Another Consonant Please",
+          "detail": "Play 10 COUNTDOWN Matches",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/375BF3E7FAD5D98F90D42FAD98BF1211059DD4B3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-18T01:47:24Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Not now chief, I'm in the Zone",
+          "detail": "Play 10 LOCKDOWN Matches",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/4B85994124D27B0D79D3BA05591E5565808EDD31.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "We’re DRINKING, Karen!",
+          "detail": "Play 10 SWITCH Matches",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/EE6792DFD248912E6AFDFB7BCDD71BE026637402.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Regeneration",
+          "detail": "Superstar - Unlock 'Regeneration'",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/EE73119AB8FB333B5F92227BB90E657B6931448A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-17T23:41:27Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Geared Up",
+          "detail": "Collect 250 or more Gear Items",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/52E866FB33EB36FC22F9673DB5C496951CF282FC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "In the Spotlight",
+          "detail": "Feature in the player spotlight 10 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/41D60DB9BEC893F2D16C540B6360E39CFF0561CB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "Burnt Out",
+          "detail": "Earn 50 'HUNTER' Medals",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/615215B319B7CC9ED625ACF5B8CBD2433EA52D41.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-23T18:07:50Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "Starpower",
+          "detail": "Superstar - Unlock 'Starpower'",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/121F6C534841E3AD6C8F5C9C10B99A4D135DA7C1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-18T01:40:24Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "Formula 15",
+          "detail": "Reach player level 15",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/45EA872F3DE7C1CE279B1E452A6143D875DDFE07.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-19T00:01:06Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "Tag Evolution",
+          "detail": "Earn 5 Ubertags",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/6F66485872F9D6F199C44F0DFA017720732B249E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "Driving Club",
+          "detail": "Perform 1000 'NEAR ALLY' actions",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/7B6DA17D67FDB802F220293DD1282513F8E06793.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "silver",
+          "name": "Snowbound",
+          "detail": "Superstar - Unlock 'Snowbound'",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/F3259B38E0472E7A9DFD51C7BAB46C37E761C9A8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "gold",
+          "name": "Superstars",
+          "detail": "Superstar - Unlock 'Superstars'",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/943A7D94FF4C1B7BB1BADCDB0EFFAB6C6616F498.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "gold",
+          "name": "Founder",
+          "detail": "Superstar - Win the Founders' Trophy",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/577D2BAE9E3A31B5CD42245F9FD5A9F38934A86D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "gold",
+          "name": "Eat DiRT",
+          "detail": "Earn 50 'CHECKMATE!' Medals",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/7836769E5634A3811649F3701D520ED8327A25EA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "gold",
+          "name": "Dizzy Heights",
+          "detail": "Reach player Level 30",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/B0FFC43C2DB23FE0566DB6B0546F9669A0C08801.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-23T18:52:15Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "gold",
+          "name": "It's not an addiction, it's a lifestyle",
+          "detail": "Earn 100 Gold 'GAME TIME' Medals",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/62026B6C7F40E07E4E176B517DFC01E1DFB6B14A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "gold",
+          "name": "ENTER YOUR INITIALS",
+          "detail": "Superstar - Max out your Superstar Rating",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR13954_00_00226CB350D147F2F454C694F18BF5DA1986B6AC7E/46AA129F9376A4BBF3345665F7E03F2033EAFFEF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

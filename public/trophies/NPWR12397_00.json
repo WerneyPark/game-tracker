@@ -1,0 +1,882 @@
+{
+  "generatedAt": "2026-12-17T03:28:31.971Z",
+  "npCommunicationId": "NPWR12397_00",
+  "npServiceName": "trophy",
+  "titleName": "Portal Knights",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/7190EC2EB3833641DEF6F7D63202F3838B822641.PNG",
+  "definedTrophies": {
+    "bronze": 21,
+    "silver": 13,
+    "gold": 6,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 8,
+    "silver": 2,
+    "gold": 1,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Portal Knights",
+      "detail": "Trophies for Portal Knights.",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/7190EC2EB3833641DEF6F7D63202F3838B822641.PNG",
+      "definedTrophies": {
+        "bronze": 12,
+        "silver": 11,
+        "gold": 6,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 8,
+        "silver": 2,
+        "gold": 1,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Ultimate Portal Knight",
+          "detail": "Unlock all other trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/3AF623C8DBA2EB08182F0F0B783BDA3B60A10517.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "silver",
+          "name": "Whack-No-Worm",
+          "detail": "Defeat the Boss Worm without defeating any Small Worms.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/BA6B72A571EF0B3C28FE2D4523EE4B08B98B1860.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-01-10T22:57:27Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Evasionist",
+          "detail": "Defeat the Dragon Boss with 5 Saurian Fighters alive.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/4FDEFA18B7F8FF5B31DE9A13C2A470B90F1821B0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "Can't Touch This",
+          "detail": "Defeat the Hollow King Boss without taking damage.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/810A8429A70D7DEC402B140BBA6EC6536B302150.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "gold",
+          "name": "Workbenching",
+          "detail": "Place a workbench on all islands of area 1, 2 and 3",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/C67672F76BA2B6A2B64DE23503DB431FE053DD84.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Traveler",
+          "detail": "Use a Portal for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/4F52EEE00D3672A58263FB9127D1B123C9297646.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-01-01T20:31:34Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Adventurer",
+          "detail": "Activate 20 portals.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/3F0794FB004E573BFDF65FFD33090E4ECD8CAC0D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "Great Explorer",
+          "detail": "Visit all islands of area 1, 2 and 3",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/C1BDF2234028575DA810FA02507CDE0E9C8F45B8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "Do-It-Yourself",
+          "detail": "Upgrade the Workbench to the maximum Level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/890817F46D2B0971845363D3B7D9F97E78072890.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "Master Smith",
+          "detail": "Upgrade the Anvil to the maximum Level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/CC3839D93E41876C12CB783B898EB02606D1970B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "Master of Magic",
+          "detail": "Upgrade the Altar to the maximum Level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/73042667147C265C185F9E029C38C965F0FB54DC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Man Made",
+          "detail": "Craft your first Item.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/7BABC18C614986408625C16AC0ABD24CDDC11C54.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-01-01T19:59:45Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 77.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Tinkerer",
+          "detail": "Craft 50 Items.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/7D6507911633C329554A428601DCCDE47D465B14.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-01-01T21:37:10Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "gold",
+          "name": "Mass Production",
+          "detail": "Craft 1000 Items.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/204F23FB027D7225727E23E7FF596AC89D3C0E9B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-01-01T23:31:51Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Baby Steps",
+          "detail": "Mine 10 Blocks.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/BBFA7EB3FC1876D098028520EFBB3423850B3D0E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-01-01T19:58:26Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 79.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "gold",
+          "name": "Cubicide",
+          "detail": "Mine 53,596 Blocks.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/FC446B86B1F84D1F3D53F67030D8A824D54D5757.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Exterminator",
+          "detail": "Defeat the Worm Boss.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/B58AE0A44D0CCA110EB6F86A5E9AB0A06A14D95C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-01-10T22:57:27Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Dragon Slayer",
+          "detail": "Defeat the Dragon Boss.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/95E03296E2C030C817D42CCDB1123174DA18342F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Ghost Buster",
+          "detail": "Defeat the Hollow King Boss.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/A05F0B52BAB3244343F66852C009E4CDDE5F74FC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Fledgling",
+          "detail": "Complete all Tutorial Parts.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/042B24C5D04601246CF4563DF812D7BE82F3B823.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-01-01T20:49:33Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "gold",
+          "name": "Down the Rabbit Hole",
+          "detail": "Collect and equip the complete Rabbit Armor and eat a carrot.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/E4D5900689772CD0E7574DFA812E8016030FA07B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Level Up!",
+          "detail": "Level Up for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/E562ADD0937A5A0A5FFC7101F591D31B57103751.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-01-01T20:45:27Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 64
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Level 10!",
+          "detail": "Reach Level 10.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/B9BA3F40605855E865D435FAA9DE68DEF7A6AF1D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-01-06T18:53:37Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "Level 20!",
+          "detail": "Reach Level 20.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/B8C2FB111FE0BD4ABD0535B245D4ECD4A9478AD2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "gold",
+          "name": "Portal Knight",
+          "detail": "Reach Level 30.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/DA166B9774783DFF0D2F3C9346E7FF334658F885.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "On the other side...",
+          "detail": "Visit the Ghostworld.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/BACC3E7F4C3E1FF53609F73FFE0C582EAFF5905A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "A Happening",
+          "detail": "Encounter your first Event.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/025B6F13EDD0154A1210878778C5C6E9B19CE3A9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-01-01T20:54:21Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "silver",
+          "name": "Eventing",
+          "detail": "Complete 10 Event Quests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/583A26FF3342A376E7114E53431B0D670698C32D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "World Changing",
+          "detail": "Complete 50 Event Quests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/7556E6F84F0A5CA93CEEC04A74BC5C3E76474DA9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "gold",
+          "name": "Dedicated Knight",
+          "detail": "Complete 200 Event Quests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/8B436F3B9BB2F7862BABFBC434F232345079E983.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Elves, Rogues, and Rifts",
+      "detail": "Elves, Rogues, and Rifts",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/19379D64F480DE2FC56FF358EBAC6154E5F1F0B1.PNG",
+      "definedTrophies": {
+        "bronze": 9,
+        "silver": 2,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Rookie Cookie",
+          "detail": "Level up for the first time as a Rogue.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/F9B247AD0633954B766A7D104C0DA845F94D047E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Backstab Your Way to the Top",
+          "detail": "Reach level 30 as a Rogue.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/8E2B47348C10E75AD6B0928A9A06C488177DCE70.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "How Low Can You Go?",
+          "detail": "Venture inside the Low Rift.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/A4AA2447E3AB3E79979FB83606413EB340471F3C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Stuck In the Middle With You",
+          "detail": "Reach the Final Rift Forge in the Middle Rift.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/D902043FD1E7234276B654E71973F85F699C57E7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "High Achievers",
+          "detail": "Reach the Final Rift Forge in the High Rift.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/6809F96B1943313AA426BC3841CF54F7C4522E73.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Armor-Retentive (Low Rift)",
+          "detail": "Craft the entire set of Low Rift armor.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/363A01ACEF9D730F79072B941EC85630533D1383.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Armor-Retentive (Middle Rift)",
+          "detail": "Craft the entire set of Middle Rift armor.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/1448A435F9427BED889FDAEE1BF4CC5159416D54.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Armor-Retentive (High Rift)",
+          "detail": "Craft the entire set of High Rift armor.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/536CDF405E42D15FFA7EA7D6CBB21FD4DD0FF234.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Conspiracy on Faynore",
+          "detail": "Successfully complete all of the quests given by the Elves of Faynore.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/5E71287902314A6BB8B618943528F4D3ECA4FB3C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "silver",
+          "name": "High Plains Rifter",
+          "detail": "Reach the end of the High Rift without dying.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/7976C4C8A4AA1C4429AF25A6CA1E4F2C6BC7B187.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "silver",
+          "name": "Nosy Nellie",
+          "detail": "Find ALL secret chests in the High Rift.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12397_00_00FD327D616F672D9CD51BD8471AECC50F70F062EA/1F21EE5B0FD55AE92BB432039D7336AE82B64C6C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

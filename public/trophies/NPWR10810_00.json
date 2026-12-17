@@ -1,0 +1,962 @@
+{
+  "generatedAt": "2026-12-17T03:28:16.839Z",
+  "npCommunicationId": "NPWR10810_00",
+  "npServiceName": "trophy",
+  "titleName": "Grand Kingdom",
+  "platform": "PSVITA,PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/1C23F2F94BA320E040047CD6A03FED22D11806F4.PNG",
+  "definedTrophies": {
+    "bronze": 28,
+    "silver": 15,
+    "gold": 2,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 8,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Grand Kingdom",
+      "detail": "Collecting trophies is part of the experience. If you're gonna play the game to the fullest, then set your sights on Platinum!",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/1C23F2F94BA320E040047CD6A03FED22D11806F4.PNG",
+      "definedTrophies": {
+        "bronze": 28,
+        "silver": 15,
+        "gold": 2,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 8,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Hero of Resonail",
+          "detail": "Congratulations on getting all the trophies!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/B1BBD7F9FF5CD9D92BC2E81EA40A67F3D9D4F188.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "The Beginning of War",
+          "detail": "You are now affiliated with the Guild.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/393695D05467AA5F5130E18421FAA73FE861A08E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-02-12T01:57:27Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "gold",
+          "name": "Golden Baku",
+          "detail": "You finally obtained a Golden Baku!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/40EFED65023D6F297F9700AB5B752DC9BD1A6605.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Fledging Mercenaries",
+          "detail": "You hired a new unit.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/C865A516593AF084ADAF7C9C6BF958B850C31B44.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-02-12T02:11:43Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Novice Blacksmith",
+          "detail": "Forged something at the blacksmith.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/A9F29FD1CEED9D7E64EC7CCFF6C8A3EFEE9F21F9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-02-14T01:30:45Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "A Sharper Sword",
+          "detail": "Upgraded equipment at the blacksmith.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/D601F05C208283824C369BCC4D427032B09C3E17.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "One of a Kind",
+          "detail": "Synthesized equipment at the blacksmith.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/F729D2B74FF2E65A3C1A352CB9AFE22A63685982.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Leave It To Me!",
+          "detail": "Finished off an enemy with an Assist.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/1B5B7FB7935CD975CE6E5A231080F7789CEA2A97.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-02-14T00:28:54Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "True Grit",
+          "detail": "Used Grit to avoid an enemy attack.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/11EC7D07CAC847D85FA1BBDCDE0C5423F3815994.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-02-15T00:47:00Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Four Great Nations",
+          "detail": "Visited each capital of the Four Great Nations.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/330B59C543C686BEC7FF910F77AE99A904823A2B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Obstacle Crusher",
+          "detail": "Removed every type of obstacle on the field.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/BCA77FC5141F0DC62BF7628B3D7FEB36A63EEDD6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Angels in White",
+          "detail": "Met and received treatment from all 4 Healing Sisters.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/FB55A01E509F15685E40C61E3373204C148B22D3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Worn-out shoes",
+          "detail": "Walked 20000 steps.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/2E9C6CA5B65EC9C6240CFA6AB4579BBDCDEF2E85.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "The Road's End",
+          "detail": "Went to all areas on a Travel Quest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/F1713E15F2B34F3D7FF7C3A4991BFFB983E6ECE4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Bounty Hunter",
+          "detail": "Defeated every Bounty Head!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/C0A3EFCF9DA64851471116653C4ACF47C1D3F9EA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Max Stat",
+          "detail": "Reach 99 in any stat on any unit.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/7DF2AC37CEFA5CA0408E4E5A3D8B1D592B95E0E8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "First Class Up",
+          "detail": "Performed a Class Up!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/C2E3C6FE5FB95D9B76925A55D3125E3DC4DEC5E7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "Class Master",
+          "detail": "Leveled a unit to level 99!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/363AB0F98F7E67BA728B1785F2ADA742D9FEF37F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "silver",
+          "name": "Skill Completionist",
+          "detail": "Learned every possible skill on one of your units.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/A840F31E0E56423BD2C10BE468C163A03E30E28D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "Flag Collector",
+          "detail": "Obtained 20 flags.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/4507278B5E093455B25BA15EF2ADB4BD449B580D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Great Order",
+          "detail": "Obtain 150 total policy points.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/B1A7E353BD902B55C25549E56BDEC3DA98A265F2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "gold",
+          "name": "Guild Ace",
+          "detail": "Achieved Mercenary Rank of S!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/DB4554222F840C41AFA818928475A0F0F6EBA1AB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "An Amazing New Record!",
+          "detail": "Knocked back a unit 8 character-lengths. ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/0F34B5FE77B05E2B5BCCDE626567B780EC6B2EBF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "Isn't It Beautiful?",
+          "detail": "Launched a unit 9 character-heights.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/7219781EE0390D09A11CC08C3DF71028F85597C2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "High Damage",
+          "detail": "Dealt 20000 damage with one attack.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/6BD587B700A3876859C179970BCD236C91F68D78.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "Combo Master",
+          "detail": "Performed a 99-hit combo during one turn.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/4A590D723D9292B9088193794938BA9634726F88.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Boundless Courage",
+          "detail": "Achieve victory while morale is low.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/19463F3A5D64CEF42058DC1B168C82D8B099F37F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "silver",
+          "name": "Beyond the Threshold of Death",
+          "detail": "Achieve victory with just 1 HP remaining.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/5FF636F9A0134C0E759F50578DAF266F812E6E87.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Double Finish",
+          "detail": "Killed 2 enemies simultaneously.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/D1B53CD6B4824C96EEE1F9A4B9FBEC6CA392D7CE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-02-14T00:09:09Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Triple Finish",
+          "detail": "Killed 3 enemies simultaneously!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/BF3A0515D9CCEB10A06ECC0D243E3961F528D942.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Major Accident",
+          "detail": "Killed an enemy using knockback damage.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/4BB092B5735E0F958853E0F4513810CAB5E187A1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Object Breaker",
+          "detail": "Destroyed an object while a unit was on top of it.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/132FC19C2857A37F0A061D305654690495DD3582.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Was Someone There?",
+          "detail": "Killed an invisible unit while it was still invisible.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/29A3DC5BC9867035F9CBA794BA9F0E899536DC57.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Leave Me Behind!",
+          "detail": "Prepared to flee from battle, then fled after a unit died.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/13CCB8F3DA1CF6045E2DA3DD9C8A68CDBFBB208C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-02-15T01:11:34Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Oops, My bad!",
+          "detail": "Attack an ally unit with an area-of-effect attack.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/6D48F04607E5B3A4826ACCABD4E5B9A1F486D992.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-12T01:14:55Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 77
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Watch Your Step!",
+          "detail": "Die by stepping on a hazard.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/53F7CB7E7D11460E7562A4FC634073E86A4FA7C2.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Yum, Yum, Yum!",
+          "detail": "An ally was eaten by a Slime.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/99D91C4D7350971A1430F288569DBCF7CAD0BFBE.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "A Lovely Present",
+          "detail": "A Rogue picked up a item containing explosives.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/C94ED69DB9B493F48360E3051537F49036BF95BF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "silver",
+          "name": "Skillful",
+          "detail": "An ally Shaman reflected an attack to kill an enemy.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/0A604C23B4B57F22B3E41E7E05A79B14C7BB68B2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "The Final Explosion",
+          "detail": "Win a battle using the Challenger's self-destruct skill, resulting in a double KO.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/C22703A78E0BC3B5E3A11DF5A148B45F90371E62.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "silver",
+          "name": "Winner of a fierce battle",
+          "detail": "Defeated the Grand Mercenary Squad with a lower-level squad.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/2E091283908C87584A141DDD8F854317B0C7B492.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Stylish",
+          "detail": "Equip glasses on one of your units.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/DE19D19E690586A2C599376E80B0B77F78024A41.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "A Strong Mercenary",
+          "detail": "Adjust a quest's difficulty before clearing it.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/531582DD31B1BA3839D41477B1F38ADBC5684A7D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "silver",
+          "name": "Lone Warrior",
+          "detail": "Clear a Target Quest with just one unit.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/6F5722AA3ECA232DF7994CAB01C87C97BE83BFC1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "silver",
+          "name": "Furious Success",
+          "detail": "Clear a Destination Quest without using field skills and items. (Spy Quests excluded)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/EA438E8396537DCEB7965041EBE5A64ABEF9A959.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "silver",
+          "name": "The Very Model of a Modern Mercenary",
+          "detail": "Clear a Destination Quest without engaging in battle! (Spy Quests excluded)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR10810_00_003A9132145EF195DE36957CBC500BADDDD584C9AA/E14135467C1DFAA2ED08531A428C628B8F924927.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

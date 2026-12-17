@@ -1,0 +1,1242 @@
+{
+  "generatedAt": "2026-12-17T03:28:34.093Z",
+  "npCommunicationId": "NPWR12435_00",
+  "npServiceName": "trophy",
+  "titleName": "Dragon's Dogma: Dark Arisen",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/63E14A41456EFB726221E1E552BB9665D8B12069.PNG",
+  "definedTrophies": {
+    "bronze": 54,
+    "silver": 4,
+    "gold": 1,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 19,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Dragon's Dogma: Dark Arisen",
+      "detail": "Trophy set for Dragon's Dogma: Dark Arisen.",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/63E14A41456EFB726221E1E552BB9665D8B12069.PNG",
+      "definedTrophies": {
+        "bronze": 54,
+        "silver": 4,
+        "gold": 1,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 19,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "The True Arisen",
+          "detail": "Collected all other Dragon's Dogma trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/C0008286FE8E255CBF734AE8D48BF6F16A3366D2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "It Begins",
+          "detail": "Completed the prologue.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/558DD42109C4F2AE7D36F6AB1D820E79745F73DA.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-12-23T02:10:50Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 87.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Onward",
+          "detail": "Departed from Cassardis.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/4689E29A39F12EA70B61C33D05CA79D831A1BA61.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-12-23T16:20:10Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 74.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "A New Ally",
+          "detail": "Summoned your own pawn.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/286105A58A2A3DB4A001BC767F308A96EB1E17B9.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-12-23T17:13:49Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 67.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Getting a Head",
+          "detail": "Earned the approval of the Enlistment Corps.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/B3C76CD2B10B07F7CE5DDAC0C5B002D5DFF144BA.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-12-23T20:49:00Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 60.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "The Courier",
+          "detail": "Entered Gran Soren.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/F850389FB0247CDCE8A50BD2FCA2A8299D894478.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2017-12-25T01:01:22Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Writ Large",
+          "detail": "Received a writ from the castle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/46BABD34028C3026032DA693A22D04A6D48B5387.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2018-05-13T00:20:15Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Come Courting",
+          "detail": "Attended an audience with the duke.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/A56D8826BB277C9004E6662B171849EB2BFF1671.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2018-12-31T16:56:09Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "The Message",
+          "detail": "Received the duke's commendation.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/E98044A15ECE6ADBE9CCC06747D26361574CCD8F.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Rough Landing",
+          "detail": "Completed the urgent mission.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/385CFE99A7ECBE8DE5292FD7D74DDF412C04E6D3.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Destiny",
+          "detail": "Accepted the Godsbane blade.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/E4A12E53F4FCE5838B78AFED1D8C5520DB6E6CDF.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Treacherous",
+          "detail": "Peered into the very depths of the world.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/31E87654AC4832338E4895834784C5B11909FD05.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Freedom",
+          "detail": "Escaped the yoke of eternity.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/28DC7543AF4F11DA9D550FB6141F75F44E677B74.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Mercy",
+          "detail": "Dealt the blow of deliverance.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/92C07D3B97D9A01FEAF7C360F733EE9D37FFBB34.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Solitude",
+          "detail": "Obtained the almighty power of sovereignty.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/8F42F9E294F069FF486051DF8EF67C2F4F783544.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Servitude",
+          "detail": "Soar unto a new world.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/53E2A1F464CFC03E0186FA9CAF932574BB79878F.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Peace",
+          "detail": "Took refuge in an illusion.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/649F89C1A448371D5049766DCAE25739F49827CD.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "Closure",
+          "detail": "Put an end to all things.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/D8D8B70828464E814D6970E8149F2033ECE98985.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "The Laborer",
+          "detail": "Completed 50 notice board quests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/543180CF6158E89A1534C9376A6B996E4A441758.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "The Hero",
+          "detail": "Completed all pre-planned, non-notice board quests.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/672F9F5D6FFC3A45934D7384F08F259E4BAAF83F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Human Resources",
+          "detail": "Changed your vocation.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/59DAA7B3D0B6389C134F047D0776C8EC0A21A643.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-12-25T18:17:25Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "The Specialist",
+          "detail": "Learned all the skills of a single vocation.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/6164635FC60735654A72427576DDE2560826400D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "The Veteran",
+          "detail": "Defeated 3,000 enemies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/E63822C2FAE02E75FB620DCAE16D63B201471F7B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Headshunter",
+          "detail": "Defeated a hydra or archydra.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/A2ECAA5D231DF79CDBE1D707D4A91489AD94619D.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Eye Contact",
+          "detail": "Defeated an evil eye.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/0F775EC60BAD7683A860AF42468ECD852E5F0CE2.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Serpents' Bane",
+          "detail": "Defeated a drake, wyrm, and wyvern.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/C941ABA65B7F8F835AC9E665B4B14BC297275AF4.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "silver",
+          "name": "The Messiah",
+          "detail": "Defeated the Ur-Dragon.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/9AB8CFD408DD9F7108D8983B74B93753637A552F.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Local Recruit",
+          "detail": "Directly enlisted a pawn to your party.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/9C640A2150B1DBB0231531A6D1FF5F16E1EE3BDE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Foreign Recruit",
+          "detail": "Enlisted a pawn to your party from beyond the rift.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/BE4F4AB14CF46108AAC3025BCC4FAF8588AB0FD4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-05-12T23:18:41Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 57.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "The Captain",
+          "detail": "Enlisted a large number of pawns.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/98A776B9A7313DE1AE9A54DBBEF990E681136520.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Inhuman Resources",
+          "detail": "Changed your main pawn's vocation.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/2FA4543325F0BE3D4214692316DBCD15D65C4A32.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-25T21:26:50Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "The Savior",
+          "detail": "Used a Wakestone to restore the dead to life.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/7B0D96EDAAF681046C4AC2BA9473AAAD2FFA0437.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-05-13T00:20:46Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "The Knave",
+          "detail": "Obtained a forgery.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/0946E4F5AD5B014EA231E20E0DCB88840871F1E6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-28T23:41:13Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "The Artisan",
+          "detail": "Combined two materials to make an item.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/8F283F08B2D95C50EA3876837BA399DF12EDA3D0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-12-25T22:35:56Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Dragon Forged",
+          "detail": "Strengthened equipment in wyrmfire.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/4C1E2604D959F0DC44FEAC9963F1DAE8B9EDD17D.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Well Equipped",
+          "detail": "Obtained 350 pieces total of weapons and armor.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/4C06827DB34290639365A8C11CF1E476350450A4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "A Queen's Regalia",
+          "detail": "Dressed a male party member in women's clothing.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/CA60A93A4F1AC65FCAE3DA6EC9CF2EF6C8FAD2B4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "The Philanthropist",
+          "detail": "Gave 50 presents.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/6B37BFB8723AC2DB6FC4A385FD9AFE180BDFC571.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "The Escort",
+          "detail": "Acted as a reliable travel companion.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/F1D879528A9F1A0D5C98D02355F0820FFED678BC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Affinity and Beyond",
+          "detail": "Raised a person's affinity to the maximum.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/780E48F29416941F2F2F373C2B267F52D23AAFAB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Into Dripstone Cave",
+          "detail": "Entered the azure caverns.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/E7C684C481E5114C86AC2DD258AC58CFA17CF4DA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-12-23T21:05:51Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Into the Ancient Quarry",
+          "detail": "Entered the ancient quarry.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/6C5705AD85B8E0F1DCC3FA02C13067403D0E3A27.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2017-12-25T03:34:17Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Into Soulflayer Canyon",
+          "detail": "Entered the Soulflayer Canyon.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/8DA546D8D6CDF2ABFDA35485D258D0B93755CF57.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Into the Manse",
+          "detail": "Entered the duke's manse.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/5243C05B15044BF11DE93F2EE1050A6927C6605D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Into the Frontier Caverns",
+          "detail": "Entered the southwestern caves.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/56E4424E50A9357AB415D1300CFF1D3B563F4468.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-30T15:57:15Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "The Tourist",
+          "detail": "Visited 50 locations.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/7B34433A4CB09295541C9ADE661459B863BA5C82.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-01-13T01:58:51Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "The Vagabond",
+          "detail": "Visited 100 locations.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/B11222857C491293F418D6F24E74478BF307F023.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-30T16:41:26Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "The Explorer",
+          "detail": "Visited 150 locations.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/2AA4F2EEE2D773EA869D4EC3425CA4E2CFB18FBD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "gold",
+          "name": "The Ever-Turning Wheel",
+          "detail": "Completed the adventure a second time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/0B0FD5F9744A50A108B57CE0991A41E4715D7D8A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "The Coin Collector",
+          "detail": "Earned a total of 10,000,000G.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/FFD2E01B5B2686D81E577F605E95D74A97F5D8FE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "The Patron",
+          "detail": "Helped Madeleine open her shop.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/4716D1F942847AF1FF2864C6E81BA3D0207A8329.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-30T00:58:34Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "Cheat Death",
+          "detail": "Defeated Death in Bitterblack Isle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/BF7993425B2594D7AF3097E239C957331564F2D6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "Conqueror",
+          "detail": "Defeated Daimon for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/48E27929CCA87B0B3AEDE21004737EB7B3542A69.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "silver",
+          "name": "True Conqueror",
+          "detail": "Defeated Daimon in his true form.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/F4000707761C34B79F4941833593402AEFD92E96.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "silver",
+          "name": "Hardened Veteran",
+          "detail": "Completed game in Hard Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/D7B6FFFA5164E5720D03B506C83D3CEAB5BBD0F4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "100",
+          "detail": "Reached LV 100.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/FFF21058B0B91FB77575FE7F37B6973EB9B5BCBD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "200",
+          "detail": "Reached LV 200.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/903A8A12836764E0C937DCF9BB7A1C6897AD45A7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "bronze",
+          "name": "Eye Gouger",
+          "detail": "Defeated the Gazer in Bitterblack Isle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/365512D18AC0A4EE53E34715D23636C0FCB41E49.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "bronze",
+          "name": "The Inquisitor",
+          "detail": "Defeated the Dark Bishop in Bitterblack Isle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/D9165088AF47E856DCFE855AF455BECD8137C8C2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 59,
+          "type": "bronze",
+          "name": "The Sprinter",
+          "detail": "Completed game in Speedrun mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12435_00_005AC70AE9A99345539CE98C9CEF4C788EB4ABA39F/0AF31091B7340CABA2203746DE3024589B42CD8D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

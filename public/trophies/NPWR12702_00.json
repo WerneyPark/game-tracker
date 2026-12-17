@@ -1,0 +1,962 @@
+{
+  "generatedAt": "2026-12-17T03:27:52.906Z",
+  "npCommunicationId": "NPWR12702_00",
+  "npServiceName": "trophy",
+  "titleName": "オメガラビリンスZ",
+  "platform": "PSVITA,PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/260FD2A3AFE81A6935453573D0CC97890DA3E54E.PNG",
+  "definedTrophies": {
+    "bronze": 29,
+    "silver": 14,
+    "gold": 2,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 2,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "オメガラビリンスZ",
+      "detail": "オメガラビリンスZ",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/260FD2A3AFE81A6935453573D0CC97890DA3E54E.PNG",
+      "definedTrophies": {
+        "bronze": 29,
+        "silver": 14,
+        "gold": 2,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 2,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "おっπマイスター",
+          "detail": "全てのトロフィーを取得した。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/7DA902094236C52FBE1ED8DFD8DADFE81B0AD995.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "silver",
+          "name": "マスターキー",
+          "detail": "ギャラリーのキーを全て手に入れた。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/E047E1181FD7DA71849ED932FE90E524C2ACE5DA.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "エクステンション！",
+          "detail": "全ての拡張を行った。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/23CC9C85F212191BFFF305CBB1339FABBF7F9EB5.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "新たな冒険の始まり",
+          "detail": "庭園１・妖精との出会いをクリアした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/93B740E1CCFE53B7176538052171034192AC8618.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2019-02-27T23:00:30Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 94.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "聖洞の思い出",
+          "detail": "聖洞５・うららと一緒をクリアした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/8B038ACC8C8AAE627B2864F95A2C20B6F47ABECB.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "拒絶の聖洞踏破",
+          "detail": "拒絶聖洞３・封印の水をクリアした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/00209BFF72B546B9FD6BA6987D851A62B4E66CC8.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "支配の聖洞踏破",
+          "detail": "支配聖洞３・泉の儀式をクリアした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/49FA4CEDC1FAEA7685B5DF2FA900E4E64568EF65.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "庭園を抜けて",
+          "detail": "庭園４・迷宮再びをクリアした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/EC7DB217F14D6EABF7364D992419F7CBEF81D206.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "冒険の終わり",
+          "detail": "神殿３・欲望の魔女をクリアした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/9E869210AE08A986FFEB975838521CDFC2C70088.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "賢者の試練踏破",
+          "detail": "賢者の試練を全てクリアした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/5603256DCF496A16A0A63C55160EE70358256C95.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "黄昏の洞窟踏破",
+          "detail": "黄昏の洞窟をクリアした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/67D2C02039EEE1FD5B3C941398C4916E5EDC8234.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "夢美城店守閣踏破",
+          "detail": "夢美城店守閣をクリアした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/DA9967F12F102F42374DE0E169E5F52DCC9C4C91.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Ｚ胸♡スポット踏破",
+          "detail": "Ｚ胸♡スポットをクリアした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/FE06C03C7464E010C82491C14CF13D2EDE2410C5.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "理事長のヒミツ特訓踏破",
+          "detail": "理事長のヒミツ特訓をクリアした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/385465C98249187D018887215D11508A7A0BCC58.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "gold",
+          "name": "紅蓮の塔踏破",
+          "detail": "紅蓮の塔をクリアした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/7AAFC0B7279F22B31FE5B0BEFCDE0AC0F3AD1196.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "ωパワーギャザラー",
+          "detail": "累計ωPが300000を超えた。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/2C1339F3D7E029031B7989416C64EE78BF10809F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "偉大な冒険者",
+          "detail": "累計冒険回数が100回を超えた。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/DBB4516793EC91D688433BBA72C5081A1AA97E30.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "ωを狩る者",
+          "detail": "累計モンスター討伐数が1000匹を超えた。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/20F1A5126A1B5821667499FD6569D9935AAB89E0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 56.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "新たな目覚め",
+          "detail": "初めて悶絶☆覚醒をした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/77DD9648D92A98E429B9E61429143BAA9E69EB5D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 77.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "悶覚見習い",
+          "detail": "悶絶☆覚醒中に、初めて恥じらいブレイクを発生させた。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/03669410A40D6383636A2E29A6A414D6223BE593.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 76.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "絶舌マスター",
+          "detail": "全ての覚醒シーンにて恥じらいブレイクを発生させた。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/FBF4F764AA72F0AC62F74944EBA07CA529D84680.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "イケない行為",
+          "detail": "ドロボーに成功した。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/A5458C3E887CAD22D5008762305A1FD8B567E7F0.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "お手並み拝見",
+          "detail": "初めて強化合成した。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/300FC892CD50E3D273F539C73AB3D1B390A9A5A9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 70.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "パイの友達",
+          "detail": "強化合成した回数が100回を超えた。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/80934913BC1875C7102378C6880E136E2F329516.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "初めての…",
+          "detail": "初めて鑑定した。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/962435DD1186D394E11EBCD17BD7B29051D9DC2D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-02-27T23:05:25Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 93.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "初級おっπ鑑定士",
+          "detail": "鑑定した回数が10回を超えた。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/403BA1F99B9C824607401245F1025F1E448DABFA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 67.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "超級おっπ鑑定士",
+          "detail": "プレイアブルキャラ全員で鑑定した。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/F772C0135A7F00D987FB26FB74B87F3AD2667EE0.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "温泉マスター",
+          "detail": "生徒全員の温泉イベントを見た。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/BA01978CDAC620A92E34926B6BBAD2C3749E9CBD.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "Z胸マスター",
+          "detail": "生徒全員がZ胸モードになった。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/BB392DD0FB13ED393CC80CCB92AF7B931F6D5A00.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "ハイスコアラー",
+          "detail": "200000点以上のスコアを獲得した。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/45B16BA8E024EA30651F08BC0672608AB2A2A3E4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "死神キラー",
+          "detail": "死神を倒した。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/F2BDAB39D5D4D2A2FDD66BBAF1CD50C5F44D01A9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "silver",
+          "name": "無双の武器",
+          "detail": "強化値+99の「神ωソード」を手に入れた。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/3900EC5542079A5D7FD26EC507C914E4F862737D.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "silver",
+          "name": "無比の防具",
+          "detail": "強化値+99の「イージス」を手に入れた。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/78DB17EF74916F65281C9E25CB5AB816CCF4D0A5.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "silver",
+          "name": "究極のブラ",
+          "detail": "強化値+99の「聖女のブラ」を手に入れた。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/5820056F491C7EF5A8C2A3E7E7729AB22CED42C6.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "silver",
+          "name": "至高のパンツ",
+          "detail": "強化値+99の「聖女のパンツ」を手に入れた。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/B5DEE02672760E4B8FDA27023FDD8A26CC26BEA0.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "愛那完全覚醒",
+          "detail": "愛那のスキルを全てMAXにした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/0F32CA122666D3FB8E2A0045DA05C8529BD36148.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "なこ完全覚醒",
+          "detail": "なこのスキルを全てMAXにした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/6AD6CB30D596141B943165424BA00106B500FE4B.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "紗衣里完全覚醒",
+          "detail": "紗衣里のスキルを全てMAXにした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/2D540BD17DE948454F94ED133F4B8E8C9FFF6372.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "真理華完全覚醒",
+          "detail": "真理華のスキルを全てMAXにした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/6E6D3A066D9A827010946E11ED877C4A80BD04C6.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "美玲完全覚醒",
+          "detail": "美玲のスキルを全てMAXにした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/9EF32861C2F40DB0E72F94360E4D6570C3758DB4.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "莉央完全覚醒",
+          "detail": "莉央のスキルを全てMAXにした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/A3F2E0CB58F5465BBD4363F679B627252ECD31F7.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "うらら完全覚醒",
+          "detail": "うららのスキルを全てMAXにした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/5DCAAE43099EC1807A91F2AD0DBE41C078AEDE06.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "キャラソンマスター",
+          "detail": "プレイアブルキャラ全員がマイクを使った。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/9B39A1D98581240A30702D5BC334B7773C544F46.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "PTA会長",
+          "detail": "バストを合計1181回タッチした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/FB9FFB5B363E11DA97A124128E6454ECF0819373.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "gold",
+          "name": "アイテム博士",
+          "detail": "アイテム図鑑をコンプリートした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/2AC3342CC2C9FA0A3DDDBACC1B96AB04C1CF1D49.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "silver",
+          "name": "モンスター博士",
+          "detail": "モンスター図鑑をコンプリートした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR12702_00_00900B9B95A595FF033BBEDC0026EEDACE7F7DE6B3/AD4E103324031F25D66C6F9BB1D6C08B17CECE0A.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

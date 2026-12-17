@@ -1,0 +1,302 @@
+{
+  "generatedAt": "2026-12-17T03:28:25.202Z",
+  "npCommunicationId": "NPWR04324_00",
+  "npServiceName": "trophy",
+  "titleName": "Fruit Ninja",
+  "platform": "PSVITA",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04324_00_004C340E666C14584736C30D1F940D4058BEAF682D/1D926346CC63EE3C1E914266528BE5BBA9E57866.PNG",
+  "definedTrophies": {
+    "bronze": 9,
+    "silver": 3,
+    "gold": 1,
+    "platinum": 0
+  },
+  "earnedTrophies": {
+    "bronze": 6,
+    "silver": 1,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Fruit Ninja",
+      "detail": "Trophies for Fruit Ninja",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04324_00_004C340E666C14584736C30D1F940D4058BEAF682D/1D926346CC63EE3C1E914266528BE5BBA9E57866.PNG",
+      "definedTrophies": {
+        "bronze": 9,
+        "silver": 3,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 6,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "bronze",
+          "name": "Are you Kidding ?!",
+          "detail": "Fail with the same score as your personal best",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04324_00_004C340E666C14584736C30D1F940D4058BEAF682D/4BB39CF38C5D90965A5A6657BBDFB594250AC208.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Tee Hee Hee",
+          "detail": "Get a score of 69",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04324_00_004C340E666C14584736C30D1F940D4058BEAF682D/BCD1BCA46C3F54FBCCD36A54684C73F51B37C682.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-02T14:23:18Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Year of the Dragon",
+          "detail": "Slice the secret fruit!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04324_00_004C340E666C14584736C30D1F940D4058BEAF682D/C43FD83CE30B7D11C1255D2605E04E635823FB6E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Over Achiever",
+          "detail": "Get a score over 400 after all bonuses in arcade mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04324_00_004C340E666C14584736C30D1F940D4058BEAF682D/28A6F7B46125115B478EC63634CBFAECD95813AA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-02T14:05:34Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Under Achiever",
+          "detail": "Get a score less than 20 after all bonuses in arcade mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04324_00_004C340E666C14584736C30D1F940D4058BEAF682D/8DF587394CEF53C435222FEDA224F0122246728F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-02T14:14:50Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Bomb Magnet",
+          "detail": "Hit three bombs and score over 250 after all bonuses in arcade mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04324_00_004C340E666C14584736C30D1F940D4058BEAF682D/641676DF2A177FF276CE4CF9102E75C63DB1446A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-02T14:17:04Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Moment of Zen",
+          "detail": "Achieve a score of 200 in Zen Mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04324_00_004C340E666C14584736C30D1F940D4058BEAF682D/E1A3C9F9C85E5A2969A0D923456E7A27059D8371.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-02T13:59:21Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Lucky Ninja",
+          "detail": "Get 6 criticals in one round of classic mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04324_00_004C340E666C14584736C30D1F940D4058BEAF682D/547DDE45A3DFB4A2ACEE02D92E2A6C32008E6476.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Deja Vu",
+          "detail": "Kill 4 of the same type of fruit in a row in classic mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04324_00_004C340E666C14584736C30D1F940D4058BEAF682D/10BE2064421EF55758E4A446D2FD06952B4B2640.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-02T13:55:15Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "Friend or Foe",
+          "detail": "Invite a Friend and Defeat them in an Online match",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04324_00_004C340E666C14584736C30D1F940D4058BEAF682D/D7CC852D5393A99B4877CA6DF6ED06E9DA44A94E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "Combo Mambo",
+          "detail": "Slice 6 fruit in a combo",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04324_00_004C340E666C14584736C30D1F940D4058BEAF682D/EBC3A9671D527AFA9BF640025B638AC3CB7572B5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-02T14:01:05Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 62.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Fruit Annihilation",
+          "detail": "Kill 10000 Fruit Total",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04324_00_004C340E666C14584736C30D1F940D4058BEAF682D/1339BC395C45F8B0C20794B6E80CAA4496BE0B8D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "gold",
+          "name": "Collector",
+          "detail": "Unlock all Blades and Backgrounds",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04324_00_004C340E666C14584736C30D1F940D4058BEAF682D/7AAF94817B7C0DD7489FCEF7344CF05D080E8434.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

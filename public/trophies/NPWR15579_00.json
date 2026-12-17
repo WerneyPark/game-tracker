@@ -1,0 +1,782 @@
+{
+  "generatedAt": "2026-12-17T03:28:29.339Z",
+  "npCommunicationId": "NPWR15579_00",
+  "npServiceName": "trophy",
+  "titleName": "Spyro the Dragon",
+  "platform": "PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/CC063E2970EBA4D606273141E6E562E3B56EB10B.PNG",
+  "definedTrophies": {
+    "bronze": 16,
+    "silver": 17,
+    "gold": 3,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 8,
+    "silver": 2,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Spyro the Dragon",
+      "detail": "Spyro the Dragon Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/CC063E2970EBA4D606273141E6E562E3B56EB10B.PNG",
+      "definedTrophies": {
+        "bronze": 16,
+        "silver": 17,
+        "gold": 3,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 8,
+        "silver": 2,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Gnasty's Demise",
+          "detail": "Collect all Spyro the Dragon Trophies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/45F9D787083A522081F0CE042A8DCF0F7A8B9B9A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Boom!",
+          "detail": "Take a trip with a Balloonist",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/0D894674BA104A9D958B7BF549C4D6D18D324855.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-12T00:08:11Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 74.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Hop, Skip, and Jump",
+          "detail": "Find the hidden entrance to Sunny Flight",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/A3CBA547C3299928C1D6B0BFB6CC8CAAD3627033.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-11T23:22:03Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 68.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Sheep Kebab",
+          "detail": "Flame 10 sheep in Stone Hill",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/7C4B1F550FB9E002908B2F347141CDAD830B48C8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-11T23:58:42Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Light My Fire",
+          "detail": "Light the two bonfires in Dark Hollow",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/D4928B986B59C17F5991DFD7D2ED81428C0D467C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-11T23:45:45Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 54.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Leaf on the Wind",
+          "detail": "Glide to secret Egg Thief area in Town Square",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/CD8F3CE569BEAFCB4E26F84EF563CB8A55763786.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-11T23:15:41Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 58.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "Barnstormer",
+          "detail": "Do a loop around an arch",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/7994D43147557579531EA8E13503B51E2334829F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "Burnt Toast",
+          "detail": "Defeat Toasty without getting hit by him",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/3BA82CDE32277C7612EC329B1F378AB33229124E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-16T18:17:59Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 56.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Shoot the Moon",
+          "detail": "Use a cannon to dispatch a taunting Gnorc",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/B1DC9745DF329D690CE8EF4A7E663FFBA4966560.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-12T00:12:01Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Bird Brained",
+          "detail": "Charge a Vulture",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/7FF9BF73FF09337336BFB01DF1882B4DB305EF9F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Birds of a Feather",
+          "detail": "Flame every Vulture in Cliff Town",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/DDA6B2CEDA01308396AAB1C39B6C10FF011B34D8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2018-12-16T18:37:48Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Triathlon",
+          "detail": "Defeat all three Ski Gnorcs",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/B58F690AA602DC2DC3711AF308F47E7A605AC502.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Hot Wings 1",
+          "detail": "Flame all Fairies in Night Flight\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/1104107FF0A95C05AB23424A13A9936198A5FE33.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "What's in the Box?",
+          "detail": "Unlock the strong chest in Doctor Shemp",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/B645E2F97230046063C8AF8A4F9A601B8E6BF5A6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-01-13T22:28:50Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Comin' Through!",
+          "detail": "Charge through 4 Armored Druids near the start of Magic Crafters",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/D7013ABB1C5E6171F64FD6EB276F28CB359262A4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "Pops of the Tops",
+          "detail": "Detonate 3 explosive chests on the pillars in Alpine Ridge",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/9FA2B4D62A1852027E7B410C59544F0ED5B85DC1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Arachnophobe",
+          "detail": "Defeat all Metalback Spiders",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/C1268CA3A783592A4818FCD6D5794990AB384B3B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "Egg Hunt",
+          "detail": "Defeat hidden Egg Thief in Wizard Peak",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/F71BAB2E2BF7B259D9C0AD5248609C89989CE397.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "silver",
+          "name": "Hot Wings 2",
+          "detail": "Flame all Fairies in Crystal Flight",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/73674CB056FE9A0339F99A148FCC82F6E26AFFAB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "Gatherer",
+          "detail": "Collect 400 gems in Blowhard\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/87FAAAFEEAB84CE7DAEC2064A9C2038BF50C1381.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2019-01-13T22:56:10Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "Mushroom Hunter",
+          "detail": "Flame 5 Glowing Mushrooms in Beast Makers",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/1B53E3AD14EA622E55653BC5EC1EA43E22ADD8A3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Rocketeer",
+          "detail": "Light 3 fireworks within 15 seconds",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/056BD0913992D276310A514B128A04391CFA7DFD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Cage Free",
+          "detail": "Free a trapped Chicken",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/D774EE1834A10E99497D7507E5A58D5C606BCFC1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "gold",
+          "name": "Launch Date",
+          "detail": "Jump off every Supercharge ramp in Tree Tops",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/8E0CC4DCF5D1160B4FF340A0E65F59218A4F4547.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "I Believe it is Time for Me to Fly",
+          "detail": "Complete Wild Flight without touching the ground",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/DE0BEAA305BA29DD75809F1DCF2478DCDB1E8331.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "Gems in the Rough",
+          "detail": "Collect 500 gems in Metalhead",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/88BADC8A4DFA754481BFCD2AD2341102B922FEB7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Fool's Errand",
+          "detail": "Charge through 3 Armored Fools in a row",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/E5376E5EEDCDB8C90AFB991E4942A31522116E03.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "silver",
+          "name": "Bad Doggies!",
+          "detail": "Defeat 3 Demon Dogs in large form",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/B0655F2993E3C90AE86CA4D34FC9B622E9C2D753.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "All Puffed Up",
+          "detail": "Charge through 4 Puffer Birds in a row",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/3D853E7A6620F9EF6432CDEF5A27ADD69C81C465.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "Scrap Metal",
+          "detail": "Defeat all Tin Soldiers\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/F2BC6CEB2A066C3CC5B2097D0CAC991108F42C6E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "gold",
+          "name": "Fly Like an Eagle",
+          "detail": "Complete Icy Flight without touching the ground",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/817F285597167C40AED404554312BEE2FF85818B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "silver",
+          "name": "Jacques-tacular",
+          "detail": "Defeat 4 Nightmare Beasts in one glide",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/BD9CEACC460CAC8BF05DA138CCE09F4177D942CD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "gold",
+          "name": "I'm in the Money!",
+          "detail": "Unlock Gnasty's Loot",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/62C6F4F5AF780CBE481651A2DC3F8D03B613DDF4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Ratastic!",
+          "detail": "Complete Gnorc Cove without killing any Rats",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/E6F2137311D9D773FCC43090FD2D1C9B1778FA45.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "silver",
+          "name": "What Really Grinds My Gears",
+          "detail": "Destroy 6 gears in Twilight Harbor",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/7F4035E618193C98FFC34EB392D582D510438A6B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "silver",
+          "name": "Dragon and On and On",
+          "detail": "Get Gnasty Gnorc to complete 5 laps\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/A91690D73F5CDF38D154BFB988F8826EC35E2685.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "silver",
+          "name": "Hoarder",
+          "detail": "Collect all gems in Gnasty's Loot",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15579_00_007C8BE5C173341640B8AE4ED8348867D2E122002B/ECA5E73D32ECC180135F0056DB01940E32F2722F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}
