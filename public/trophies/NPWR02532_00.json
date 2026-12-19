@@ -1,0 +1,362 @@
+{
+  "generatedAt": "2026-12-19T16:59:13.123Z",
+  "npCommunicationId": "NPWR02532_00",
+  "npServiceName": "trophy",
+  "titleName": "Sonic Adventure 2",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02532_00_00A9EA0B25D873F5CC52500DBFD361D9DB00F2A594/9A3A2584034EA4943515A96866FB6126E28BBB28.PNG",
+  "definedTrophies": {
+    "bronze": 8,
+    "silver": 5,
+    "gold": 2,
+    "platinum": 0
+  },
+  "earnedTrophies": {
+    "bronze": 1,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Sonic Adventure 2",
+      "detail": "Sonic Adventure 2: Trophy",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02532_00_00A9EA0B25D873F5CC52500DBFD361D9DB00F2A594/9A3A2584034EA4943515A96866FB6126E28BBB28.PNG",
+      "definedTrophies": {
+        "bronze": 7,
+        "silver": 4,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "bronze",
+          "name": "Hello World",
+          "detail": "Clear stage 1 on either side in story mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02532_00_00A9EA0B25D873F5CC52500DBFD361D9DB00F2A594/AAB5167AFC4B2D8AA48089AC3EA6B38D594375ED.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-05-24T21:56:04Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 71.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Chao!",
+          "detail": "Name your Chao for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02532_00_00A9EA0B25D873F5CC52500DBFD361D9DB00F2A594/94E6365AAE8598A001ACB8C6139CB7C7A90949E8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Chao Raiser",
+          "detail": "Raise all 5 properties of any one Chao up to level 10.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02532_00_00A9EA0B25D873F5CC52500DBFD361D9DB00F2A594/66F0D37380053BEC525F8C56C2843940307D5383.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "HERO!",
+          "detail": "Clear HERO side in story mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02532_00_00A9EA0B25D873F5CC52500DBFD361D9DB00F2A594/8E1F529AE71715FCED67A0A345CBFE484327FB59.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "DARK!",
+          "detail": "Clear DARK side in story mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02532_00_00A9EA0B25D873F5CC52500DBFD361D9DB00F2A594/F8D9ED35B1B4E1BC9380DFCD91FB2D37DC98D3D3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Boss Attack",
+          "detail": "Clear all 3 modes in Boss Attack Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02532_00_00A9EA0B25D873F5CC52500DBFD361D9DB00F2A594/6D3101BF4C291385E8FD9AED8D7DFCE59F82903C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Mission Complete",
+          "detail": "Win all A RANKs (5 A RANKs) in any one stage in story mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02532_00_00A9EA0B25D873F5CC52500DBFD361D9DB00F2A594/668BA5C298133B1F4A95335B38D66331C9824E22.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "Heaven or Hell",
+          "detail": "Raise a HERO Chao and a DARK Chao with your hero and dark characters respectively.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02532_00_00A9EA0B25D873F5CC52500DBFD361D9DB00F2A594/DAD6E67B631B5DBBFCF8DE0AEF96AB2C44C21E0F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "Beyond Good And Evil",
+          "detail": "Clear LAST part in story mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02532_00_00A9EA0B25D873F5CC52500DBFD361D9DB00F2A594/E204C389CBA62CE629E4A5ACB7FF29D203AAD961.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "Speedy Racer",
+          "detail": "Win NO.1 in expert level in kart race.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02532_00_00A9EA0B25D873F5CC52500DBFD361D9DB00F2A594/F3DCE72EB6B73FE9CF42498760151BC9A2478458.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "Emblem Collector",
+          "detail": "Unlock 90 emblems.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02532_00_00A9EA0B25D873F5CC52500DBFD361D9DB00F2A594/131E1C3843B29C7C142B9FF895FB3E2D67214845.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "gold",
+          "name": "You Are The Legend",
+          "detail": "Win A RANK in all stages in story mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02532_00_00A9EA0B25D873F5CC52500DBFD361D9DB00F2A594/1BF422860024F291E71E89F5096323517C7D170A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Sonic Adventure 2: Battle",
+      "detail": "Sonic Adventure 2: Battle Trophy",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02532_00_00A9EA0B25D873F5CC52500DBFD361D9DB00F2A594/3E80384C663F324CA904EC840EBE1A2BBA6D4B4F.PNG",
+      "definedTrophies": {
+        "bronze": 1,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Level 4!",
+          "detail": "Play all level 4 stages in Action Race, Treasure Hunter and Shooting Battle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02532_00_00A9EA0B25D873F5CC52500DBFD361D9DB00F2A594/661B5A6092541634476AF719BB0E44334886EF02.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "Karate Master",
+          "detail": "Beat all your enemies in Super Level in Chao Karate 1P mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02532_00_00A9EA0B25D873F5CC52500DBFD361D9DB00F2A594/AEA4FC4096C96FFAA1704F28F4E57D4814B14FAE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "gold",
+          "name": "Emblem Mania",
+          "detail": "Unlock all 180 emblems.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02532_00_00A9EA0B25D873F5CC52500DBFD361D9DB00F2A594/A916E7BB5E488B78643418115712D370A4EACE00.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

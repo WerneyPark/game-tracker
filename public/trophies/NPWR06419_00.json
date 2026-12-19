@@ -1,0 +1,902 @@
+{
+  "generatedAt": "2026-12-19T16:59:58.803Z",
+  "npCommunicationId": "NPWR06419_00",
+  "npServiceName": "trophy",
+  "titleName": "Battle Princess of Arcadias",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/0BAE728762C2DA678A5A8DC51BB0DBFCFDCBEE0C.PNG",
+  "definedTrophies": {
+    "bronze": 30,
+    "silver": 8,
+    "gold": 4,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 30,
+    "silver": 8,
+    "gold": 4,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Battle Princess of Arcadias",
+      "detail": "Battle Princess of Arcadias Trophy",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/0BAE728762C2DA678A5A8DC51BB0DBFCFDCBEE0C.PNG",
+      "definedTrophies": {
+        "bronze": 30,
+        "silver": 8,
+        "gold": 4,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 30,
+        "silver": 8,
+        "gold": 4,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Trophy Champion!",
+          "detail": "Earned all other trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/2D391E278041A2328E0841409DC20506D44C62C8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-03-14T20:21:37Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "I Am the Battle Princess!",
+          "detail": "Won the first boss battle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/02D326B1A66669109631CC729D267C6C1FE60048.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-01-20T00:20:15Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 82.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Drake Slayer",
+          "detail": "Defeated a Dragon.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/CD5282EF3AB65C94B367F0798525BC979A229162.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-01-20T01:24:02Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Giant Smasher",
+          "detail": "Defeated a Golem.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/E7F79CE102C08D8BEAA7F0CA2386B2B68CC5F367.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-01-20T02:09:20Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Mummy Flayer",
+          "detail": "Defeated a Pharaoh.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/C79C2E4A8116D5B52C2671347309661DE755F6C5.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-01-23T22:33:07Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Snake Twister",
+          "detail": "Defeated a Lamia.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/5E4D25D87AA5DD286F21631CB89D8C5ED794AD79.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-03-05T03:20:29Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Spider Exterminator",
+          "detail": "Defeated a Giant Spider.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/97D2D1F564A64019FEFBAC66A8ADD5432369E0E9.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-02-23T03:22:56Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Crab Stomper",
+          "detail": "Defeated a Giant Crab.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/2F012D48E021EDF65D454959140DBABC63DA858A.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-03-06T03:19:14Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Onward, to Hope!",
+          "detail": "Stood victorious at the final battle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/32D54E87A3E3D49A216C5AE7F94552866DE2C9F3.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-03-06T03:52:09Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "100 Down!",
+          "detail": "Defeated 100 enemy units.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/1587B34603BE934D34466EDB967E4290AB57F6FE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-01-20T00:53:33Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "500 Down!",
+          "detail": "Defeated 500 enemy units.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/ED88435DA1C5526920DBCC6F237741C09071CBF2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-01-20T02:27:10Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "1,000 Down!",
+          "detail": "Defeated 1,000 enemy units.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/43E2855B70F73BFC1F9AF37B28988442BCA96247.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-01-20T02:52:52Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "3,000 Down!",
+          "detail": "Defeated 3,000 enemy units.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/741AB7BF3CD48B13AF6C89A307F041141E2B9149.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-01-24T21:05:43Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Feelin' Pretty Good",
+          "detail": "Achieved a 100 combo.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/343C42FDE1CEFC8C32B09D5B26A844A77BE00465.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-01-21T00:15:50Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "It's Okay To Brag, Right?",
+          "detail": "Achieved a 300 combo.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/038C6DAFD66C7879FD2D0179E0CC073B04709684.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-03-06T03:29:43Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Time For a Vacation!",
+          "detail": "Achieved a 500 combo.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/13B705617B0A123529AFC668B463D6B5A8877E40.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-03-07T00:11:47Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "A Thousand Knights",
+          "detail": "Defeated 1,000 enemy units with the main character.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/525ED135619C525E69CE7CDC510DC53373563654.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-01-20T02:54:08Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 15
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "Ubermensch",
+          "detail": "Reached Level 99 with one character.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/A06DF5A598335AE42B387917DB3D7E6F7AF74D1E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-03-06T03:45:37Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "gold",
+          "name": "Ubermenscheses, Unite!",
+          "detail": "Reached Level 99 with all characters.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/600C22EFCF379CA429ABBAC492FEB1F74FEC8F7F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-03-10T03:59:20Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Bitter Medicine",
+          "detail": "Won a battle without using a single item.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/0F4A5233EB8114520FB829A6C13D795B242E68FA.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-01-20T00:51:51Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Antisocial Behavior",
+          "detail": "Cleared a combat session without swapping.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/453DA3059104ADDE563CE443E0CDEF4050BEB654.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-01-20T00:54:59Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Nifty Thrifty",
+          "detail": "Sold items on 100 separate occasions.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/4800268E2784A4805EA70F6603CBC5AB1F212E37.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-02-28T15:52:09Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Shop-a-holic",
+          "detail": "Bought items on 100 separate occasions.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/4DFC76199E5C19D2A643BBBBD4E09D05B64515F4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-02-28T15:55:10Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Sunday Saver",
+          "detail": "Had over 500,000 G.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/569F8859D9580F9127DDC9E08246FB4C7A0905F9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-03-06T02:06:40Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "My First Enhance",
+          "detail": "Enhanced a weapon for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/598C45920491F06B214BA1E2DD6773B5F9006968.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-01-20T00:41:28Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "Enhance Master",
+          "detail": "Performed 100 weapon enhancements.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/51CC1D81D54871D62FB9613DDD4928A41D74AC18.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-03-06T02:14:36Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "My First Upgrade",
+          "detail": "Upgraded a weapon into a new weapon.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/F8CBDC17BA6398D0B0F111D39DA321167E33981A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-01-24T21:51:54Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Upgrade Master",
+          "detail": "Upgraded 10 weapons.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/2ACEA6C364AD03AC90086A75DEB6D6E3156E3757.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-02-23T03:16:25Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Upgrade Guru",
+          "detail": "Upgraded 30 weapons.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/29FB0DDAC15BC207D8DD9DD481302B05323AE80A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-03-06T02:12:46Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Weapon Collector",
+          "detail": "Obtained 100 weapons.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/A4A0E603D7213CB821A6405F81DFE042DB4E4881.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-01-24T21:31:22Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "Weapon Fanatic",
+          "detail": "Obtained 500 weapons.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/F75E565474903B118F7FD985574452D6E29C2270.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-03-05T03:37:50Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Fashion Baron",
+          "detail": "Obtained 50 accessories.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/9C4A230B8E190837200DA5E2FB1A16A1DFE3C460.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-03-07T19:26:45Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Train to Train",
+          "detail": "Trained a brigade for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/DFBB0A9F82BD6A08FB8C7B2B5DD81A619E1BF89A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-01-20T02:39:10Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Beginner's Luck",
+          "detail": "Won your first skirmish.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/475C5884D9A99F3A9523F211CA8BFC41DB776E51.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-01-20T02:02:45Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "silver",
+          "name": "Champion Brigade",
+          "detail": "Won every unique skirmish.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/2D4A92781D118F6249779834008E82613138C94F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-03-06T03:29:56Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "gold",
+          "name": "War Addict",
+          "detail": "Won 100 skirmishes in total.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/B565234B0AE187BB36086F4989002B496AE3CD9E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-03-14T20:21:36Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "All Together Now!",
+          "detail": "Recruited every character to your cause.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/816A0EA7FA5ADE237CDB97278F75C2D59B043939.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-02-23T03:35:05Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "It Would Be My Honor",
+          "detail": "Achieved max Honor for one character with one other character.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/210127AFB753CC9C0410AD0B8883086F0BE179CB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-01-21T00:59:20Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "silver",
+          "name": "Arcadias Idol",
+          "detail": "Achieved max Honor for one character with all other characters.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/9AC3B9C90BC16BECDBFA1295C831F0DC52607AC9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-03-05T03:02:58Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "gold",
+          "name": "The Strongest Ties",
+          "detail": "Achieved max Honor for all characters with all other characters.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/CE5B40488043DC0051C3F5FDC76B3E81AF7F39B7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-03-10T01:40:14Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "silver",
+          "name": "Reign Supreme!",
+          "detail": "Won every possible battle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/C7343F15BE355AEA8B14D22E48BE2F09542B59A9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-03-06T03:52:21Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Intelligent Design",
+          "detail": "Achieved S-Rank in a battle for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/0F51A5D7E2105A21803729CBDEFB33F0619306D9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-01-24T21:31:04Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "gold",
+          "name": "Elite Legion",
+          "detail": "Achieved S-Rank in every possible battle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06419_00_008E27C2EDD920232D2671CFFBE461EB6139F8E285/E57D5CEA0B83F8E74BD62D33475FDC34DBA46263.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-03-14T18:00:08Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1242 @@
+{
+  "generatedAt": "2026-12-19T17:00:01.589Z",
+  "npCommunicationId": "NPWR03885_00",
+  "npServiceName": "trophy",
+  "titleName": "Grand Theft Auto V",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/A368147A58136F1834993996296A61535E897D56.PNG",
+  "definedTrophies": {
+    "bronze": 47,
+    "silver": 8,
+    "gold": 3,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 13,
+    "silver": 1,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Grand Theft Auto V",
+      "detail": "Grand Theft Auto V",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/A368147A58136F1834993996296A61535E897D56.PNG",
+      "definedTrophies": {
+        "bronze": 40,
+        "silver": 6,
+        "gold": 3,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 13,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Los Santos Legend",
+          "detail": "Congratulations! You're Vinewood's biggest star!\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/4C9766AF6BE7ACB51584C173727987DB5E6D9B2A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Welcome to Los Santos",
+          "detail": "You repo'd a car and raced it through the heart of a sun-soaked metropolis.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/44712219B63FE7182BA429CA7989BA9EDBFEBCFA.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-12-11T22:36:32Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 83.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "A Friendship Resurrected",
+          "detail": "With friends like this who needs enemies?",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/591FE3DBB3297BB66BD49CBC919E423F11400398.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-12-14T23:04:53Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "A Fair Day's Pay",
+          "detail": "It's time for a little getaway.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/548B2279AB55A019FC24111F6BACEF8B01A8FC1C.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-12-28T01:46:29Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "The Moment of Truth",
+          "detail": "You have uncovered the truth about Brad.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/5B4E2C49E8F47BDC9D612258E9A66FF6B26F4AAD.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-01-18T01:45:40Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "To Live or Die in Los Santos",
+          "detail": "Completed the final mission.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/51FA03B7F633DDFFA1C4D783C481BCE112C86838.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-01-23T00:14:26Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Diamond Hard",
+          "detail": "You cleaned out Vangelico to pay back Martin Madrazo.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/F9EFC180B1437DAF8987B4DDDFF243D5FE666113.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-12-14T20:19:15Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Subversive",
+          "detail": "You stole an experimental super weapon from Merryweather... and gave it back.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/87D3B32D8941BE99061BC4B1D06C1630DC879091.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-12-25T02:54:40Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Blitzed",
+          "detail": "You performed a classic blitz play.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/B90381CFB52C681C1A3C01ECF920035E509F18DD.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-12-27T23:05:42Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Small Town, Big Job ",
+          "detail": "You made a big impression at the Paleto Bay Chicken Festival.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/19B30CB244012FB999A281E5C42AD1A72A316579.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-01-17T23:36:01Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "The Government Gimps ",
+          "detail": "You recovered sensitive information from a highly defended federal building.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/03AFA3DAD73CE76A2D25EAECA45D314548A55CB9.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-01-21T22:34:41Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "The Big One!",
+          "detail": "This ain't no dream no more.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/D4D7972CCD812AD858D7D22F831B67D0ED4BE34B.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-01-22T23:13:34Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "gold",
+          "name": "Solid Gold, Baby!",
+          "detail": "Earn any 70 Gold Medals on Missions, Strangers and Freaks.\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/5490D04E05199EF25AAF4D52D35F4A6126EF8BFE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "gold",
+          "name": "Career Criminal",
+          "detail": "Attain 100% Game Completion.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/CB534C8044C0D0821A6DDA64545C7C694ED95060.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "San Andreas Sightseer",
+          "detail": "Explore all of Los Santos and Blaine County",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/B29C0099B7D66A261E444D0C0D871286AA79D109.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "All's Fare in Love and War",
+          "detail": "Purchase Downtown Cab Co. and complete a private fare.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/4DD9D9F83B240BDC448D40E825182C3E58882B0B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "TP Industries Arms Race",
+          "detail": "Purchase McKenzie Field Hangar and win the arms race.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/7D5591EFE1C0F95C0268F0354F7F9159FF02C822.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "Multi-Disciplined",
+          "detail": "Attain a gold medal in all applicable hobbies and pastimes.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/8BE802FD85FDEC126733A20CACD3AAF1D78D2377.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "From Beyond the Stars",
+          "detail": "Collect and return all spaceship parts.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/28FB9FFFD58CA06A744EE51A34890032CB8DF7F1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "A Mystery, Solved",
+          "detail": "Solve the mystery of Leonora Johnson.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/498DEDE85A6D8D69B66A3F0C53894BDB6DC52EA3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Waste Management",
+          "detail": "Purchase the old dock and collect all nuclear waste.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/90EAF6CC76A052B419281E5B145CC10284DE35F4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Red Mist",
+          "detail": "Complete all Rampages.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/E5752A79626AA748416FA4974AA28F6A085AAAAD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Show Off",
+          "detail": "Complete all Stunt Jumps.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/E15865D392854FF43EF9A1E62A1EF8C710B98E62.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "Kifflom!",
+          "detail": "Complete your path to enlightenment... or not.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/474D48DE3A0974308F68CF7BF66A06A5B5D78E79.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Three Man Army",
+          "detail": "Survive 3 minutes on at least a 3 star Wanted Level with all three characters together off mission.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/A52095D04B482548C00062A27139C2909806E243.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Out of Your Depth ",
+          "detail": "You're gonna need a bigger boat...",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/56423FDBB8EE965C28EC505EC1C757AE940E92C1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Altruist Acolyte",
+          "detail": "Deliver an unsuspecting victim to the Altruist Cult.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/2A02CDE624407FD040ED070CB708CA8E5EB1B74D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "A Lot of Cheddar",
+          "detail": "Spend a total of $200 million across all three characters.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/5613828AA244A40945BCE7520AE3EF18E4BF9AE6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Trading Pure Alpha",
+          "detail": "Make a profit over your total investments in the stock market.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/006A6FE4F832B9127311D555FDE4E6911E41FD33.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-12-13T01:57:05Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Pimp My Sidearm",
+          "detail": "Fully mod a weapon.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/865B29A009EDD16FBBF8C67F7E9FB9ABF088A84E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Wanted: Alive or Alive",
+          "detail": "Deliver a bail bond target alive.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/074090C904160012C024B2AB36F28598BE09D008.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Los Santos Customs",
+          "detail": "Fully mod a vehicle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/CE0BB8B8B6E03A384FA128C34620AEF67A88356B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-03-01T23:24:31Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Close Shave",
+          "detail": "Complete all Under the Bridge and Knife Flight challenges.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/375FC99912E6D26C3C0D75BA61E3D14EB7EBB929.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Off the Plane",
+          "detail": "GTA Online: Complete the Introduction.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/6BFCB6A3E9FEC07D065FBE0D0E851A7377B5570C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-01-04T14:01:36Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 66.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Three-Bit Gangster",
+          "detail": "GTA Online: Reach Rank 25.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/5CDDE427BA753B60D6733205C2DA6DDCF42D5415.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "silver",
+          "name": "Making Moves",
+          "detail": "GTA Online: Reach Rank 50.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/622C8636C5510F7EF474893DD32D836828521489.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "gold",
+          "name": "Above the Law",
+          "detail": "GTA Online: Reach Rank 100.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/B9F42A823FE8442AEA38F6587D7BF1ABF8D9786C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Numero Uno",
+          "detail": "GTA Online: Obtain first place in all competitive game types.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/720E798DE129ABC21E311655B6A7A340163A9353.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "The Midnight Club",
+          "detail": "GTA Online: Use custom vehicles to win 5 races.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/F36AC2A6C350C3F4AACCDF2A3694959F9842F39A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Unnatural Selection",
+          "detail": "GTA Online: Complete all 10 waves of a Survival.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/C03264B1882A4D160813D6E29133BBEF72918EAE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Backseat Driver",
+          "detail": "GTA Online: Direct a driver to 1st place as co-driver in Rally Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/37C8CE6A362E517E8B7614189B89264D48DF04AF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Run Like The Wind",
+          "detail": "GTA Online: Survive with a Bounty on your head.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/657ACEDBC061E4929D166FAC64ED2383755D2F24.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Clean Sweep",
+          "detail": "GTA Online: Finish a Gang Attack without dying and kill at least 10 enemies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/E5EC297FF2E421104F4CEEC1CE13C1C4F94F958B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "silver",
+          "name": "Decorated",
+          "detail": "GTA Online: Earn 30 Platinum Awards.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/44FEA206AC212768196E7604375BA73A3DF9521E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Stick Up Kid",
+          "detail": "GTA Online: Hold up all 20 Stores.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/74A6648A99A39F65EBC9856F1B54A21A31A6682A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Enjoy Your Stay",
+          "detail": "GTA Online: Participate in everything Los Santos has to offer.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/B85177851A83671C044B961CAB5444E243E37DAA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Crew Cut",
+          "detail": "GTA Online: Complete a Job as a member of a Crew.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/55185B5D47ADA3664EC31779F6B3C2587EBDC61A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Full Refund",
+          "detail": "GTA Online: Kill the thief that mugged you.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/079662D637ECDDA839133404B94F777ECCFF007A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "Dialling Digits",
+          "detail": "GTA Online: Call for gang backup for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/B346D05161A1526F6D4035DB1CFF7EF496D22F35.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "American Dream",
+          "detail": "GTA Online: Own an Apartment, Garage and an Insured Vehicle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/333A2640179CD3C275F668F40AB8FB870061FF3A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Grand Theft Auto Online: Heists",
+      "detail": "Grand Theft Auto Online: Heist Trophies\n",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/3C3214B8DDB4B4D753E2E024460810EAF8C4E171.PNG",
+      "definedTrophies": {
+        "bronze": 7,
+        "silver": 2,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "Be Prepared",
+          "detail": "GTA Online: You completed a Heist Setup mission.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/78334F328ADC003D6C4F67164900BE369D8E7015.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "In the Name of Science",
+          "detail": "GTA Online: You completed The Humane Labs Raid and Series A Funding as Heist Leader or Crew.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/80E66842E0A1EE95AEB26A2B255DCE4978AD2639.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "Dead Presidents",
+          "detail": "GTA Online: You completed The Fleeca Job and The Pacific Standard Job as Heist Leader or Crew.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/876B09850F1EA2A0D06546EC729A7D38505235D9.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "Parole Day ",
+          "detail": "GTA Online: You completed The Prison Break as Heist Leader or Crew.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/6007035391A6506C76997C0101DF35253E958E94.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "bronze",
+          "name": "Shot Caller",
+          "detail": "GTA Online: Invest your hard earned cash to set up a Heist.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/160DE714F6B8CACF463C2A4DF54879CF1E91EF9F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "Four Way",
+          "detail": "GTA Online: As Heist Leader set the finale cut as 25% across all players.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/C386FF22B19E484FF67DDB7E53FC015EA9DE24F2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "silver",
+          "name": "Live a Little",
+          "detail": "GTA Online: Spend a total of $8,000,000 purchasing vehicles included as part of The Heists Update.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/338118BF0E3F20DD4DD512E7DCDAFD8C614BE425.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "bronze",
+          "name": "Can't Touch This",
+          "detail": "GTA Online: Complete a Heist finale without taking any damage.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/595AAC404617AED6F54F2DF5A42583D7CF43587B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "silver",
+          "name": "Mastermind",
+          "detail": "GTA Online: Earn 25 platinum medals across Heist Setups and Finales.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03885_00_006D0E2FCAF8F452269011A1D6E3A52E16290E404F/C32FFE41FE4E83BE83DF0CD2D4F693BF9A50D237.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

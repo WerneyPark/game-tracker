@@ -1,0 +1,1722 @@
+{
+  "generatedAt": "2026-12-19T16:58:59.831Z",
+  "npCommunicationId": "NPWR01767_00",
+  "npServiceName": "trophy",
+  "titleName": "Dishonored",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/D2CF00A1930B4555764F96B1AD282A4A65737F7B.PNG",
+  "definedTrophies": {
+    "bronze": 64,
+    "silver": 13,
+    "gold": 3,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 22,
+    "silver": 0,
+    "gold": 1,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Dishonored",
+      "detail": "Dishonored",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/D2CF00A1930B4555764F96B1AD282A4A65737F7B.PNG",
+      "definedTrophies": {
+        "bronze": 42,
+        "silver": 5,
+        "gold": 3,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 22,
+        "silver": 0,
+        "gold": 1,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Platinum Blades and Dark Corners",
+          "detail": "You have mastered the City of Dunwall and unlocked all Trophies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/FFE44A8A01CB028AB761FA65D0412C52E6D87C5A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Thief",
+          "detail": "You pickpocketed items worth a total of 200 coins",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/5486BD9C47F142BDFB55352B4020BBCA937229ED.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-07-15T03:06:05Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Versatile",
+          "detail": "You killed characters with each weapon and offensive gadget ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/B9474839C2FFFCB4A01051068CB483A5154347D3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "Ghost",
+          "detail": "You completed all missions after the prologue, alerting or killing no one but key targets",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/24E57E91D8CE5CDDFDE3A419586EDBBB6E73C8E7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "Shadow",
+          "detail": "You completed all missions after the prologue without alerting anyone",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/E2EB2980AFF6DB6EDC83C62D48D7D83148CB00B4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Mostly Flesh and Steel",
+          "detail": "You finished the game without purchasing any supernatural powers or enhancements, besides Blink",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/89A2997E5DC38D5ECF581B791866B7C68FFAB5AC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Wall of Sparks",
+          "detail": "You killed an enemy with the Wall of Light",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/2B91023F1677EF520E292371504EA3A595FB25A2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-04-21T04:27:26Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Rogue",
+          "detail": "You assassinated 10 unaware enemies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/4703FB0D5BAB6C1F54305BA23BDF3DB39CA5FCC4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-04-21T04:03:23Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 52.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Specter",
+          "detail": "After escaping prison, you completed a mission, not alerting anyone and killing less than 5 people",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/6DBF976D4E785E8CC1695B4D6D9BD1A45CABB1B6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Faceless",
+          "detail": "After escaping Coldridge Prison, you completed a mission without alerting anyone",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/E07F5D1A8AA1E27D7F8AA0DED743BC44810F32AC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-04-25T04:09:06Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Manipulator",
+          "detail": "You made others kill 5 of their own allies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/FF524DE6DA961592067E19A174AC4902F9AB1143.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Razor Rain",
+          "detail": "You killed 5 characters with Drop Assassination",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/9BCDDF53FA58A531157CDB9F02EB2FBB2BFB9EE4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Surgical",
+          "detail": "You played from the first mission through Kaldwin's Bridge killing fewer than 10 characters",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/B5A501B82C49B892C8143A191D440EB77B32803E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "gold",
+          "name": "Clean Hands",
+          "detail": "You completed the game without killing anyone",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/C101452CEAA08BCEA0364FAF0F0BEBF5E101DB27.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Harm's Way",
+          "detail": "You caused 5 unintentional suicides",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/A302241D64115D8EA03138C0113C81450176F687.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Inhabitant",
+          "detail": "You stayed in possession of others for most of a 3 minute period",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/42A1C546A1BFBD77773DDEC101EB1501B502A670.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Hornets' Nest",
+          "detail": "You killed 4 enemies in less than 1 second using the crossbow",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/A29AEAFFEAC4DE00182EF7CC2EB6AA7EE2A195CB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Speed of Darkness",
+          "detail": "You traveled 30 meters in less than 1 second",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/75EDDD7662C90DA0DB47CE2B351AFF02805A0888.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Tempest",
+          "detail": "You killed 6 enemies in less than 1 second",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/ECED7CD29785989A996FB5895E784A0470DD8EDB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Merchant of Disorder",
+          "detail": "You acquired 15 equipment upgrades",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/9FFDB9600533BCF96AE49A00073DAD0682B2BE74.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-05-01T14:12:08Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "Art Dealer",
+          "detail": "You collected all the Sokolov paintings",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/5640779232E163A71830737E5DE3C7DDE541553F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Occultist",
+          "detail": "You collected 10 bone charms",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/4989BA3B4FC72A79BFA975F99D81BD9008B5A417.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-04-25T03:39:11Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "The Escapist",
+          "detail": "After Coldridge Prison, you eluded 5 pursuers at once without killing them or leaving the map",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/D08E337650DA1D315241645DF79E7D2152CC7FC5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Cleaner",
+          "detail": "You fought 5 enemies at once and none of them survived",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/9C6AEA53337B26DBC58B22A12D4721215D260824.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-07-16T02:51:12Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Dishonored",
+          "detail": "You escaped Coldridge Prison",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/53788DD610ED56997D74E8AF68A481BBE7241534.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-04-10T03:11:41Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 79.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Excommunication",
+          "detail": "You eliminated High Overseer Campbell",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/1CC3B579B40061EEE710B331E905C8872F5435EC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-04-22T03:20:23Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 59.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Child Care",
+          "detail": "You located Lady Emily Kaldwin, heir to the throne",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/FF7AB5D30B9C4E84E328C4745CFEC8318B4F48C3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-04-25T02:43:00Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Capturing Genius and Madness",
+          "detail": "You abducted Anton Sokolov, Royal Physician",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/B969E91634AA143D5434474B0EC11FCB1CD0A3DE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-05-01T13:46:05Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Regicide",
+          "detail": "You assassinated the Lord Regent, Hiram Burrows",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/AE3BB688DE9B33EBA81C10F513730B47150F83BC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-07-17T04:04:51Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Political Suicide",
+          "detail": "You brought about the Lord Regent's fall from grace by broadcasting his crimes",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/D3BDB2F52DDD4808017A4203A224B851C50690ED.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-07-17T04:03:35Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "This is Mine",
+          "detail": "You recovered your belongings",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/7F7F51957E8064FC75410B550F06B78C01384E96.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-07-19T15:24:13Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "gold",
+          "name": "Resolution",
+          "detail": "You completed the game",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/3CCEFD5AB173B6142B3380F5A05638E95463DF26.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-07-22T04:22:32Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Dunwall in Chaos",
+          "detail": "You completed the game in high chaos",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/9FBA0FC642F1EB6294D478446D2FA8920AA95936.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-07-22T04:24:13Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Just Dark Enough",
+          "detail": "You completed the game in low chaos",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/89DC99C3F29955358FFCA35AF539A653C066888E.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Vanished",
+          "detail": "You escaped prison and navigated the sewers undetected",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/C421CA34FEF9636570137C5840A6CC067D156B04.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Gentleman Caller",
+          "detail": "You completed all the Granny Rags side missions",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/148DEC071CF7D5E007DCBE42F623CC9F0B50F4C0.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Street Conspiracy",
+          "detail": "You completed all the Slackjaw side missions",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/F05EDE582C94704A30686216C852B82B91A548B7.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "The Art of the Steal",
+          "detail": "You got the Art Dealer's safe combination for Slackjaw, but robbed the safe first",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/8F97EE49DB8959B4687E12A55E8F3642BBDE2C13.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "An Unfortunate Accident",
+          "detail": "You killed Morgan Pendleton with steam",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/7C3CF357C1898011CF072F3CE0AC35574C45277E.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-04-25T03:23:49Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Well Mannered",
+          "detail": "You completed the Boyle Estate mission without spoiling the party",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/CCDA4A46D7EACDF82D20CD55CE47C96E9665AC19.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "King of the World",
+          "detail": "You reached the top of Kaldwin's Bridge",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/0F18AA44850367C1E59F94A78DAFB38BC877AF1B.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-04-26T16:32:58Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Bodyguard",
+          "detail": "You protected Callista's uncle, Captain Geoff Curnow",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/19709C5A514D96073EAF3905063D526E50CD416A.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-04-23T03:01:46Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Mercy is the Mark",
+          "detail": "You spared Daud’s life",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/A43CC5F2F4F042A04E4FDAEDBDE76A41A7D6257D.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Lights Out",
+          "detail": "You deactivated at least 5 security systems on Kingsparrow Island",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/2ACAA1208778704B98939E2A50C0EDCD88FDCCD6.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Long Live the Empress",
+          "detail": "You saved Empress Emily Kaldwin",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/1915E8A37B4FE65347C87B0217A70283691176FB.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-07-22T04:22:18Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "gold",
+          "name": "Poetic Justice",
+          "detail": "You neutralized all key targets using indirect means",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/6C49E5DA597EA3482638E743FC8C601478687413.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Food Chain",
+          "detail": "You assassinated an assassin",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/D48CF03EAE1F52D0F2C0E55C7560D365EA81FC6C.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-07-18T03:10:55Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Alive Without Breath",
+          "detail": "You took possession of a fish",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/405AC593A2CF410497C1CD94A17A803CA8D669C4.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-05-01T14:17:20Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "Creepy Crawly",
+          "detail": "You used a rat tunnel ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/0E81D3810ACD5CF9AA7BCF611E5B4FB229C2A2C0.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-07-15T02:49:44Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "Back Home",
+          "detail": "You grabbed a live grenade and threw it back, killing an attacker",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/C84236C7512297615CD42D05B0242FB42A73A16A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "Big Boy",
+          "detail": "You killed a tallboy using only your sword",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/8304C172A183973C21CB5229BA06E82DBE8C1E30.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Dunwall City Trials",
+      "detail": "Dunwall City Trials",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/062FF592DB9C216E8AED7DB21EFA863B8F074E9D.PNG",
+      "definedTrophies": {
+        "bronze": 8,
+        "silver": 2,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 51,
+          "type": "silver",
+          "name": "Mrs. Pilsen's Remorse",
+          "detail": "You found Emily's doll hidden in each of the 10 challenges",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/3B8FBCD71ABCE7776164B6ED1F462ED90F491BB4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "silver",
+          "name": "Void Star",
+          "detail": "You completed all Normal and Expert challenges with a 3-Stars rating",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/C50A6704354692E44431DAE357D59FACCA83A883.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "By My Hand Alone",
+          "detail": "You made it to Wave 13 in Back Alley Brawl killing all combatants personally",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/58F2423DB847F2F68727496C048B67DC2413C9FF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "bronze",
+          "name": "Assassin Vs. Machine",
+          "detail": "You completed Train Runner before the train arrives at the station",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/E091CB34FD5787F4D76E062291C3D64EC3AB9D2B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "Rare Collector",
+          "detail": "You found all of the collectable figurines in Burglar on Expert",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/E3CF7529F2BAEA84AE15B22822A92290CA4620B6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "Long Way Down",
+          "detail": "You performed a drop assassination of at least 150 meters in the Kill Cascade challenge",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/F919F871BD8ECD44CF67DB0725118C0443ABAF59.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "bronze",
+          "name": "Headhunter",
+          "detail": "You completed Assassin's Run with 100% accuracy using only head shots",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/D9827C4239AC1D52000419A70851A41EDE007B5B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "bronze",
+          "name": "Daredevil",
+          "detail": "In Bonfires, you performed all the special combination jumps in 1 round",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/1B649FD8408CF158E163F6E6609492930B760976.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 59,
+          "type": "bronze",
+          "name": "Natural Talent",
+          "detail": "You finished Mystery Foe without using any active supernatural powers",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/3D53BA4BA72BFE332D266E6B6E0B1B9A1B33AF8E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "bronze",
+          "name": "Time Management",
+          "detail": "You finished Chain Kill or Bend Time Massacre without failing any wave, including bonuses",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/5112DA5F2B1F4D0938248F4984C28C2DDD0B7DC6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "The Knife of Dunwall",
+      "detail": "The Knife of Dunwall",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/357AAFF588A66A44301736FE32C39FA18E73A202.PNG",
+      "definedTrophies": {
+        "bronze": 7,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 61,
+          "type": "bronze",
+          "name": "Just Business",
+          "detail": "You got the information you needed from the Rothwild Slaughterhouse",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/0B405AACD8B879CF05D3A92F0CCC3A3D2C2079FA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "bronze",
+          "name": "Missing Pieces",
+          "detail": "You obtained Delilah Copperspoon's identity from Thalia Timsh",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/E16C3F55B7AC5948E438405B26293DB8CA262EEE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 63,
+          "type": "bronze",
+          "name": "Well Connected",
+          "detail": "You purchased all of the Favors in The Knife of Dunwall",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/0988E3BB40706385F64CD0BC6A502A1311E85C30.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 64,
+          "type": "silver",
+          "name": "No Regrets",
+          "detail": "You completed The Knife of Dunwall in High Chaos",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/70F3F6186B110BB6C69DD585B104EBD6BC537487.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 65,
+          "type": "silver",
+          "name": "Redemptive Path",
+          "detail": "You completed The Knife of Dunwall in Low Chaos",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/56E72C0DA5C05A84FBEF25F9CA910B72545A24E2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 66,
+          "type": "silver",
+          "name": "Whisper Ways",
+          "detail": "You completed The Knife of Dunwall without alerting anyone",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/8FB1D1AF4822A38401250060B5A1AA36AC5A07C5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 67,
+          "type": "bronze",
+          "name": "Cleaner Hands",
+          "detail": "You completed The Knife of Dunwall without killing anyone",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/F26B195048375D85E43E29DEBCCE840C3C73A9CD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 68,
+          "type": "bronze",
+          "name": "Rats and Ashes",
+          "detail": "You caused a death using an arc mine and a rat",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/6DBED9931655D83D20F4B795B28FD597247BB70F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 69,
+          "type": "bronze",
+          "name": "Message from the Empress",
+          "detail": "You performed a drop assassination from atop the Empress statue in The Knife of Dunwall\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/C6517077B3B1CCB527F28DE134E5563339E84314.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 70,
+          "type": "bronze",
+          "name": "Stone Cold Heart",
+          "detail": "You spoke with the statue of Delilah in Timsh's estate",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/D8C359F06EE151A06A517E1FBEF51A492FB79B38.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "name": "The Brigmore Witches",
+      "detail": "The Brigmore Witches",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/DCD72F7E8F8DE07643A4FA446A28AF73DA5FC4CF.PNG",
+      "definedTrophies": {
+        "bronze": 7,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 71,
+          "type": "bronze",
+          "name": "Parting Shot",
+          "detail": "You delivered (or attempted) the killing blow on Corvo",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/B82A81950CD1DD09EE3301D9CF242F1FC13B858D.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 72,
+          "type": "bronze",
+          "name": "Breakout",
+          "detail": "You broke Lizzy Stride out of Coldridge Prison",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/E9DF5C36013A38B8F98755276F6763F16B122C08.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 73,
+          "type": "bronze",
+          "name": "Gangs of Dunwall",
+          "detail": "You restored the Undine to working condition",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/DE494427EA7C1D1ED138C16538F5F0946AD4C419.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 74,
+          "type": "bronze",
+          "name": "Deal Maker",
+          "detail": "You purchased at least 8 favors in The Brigmore Witches",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/A9D0BF2E958871A691D8641E6D5C7605F5DFAE87.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 75,
+          "type": "silver",
+          "name": "All Come to Ruin",
+          "detail": "You completed The Brigmore Witches in High Chaos",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/248205348D5DFD4236C3777C2459FB2BAD2A4482.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 76,
+          "type": "silver",
+          "name": "Changed Ways",
+          "detail": "You completed The Brigmore Witches in Low Chaos",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/5C20423FF09FB7C4E2B700E7F2DC022369514D7A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 77,
+          "type": "bronze",
+          "name": "Silence is Golden",
+          "detail": "You completed The Brigmore Witches without alerting anyone",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/6DEACDB3C4A40E604108AA5644AB4C28A1DEFCF8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 78,
+          "type": "bronze",
+          "name": "Cleanest Hands",
+          "detail": "You completed The Brigmore Witches without killing anyone",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/DE55C2C0FB77081A1602F6A173545D0EFF9DF6B9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 79,
+          "type": "silver",
+          "name": "Enough Coin to Disappear",
+          "detail": "You survived The Brigmore Witches in low chaos with 10,000 coins",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/E3D5D4C904FEBF8327DD7A19E46F9937091443AA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 80,
+          "type": "bronze",
+          "name": "Wall of Flesh",
+          "detail": "You used an enemy lifted with Pull as a shield",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01767_00_0058596740E399D0102FFB8C0F8F3DFB0DD2E037C4/980D55FA8CF4DF7C2B06C667EE283A498BAC72D6.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

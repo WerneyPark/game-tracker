@@ -1,0 +1,782 @@
+{
+  "generatedAt": "2026-12-19T16:58:48.332Z",
+  "npCommunicationId": "NPWR05102_00",
+  "npServiceName": "trophy",
+  "titleName": "Magus",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/4AA8D64E221790BD039AC1A5E7145223BC28DDFF.PNG",
+  "definedTrophies": {
+    "bronze": 26,
+    "silver": 5,
+    "gold": 5,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 26,
+    "silver": 5,
+    "gold": 5,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Magus",
+      "detail": "Magus",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/4AA8D64E221790BD039AC1A5E7145223BC28DDFF.PNG",
+      "definedTrophies": {
+        "bronze": 26,
+        "silver": 5,
+        "gold": 5,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 26,
+        "silver": 5,
+        "gold": 5,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Perfection",
+          "detail": "Obtain all trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/EFB3BF4DDD5A9A6773B52B69CB1101CD09A76B1D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-27T02:07:44Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Army of One",
+          "detail": "Have Kinna join your party.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/B06EC1100DC9D97F8C5206D45A544995AF70D090.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-23T14:36:45Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Let's Horse Around!",
+          "detail": "Have Usoph the Unicorn Elder join your cause.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/13CA07EF2FAB7A43BD30BF64E4192FB8D05DDA2C.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-08-23T16:07:11Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "A Titan-ic Accomplishment",
+          "detail": "Have the titan runemaster Vallos join your cause.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/0A90FF4421C5CD8ABEE486DD8949486468BF5498.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-08-27T00:02:08Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "I Feel...Drained...",
+          "detail": "Absorb the color from a power stone.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/D31D711B39BDC989B47040CF05A626C4F57B5644.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-23T14:37:51Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 89.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "ABRACADABRA!",
+          "detail": "Use a Chroma-Skill for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/1C1CAE91B8B5FC4AB4DE26C21CAFBD547C0700B8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-23T15:09:15Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 61
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Tower of Power",
+          "detail": "Enter the Tower of the Gods.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/CB186413AAD0205B543D465C2192CBE6744B583C.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-08-23T15:05:20Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Dead...ARISE!",
+          "detail": "Unlock the \"Raise Dead\" skill.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/6188D3617860137DFAE95DB8646D6D38BAA3620B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-23T15:06:13Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Artistic Merit",
+          "detail": "Extract Item attributes to a Scroll.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/5DF96B486245E38FD3D7DF1EA705F0940970BB71.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-26T23:34:10Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Good Job, Harry Winston!",
+          "detail": "Add a Gem to an Item.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/B65D2053AF157F14BB6CCF8F498B46C5FB773891.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-23T15:01:57Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Thoroughly Rune-ed",
+          "detail": "Equip a Rune for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/0B3C1B88EDB6E4C7A699E2A70CE3A9C4ED73E73F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-27T00:28:30Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Awakening",
+          "detail": "Reach level ten.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/A4D54D392F134F8E63172B50F9D0B49E43DED388.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-23T15:22:28Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Insight",
+          "detail": "Reach level twenty.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/D374D0DC5C881B2979F406E08F2F4D59D2E2BFFE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-26T23:32:38Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "gold",
+          "name": "Wisdom",
+          "detail": "Reach level thirty.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/574D74486A1CCBE0F995E1CF24537BA19FC44505.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-27T00:15:16Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Green with...ENVY?!",
+          "detail": "Max out the levels of all the Green Magic skills.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/B9AA3D085DE34D404864EF4B372613CE06CB7F01.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-27T00:19:05Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "Blue Meanie",
+          "detail": "Max out the levels of all the Blue Magic skills.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/1A9AFEA00534FF879243B147C1AB44D323C78A0B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-27T00:17:38Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "Necromancer",
+          "detail": "Max out the levels of all the Red Magic skills.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/456059CA361BE0DE212CFF7B6CCCA9BBE27A2D89.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-27T00:20:14Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "The Road to Wellville",
+          "detail": "Obtain 100 Health Potions.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/EDC088E148352E7A8D26EE5555049F21AF923547.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-27T00:34:19Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "gold",
+          "name": "Scavenger",
+          "detail": "Obtain 500 Items.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/5D937E24C094327BB451F9D34A36FB78F91F91CF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-27T02:07:43Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Insurgent",
+          "detail": "Kill 100 Kingdom Soldiers.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/7B8935A864230F9D1C3DBE46A3375C1ED3827207.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-23T14:58:15Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Monokeros Vastator",
+          "detail": "Kill 100 Unicorns.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/EBF013E9E2B35AF9886581F47E182F511B87D3D9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-27T00:38:13Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Heretical Barbarian",
+          "detail": "Kill 100 Dragonmen.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/6F776C202EFE344E5936414A2C3200758B179A58.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-23T15:22:52Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Skeleton King",
+          "detail": "Kill 100 Skeletons.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/C6EF5E17EDFCAB4D87AAD9FEC9DC1EDF723B4424.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-26T23:19:43Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "I have become Death...AGAIN!",
+          "detail": "Kill 100 Undead.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/B333D824CA9B50AE723358366F016566155CE56B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-27T00:44:57Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Attack on Titans",
+          "detail": "Kill 100 Titans.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/52EE8ABD185DEEAFE9DBDDAAED8CDF0D967AB4D1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-27T00:53:57Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "No Respecter of Persons",
+          "detail": "Kill 100 Shai Soldiers.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/5A86254CA2F418A326C1C2B6AFC3D86767F85DF4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-27T00:07:00Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "silver",
+          "name": "Obsidian Plague",
+          "detail": "Kill 100 Obsidian Guard.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/A9D6D1CD697F26F52CDD7A9B1B8A07AF0A75386F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-27T01:04:16Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "gold",
+          "name": "Conqueror",
+          "detail": "Kill 1000 Enemies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/62634F695237763340B7ACD8623219CEB5D92FF2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-26T23:53:25Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Vengeance is MINE, sayeth...me?!",
+          "detail": "Kill Purifier Brooks.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/97A387B1DDBA7BE0DE25B9DE1B5709195848E557.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-08-23T14:44:56Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 63.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Zero Sum Escape",
+          "detail": "Kill Captian Rivers and complete the Dungeon map.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/4D91A36C25E576B091CBDC3A64D674E8378DCD5E.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-08-23T14:54:51Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "This Land is MY Land...!",
+          "detail": "Kill General Tiel and complete the Island map.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/A254B5FAF271F3D847B402BD2B82BA4AD44DE291.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-08-23T15:04:25Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Abolitionist",
+          "detail": "Complete Mines map.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/187D1F6796FA62D4FBFBB5945C568C872ED0C8B0.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-08-23T16:06:36Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Defender of the Kingdom",
+          "detail": "Complete Azure Cove map.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/5B9C9BC260E235CC6FD7B05E70CFD37F764EC47A.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-08-23T15:37:27Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Protector of the Kingdom",
+          "detail": "Complete Desert map.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/6AF20F34EBC233F94ADAD8ACDB22D9BF9A85157F.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-08-26T23:59:20Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "No Rest for the Wicked...or the Undead",
+          "detail": "Complete Burial Grounds map.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/FEBB02EB5DA8A7FAEBF32F794272AB013A6CC29B.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-08-26T23:32:55Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "gold",
+          "name": "I am the King of the World",
+          "detail": "Defeat the King.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/557185BBAA5BFFD967D11434A8D5254D9CAAF97C.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-08-27T00:01:21Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "gold",
+          "name": "The Queen is Dead",
+          "detail": "Defeat the Daemon Queen.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05102_00_00D0023E40F5DF83A25E14986C3F788D43867BF3AD/0AFD4FEE91408FF48779D1AC48896A9E6B283512.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-08-27T00:16:12Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,642 @@
+{
+  "generatedAt": "2026-12-19T16:59:48.156Z",
+  "npCommunicationId": "NPWR06724_00",
+  "npServiceName": "trophy",
+  "titleName": "Rogue Legacy",
+  "platform": "PS3,PSVITA,PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/F7490482548439AE2843D0449F20A7011B606581.PNG",
+  "definedTrophies": {
+    "bronze": 12,
+    "silver": 11,
+    "gold": 6,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 3,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Rogue Legacy",
+      "detail": "Rogue Legacy Trophy Set",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/F7490482548439AE2843D0449F20A7011B606581.PNG",
+      "definedTrophies": {
+        "bronze": 12,
+        "silver": 11,
+        "gold": 6,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Ergophobia",
+          "detail": "Earn every other trophy.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/E4FC32C191ECD050B336801B9E3A29839DCBCB12.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Atelophobia",
+          "detail": "Choose a hero with no traits.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/24EE25CCD79DBA1B9EC2C26A1D2A7B2ABE430231.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-04-19T23:49:33Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 66.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Aurophilia",
+          "detail": "Open your very first gold chest.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/A62FBEE0B86F3A43579F66B74945F83585EE85F7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Barophobia",
+          "detail": "Use the special class at least once.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/3C3DF17B9F7963DEB9F4B6595F16EB0CC80FC24E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Bibliophilia",
+          "detail": "Read the last journal entry.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/8E1D4853B51F1F84B8C8FD2E8FA21630598FFA17.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Biophobia",
+          "detail": "Die 20 times or more.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/609029049B08F50E1FC9BF013EFA1BEB013058D3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-04-19T23:51:55Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 57.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Cainotophilia",
+          "detail": "Have one rune equipped in every item slot.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/37853078B86B1C5199C067351E558D05604A65F4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "Coulrophilia",
+          "detail": "Beat one of the clown's games at least once.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/3320C5D347A74EB0A3696933D3212E33C41D95C2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "Decidophobia",
+          "detail": "Put at least one point in every skill in the manor.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/4940B6ABDE0334EA58ABBE42AB99D6BBFC27A3A0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "gold",
+          "name": "Disposophobia",
+          "detail": "Find all blueprints (purchase not necessary).",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/D71CC3CFB27341323970803C4EA954456F88AE25.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "Gnosiophilia",
+          "detail": "Find all the runes (purchase not necessary).",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/C2ACAD3E43A94076822AD5E268072686F5ED5992.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Gymnophobia",
+          "detail": "Have one piece of equipment in every item slot.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/69937E79005EEF77F2A75F04CFA58EBD01EE0C81.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Plutophobia",
+          "detail": "Reach level 50 or higher.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/273303F48E1F6559C0E06BA89F420291526999C5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Rhabdophilia",
+          "detail": "Earn your very first Enchantress rune.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/F3B9168917227CC90764C64AAC3E129D8C08EA36.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-04-16T03:04:57Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Somniphobia",
+          "detail": "Play the game for at least 20 hours.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/9546255C04F12C9CA2837BBC94BBC0C03F47A67B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Ommetaphobia",
+          "detail": "Defeat the boss in Castle Hamson.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/5A4AC9B582612F53C1E027F949B26CAC0CB83342.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Phasmophobia",
+          "detail": "Defeat the boss in the Forest Abkhazia.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/05BC52FCAE8A420BCB5079A146330E3C6BC1C83D.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "Pyrophobia",
+          "detail": "Defeat the boss in the Maya.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/24E4710063D97B9F042774591B328920CCA05609.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "silver",
+          "name": "Blennophobia",
+          "detail": "Defeat the boss in the Land of Darkness.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/FEF1A20D0B1C836BE376E6CDA6F6F3F1FC7E5AB0.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "gold",
+          "name": "Paterphobia",
+          "detail": "Defeat the last boss.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/93EE350E2940C06458D413CF8130F8E6461EE386.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "Zoophobia",
+          "detail": "Defeat all the minibosses.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/5A038DD003967E89FF19AE2197BB29525C40F878.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "gold",
+          "name": "Geminiphobia",
+          "detail": "Beat the game… twice.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/733EEDE1486FC31C64E157A048AC128B30B644F0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "gold",
+          "name": "Syngenesophobia",
+          "detail": "Defeat the brothers.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/30F6D02076B129F29C93FD562BED5D0E1F35BA51.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "Chemophobia",
+          "detail": "Defeat the trademarked chemical.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/193B0D5694951C43050A45E1511EAC53E078D6C3.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "Ostiophobia",
+          "detail": "Defeat the son.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/370B4A15EA079984C42A0ABE9C033A47FD376FB3.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "Scotomaphobia",
+          "detail": "Defeat the doppleganger.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/295AE86E5B0B6CC4A40D57F1FFF61EF6BE5A2576.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "silver",
+          "name": "Astrophobia",
+          "detail": "Defeat the asteroids.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/E9809D86DCB8897DFA0947219B1CB211D3F39C13.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "gold",
+          "name": "Katagelasticism",
+          "detail": "Mock the traitor.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/9F75ABE81201AAC0336B2373A7C8E7521784C006.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "gold",
+          "name": "Thanatophobia",
+          "detail": "WITHOUT using the Architect, complete the game dying 15 times or less",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/9661286FADEB16348764D8D19AADF74BFEDA952A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Alektorophobia",
+          "detail": "Kill a chicken.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/4EAAD2BC519978563CE5D342FA5FF1B4F7CFAE32.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

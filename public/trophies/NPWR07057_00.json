@@ -1,0 +1,942 @@
+{
+  "generatedAt": "2026-12-19T16:59:26.066Z",
+  "npCommunicationId": "NPWR07057_00",
+  "npServiceName": "trophy",
+  "titleName": "Resident Evil",
+  "platform": "PS3,PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/8EEF8F187093061803118C5510AC61BA3BD27128.PNG",
+  "definedTrophies": {
+    "bronze": 28,
+    "silver": 15,
+    "gold": 1,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 2,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Resident Evil",
+      "detail": "Trophies for Resident Evil",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/8EEF8F187093061803118C5510AC61BA3BD27128.PNG",
+      "definedTrophies": {
+        "bronze": 28,
+        "silver": 15,
+        "gold": 1,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 2,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Platinum Splattin' 'Em!",
+          "detail": "Earn all trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/C501B703A449AC9FCFC7767F6C73225C6824C485.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Like Taking Candy from a Baby",
+          "detail": "Finish the game on Very Easy difficulty or higher.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/2E78307DC3847DF91A443A820D975135E9F9802A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Not in the Mood to Die",
+          "detail": "Finish the game on Easy difficulty or higher.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/445E03EF1D57405BF77915A48E37CFE788F664FE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Take that, Zombies!",
+          "detail": "Finish the game on Normal difficulty or higher.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/988C52011B1E14DFBB2D26B2488B6B3195549849.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "Oh, the Horror",
+          "detail": "Finish the game on Hard difficulty.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/30AB667196CB6D5A6D64ABDC4985B979BB8F4E1A.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "We're in This Together",
+          "detail": "Finish the game with Jill and Chris.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/5780206E152E6EE4E233F91F2A7F1B048DF6D453.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "The Survival Horror",
+          "detail": "Finish the game in Real Survival mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/99378B5593231DF53D69035F7105B463E4870A37.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "gold",
+          "name": "Ghost of a Chance",
+          "detail": "Finish the game in Invisible Enemy mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/68C6D74204CAC60CAABDCFE2A34D37560957B0B0.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Not Just Any Object",
+          "detail": "Obtain the Stone & Metal Object using Chris.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/001F888528DB4ED9D9D64B4FA9BEE2E2266D9280.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Herbicide",
+          "detail": "Defeat Plant 42 using Chris.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/CB50391D94DABB38EC360BCCF793C0CC7D6F87FA.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Written Word is Dead",
+          "detail": "Obtain the \"Last Book Vol. 2\" using Chris.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/6B9E58F5D2BE1CA426C1E7411B9B6D5EA6295B32.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "An End to a Poor Girl's Misery",
+          "detail": "Defeat Lisa Trevor using Chris.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/4290A20D1FC58D677648005975EE4FD5426B4E54.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "You da Man, Chris",
+          "detail": "Finish the game using Chris.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/E4D1AD3FCDCFB6855F9FD9B5669D77736136E904.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Grave Digger",
+          "detail": "Defeat a Crimson Head prototype1 using Jill.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/018BFB3F3128799AACB92FE6A205F8A8615FFF9F.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "The Key Master",
+          "detail": "Obtain the Helmet Key using Jill.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/BE8AC1B2E4FA875FE8DF55C001B4E55F75B872B6.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Giant Snake Got Nothin'",
+          "detail": "Defeat Yawn using Jill.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/021CA005122B2E5B03241169659205A8521C2A34.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Where the Magic Happens",
+          "detail": "Break into the laboratory using Jill.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/7FE72363BD1C2CD570F915C4631F4B0764DC4E1E.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "Alpha Team's Finest",
+          "detail": "Finish the game using Jill.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/C82120A1F9D0BA7525BCA6A4B98015C38FD0DF62.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Get Used To It",
+          "detail": "Die for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/15A74FEF06455BF8317455D8CF92E640A6330C53.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-02-16T13:05:28Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "First Kills Are Special",
+          "detail": "Defeat a zombie.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/80DABE35B03F91FE1CB48EDA9067794AB8BD2345.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-05-17T01:05:40Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 68
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Not Taking Any Chances",
+          "detail": "Burn up a zombie.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/5E19794BEA436ED14DC207525684BC4B63053227.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Who's the Hunter Now?",
+          "detail": "Defeat a Hunter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/4C74A282DE7A78B57984BC9634D5A83932E59B4E.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Bravo, Rebecca",
+          "detail": "Save Chris using Rebecca.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/F177C1BAAE48D7C24A13EE1666503681DE71DA3C.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "What a Great Guy",
+          "detail": "Save Jill using Barry.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/AE0B33CEE1DE5995B14FFD464B40BC4D799D8668.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Delaying the Inevitable",
+          "detail": "Save Richard with a serum.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/81ECA77C71D44B9818AE7FA15B8FB2EA86A0A511.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "That Was Nice of You",
+          "detail": "Save Rebecca from a Hunter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/7133A75303DF5D2AB06EE5343995A223EF83F908.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Trust Him",
+          "detail": "Save Barry from Lisa Trevor.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/4C86419390CE678A2DC6121B2F4BEA44DCF54A39.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Sorry I Made You Wait",
+          "detail": "Save Jill from confinement using Chris.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/8A9AB3F25AAE72B90750A0DA3323C966D39F2A38.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Sorry About the Wait",
+          "detail": "Save Chris from confinement using Jill.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/23D017080FDBB3A7BCAB00D7D81E25AAAC1D692F.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "The Nightmare Ends",
+          "detail": "Finish the game saving Rebecca and Jill using Chris.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/E49FB02965C83D5C7451A947C01B098688A7AC10.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "I'm a Member of S.T.A.R.S.",
+          "detail": "Finish the game saving Chris and Barry using Jill.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/31270769A406383DBB859C5E5713FAED9CF19900.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "silver",
+          "name": "Every Man for Himself",
+          "detail": "Finish the game without saving anyone using Chris.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/FE9748272BCA3F8CFECB5E0EBCC534550496CEB5.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "silver",
+          "name": "Every Woman for Herself",
+          "detail": "Finish the game without saving anyone using Jill.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/9E94ABFAD23E5FF97486C9171C57E708BC68F716.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Seeing Red",
+          "detail": "Defeat a Crimson Head.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/99015F69A179385382CA225781D8CA932D5CEAA3.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Not Waiting to Exhale",
+          "detail": "Survive your first encounter with Yawn.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/66105BBC2D2F5D3713C90C93A2FEE792E6459DFE.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Deep Sixed",
+          "detail": "Defeat mother Neptune.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/A75578045818230057F740CC2CB997B2C4BF4EFF.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Spider Sense",
+          "detail": "Defeat Black Tiger.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/640720A6E0685BE35D4BC394119F42A40B413139.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "silver",
+          "name": "Don't Stop Running",
+          "detail": "Finish the game in three hours.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/F2D6A73979123E070A0658FBDE1511A7EE31CCAD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "silver",
+          "name": "Racing and Pacing",
+          "detail": "Finish the game in five hours.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/5F0ABA3C24076DAC56FE5B36BC5E6E830F993BC4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "silver",
+          "name": "CQC FTW",
+          "detail": "Finish the game using only your knife (no lighter, Defensive Items, and stomping zombie heads).",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/4AFB20DB2C5C5CB01B504F98C6DBE4F879CB493C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "silver",
+          "name": "Ink is for Squids",
+          "detail": "Finish the game without saving.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/E5278A60B459020E15EEFC471A8A1D52A48838E6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "silver",
+          "name": "Break Out the Marshmallows!",
+          "detail": "Burn up two zombies at the same time with the lighter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/D18C6F966D30CCCABF5F061EC8FE670E8B88544E.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "silver",
+          "name": "Starsenal",
+          "detail": "Obtain all weapons (must load grenade launcher with all shell types).",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/A31FF7836FFE1805AB0882DDE9B140F11B9155CC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Passion for Fashion",
+          "detail": "Obtain all costumes.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/9A2314BFF6DDBC7746FEF3152EF0675C5139FB5A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Every Nook and Cranny",
+          "detail": "Visit all places on all maps.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07057_00_00CA33EA53D83019475A6B6095882089448E6A8B88/22C6C7F225740F8F9DCF9D2244B54C53505CABC7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

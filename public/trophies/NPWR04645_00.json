@@ -1,0 +1,302 @@
+{
+  "generatedAt": "2026-12-19T17:00:05.981Z",
+  "npCommunicationId": "NPWR04645_00",
+  "npServiceName": "trophy",
+  "titleName": "TEKKEN REVOLUTION",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04645_00_000777F82D284ECF66A7C1BA1DD4F02FC88CEB4AAB/1D67EFDBDC9D5180BA006150871E810BA1113BA3.PNG",
+  "definedTrophies": {
+    "bronze": 9,
+    "silver": 3,
+    "gold": 1,
+    "platinum": 0
+  },
+  "earnedTrophies": {
+    "bronze": 2,
+    "silver": 1,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "TEKKEN REVOLUTION",
+      "detail": "TEKKEN REVOLUTION",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04645_00_000777F82D284ECF66A7C1BA1DD4F02FC88CEB4AAB/1D67EFDBDC9D5180BA006150871E810BA1113BA3.PNG",
+      "definedTrophies": {
+        "bronze": 9,
+        "silver": 3,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 2,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "gold",
+          "name": "Going for the Gold",
+          "detail": "You earned over 1,000,000G total.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04645_00_000777F82D284ECF66A7C1BA1DD4F02FC88CEB4AAB/A12B8BD2364C205FF474FD40774820B8166D8957.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "silver",
+          "name": "Rising in the Ranks",
+          "detail": "You were promoted to a higher rank.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04645_00_000777F82D284ECF66A7C1BA1DD4F02FC88CEB4AAB/8FD52EFC73A9B15F17C1005E082A743028B4CAEB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Perfectionist",
+          "detail": "You won a PERFECT battle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04645_00_000777F82D284ECF66A7C1BA1DD4F02FC88CEB4AAB/FECCF56CBD8F3DCF1B66996BBC9414A3F44301AF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-02-28T18:02:23Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "Never Give Up",
+          "detail": "You won a GREAT battle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04645_00_000777F82D284ECF66A7C1BA1DD4F02FC88CEB4AAB/A60F53EB1AB379B329C20953367DF0328359B1E2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Novice Fighter",
+          "detail": "You played a ranked match.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04645_00_000777F82D284ECF66A7C1BA1DD4F02FC88CEB4AAB/5CE33C2799DA730B729DD10C80ABAAA927565554.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-02-28T18:08:23Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Just Getting Started",
+          "detail": "You played a player match.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04645_00_000777F82D284ECF66A7C1BA1DD4F02FC88CEB4AAB/FDB08E8D4890F5CE14BF981BCD8897148BCC4D1A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Arcade Master",
+          "detail": "You cleared Arcade Battle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04645_00_000777F82D284ECF66A7C1BA1DD4F02FC88CEB4AAB/6A4E788C79EC5EC002CF81F37EAFA6F24916F606.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-02-28T18:06:28Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 64.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Battle Scars",
+          "detail": "You played 10 ranked matches.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04645_00_000777F82D284ECF66A7C1BA1DD4F02FC88CEB4AAB/1D4EDB26BDB99121C4C9585FED296620B5269AB5.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Honing My Skills",
+          "detail": "You played Arcade Battle 4 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04645_00_000777F82D284ECF66A7C1BA1DD4F02FC88CEB4AAB/0090D8B614AEEDCAFFDB2CE50A8A0335A813D38B.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "That Felt Good",
+          "detail": "You successfully attacked your opponent with a Special Art 3 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04645_00_000777F82D284ECF66A7C1BA1DD4F02FC88CEB4AAB/7FA602AF8C9688C61E9D8DB96320D329898D7DB6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Embarrassment of Riches",
+          "detail": "You earned over 10,000 Gift Points total.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04645_00_000777F82D284ECF66A7C1BA1DD4F02FC88CEB4AAB/408C60776E1EEFDAAD0F4AE65A71ADE85046B6B3.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Love Me Some Tekken",
+          "detail": "You signed in 10 days.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04645_00_000777F82D284ECF66A7C1BA1DD4F02FC88CEB4AAB/1964F05AF4F2B63D06455D72BCC60D9ABA7B1D88.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "A Familiar Face",
+          "detail": "You unlocked a new character.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04645_00_000777F82D284ECF66A7C1BA1DD4F02FC88CEB4AAB/37E2559F3C7AA6483E856AB613EDF8A23CA1D12B.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 54.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

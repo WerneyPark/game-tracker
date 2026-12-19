@@ -1,0 +1,782 @@
+{
+  "generatedAt": "2026-12-19T16:59:23.942Z",
+  "npCommunicationId": "NPWR02249_00",
+  "npServiceName": "trophy",
+  "titleName": "Rayman® Origins",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/0F31B432C764B6F7028C4E4E7E12154EAED8E10B.PNG",
+  "definedTrophies": {
+    "bronze": 22,
+    "silver": 9,
+    "gold": 5,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 4,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Rayman® Origins",
+      "detail": "Rayman® Origins",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/0F31B432C764B6F7028C4E4E7E12154EAED8E10B.PNG",
+      "definedTrophies": {
+        "bronze": 22,
+        "silver": 9,
+        "gold": 5,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 4,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Sweet Dreams!",
+          "detail": "Won ALL trophies in the game! SICK!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/57684FE8B76210C5DE61A9F3D3FEAE1287CBE4AE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Betilla's Back!",
+          "detail": "Head Nymph Betilla is Free!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/F28E2AF2A8C82CF9F7DF45DCDDCC62DCF612681B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-05-09T03:51:23Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 94.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Beautiful Beats!",
+          "detail": "Holly Luya, the Music Nymph is Free!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/6E88FA21472B8A6BC02351A7C3B066345EFF54D1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 68.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Feed the Fairy!",
+          "detail": "Edith Up, the Gourmet Fairy is Free!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/20A6DDE3F14813BB21E5977E4BF7098B94DE5E64.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 52.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Merm-Aid!",
+          "detail": "Annetta Fish, the Ocean Nymph is Free!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/EBCC80C7E87BBEBE5D94C1A0DDF5CC97B810B2B3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Nymphs Rock!",
+          "detail": "Helena Handbasket, the Mountain Nymph is Free!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/8FAF1C73ED6448F33EE8CF8841C3EEFD59BA486C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "gold",
+          "name": "Nothing Lasts Forever…",
+          "detail": "Ding, Dong, the Livid Boss is Dead!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/A2A07BA5F6309CD257368F1D311A57A48FD05FF1.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Scout",
+          "detail": "You found 10 hidden cages.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/30A2A8538F5A4E8EADC565DB76A09CF642FEDA2A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 52.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "Explorer",
+          "detail": "You found 25 hidden cages.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/778530279C6AE9FFD511C388050A215DE524AD44.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "gold",
+          "name": "Dr. Lividstone, I presume?",
+          "detail": "You found ALL hidden cages.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/8F1D631BF4278C8BB1F0F7E14E72A13F173AC08D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Speedy!",
+          "detail": "Earned 5 speed trophies!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/299FDD044677A8E1F5CA2BDC1547D1C34969C5C2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Turbo!",
+          "detail": "Earned 15 speed trophies!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/2FF3DC406C7D83EB50BC70C94EDA763AD57924F2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "gold",
+          "name": "Nitro!",
+          "detail": "Earned ALL speed trophies!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/94189B10E9FB8A29CC52BAFF5C256DFB3114B506.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Electoon Friend",
+          "detail": "Completed 10 Medallions.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/FADA90BB6E9F2E69CE0F333217FD5A24A349B7C0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Electoon Hero",
+          "detail": "Completed 25 Medallions.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/BD1DBB2B2C0F1AD1F9A37A85D5EFCF682B6100F0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "gold",
+          "name": "Electoon Legend",
+          "detail": "Completed ALL Medallions.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/35AA9924EB1B2EBBD184F4BCDD4FEA1C75AC7AA6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Milk Tooth",
+          "detail": "Earned 1 Skull Tooth.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/32C3D62C85F3594883C1CDDC9F76C6F0BC8D5115.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 52.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "Full Mouth",
+          "detail": "Earned 5 Skull Teeth.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/D5E1994DF1EC9F461DBBDD85DB6A09EDCC7B6EF2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "gold",
+          "name": "The Jaw!",
+          "detail": "Earned ALL Skull Teeth.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/70F0B1CAF22F4CB631171E0E172E6AD75AB6D291.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Pop! Pop! BOOM!",
+          "detail": "Popped 50 Enemy Bubbles.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/C069F3770DA44221E2982A167F7E644EB2CD3359.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-05-17T01:37:59Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 75.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "The Bubblizer!",
+          "detail": "Chain-Bubblized 4 Enemies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/F41B0E3EC1A6A00BA643C42BD3BBFF40D9C3B7EA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-05-17T01:31:41Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 71.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "I'm Back!",
+          "detail": "Replayed any completed map.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/F08E68C88CD029859C1A609301BB469AD194E523.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-05-17T01:24:47Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Painless!",
+          "detail": "Completed a level without taking a hit!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/1E2DB379BFFE14577421AE14D824108F47E1C195.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 72.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Vacuum Snack!",
+          "detail": "Inhaled 50 things on Moskito-back.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/F703DF1EC26C49BE33C1F5B2C5C42DB40F3F1DAA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "No Panic!",
+          "detail": "Saved ALL Darktooned Wizards in \"Port 'O Panic\".",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/75D5DE7736A485ACF73224A345181AE08DACEA56.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "B Side!",
+          "detail": "Played an Unlocked Character in any map.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/32880A70FCDDF775B1C3A1AF11F136B86ADBFFCC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 61.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "silver",
+          "name": "Hover Happy!",
+          "detail": "One hour of flight time!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/61E28A0F2FE424A800D4AD2C9865F203AA760404.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Crusher!",
+          "detail": "Crushed 50 Enemies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/50A4DACA62BBD10F5E36E0E9C4D4F1F804C7C8CE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Crush Combo!",
+          "detail": "Simultaneously crushed 4 enemies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/53FDE201CC988F25B465C31B72528F7E0898C9F7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "Sprinter!",
+          "detail": "Sprinted a Marathon!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/B98E7AB799B27A75136832407B09CD6089182CF5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "Fisher King!",
+          "detail": "Swam a Marathon!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/44F0BA1E202D12183ACC0AEB18586FDB3904FBE8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Kung Fu Combo!",
+          "detail": "Perform a swipe-to-air Kick Combo!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/3F46440CA0A1C3A18D9B45B61AB1B0B57FC308E7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "silver",
+          "name": "Hyperspeed!",
+          "detail": "Sprinted for an Entire Level!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/CCEE68D43E6F9AAF7684DD0A396F19B07AD5986C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Boing! Boing! Boing!",
+          "detail": "Bounce-Bubblized 11 Enemies without landing in \"Polar Pursuit!\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/58D4A09F8F87D93D5881500D8B3BC35DE8D93056.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "silver",
+          "name": "Blue Baron!",
+          "detail": "Beat the Giant Eel within 60 Seconds in \"Aim for the Eel.\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/50BBA465CE5F1D7B0E7F869ECB6F8854F9E01E39.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Survivor!",
+          "detail": "Survived a Piranha Pond without a scratch!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/38A49F7CE460D48314583EAC7161E76B37572778.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Back At You!",
+          "detail": "You Bubblized a Hunter with his own live missile!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/DBBAA87D6006EE2582A00732D70DB5C9E478A685.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}
