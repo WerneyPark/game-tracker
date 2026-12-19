@@ -1,0 +1,502 @@
+{
+  "generatedAt": "2026-12-19T15:42:54.643Z",
+  "npCommunicationId": "NPWR03529_00",
+  "npServiceName": "trophy",
+  "titleName": "Ratchet & Clank™: Full Frontal Assault",
+  "platform": "PS3,PSVITA",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03529_00_00C8235FA05C36855A493038334B452749D23B4D8E/BA6E87245FDC6BE809323ACC139E71294A073367.PNG",
+  "definedTrophies": {
+    "bronze": 8,
+    "silver": 7,
+    "gold": 7,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 1,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Ratchet & Clank™: Full Frontal Assault",
+      "detail": "Ratchet & Clank™: Full Frontal Assault",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03529_00_00C8235FA05C36855A493038334B452749D23B4D8E/BA6E87245FDC6BE809323ACC139E71294A073367.PNG",
+      "definedTrophies": {
+        "bronze": 8,
+        "silver": 7,
+        "gold": 7,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "The Collector",
+          "detail": "Collect all trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03529_00_00C8235FA05C36855A493038334B452749D23B4D8E/37D176BAF99A6C4DD446981FAFC2BE1B41CFCAD2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Let's Set up Camp",
+          "detail": "The QForce has been re-established, now go save the Galaxy! (Campaign)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03529_00_00C8235FA05C36855A493038334B452749D23B4D8E/BA7112406EAF4E4A1A9107025CD9D748A419D323.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-05-25T07:23:17Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 87.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Smorgasbord of Destruction",
+          "detail": "Buy one of each available turret type in any level. (Any mode)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03529_00_00C8235FA05C36855A493038334B452749D23B4D8E/3BAAB60FB2B9CFE58A3E21896FCD9BEADACE530E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Hoverboot Madness",
+          "detail": "Cross the gap leading to the Major Weapon Node in Korgon Refinery without touching the moving platforms. (Campaign)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03529_00_00C8235FA05C36855A493038334B452749D23B4D8E/7502A981762DD4C3681498B32F479F123D86190E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Variety is the Spice of Life",
+          "detail": "Use every weapon in the game at least once.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03529_00_00C8235FA05C36855A493038334B452749D23B4D8E/78FA681597AF0BCF30F492784BC6C768A85BC9CA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "QForce, Activate!",
+          "detail": "Play Co-Op in split screen or online.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03529_00_00C8235FA05C36855A493038334B452749D23B4D8E/9DED67344441A4E08ACA23F690F3CDA6913878BF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Hero Academy",
+          "detail": "Play a ranked match.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03529_00_00C8235FA05C36855A493038334B452749D23B4D8E/84025D72CAC9345E4E56E78DB37747C12DA6DA6F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Custom Job",
+          "detail": "Play a custom match.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03529_00_00C8235FA05C36855A493038334B452749D23B4D8E/0F11BDF3E05F9B79BA3CE795058D2DE2E81EEBB0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Fear Does Not Exist…",
+          "detail": "Play 5 pvp matches.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03529_00_00C8235FA05C36855A493038334B452749D23B4D8E/BB5BCE30BE8E4DF728A9188BA3552329EA854CBB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "No Tank You",
+          "detail": "Defeat a Grungarian tank before it reaches your base in any level. (Any Mode)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03529_00_00C8235FA05C36855A493038334B452749D23B4D8E/1B16FFD679B7845A353038911528DBA10ECCE005.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "Zurgo's Revenge",
+          "detail": "Restore all Planetary Defense Centers and discover Zurgo's intentions. (Campaign)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03529_00_00C8235FA05C36855A493038334B452749D23B4D8E/3DE6263F0537232808A8A8D7A2A0CF39087469EC.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Rack 'em and Hack 'em",
+          "detail": "Successfully trigger all bonuses on 5 hacker puzzles in a row.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03529_00_00C8235FA05C36855A493038334B452749D23B4D8E/4F18EC2BC52576077F7B8B49319EC95790BC9EA5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Intergalactic Dance Party",
+          "detail": "Get at least 1 of every enemy in the game to dance by using the Groovitron. (Any Mode)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03529_00_00C8235FA05C36855A493038334B452749D23B4D8E/D9CFD5F72DF90C606F5AFD3D3B47AB2E649C4282.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "A Night at the Mansion",
+          "detail": "Get 8 transmorphed bunnies to dance on screen at once.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03529_00_00C8235FA05C36855A493038334B452749D23B4D8E/ACBE94A4CE7B9E79E722A0B7DB38C35F92C21B7B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Crushed Ice",
+          "detail": "Shatter 25 frozen enemies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03529_00_00C8235FA05C36855A493038334B452749D23B4D8E/37A2AEF451BB5E929B5472351A9B83B1C2EBB051.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "gold",
+          "name": "Ironmadman",
+          "detail": "Hoverboot 112 Miles, Run 26.2 Miles and Hoverboot Glide for 2.4 miles across all game modes.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03529_00_00C8235FA05C36855A493038334B452749D23B4D8E/A33C32849526E886A1CB6ECA28A5C6C04D6A460E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "QForce Master",
+          "detail": "Unlocked for earning the rank of Master.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03529_00_00C8235FA05C36855A493038334B452749D23B4D8E/8564129156FEA438292C5EF7A0E02A45C4D18C74.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "gold",
+          "name": "Defenseless",
+          "detail": "Complete a level other than Zurgo's Lair of Doom without purchasing any base defenses. (Campaign)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03529_00_00C8235FA05C36855A493038334B452749D23B4D8E/54D4E5708700CAD26A7EF2961BD78EC73CA2A091.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "gold",
+          "name": "Peace through Ridiculous Firepower",
+          "detail": "Land the killing blow on 10 Grungarian tanks.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03529_00_00C8235FA05C36855A493038334B452749D23B4D8E/DA4E9F5D3E3D6364D112FCAA45B06AE0F14E3562.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "gold",
+          "name": "Save Ammo, Smack a Fool",
+          "detail": "Defeat 50 Grungarian Brawlers using your melee weapon.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03529_00_00C8235FA05C36855A493038334B452749D23B4D8E/F65749CBFCDF0F7075FFE8A4B1D1F2ADA349D402.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "gold",
+          "name": "Ready for Armageddon",
+          "detail": "Upgrade all weapons to level 3. (Campaign)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03529_00_00C8235FA05C36855A493038334B452749D23B4D8E/F5C07CF2571E2C4A277CDFAB52F2E1D418356078.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "gold",
+          "name": "Back to the Basement",
+          "detail": "Complete the campaign.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03529_00_00C8235FA05C36855A493038334B452749D23B4D8E/0D91B65A9A637A89E7EDCAF87FFF2706C5DF6B76.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "gold",
+          "name": "Over the Top",
+          "detail": "Beat 3 or more of the Insomniac Challenge Times. (Any Campaign Levels)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03529_00_00C8235FA05C36855A493038334B452749D23B4D8E/6A93563273769F03D61B4BD6041808D2860870F1.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

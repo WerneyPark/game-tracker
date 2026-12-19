@@ -1,0 +1,862 @@
+{
+  "generatedAt": "2026-12-19T15:42:30.910Z",
+  "npCommunicationId": "NPWR01112_00",
+  "npServiceName": "trophy",
+  "titleName": "Prince of Persia The Forgotten Sands™",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/4E6166E7C8BA600D7EAE7E2FC5520AF32C913398.PNG",
+  "definedTrophies": {
+    "bronze": 26,
+    "silver": 10,
+    "gold": 4,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 26,
+    "silver": 10,
+    "gold": 4,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Prince of Persia The Forgotten Sands™",
+      "detail": "Prince of Persia The Forgotten Sands™ Trophy Set",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/4E6166E7C8BA600D7EAE7E2FC5520AF32C913398.PNG",
+      "definedTrophies": {
+        "bronze": 26,
+        "silver": 10,
+        "gold": 4,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 26,
+        "silver": 10,
+        "gold": 4,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Sand Master",
+          "detail": "Unlock all other trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/A4783BCAFB1E58E23E21C1B45973594CE9ED985A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-08T20:37:39Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Memories of Azad",
+          "detail": "Reach the thick of the battle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/9703BF53138FFA00EAB7D436441FF686511E4FD2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-07T20:58:04Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "A Warm Welcome",
+          "detail": "Catch up to Malik.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/85A6415836C509156CFD68BC77C6455CBAC2819F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-07T21:06:29Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 85.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "Solomon's Army",
+          "detail": "Release Solomon's Army.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/7B2F1547B1F026A6AF76EAE9CE22069C2C31B051.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-07T21:26:33Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 79.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "Just us and them",
+          "detail": "Close the fortress gates.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/EDCFDEB3BBC3B5E41EE4D4997BA1ABEF0934BCDC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-07T22:55:10Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 61.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "gold",
+          "name": "Not what it looks like",
+          "detail": "Defeat Ratash.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/97E08A888227A134AC3416D2F004EE429DF53623.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-08T01:07:00Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "No longer human",
+          "detail": "Suffered defeat at Malik's hands.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/CA26949BA4D3BA49B9B63B275E0CF6B682AEB6CD.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-09-08T02:10:34Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Welcome to Rekem",
+          "detail": "Arrived in Razia's city.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/2059771D90A4040B8E7EACE84936CEC0C11345AD.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-09-08T02:48:11Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Power of the Djinn",
+          "detail": "Razia becomes part of sword.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/63C64A17302946D679673F995D699146AF9A2D7E.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-09-08T03:45:27Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 43.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "Eye of the Storm",
+          "detail": "Reach the final fight.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/24F7BBC9CB3EC4E35B44036A39FC89EEDF12AF93.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-08T04:36:12Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "gold",
+          "name": "End of the Army",
+          "detail": "Complete the game.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/185C017E182455E164544867BEF5AF8E4BFCEEF4.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-09-08T04:48:56Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Prince of Tides",
+          "detail": "Complete the Enemy Tides Challenge.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/A7152D73A089F2612E1471AE0EB0A0373215EE47.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-08T05:06:12Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Power Boost",
+          "detail": "Find and break a sarcophagus.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/529B94BC71FFBFC0084FF24C26D4466F3FBC6B55.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-07T21:55:08Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 70.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "gold",
+          "name": "Got Walkthrough?",
+          "detail": "Find and break every sarcophagus.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/9761521CD58B4317A8CC9DEEFEBD60E3CF5640B1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-08T03:58:04Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "gold",
+          "name": "Completist",
+          "detail": "Purchase every item in the upgrade menu.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/14AB314040FE376E8749C62838832E4C4D755654.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-08T15:37:07Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Anger Management",
+          "detail": "Break 100 vases and sarcophagi.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/27EB2FDC0E3511FED1596C91BC695F4F5C56652E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-07T21:16:25Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 73.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Sand Nemesis",
+          "detail": "Kill 50 enemies in a row without being hit and without using upgrade powers or the Power of Time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/36982916D8DFD277FFEA0137155C76BEA1F69322.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-08T20:37:38Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "And King of Blades",
+          "detail": "Kill 500 enemies with the sword.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/AD88118C897634EAE0416BCF5CBD5B5441C9E041.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-08T01:14:22Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 54.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Acrobat",
+          "detail": "Jump on enemies 30 times in a row without falling or using the Power of Time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/03C3C41D30D1653AFC32D21CB00F7844A6FDA868.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-08T18:28:57Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Like Dominoes",
+          "detail": "Knock down 5 enemies with one kick.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/A3B7569D42D18E38C1CEAE88A8A8AB1C6A6E1AD1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-08T04:24:32Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 60.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Floors are for losers",
+          "detail": "Wall run for a total of 1/2 mile (805 meters).",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/3F40504E71FF0E8597161CD4F1EACA478DBF3D04.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-07T22:30:52Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 73.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "Stay Dry",
+          "detail": "Move on solidified water for 1 minute without using the Power of Time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/325EB711DBA94639B6C2C88FA9835E8CA80A8874.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-07T23:11:16Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "Untouchable",
+          "detail": "Defeat Ratash in the Throne Room wihout taking any damage.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/BF57553A3F15A2264FEF85D517FE4B363A542E59.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-08T01:06:16Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Death from Above",
+          "detail": "Finish off 10 enemies in a row using only the Aerial Slash.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/17152729CCC0C7DDAA75E9C8C19597329F0CB56F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-08T15:18:23Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "Invincible",
+          "detail": "Finish the final battle against Ratash without taking any damage.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/6665A50F17B9ADD8DC799F35D2B0399C8734E821.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-08T18:01:39Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Our Little Secret",
+          "detail": "Don't worry. We won't tell if you don't.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/7AD7A709571E899A0F95FA4F1311BADEDA1185BB.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-09-07T20:55:24Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "And stay down!",
+          "detail": "Use the finishing lunge 20 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/B7718B20305521CA4EDC1604FDCC92C4120CAEBA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-08T02:47:20Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 61.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Air Time",
+          "detail": "Perform 20 Aerial Slash attacks.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/CBA906FAA324E997031D4342C51B700E57F2CC8E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-07T21:37:28Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "David and Goliath",
+          "detail": "Finish 5 titans with the Aerial Slash.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/A23A935D7C3DA62B5ED16AEA4C5F5DF337D7A7D7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-08T18:38:51Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "This is Persia!",
+          "detail": "Kick 20 enemies off of ledges.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/2FB179F3A0D4B56E89D844FFB0D6C2380AC9FA18.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-08T04:45:05Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Attack from all angles",
+          "detail": "Knock down 15 enemies using the aerial kick.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/AB8173956412BDA35354831FBEDD7BEDD9C348BE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-08T15:08:08Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Swift as the Wind",
+          "detail": "Defeat 30 enemies using the Power of Flight.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/2BBB2CBE4898FC0BAC631FA4FB64B55A4EED4015.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-08T01:49:24Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 50.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Big Finish",
+          "detail": "Defeat an enemy by doing a power attack on the fifth hit in a combo.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/3570B3D1B045C1D096F37C5D8C6484952F4F05D5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-07T22:19:04Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 61.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "silver",
+          "name": "Elemental Control",
+          "detail": "Upgrade one power to level 4.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/8F187E2013A680877A67DFAAD5E8E61E9263C6F7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-08T01:19:27Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Ding! Level Up!",
+          "detail": "Purchase your first upgrade.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/F2DED331F023C31B4ED15638CC60DFBA9D7F6EA6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-07T21:40:17Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 76.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Close Call",
+          "detail": "Save the Prince's life by using the Power of Time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/6C0A8E98CAD3F98AFA5B4326403B2CEAE1215847.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-07T21:34:41Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 78.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Not how it Happened",
+          "detail": "Use the Power of Time 20 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/934A30BACB66E46184316AC0ACF565131DAC2573.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-07T23:05:27Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 70.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Prince of Fire",
+          "detail": "Defeat 50 enemies using the Flame Trail.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/AADB86CC42BED7CF197DB0FEB4965D366E96D2FE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-08T04:25:44Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Prince of Earth",
+          "detail": "Defeat 50 enemies while using the Stone Armor.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/340A213E55F8818948C7C4B8CC400CD8B915110B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-08T00:20:51Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Prince of Water",
+          "detail": "Defeat 50 enemies using the Ice Blast.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/FB8C2492B68CCE5528DDBC665FCF7E3BAA2E3A95.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-08T15:19:14Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Prince of Wind",
+          "detail": "Defeat 50 enemies using the Whirlwind.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01112_00_00E599119744082E22A4134997569F1BAD9A04C0D6/B42F8F43C97740CB325BA687E0B9214ADCA1164D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-08T15:10:58Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

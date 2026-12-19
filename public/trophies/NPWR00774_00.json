@@ -1,0 +1,762 @@
+{
+  "generatedAt": "2026-12-19T15:41:56.010Z",
+  "npCommunicationId": "NPWR00774_00",
+  "npServiceName": "trophy",
+  "titleName": "FINAL FANTASY XIII",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/F7AABD1742D2ECF3D5141312798287EA32AE0B88.PNG",
+  "definedTrophies": {
+    "bronze": 21,
+    "silver": 9,
+    "gold": 5,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 7,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "FINAL FANTASY XIII",
+      "detail": "FINAL FANTASY XIII Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/F7AABD1742D2ECF3D5141312798287EA32AE0B88.PNG",
+      "definedTrophies": {
+        "bronze": 21,
+        "silver": 9,
+        "gold": 5,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 7,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Ultimate Hero",
+          "detail": "Acquired all trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/F0C559332C8D60CADCB80845E43EDCA558587749.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Instrument of Fate",
+          "detail": "Took the first steps toward challenging an unjust fate.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/BFC928DF11B69D2040EED3E33E56608B178A897E.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-07-19T01:54:19Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 93.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Instrument of Dissent",
+          "detail": "Survived the Purge to confront a greater peril.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/F4A9967C9D559C8B05B7D31FAD89E2A449338556.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-07-19T02:58:18Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 82.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Instrument of Tragedy",
+          "detail": "Strode into danger's den and paid the consequences.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/2A6CC840DF2F6E46432675895CD51933F2B3D373.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-07-19T04:15:35Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 77.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Instrument of Flight",
+          "detail": "Slipped through the net and lived to fight another day.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/05967A4AE81E68A9C6E9718958AB2CBF82968AA5.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-08-24T00:20:59Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 70.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Instrument of Vengeance",
+          "detail": "Resolved to be more than a victim of circumstance.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/F178653464B3D4B58280208BB78CDBD93888E960.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-09-18T23:14:03Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 63
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Instrument of Survival",
+          "detail": "Evaded pursuers, though memories of the past still gave chase.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/4BD71DF1B779A170E93ECC5F01F1208F53A6FB81.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-10-01T23:51:54Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 59.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Instrument of Rebellion",
+          "detail": "Made plans to infiltrate enemy-occupied territory.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/08DE3CEE984134480A0AF7101FA07BA9A58CA1B1.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-10-02T01:31:50Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 57.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Instrument of Shame",
+          "detail": "Carried the burden of guilt to the end of the line.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/3A5713EA772A3EAEA461BCB7D4035348E2114CAE.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 54.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Instrument of Wrath",
+          "detail": "Took the fight to the enemy's door.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/BB11E52989A7C2E8C9151A6E23AF23EB82E265C5.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 52.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Instrument of Truth",
+          "detail": "Recognized the true threat to the world's future.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/D03E41088728D9799C9B3CB1CED459528C5ECB16.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Instrument of Hope",
+          "detail": "Traveled to the world below, seeking a way to alter fate.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/82AF3E3943C04F1672476AA32DC0D90819AF37C8.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Instrument of Faith",
+          "detail": "Defied destiny's charge and embarked on a different path.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/4933B43D7B39F10A675DE5EF1AA8A9E0389616B8.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "gold",
+          "name": "Instrument of Change",
+          "detail": "Witnessed the dawn of a new crystal legend.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/9A55BE780720A294CE387E5F5EE2074E9E05DBED.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Pulsian Pioneer",
+          "detail": "Took over 10,000 steps on the lowerworld surface.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/7C32C7AF3D5E2374E0FAF661EFD856238DBBD8C1.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Gysahl Wreath",
+          "detail": "Discovered buried treasure with a little help from a chocobo.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/C3DFB4641B0BB8BC8B9E4DBD2F1096D63F129000.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Kelger's Cup",
+          "detail": "Completed all low-level Cie'th Stone missions.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/8F3210943F437B4A53485B8ACF1381566714D539.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Xezat's Chalice",
+          "detail": "Completed all mid-level Cie'th Stone missions.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/CA7C0577E75DA2A1A8BC0B0FDDE66541E85FCDE3.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "silver",
+          "name": "Exorcist",
+          "detail": "Triumphed over undying lowerworld souls in seven fierce battles.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/11136602BAE74A407607672689623C10CE650ADA.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "Floraphobe",
+          "detail": "Toppled a green terror and cut an oversized succulent down to size.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/E516085EB54E6F6E917B272CC1DC8F018CD3CD1E.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "Natural Selector",
+          "detail": "Passed Titan's trials.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/79BAA131B18A71BFFC10188A239CBAE7B527A329.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "Dorgann's Trophy",
+          "detail": "Completed all high-level Cie'th Stone missions.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/BCD84D97B367413C5EB8EA93E93C544A150B33AE.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "Galuf's Grail",
+          "detail": "Completed all Cie'th Stone missions.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/3D9C593B7CC6B93D366E45DB23CD01909E8E9AD2.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "gold",
+          "name": "L'Cie Paragon",
+          "detail": "Earned a 5-star rating for all Cie'th Stone missions.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/51E690410D46BB6D1C7B145CD20394EFA8511664.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Commando's Seal",
+          "detail": "Mastered the Commando role.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/59096246046FBD8E4C7F9B05F3ECC43A82FA11DD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Ravager's Seal",
+          "detail": "Mastered the Ravager role.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/9140858EAEF53678421AFCF3DA369338B5D80CC8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Sentinel's Seal",
+          "detail": "Mastered the Sentinel role.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/E66C9934A091EF4F4F0F7D6D6061A3DAF9CC8F8F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Saboteur's Seal",
+          "detail": "Mastered the Saboteur role.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/361E58510BE11A3AE1C3703835462C636E0FFB2E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Synergist's Seal",
+          "detail": "Mastered the Synergist role.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/67FC08BBAB6E68FF8D7CD3A561637A84CBD3E0FB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Medic's Seal",
+          "detail": "Mastered the Medic role.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/39A0B5FFEDF7316E195AC0065BD720AEE1769632.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "Limit Breaker",
+          "detail": "Dealt 100,000+ damage with a single attack.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/B46CDBF465A682E88CD7B543B7136A3AC7F7B7DF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "silver",
+          "name": "Adamant Will",
+          "detail": "Felled a heavyweight of the lowerworld wilds.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/DCFE2E53273A1BBCC2D72C2FCBFBCA576DD7D2F6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "silver",
+          "name": "Master's Seal",
+          "detail": "Fully developed all characters.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/82EDA68B2F41672839613FA95E355FD084EDA19E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "gold",
+          "name": "Treasure Hunter",
+          "detail": "Held every weapon and accessory.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/F9DF81C4EB0A802404E7F0437C09BF4185903B4A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "gold",
+          "name": "Loremaster",
+          "detail": "Discerned the full attributes of 100 enemies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/7C51E276DDA138D7825048E8B2A90B9A6BAA7207.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "gold",
+          "name": "Superstar",
+          "detail": "Earned a 5-star rating in the battle to determine the world's fate.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00774_00_00F4E56EF4C9EB9BAFFDC44C5C831B9BB660014DF6/D2967E5AD4AD5624B0FFF6B2F68BE686F5AC54A1.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

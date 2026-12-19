@@ -1,0 +1,902 @@
+{
+  "generatedAt": "2026-12-19T15:42:42.094Z",
+  "npCommunicationId": "NPWR00986_00",
+  "npServiceName": "trophy",
+  "titleName": "Darksiders",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/9B52BA001C5931CB4093E9996FEB4C8AD26D6395.PNG",
+  "definedTrophies": {
+    "bronze": 26,
+    "silver": 13,
+    "gold": 3,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 3,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Darksiders",
+      "detail": "The Horseman cometh. You are WAR! Caught in an epic struggle between Heaven and Hell, the legendary Horseman is left with only one option- to fight his way out. Wielding the fearsome sword Chaoseater, War must carve a bloody trail through Angels and Demons alike to uncover a dangerous truth...one that may bring about the end of mankind. EXPLORE the streets of a hell-ravaged city or ascend crumbling buildings to face horrors in the sky above. CONQUER Hell’s most terrifying monstrosities using a host of supernatural abilities and devastating combat moves. DESTROY your enemies by unleashing the unstoppable power of your Chaos Form! \nDarksiders. HEADS. WILL. ROLL.",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/9B52BA001C5931CB4093E9996FEB4C8AD26D6395.PNG",
+      "definedTrophies": {
+        "bronze": 26,
+        "silver": 13,
+        "gold": 3,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "BFA",
+          "detail": "Unlocked EVERYTHING!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/85566E8C7D76199851CEDF4C5C33F27AEBE5E72C.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Prison Break",
+          "detail": "Free Samael from his prison",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/1920DAF2904A62A22AD49358D6D0346F29823B4E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 75.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Death Dealer",
+          "detail": "Meet Vulgrim",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/FF3C20120326CF2CF3F741AD3D1FBA179C017FDB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-07-17T21:54:41Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 82.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "Like A Bat Outta Hell",
+          "detail": "Defeat Tiamat",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/D3638276921A3990F0F12323F783D70526961E42.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "One Tough Cookie",
+          "detail": "Meet Ulthane",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/30A130745EA5E46DB61ACE237F06B4A806C62FAB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Rocked Your Face Off",
+          "detail": "Defeat The Griever",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/107562BED3892E8FEC83FE3465DF6FF660CAA313.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "Ashes to Ashes",
+          "detail": "Defeat The Stygian",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/3BDFEB8D51729146F55BE16379B963BA8EFADA7F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "One Mean Mother",
+          "detail": "Defeat Silitha",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/034F9EFBB546B370237C45FE3CC2223F128CCCDE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "Payback's A B****",
+          "detail": "Defeat Straga",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/BD5DCC732BBD474FBB5F7DBABA0F7E89529F5B97.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "The Final Challenger?",
+          "detail": "Defeat The Destroyer",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/A5041521E9626AAAD4DFEEBBE8B984440AA6F1EB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "gold",
+          "name": "Balance Restored",
+          "detail": "COMPLETE the game on NORMAL difficulty",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/595B3E226BC3B2DE56CB25F71098268CE57C4564.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "gold",
+          "name": "The True Horseman",
+          "detail": "COMPLETE the game on APOCALYPTIC difficulty",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/83489694AC95BD036FB2ADD18A993032726FC5E8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "To Move A Mountain",
+          "detail": "Collect the Earthcaller",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/C01FF8A92BB590FDCADCBE10D73FEE90FD5995AB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-07-17T22:09:15Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 81.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Who's Counting?",
+          "detail": "Defeat more angels than Ulthane",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/56E2FEF646B1E200A24F049A91B1B2C237A0A3C8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Reach Out And Touch Somebody",
+          "detail": "Collect the Abyssal Chain",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/B15E21DB2A44373B1CC9798945B1573EED116C1A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Into the Void",
+          "detail": "Collect the Voidwalker",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/A465A504C173A515FAA256E2620FED920E715D11.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Elemental Thief",
+          "detail": "Collect the Crossblade",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/B9F0D9F6AAA7A17BF48B747D511B24AE84639086.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 60.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Sight Beyond Sight",
+          "detail": "Collect the Mask of Shadows",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/1089933AEEDD2634583FDCF3F7C0777EC06D4DBC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Devastator",
+          "detail": "Kill 10 enemies with one Blade Geyser wrath attack",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/63C6AE1603922246367FBD8F6ABF23BBFD4A1D09.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "Treasure Hunter",
+          "detail": "Search 150 caskets",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/C74AAFA8DB09CF407BF6F357B9EC5B842D69D979.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Tremor Bringer",
+          "detail": "Collect the Tremor Gauntlet",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/7830C8A6E4C5029681588DBC142D9A1B91D2C330.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "An Old Friend",
+          "detail": "Collect Mercy",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/A99827D9ED8A79BA42DFD7A4BDD751BFB6CE05F8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Reaper",
+          "detail": "Collect the Scythe",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/073BAC43822FB0870B98F277A32E91E005611E17.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-07-17T22:30:33Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 62.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Aerial Predator",
+          "detail": "Kill 160 enemies while on the angelic beast",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/2916A812573B65D8E5C7CB8527DC647548B8397F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "Full Power",
+          "detail": "Collect the maximum amount of lifestones",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/CB7A6318F3F91A6537C100BA5834EFC3AF53C861.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "Wrath of War",
+          "detail": "Collect the maximum amount of wrath cores",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/0FFC5DE017446C2FE9453A0FF78F1EE5BCA6F5BB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "silver",
+          "name": "Ultimate Blade",
+          "detail": "Forge the Armageddon Blade",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/B65D9D8570F19EB0A613936098A901080E74AF77.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Wrath Machine",
+          "detail": "Collect all the Wrath Powers",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/4A372A334ED061E9BC0630DA2C4404F3C4C2DD43.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Reunited",
+          "detail": "Obtain Ruin",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/2544555066D73295402F7CE08B63B33835EC5DA9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Slayer",
+          "detail": "Kill 666 Demons",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/01C2680F35D7B20D84D8BE35272ED34C7C9E4848.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Don't Make Me Angry",
+          "detail": "Collect the Chaos Form Ability",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/E8E7EF217EFAB8409E5A6F2139F65D9964416976.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Chasm Jumper",
+          "detail": "Gain the Shadowflight Ability",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/0330C05ADF9D662C23684441DE8D203E5418CD7C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 75.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "silver",
+          "name": "World Raider",
+          "detail": "Collect all 27 Artifacts",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/F873F8C82843C65555543B7071F4C39C72302074.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "silver",
+          "name": "Legendary Form",
+          "detail": "Collect the Abyssal Armor Set",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/C367113AFC09209736D386AF671A983904525C6E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "River of Blood",
+          "detail": "Shed 3000 gallons of demon blood",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/CAA70E429422807CB0CCEAE7EE382572BA429C52.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Dark Rider",
+          "detail": "Ride for 100 miles",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/77C63D93EF3D80587BFCFACA61B6989A0270A840.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Horseman",
+          "detail": "Kill 150 demons from horseback",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/5448F9A2E7497AABCA62FCFE5565B568F4C8281B.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Time Lapse",
+          "detail": "Gain the Chronomancer Ability",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/68342E44802BE0651695E2686443A84F090A3C8A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "silver",
+          "name": "Battle Hardened",
+          "detail": "Max out all weapons and unlock all combat moves",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/317A0F716A37D1AFE51F31B4469983D82EC755B8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "High Flier",
+          "detail": "Kill 5 duskbats without touching the ground",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/A70171A4BDB11008EC3C282E0CEB12451A289BAA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Improvised Kills",
+          "detail": "Kill 150 enemies with items from the environment",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/8F275210D53CA45889D0FAFAF37C63241976419F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "gold",
+          "name": "You Call This Easy?",
+          "detail": "COMPLETE the game on EASY difficulty",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/975A480CB9D1B99D33FA4426E149662589E86859.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Open Air Parking",
+          "detail": "Destroy a helicopter during the apocalypse with a vehicle",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00986_00_0075E388BA80529D73196514429625620C4940A6B7/8030698FB535E22F28E8FE6EB8C47055BA36FF44.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

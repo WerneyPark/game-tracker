@@ -1,0 +1,962 @@
+{
+  "generatedAt": "2026-12-19T15:41:31.587Z",
+  "npCommunicationId": "NPWR03797_00",
+  "npServiceName": "trophy",
+  "titleName": "Beyond: Two Souls™",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/D2D0EFC4CF84A060692EBA7A117347E75DDB1257.PNG",
+  "definedTrophies": {
+    "bronze": 36,
+    "silver": 6,
+    "gold": 3,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 36,
+    "silver": 6,
+    "gold": 3,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Beyond: Two Souls™",
+      "detail": "Trophy set for Beyond: Two Souls™",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/D2D0EFC4CF84A060692EBA7A117347E75DDB1257.PNG",
+      "definedTrophies": {
+        "bronze": 36,
+        "silver": 6,
+        "gold": 3,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 36,
+        "silver": 6,
+        "gold": 3,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "BEYOND: TWO SOULS™ MASTER",
+          "detail": "Collected all trophies!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/24A241AC09A5645701FA8E3139EF08414A269B04.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-08T03:19:16Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Somebody Else?",
+          "detail": "Played as Aiden for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/F0F10BE3C21FE902F55EFF96CCE16A442C8B5F0D.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-07-05T02:01:04Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 90.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Obedience",
+          "detail": "Stopped the experiment voluntarily.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/C3EE1E8EF91F6D6C7395A0721A29293FF14DF339.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-08-03T05:18:43Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 63.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Teammates",
+          "detail": "Did 3 mischievous things with Jodie and Aiden.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/B465A338ECEF1E2D262848B826184789C0D26996.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-08-10T16:38:28Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Entities Apprentice",
+          "detail": "Vanquished the entities with Aiden.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/546B9E6AC6B3D3428F1470DF67BBD5F49910F19D.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-07-06T02:43:52Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 60.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Sorry",
+          "detail": "Forgave Jodie's father.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/AA3966BEC05C6EB666F373FDC09C2492362707A6.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-08-22T01:04:23Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Not My Father",
+          "detail": "Choked Philip with Aiden.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/D5EB1D922AE822C5CAF7247F9A26FA15D09BEA5A.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-07-06T02:59:40Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Revenge",
+          "detail": "Taught 3 or more of the teens a lesson, or started the house fire, with Aiden.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/5E1BB8FA502CC8DAEDAD175EAE2EB9B601977740.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-07-05T02:30:31Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Cold Blood",
+          "detail": "Did not impress or scare the teens with Aiden.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/1C9D295F1A7C680D9D850D210DE77F26E23E267E.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-03-02T01:15:23Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Together Forever",
+          "detail": "Protected Jodie from her attackers.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/6B45C426965633552F801159CD82E8AC82D0D90B.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-08-22T01:01:22Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Portal Shutdown",
+          "detail": "Successfully shut down the condenser portal.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/9B0675E1FC54A7BF3F1C57FE2D9CB5798E866BE7.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-08-10T17:14:41Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 57.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Channeling Master",
+          "detail": "Channeled all dead bodies in the condenser compound.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/6429B05F41CDC2DCBCA8AE577E259A81E13F708B.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-03-02T02:01:46Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Perfect Soldier",
+          "detail": "Completed most of the physical training successfully.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/CF8FCBF1E52A91C44F6A40AD6378BFF501468ECC.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-07-05T02:58:01Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 71
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Fight Apprentice",
+          "detail": "Won every fight whilst taking less than 5 hits.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/1C94C883E3F0A82D231A004DC8C4666A1016FE6E.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-07-05T02:58:06Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 69.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Stealth Apprentice",
+          "detail": "Completed all stealth training without being spotted.\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/B069E563CBFA73A4E9299FF6A0230C79949DD5B1.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-07-05T02:58:12Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Clean Job",
+          "detail": "Shut down the monitor and finished the mission using only Aiden.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/77580C774E577C03C8390DCAE48DE221D89FE581.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-07-05T02:13:44Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Possessive Spy",
+          "detail": "Finished the mission using only the Sheik.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/905E4DB09EA3652AFEABB7A08CB12627A553C9AB.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-03-02T02:35:38Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Perfect Lover",
+          "detail": "Cooked a meal, cleaned the apartment, took a shower, wore the elegant dress and put on some music.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/7499363BB3E94B3460B19A069F399CD8934EA5D9.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-11-07T02:14:01Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Casual Girl",
+          "detail": "Ordered a pizza, watched some TV and wore something casual.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/503A452A8FC9494B1B8A640DEC0E76D36B148E7B.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-11-05T18:10:21Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "In Love with Ryan",
+          "detail": "Slept with Ryan.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/47582B3CE4133D51FB1D1508FB4B6C6E15432EF1.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-11-07T02:14:07Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Stealth Master",
+          "detail": "Made it to the cathedral without being spotted.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/7E72DB0EA3EFD8725D9251AFB117D5C54599470A.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-07-06T06:39:16Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Catch Me if You Can",
+          "detail": "Escaped the train without being arrested.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/A18A25B7405C53B5D5D9680C8D6B315AC6ECCA64.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-07-05T03:20:58Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 67.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Aiden's Apocalypse",
+          "detail": "Destroyed the gas station, the church, the gun store and the helicopter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/D9937E9ACE34F3655600356554BF62E1FEAB4BBE.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-11-08T03:19:15Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Houdini",
+          "detail": "Got arrested three times and escaped each time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/AE955D7F178E85BFD52EA2C42114AE74908E1353.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-11-08T02:38:34Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Money to Eat",
+          "detail": "Earned enough money to have some chocolate during dinner.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/9C57D4D5F61049C53BC422ECBCEDC38AFAA5FB11.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-07-06T02:34:26Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 58.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Smart Thief",
+          "detail": "Deactivated the supermarket's camera.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/4EB85C39D8CEE4BBBB078EC2145EDABF8B45DE64.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-07-06T02:34:32Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Miracles",
+          "detail": "Looked after Tuesday's baby, healed Jimmy and channeled Stan.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/F551C4E9C7769F9082CD055ECF1F13D7AC8DC6F1.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-10-30T23:46:09Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Medicine Girl",
+          "detail": "Successfully performed the entire ritual.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/13CED1467917036D957F64E98E1FD0A0B5427E05.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-07-06T04:39:08Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Not Just Sand",
+          "detail": "Ran from the sandstorm and took less than 3 hits.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/1666EFB6C02900121C2971EC86E0D7ACBD7A0CC4.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-11-05T15:51:45Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Eye for an Eye",
+          "detail": "Didn't speak during the interrogation.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/8E56BC2A43C1A7FD865650B4E94625EE90FDB4B3.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-07-06T21:54:42Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Agent 894732",
+          "detail": "Told the truth during the interrogation.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/1A73F2E776F11F05E0EB33942E70BE77651BA9A8.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-11-05T20:38:51Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Almost Too Easy",
+          "detail": "Went to the containment shield with the General.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/93F69E66A7C9F1161F93723275AAB59CEE1EBAE5.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-07-06T21:54:48Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Chose Afterlife",
+          "detail": "Entered the Infraworld.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/D3F83FDFCB6C1AF98E8BFCABF0F58BA628D5E3A4.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-11-05T21:44:41Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Chose Life",
+          "detail": "Stayed in reality.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/B16674D61053AD9EC37D3C85C03F0CC590A4D1AA.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-07-06T23:02:13Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Convince Dawkins",
+          "detail": "Helped Dawkins see the truth.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/64DC9348A2E54E3307B0D83155EC14BB451645F6.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-07-06T23:02:00Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Black Sun Down",
+          "detail": "Deactivated the Black Sun.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/626D6DABD9CC6369EE96B2B166EBFAC6979116F4.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-07-06T23:02:07Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Two Souls",
+          "detail": "Launched a scene in Duo mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/E297425D504E1F2C6FED4AE66450AED58AB47375.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-08-03T17:05:57Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "silver",
+          "name": "The End",
+          "detail": "One possible reality has been uncovered...",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/C947E223B6E524C82244BEA81433E69378C9C895.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-07-06T23:02:18Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "silver",
+          "name": "Uncontrollable",
+          "detail": "Took every opportunity to be evil as Aiden.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/5215500E387C1C90C5A4728B0F9FA3CAEF0B5691.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-11-05T18:10:27Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "silver",
+          "name": "Never Alone",
+          "detail": "Started at least one romance.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/F7CA0D2E7836958542C6C2D2EA36E989C17CD9DC.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-07-06T04:39:14Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 52.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "silver",
+          "name": "Entities Master",
+          "detail": "Was victorious in every battle with the evil entities.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/B66F67E2E505D10D9614D9B43A71524E014C36D5.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-10-31T00:06:44Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "silver",
+          "name": "A Better World",
+          "detail": "Let every possible character die and chose to go with them to the Infraworld.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/70399C73A6D51E209C406CE104466B026D72A7DA.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-11-08T00:25:07Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "silver",
+          "name": "Explorer",
+          "detail": "Found all the bonuses.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/CBB6C3CA4F9CC8D42FF6FFB4F2A6C09190E59C0A.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-11-08T02:13:57Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "gold",
+          "name": "Together Till the End",
+          "detail": "Finished the game in Duo mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/61542D94506B873DC49919DF3BB5824275D69F01.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-11-05T21:44:46Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "gold",
+          "name": "All Endings...",
+          "detail": "Saw all endings.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/F0213006B25AF89C631963A4B6791362ADB5EE51.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-11-08T01:38:10Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "gold",
+          "name": "Saved All",
+          "detail": "Saved every character that could be saved.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03797_00_00CE033A46142B1FFFFE56DE24F7BFDAAF08AB250F/4C5E618C4EA808858611F741056B61E6F7ECE2E2.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-11-05T21:44:36Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

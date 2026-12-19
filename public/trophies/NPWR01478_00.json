@@ -1,0 +1,1722 @@
+{
+  "generatedAt": "2026-12-19T15:42:50.571Z",
+  "npCommunicationId": "NPWR01478_00",
+  "npServiceName": "trophy",
+  "titleName": "BioShock Infinite",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/DEF5791FB8CC86CFAD8F32AD3FE2BEC8D3BADA93.PNG",
+  "definedTrophies": {
+    "bronze": 55,
+    "silver": 24,
+    "gold": 1,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 1,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "BioShock Infinite",
+      "detail": "BioShock Infinite Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/DEF5791FB8CC86CFAD8F32AD3FE2BEC8D3BADA93.PNG",
+      "definedTrophies": {
+        "bronze": 34,
+        "silver": 15,
+        "gold": 1,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Platinum Columbia",
+          "detail": "Acquire all other trophies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/4A1DC43B94942A3CE815C355F5081C653D38F6A5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Written in the Clouds",
+          "detail": "In the Main Campaign, completed Lighthouse.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/8FA89255682654CEC51E3C33059A1962933049DD.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-07-03T22:03:06Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 92.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Welcome to Monument Island",
+          "detail": "Reached Monument Island.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/A3EEF3C25A7472991A581C00C083659EA81C9767.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 68.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Shock Tactics",
+          "detail": "Retrieved Shock Jockey.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/A6B0F2F9335A03B5ECFBFF207BD5839B5E9F0633.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 58.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "First Class Ticket",
+          "detail": "In the Main Campaign, boarded The First Lady.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/5AB5989A105A27C470578E03FC0CE0E6046803BE.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Armed Revolt",
+          "detail": "Assisted the gunsmith.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/4EBBC16B20C7DDE251DB56499B741534EA4A31AB.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Working Class Hero",
+          "detail": "In the Main Campaign, completed the Factory.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/3B2C06052F9188F3094207869F68D62A1D2A6E60.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Blood in the Streets",
+          "detail": "Completed Emporia.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/2828C74DF6639942CEF335A7DA6A6924FEB67DCF.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Higher Learning",
+          "detail": "Completed Comstock House.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/ED25AFBE591A6985AF2B4CE1CF6C0BDC97B5B196.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "The Bird or The Cage",
+          "detail": "Completed The Hand of the Prophet.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/3C2970DAB34859564B9F5FC128A7CE6A2CFB6B69.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Tin Soldier",
+          "detail": "Completed the Main Campaign on Easy difficulty or above.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/D25FB8C2A2938C4C0310CB8DE264422DA85DE60D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Saw the Elephant",
+          "detail": "Completed the Main Campaign on Normal difficulty or above.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/DCF5110CEA68547886639E413FE1B2AAC2A3B97D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Stone Cold Pinkerton",
+          "detail": "Completed the Main Campaign on Hard difficulty or above.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/9E6A306724B650B9FE2AE7E113645342634F7F2A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "Auld Lang Syne",
+          "detail": "Completed the Main Campaign on 1999 Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/CC633CAA9C0DA2C80B03F5389FA90BC15E3496B1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Should Auld Acquaintance...",
+          "detail": "Unlocked 1999 Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/D13004BF63CDD708D9B00F61DE68C2060149B46D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Industrial Accident",
+          "detail": "In the Main Campaign, killed 20 enemies with a Sky-Hook Execution.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/ECEE637AEDDCD39CD4841F95C2F22EDD6A3031F9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Aerial Assassin",
+          "detail": "In the Main Campaign, killed 20 enemies with a Sky-Line Strike.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/691F9B97B03287C3E8B80AE3BFF7FE13F6E655D1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "A Real Pistol",
+          "detail": "In the Main Campaign, killed 25 enemies with the Broadsider Pistol.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/2D6BF75791AC9897C63EE402F6083C86AB6AC75F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Passionately Reciprocated",
+          "detail": "In the Main Campaign, killed 150 enemies with the Founder Triple R Machine Gun or Vox Repeater.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/726C7DBEFE74E91EA33E7FBF90E75E90F8C1A713.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Street Sweeper",
+          "detail": "In the Main Campaign, killed 50 enemies with the Founder China Broom Shotgun or Vox Heater.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/99FA750939AC0A2FD1121EBB75AD09002FEF163B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Big Game Hunter",
+          "detail": "In the Main Campaign, killed 100 enemies with the Founder Huntsman Carbine or Vox Burstgun.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/7D9E247738712CC9F80265F19A80AA2F487A3FB5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Loose Cannon",
+          "detail": "In the Main Campaign, killed 25 enemies with the Paddywhacker Hand Cannon.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/E74E0B95871F2E19F45D628C5CE1EA04C43B92FC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "On a Clear Day...",
+          "detail": "In the Main Campaign, killed 30 enemies with the Bird's Eye Sniper Rifle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/7C9E65BEA2AF06828F4884E134602C8B7B502AF0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Here Little Piggy",
+          "detail": "In the Main Campaign, killed 30 enemies with the Founder Pig Volley Gun or Vox Hail Fire.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/88EDC67C9B1F531888EACA921DE9F554FF3B64AD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Master of Pyrotechnics",
+          "detail": "In the Main Campaign, killed 20 enemies with the Barnstormer RPG.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/8099180FF6F991C531041409EC6ACDDB90B7A118.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Seasoned to Taste",
+          "detail": "In the Main Campaign, killed 30 enemies with the Peppermill Crank Gun.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/5818043D542D5FCDD45583B2A769CDD7B70D1290.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Well Rounded",
+          "detail": "In the Main Campaign, used all 8 Vigors against enemies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/80FA831F4E5489FEB1DBC402E74D229B25EE58DD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Vigorous Opposition",
+          "detail": "In the Main Campaign, killed 75 enemies either with a Vigor or while the enemy is under the effects of a Vigor.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/3B38276A3ACF94C82FBD43ED9C4584702C2A06DC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "More for Your Money",
+          "detail": "In the Main Campaign, lured 3 enemies into a single Vigor trap 5 times.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/38B53E84F76F602FDC3A0D647C073E3E614F1743.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "Combination Shock",
+          "detail": "In the Main Campaign, performed all 8 of the Vigor combinations.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/87E714D67D13FD3506F8DFC3665A54C5B55C8578.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "Mind Over Matter",
+          "detail": "In the Main Campaign, killed 20 enemies using Possessed machines.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/77900A911E4FF234F626FAA616F05F28467F3BD3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Tear 'em a New One",
+          "detail": "In the Main Campaign, opened 30 Tears.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/C270E31D4080FC48013365F2DBE9D5C24C62C82E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "silver",
+          "name": "Strange Bedfellows",
+          "detail": "In the Main Campaign, killed 20 enemies using allies brought in through a Tear.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/8B18B291504B13D83DC291212C939A3BC7C22792.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "On the Fly",
+          "detail": "In the Main Campaign, killed 30 enemies while riding a Sky-Line.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/AF651DCF78DACC92E09C1C8E02B9A6F0D0DE3602.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "silver",
+          "name": "Bolt From the Blue",
+          "detail": "In the Main Campaign, killed 5 enemies with a headshot while riding a Sky-Line.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/3F9B2616FEF464F77C6B196FB5A1239A2415F0CF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "silver",
+          "name": "Hazard Pay",
+          "detail": "In the Main Campaign, killed 10 enemies by utilizing environmental hazards.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/4FCCAC59BCD65EA0FAFA2927B90A24EF91104950.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "silver",
+          "name": "Bon Voyage",
+          "detail": "In the Main Campaign, killed 20 enemies by knocking them off Columbia.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/0A7059D1689B48DADDCD86FBA6300AEF7A166C4C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "silver",
+          "name": "Skeet Shoot",
+          "detail": "In the Main Campaign, killed 5 enemies while they are falling.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/2C77B419AC0671CD8A82DF70DA22E5B44FACEEC8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "silver",
+          "name": "Lost Weekend",
+          "detail": "In the Main Campaign, killed 5 enemies while you are drunk.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/DCD24486EA6CD928F38D6FDF853936B388C3379D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "David & Goliath",
+          "detail": "In the Main Campaign, killed 20 \"Heavy Hitter\" enemies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/FF2CFB5D940118D7D933B586EBAAA1782A11533C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Heartbreaker",
+          "detail": "In the Main Campaign, killed a Handyman by only shooting his heart.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/E86578F23CBAA28E8A1FD1E46CD40151511121E4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "silver",
+          "name": "Dress for Success",
+          "detail": "In the Main Campaign, equipped a piece of Gear in all four slots.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/B9DB05C21CC41588A978BA244B99C41ED1B82994.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Kitted Out",
+          "detail": "In the Main Campaign, fully upgraded one weapon and one Vigor.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/9F63BAF6FBAA8DCA38382372E349548D1EEE275F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Raising the Bar",
+          "detail": "In the Main Campaign, upgraded one attribute (Health, Shield, or Salts) to its maximum level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/4A2873BDE889266F8D08367184574411DEFC7ADD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Infused with Greatness",
+          "detail": "In the Main Campaign, collected every Infusion upgrade in a single game.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/36AC740C67B92CF5710F6837D55919B33B037D5C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Sightseer",
+          "detail": "In the Main Campaign, used all telescopes and Kinetoscopes in the game.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/CF1C43461AD8626C0E2663BC42E92DF95DA77014.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "silver",
+          "name": "The Roguish Type",
+          "detail": "In the Main Campaign, used Elizabeth to pick 30 locks.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/E2ABD603F9F3B7A9811BDA34AA850F01D2647E8D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "silver",
+          "name": "Eavesdropper",
+          "detail": "In the Main Campaign, collected every Voxophone.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/4171C0D70284DC6A41F04794AAB085F3243DD425.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "Grand Largesse",
+          "detail": "In the Main Campaign, spent $10,000 at the vending machines of Columbia.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/B8272350605F4E9C5012C203126D50C977D2D8F9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "silver",
+          "name": "Coins in the Cushion",
+          "detail": "In the Main Campaign, looted 200 containers.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/9C41A5704BB062F2CD2B95C0CCEE0D93B38CA59A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "gold",
+          "name": "Scavenger Hunt",
+          "detail": "Completed the Main Campaign in 1999 Mode without purchasing anything from a Dollar Bill machine.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/BAEECDDF6F7BD1C8678A62BBAA638F35DF1AD878.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Clash in the Clouds",
+      "detail": "Trophies for the Clash in the Clouds Additional Content",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/CFA56C6301E62D76CD92A8C0D50CAF353BB89ED1.PNG",
+      "definedTrophies": {
+        "bronze": 7,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "Friendly Skies",
+          "detail": "Defeated all waves in The OPS Zeal.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/1299133826A7FF34495DEF6E25FB6CAE0DE9D3A1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "Duke or Dimwit?",
+          "detail": "Defeated all waves in Duke and Dimwit Theater.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/061DB45DF25D18AD706288E6AEE4AAE2B348B3E1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "Rooftop Ruffian",
+          "detail": "Defeated all waves in Raven's Dome.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/6150B583F26A6353571A71EAF8DF3AE3BE5AED5B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "silver",
+          "name": "Hand of the Prophet",
+          "detail": "Defeated all waves in Emporia Arcade.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/D3080AB5A9F0E0AB7D5BFB396578E28EFE52A27E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "Museum Curator",
+          "detail": "In CitC, unlocked all Gallery items.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/FF036845784478BC41A7398335F7B42BD9189500.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "Sergeant-at-Arms",
+          "detail": "In CitC, got a kill with each weapon and vigor (except Bucking Bronco).",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/6987821650FDD17CF88D3B853885EDD622AAFB2A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "bronze",
+          "name": "Rope-a-Dope",
+          "detail": "In CitC, knocked an enemy off the city with Undertow, then rescued him, then knocked him off again.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/33A4BB188B38B26B014D4B2BB1CA1A9A55697185.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "bronze",
+          "name": "The Ol' One-Two",
+          "detail": "In CitC, used all eight different vigor combos to deliver the killing blow on an enemy.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/BCF5335AD9D649009B2FB10EB3F48F081F948058.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 59,
+          "type": "silver",
+          "name": "Missile Defense System",
+          "detail": "In CitC, killed an enemy with splash damage by shooting a rocket out of the air.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/3666E27EACF3062B2F9958510EA6961E6B95269E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "silver",
+          "name": "Blue Ribbon Champ",
+          "detail": "In CitC, completed all Blue Ribbon Challenges.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/F1F1210CB45993A907320B516F42958D46AF8997.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "Burial at Sea - Episode 1",
+      "detail": "Trophies for the Burial at Sea - Episode 1 Additional Content",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/9542C899929F0B5B64989512CF3C9A9137C573C4.PNG",
+      "definedTrophies": {
+        "bronze": 7,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 61,
+          "type": "bronze",
+          "name": "Down in the Briney",
+          "detail": "Took a Bathysphere ride in Burial at Sea - Episode 1.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/26E39378859BBA2B897DBCFD6D1D4253A07A5199.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "silver",
+          "name": "Burial at Sea",
+          "detail": "Completed Burial at Sea - Episode 1.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/A77A5F22CC33988ECE470E1DB74C42EA8CB5A797.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 63,
+          "type": "silver",
+          "name": "Audio Enthusiast",
+          "detail": "Collected all Audio Diaries in Burial at Sea - Episode 1.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/02DDA4EA4FF4A2421F753130DC1017CA8D4C69E9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 64,
+          "type": "bronze",
+          "name": "Fully Equipped",
+          "detail": "Purchased any two upgrades for Old Man Winter or Radar Range in Burial at Sea - Episode 1.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/41ABF9DDF21F3920643938B65637078FC9D0BBC3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 65,
+          "type": "bronze",
+          "name": "Confirmed Luddite",
+          "detail": "Destroyed ten Turrets in Burial at Sea - Episode 1.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/2B05EBC682ADD345905075CDFE789040215A0B91.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 66,
+          "type": "bronze",
+          "name": "Cook and Serve",
+          "detail": "Made 5 enemies explode with the Radar Range in Burial at Sea - Episode 1.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/F4A3151A71A98148E89FE2C8E75ED39325627BF2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 67,
+          "type": "silver",
+          "name": "Chain Reaction",
+          "detail": "Damaged fifteen foes with an exploding enemy, using the Radar Range in Burial at Sea - Episode 1.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/3F2C8FD564277A321090945E22E3AF18DAC02097.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 68,
+          "type": "bronze",
+          "name": "Break the Ice",
+          "detail": "Shattered 5 enemies who had been frozen with Old Man Winter in Burial at Sea - Episode 1.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/DC4304EAC8C15026616DBFB6070141639B046F83.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 69,
+          "type": "bronze",
+          "name": "Snowball Effect",
+          "detail": "Froze 2 enemies with the same Old Man Winter trap in Burial at Sea - Episode 1.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/4AB898545719F5477FBC7FB3140BB32CF955EB4D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 70,
+          "type": "bronze",
+          "name": "Going Places",
+          "detail": "Rode the tram in Burial at Sea - Episode 1.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/3AA040D582B222B0E8E7948AF5023635BECBE483.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "name": "Burial at Sea - Episode 2",
+      "detail": "Trophies for the Burial at Sea - Episode 2\n Additional Content",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/74B95294209605CEB828E3A76518B4539B6E5B33.PNG",
+      "definedTrophies": {
+        "bronze": 7,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 71,
+          "type": "bronze",
+          "name": "Up and Running",
+          "detail": "Repaired the machine in Suchong's lab in Burial at Sea - Episode 2.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/F4B964063E4AE31E8F4C7556EAE0E8EDF58FA865.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 72,
+          "type": "bronze",
+          "name": "Mein Hair",
+          "detail": "Delivered the hair sample in Burial at Sea - Episode 2.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/BC24162A1EF17AFC609C9EC1D6BCC49EDE8C7649.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 73,
+          "type": "silver",
+          "name": "Paid in Full",
+          "detail": "Completed Burial at Sea - Episode 2.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/7A711149312382A3E319DE337C1801F2ACEFBC2A.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 74,
+          "type": "silver",
+          "name": "The Whole Story",
+          "detail": "Collected all Audio Diaries and Voxophones in Burial at Sea - Episode 2.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/4E47D9A4748F64C7A3A6FBEFB4D912DEBD529C3B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 75,
+          "type": "silver",
+          "name": "Taffer's Delight",
+          "detail": "Completed Burial at Sea - Episode 2 in 1998 mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/7F740CE10B0073E3D2FEED26E3626D313E9310D7.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 76,
+          "type": "bronze",
+          "name": "Making Some Noise",
+          "detail": "Gained five noisemakers through lockpicking.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/6C9D67EADD23211D4FE4333C7588E236CBCC05E3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 77,
+          "type": "bronze",
+          "name": "Twofer",
+          "detail": "Knocked out two or more enemies using the same Gas Bolt.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/C2D944AA32B557484F751481194FC9C8594C575C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 78,
+          "type": "bronze",
+          "name": "Glutton for Punishment",
+          "detail": "Used Ironsides to collect 20 rounds of ammo or more in Burial at Sea - Episode 2.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/4602FDCA5C4E3A386775C07E345CED6DC05C8A2A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 79,
+          "type": "bronze",
+          "name": "Dead Drop",
+          "detail": "On three occasions, knocked out an enemy after silently dropping off a Freight Hook. ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/8E471F1BC68CB92D7F1850AD77051B22D7F1D1F4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 80,
+          "type": "bronze",
+          "name": "Never Saw It Coming",
+          "detail": "While invisible, used Peeping Tom to knock out 15 enemies with a melee attack.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01478_00_00C06E65A82791FA660FF25F63B3FFE709006661F9/25E7E60C3ED138238D99FDFBA1429EE136E88F42.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

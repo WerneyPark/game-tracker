@@ -1,0 +1,722 @@
+{
+  "generatedAt": "2026-12-19T15:42:46.530Z",
+  "npCommunicationId": "NPWR01760_00",
+  "npServiceName": "trophy",
+  "titleName": "Devil May Cry 3 HD",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/24212069C24A4CD95BCD47259382DF7BC2B870B2.PNG",
+  "definedTrophies": {
+    "bronze": 16,
+    "silver": 12,
+    "gold": 5,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 2,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Devil May Cry 3 HD",
+      "detail": "Devil May Cry 3 HD Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/24212069C24A4CD95BCD47259382DF7BC2B870B2.PNG",
+      "definedTrophies": {
+        "bronze": 16,
+        "silver": 12,
+        "gold": 5,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 2,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Platinum Trophy",
+          "detail": "Unlock all trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/B777DA48CE2284448C1287800389AE32159A29B4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Hell of a Start",
+          "detail": "Finish the game on Normal Mode with any character.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/FE7852D402AD0628C653DA39B37251FD477BBE3B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Gone To Hell",
+          "detail": "Finish the game on Hard Mode with any character.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/4BFAB3CAF4B172DBCBA074DAE9C3E47FD07018D8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "To Hell And Back",
+          "detail": "Finish the game on Very Hard Mode with any character.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/975F45F64CDFBFDFC29B9A0B9CE19ECE012FBBB4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "gold",
+          "name": "Hell Hath No Fury…",
+          "detail": "Finish the game on Dante Must Die Mode with any character.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/5A87FE25E1C9EEC158A9FB094FEC3011F7F55D24.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Heaven Can Wait",
+          "detail": "Finish the game on Heaven or Hell Mode with any character.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/E8E51C6A03548067076FE461857896825E52F28D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "Am I My Brother's Keeper",
+          "detail": "Finish the game on any difficulty as Vergil.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/B1F3C843227717B13883CA17A5C3EB5DC3D80B4B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Worst Kept Secret",
+          "detail": "Complete a Secret Mission with any character.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/B02DA48C3E12FE2B58EE391A05BA05B2BDD3FA5B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "gold",
+          "name": "Left No Stone Unturned",
+          "detail": "Complete all Secret Missions with any Character.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/170F79956ABB44A8404124CA0244BDCA0C80ACA0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "To Hell With That",
+          "detail": "Kill 100 enemies during the credits.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/3A6191AA69E19A04D85EAD53F878F85AE84D9859.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Blood, Sweat, and Tears",
+          "detail": "Pass 666 levels in Bloody Palace Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/455A3FC93689F83EE3AEB4FDF9E5C2DAF1915F6E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Blood Donor",
+          "detail": "Pass 5000 levels in Bloody Palace Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/85EA65E735525B2399A619B7B0002D65DA7DE609.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "gold",
+          "name": "Bloody Hell",
+          "detail": "Complete Bloody Palace Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/50C9A09525E6D3AE59C904A8A4D7C8A83DEB9479.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Devilish Deed",
+          "detail": "Achieve an S Rank on any mission with any character.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/DE06F0B1F7B4C6357A43F560C3B1D2192A53BC27.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "gold",
+          "name": "Hellish Honor",
+          "detail": "Achieve an S Rank on all missions (any difficulty or character).",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/E74C0C4872391CE9B672C1CC69A8AAF764DA7585.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Man's Best Friend",
+          "detail": "Defeat Cerberus.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/67326673566CAD416A55B2B5978AE2D629845454.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-07-25T00:04:59Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 58.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Pest Control",
+          "detail": "Defeat Gigapede.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/D2B823E7A6975935E8B13646A5C55FC1D6DAE2F6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-07-25T01:11:16Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 50.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Double Trouble",
+          "detail": "Defeat Agni and Rudra.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/ADD8F2D31786DA530328B70A64DAAF046A489761.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Sibling Rivalry",
+          "detail": "Survive an encounter with Vergil.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/458A1323B6205FDB645D51C7A44529002C1D179D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Inside Out",
+          "detail": "Defeat the Heart of Leviathan.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/3B3251862C767FB36E95DC34D79752C4D5910D8F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Lightning In A Bottle",
+          "detail": "Defeat Nevan.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/4CE3460879A9D300D372CF1FE5B400D841AD7F9F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Lights Out",
+          "detail": "Defeat Beowulf.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/C1DD7D31CCDBE165E02D684FB36361AF7F3E52BB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Rough Rider",
+          "detail": "Defeat Geryon.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/6B30B5F74F6386784543C2E7D1BE7051C2057580.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Brotherly Love",
+          "detail": "Fight Vergil a second time and prevail.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/688CB388C7520592DF940CBB07C4D37B540510D6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "That's Not Lady-Like",
+          "detail": "Defeat Lady.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/E0D654330C9294FA5011DF39D45BF9D48002A68B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Step Into The Light",
+          "detail": "Defeat Doppelganger.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/FB4F85C9ADB0E48CA22B95A54737D8FEB4028D25.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Asylum",
+          "detail": "Defeat Arkham.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/4AA2DE56753659603DEECA635450F57E467EB78F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "silver",
+          "name": "Big Spender",
+          "detail": "Purchase all Devil Arm skills with Dante.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/DEFCDE8D0036DA4F8A890E278722D77B7B8F9412.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "Who's Laughing Now?",
+          "detail": "Defeat Jester in all of his forms.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/F02340EE1B0A72C9D23EEEFEA0845EBBF8ADFD28.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "The Path Less Travelled",
+          "detail": "Clear every mission in Yellow Orb Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/D49DCD533B28B002960089E4B1C6C664BA0D351C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "gold",
+          "name": "Trend Setter",
+          "detail": "Reach the highest level in all Styles with Dante.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/DF36ADE9AB033EAD102A592B81A2D22368C961AA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "silver",
+          "name": "Locked 'n Loaded",
+          "detail": "Reach the highest level for any gun with Dante.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/B84BEB7E04CEFDFA50C14BE4B7B8D66297E49D5A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "silver",
+          "name": "Maximize Your Health",
+          "detail": "Max out the Health Bar with Dante.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/B7C1ADA90135CE873C2083A3423F1F109A7A168B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "silver",
+          "name": "Give 'em Hell",
+          "detail": "Max out the Devil Trigger Gauge with Dante.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01760_00_007B60318CC65F6B0C04A94E58F1D54FAA264CD125/0984A27502483CD86F8E7EA04018E163095ADDDB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

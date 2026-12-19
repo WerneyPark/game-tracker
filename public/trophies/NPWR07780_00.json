@@ -1,0 +1,902 @@
+{
+  "generatedAt": "2026-12-19T15:42:35.357Z",
+  "npCommunicationId": "NPWR07780_00",
+  "npServiceName": "trophy",
+  "titleName": "BADLAND",
+  "platform": "PS3,PSVITA,PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/ABF29A3B641E5D7E18F548847B446B1AF146EA86.PNG",
+  "definedTrophies": {
+    "bronze": 30,
+    "silver": 9,
+    "gold": 3,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 2,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "BADLAND",
+      "detail": "BADLAND",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/ABF29A3B641E5D7E18F548847B446B1AF146EA86.PNG",
+      "definedTrophies": {
+        "bronze": 30,
+        "silver": 9,
+        "gold": 3,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 2,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "UNLOCK ALL TROPHIES",
+          "detail": "UNLOCK ALL OTHER TROPHIES",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/B695115D84005FFA8CC68D002ED48EC162DA265A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "BADLANDER",
+          "detail": "COMPLETE ALL THE DAY I DAWN LEVELS IN SINGLE PLAYER",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/8CBDD2F8F9B28BEDE02E84B6D09E5D40F42F49CE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-07T02:36:45Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "SURVIVOR",
+          "detail": "COMPLETE ALL THE DAY I NOON LEVELS IN SINGLE PLAYER",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/A8B083EB6674B0D117F29E06BBE2EE33BEF0475F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-07T03:01:24Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "ULTIMATE SURVIVOR",
+          "detail": "COMPLETE ALL THE DAY I DUSK LEVELS IN SINGLE PLAYER",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/5360358091FFC816599891E64B360DCD9A83B375.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "RAMBO",
+          "detail": "COMPLETE ALL THE DAY I LEVELS IN SINGLE PLAYER",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/E1F7CCAF78E5C2DCEFB7A649C46ABBEDD881ADED.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "VOYAGER",
+          "detail": "COMPLETE ALL THE DAY II DAWN LEVELS IN SINGLE PLAYER",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/253F7F50F92EFB48B8CAEBDC245FFBC2EF24D0AD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "GLOBETROTTER",
+          "detail": "COMPLETE ALL THE DAY II NOON LEVELS IN SINGLE PLAYER",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/21FC6342E8DB2AF6EF15E47B59274A164C524718.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "SEMI EXPLORER",
+          "detail": "COMPLETE ALL THE DAY II DUSK LEVELS IN SINGLE PLAYER",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/87031800E083B16F1DCFFA30AD80F17A0FBF4B16.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "RED EYE",
+          "detail": "COMPLETE ALL THE DAY II LEVELS IN SINGLE PLAYER",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/8F52B32EA724487DF930FB4759ED15178FFA613E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "DOOMED",
+          "detail": "COMPLETE ALL THE DOOMSDAY LEVELS IN SINGLE PLAYER",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/96FA22806CAAF1E0408E642687C2878B8D017778.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "DREAM COME TRUE",
+          "detail": "COMPLETE ALL THE DAYDREAM LEVELS IN SINGLE PLAYER",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/46826665281165F95052C0C7E407BA02F6A96A36.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "SURGEON",
+          "detail": "COMPLETE 40 LEVELS WITH ONE TRY IN SINGLE PLAYER",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/FCECA7633DAAAB4F1CA67F1523C7AF4930C59821.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "gold",
+          "name": "NEW THUMB PLEASE!",
+          "detail": "COMPLETE 80 LEVELS WITH ONE TRY IN SINGLE PLAYER",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/2B43459EC0167AA071E74A8799E64D36753B6120.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "OVERDOER",
+          "detail": "SAVE 300 CLONES IN TOTAL IN SINGLE PLAYER",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/B46172303F12EF0591F693D9AB8AE58FE2323ED2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "CONTRIBUTOR",
+          "detail": "SAVE 600 CLONES IN TOTAL IN SINGLE PLAYER",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/746774F66507A239CD68E09AA962B93990353511.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "MILLENNIUM",
+          "detail": "SAVE 1000 CLONES IN TOTAL IN SINGLE PLAYER",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/CD6D8D5CFF549239ADAE3D5FD1AF176049E3FA62.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "HYPERCLONER",
+          "detail": "SAVE 1500 CLONES IN TOTAL IN SINGLE PLAYER",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/9D53A9E8707978CFF2A20E14DD7DBB0ECCF1BA89.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "gold",
+          "name": "SUPERSTAR",
+          "detail": "SAVE 2000 CLONES IN TOTAL IN SINGLE PLAYER",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/9349429B082C4396E5D9CF65071EBCC2F4E1441B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "MISSIONARY",
+          "detail": "COMPLETE 120 MISSIONS IN SINGLE PLAYER",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/BFC8CE18F11473B45275109D898052D2669282A4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "TAPPING GENIUS",
+          "detail": "COMPLETE 210 MISSIONS IN SINGLE PLAYER",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/6FDB5A4FECA80D8CA5CE73E4C12BE73ED902DB35.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "gold",
+          "name": "MISSION POSSIBLE",
+          "detail": "COMPLETE 300 MISSIONS IN SINGLE PLAYER",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/89E6E2856D9DF13F3B7747B4BC0B00AECA5D0B76.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "NOT FOREVER ALONE",
+          "detail": "PLAY MULTIPLAYER",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/A689F6D37A1F15BFEB0668EAEF59B17BD0AC735F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "TRUE MULTIPLAYER",
+          "detail": "PLAY 100 MULTIPLAYER ROUNDS IN TOTAL",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/CFBB94D4E7D97B5DB9C70155DCC84FE433E1319B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "FIRST DATE",
+          "detail": "COMPLETE DAY I IN COOP",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/B9B02942593B6DA8F77F82F8982BEE7C0706AF66.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "SECOND DATE",
+          "detail": "COMPLETE DAY II IN COOP",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/CCD6858C3785F474C0EBE8E72620C8B7ECCDC947.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "THIRD DATE",
+          "detail": "COMPLETE ALL THE DOOMSDAY LEVELS IN COOP",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/41D7CC65DACBED30CFD42E1F49CD037EDD44DD6B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "DREAM COME TRUE",
+          "detail": "COMPLETE ALL THE DAYDREAM LEVELS IN COOP",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/999A91C0706DEA3B17ED05859C3EA0AC0B2BA0B3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "JOINT TASK FORCE",
+          "detail": "SAVE 500 CLONES IN TOTAL IN COOP",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/1665E0001F966661CBC7C6FADAF72B36B3301F51.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "ROAD TRIP",
+          "detail": "SAVE 2000 CLONES IN TOTAL IN COOP",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/AEE30856B84A47264C878AB86BD0DE674D80D5E5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "SYMBIOSIS",
+          "detail": "COMPLETE 120 MISSIONS IN COOP",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/91342436DC715020268F42C395671C1A0690545E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "LEAGUE OF CLONES",
+          "detail": "COMPLETE 300 MISSIONS IN COOP",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/FE9803989435460B9EE0A9C81CA44A4FDABA3526.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "TOTAL DEDICATION",
+          "detail": "PLAY 10 HOURS IN TOTAL",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/370AF2212C387A5341D2E8AE6D57D229B4354F36.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "GOD STATUS",
+          "detail": "COMPLETE THE LEVEL FLAIL WITH THE CHAINED CHARACTER IN SINGLE PLAYER",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/4604826AA411B737B6366B007CEBD51524DFE722.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "TWINS",
+          "detail": "SAVE TWO CLONES IN THE LEVEL FINAL FRONTIER IN SINGLE PLAYER",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/B1AED4597B8AA71E71B8691D4B4AB25C48CEDDAB.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "MINE SOLVER",
+          "detail": "EXPLODE THE HIDDEN MINE IN THE LEVEL BUTTONS IN SINGLE PLAYER",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/463DC2326D9D69D50F83EFC749501FD188B4607D.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "UNFASTEN",
+          "detail": "DO NOT PRESS ANY BUTTONS IN THE LEVEL UNBUTTON IN SINGLE PLAYER",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/16EDC3D4833C4FBC9C2063CF72EBB4EED20D35DB.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "ANTISTOP",
+          "detail": "DO NOT STOP TIME IN THE LEVEL FLIPPING IN SINGLE PLAYER",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/77877C8288067EDB82C28A94BD4374F1635BE456.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "DOUBLE TROUBLE",
+          "detail": "SAVE TWO CLONES IN THE LEVEL OBLIVION IN SINGLE PLAYER",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/5A2666CE96B7CB369516D45C1D6578EC6846A053.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "HYPERSPEED",
+          "detail": "COMPLETE THE LEVEL BLOCKWORKS WITH ALL FAST FORWARD POWERUPS IN SINGLE PLAYER",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/9B87A785D261579959844D04E146B31FA7B12B3D.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "BESSERWISSER",
+          "detail": "MISS 20 CLONE POWERUPS WHILE SOME PLAYER IS DEAD IN COOP",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/EA3DC523E8B4B1FF91826155818D90F64C31B45C.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "UNITY",
+          "detail": "NO ONE DIES AND NO CLONE POWERUPS COLLECTED IN THE LEVEL HIGH SPEED IN COOP",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/42A5B6FD7261A362A23BE007BAD84D5FB558BA38.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "QUALITY TIME",
+          "detail": "SPEND OVER 15 MINUTES IN THE LEVEL VERTICALITY IN COOP WITHOUT DYING",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/B3CC8BA394ABF0029CD343EFC2682704E7B2E6E4.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "BIG NIGHT FOR US",
+          "detail": "MISS ALL DECREASE SIZE POWERUPS IN THE LEVEL CLONEFEST IN COOP WITHOUT DYING",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07780_00_00767A1CF3E030E9A1C6050D6CDD773388288C265E/F844B0F1398BF07C23FC44A00D43069910F21D09.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

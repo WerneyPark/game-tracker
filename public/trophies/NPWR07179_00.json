@@ -1,0 +1,1122 @@
+{
+  "generatedAt": "2026-12-19T15:41:44.817Z",
+  "npCommunicationId": "NPWR07179_00",
+  "npServiceName": "trophy",
+  "titleName": "Sword Art Online -Hollow Fragment-",
+  "platform": "PSVITA",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/6B6EEABE7B22D3D324E3967A84F605147F7CDC1C.PNG",
+  "definedTrophies": {
+    "bronze": 44,
+    "silver": 7,
+    "gold": 2,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 44,
+    "silver": 5,
+    "gold": 1,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Sword Art Online -Hollow Fragment-",
+      "detail": "Trophy set for \"Sword Art Online -Hollow Fragment-\"",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/6B6EEABE7B22D3D324E3967A84F605147F7CDC1C.PNG",
+      "definedTrophies": {
+        "bronze": 44,
+        "silver": 7,
+        "gold": 2,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 44,
+        "silver": 5,
+        "gold": 1,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Collect all trophies",
+          "detail": "Collect all trophies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/4C9F099788C3B4A939A31FF5A837990CCEAD7B4A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Beater",
+          "detail": "Complete tutorial",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/EF0975C9FDAE14B1C49A66AE9ACC096AFCE96352.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-13T22:30:26Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 93.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Defeat The Ghastlygaze",
+          "detail": "Defeat the boss in floor 76",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/095092C11C5D15F3207E28A056171FFF70E521FF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-15T03:49:58Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Defeat The Crystalize Claw",
+          "detail": "Defeat the boss in floor 77",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/916E01E671C39AFA0712E4208391ACD55FBD146B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-15T14:50:18Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Defeat The Horn of Madness",
+          "detail": "Defeat the boss in floor 78",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/35CA20EB671E2E92729F18F9E92B9AD5F25452BC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-15T18:53:24Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Defeat The Tempest of Trihead",
+          "detail": "Defeat the boss in floor 79",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/92E48FABF691F8A84253142842E083446A2E5262.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-15T20:06:13Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Defeat The Guilty Scythe",
+          "detail": "Defeat the boss in floor 80",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/8480DED4FED7ED34CA5BF923D3128F2341D91AEC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-23T02:34:06Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Defeat The Knight of Darkness",
+          "detail": "Defeat the boss in floor 81",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/A133BC9D8635BE77AC0A07DA1C0C212A15A82D4C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-23T17:42:32Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Defeat The Legacy of Grand",
+          "detail": "Defeat the boss in floor 82",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/F7C21CE0A3CBA0290BCFEC872FE7EC8FBA2F3BC1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-23T21:09:12Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Defeat The Horn of Furious",
+          "detail": "Defeat the boss in floor 83",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/532E0E1CE1C2038FE23B68498153FFF58EE187A4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-24T02:34:57Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Defeat The Queen of Ant",
+          "detail": "Defeat the boss in floor 84",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/9DDF7A49162C31291A638C980AD1CE73DC5CD46B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-25T00:07:18Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Defeat The Maelstrom of Trihead",
+          "detail": "Defeat the boss in floor 85",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/97967D94800E11A65B9993738E22AA6F8240A17F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-25T01:10:21Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Defeat The King of Skeleton",
+          "detail": "Defeat the boss in floor 86",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/9C7552D1223BC79EC6E759399551045593AEF3B3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-25T03:26:09Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Defeat The Radiance Eater",
+          "detail": "Defeat the boss in floor 87",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/815B64EE6942523BF65C16B4E51078D5C8B98ECB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-25T23:16:16Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Defeat The Rebellious Eyes",
+          "detail": "Defeat the boss in floor 88",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/95B52AB2DE81C6C44895F3FF9D50FB41C1A24AE7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-26T00:57:06Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Defeat The Murderer Fang",
+          "detail": "Defeat the boss in floor 89",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/257DDA879FB0435FE5B9ADCB4273D0796FCAA7B8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-26T02:48:59Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Defeat The Ruler of Blade",
+          "detail": "Defeat the boss in floor 90",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/52218AF469F623EA1CF93D9E53FEF090EF311551.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-27T01:18:39Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Defeat The Absolute Gazer",
+          "detail": "Defeat the boss in floor 91",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/4C0302B611E7AD30358B641D5C5DDC528EE0A7CF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-27T02:45:46Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Defeat The Chaos Dragon",
+          "detail": "Defeat the boss in floor 92",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/0E5915915F45FD0D6948A4AF531D5DFEA5BD7993.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-27T03:30:15Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Defeat The Lava Creeper",
+          "detail": "Defeat the boss in floor 93",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/A1CEB78268912415747BC1DEC50D19C62E62D915.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-27T04:19:56Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Defeat The Knight of Blazing",
+          "detail": "Defeat the boss in floor 94",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/4B52EA05D811CB5AB3D127672C0038F65D3A7CFF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-27T05:08:02Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Defeat The Genocide Eyes",
+          "detail": "Defeat the boss in floor 95",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/143E92B213FA584FE3C47E2F98563B5D74CA8243.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-27T23:53:14Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Defeat The Slaughter Fang",
+          "detail": "Defeat the boss in floor 96",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/470832C82E4EFF0E5479630F3752944DF1926AB8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-28T02:30:59Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Defeat The Emperor of Death",
+          "detail": "Defeat the boss in floor 97",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/164AA3C923DE891D9A399F4880CAD557BEA01C42.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-28T03:06:59Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Defeat The Kaiser Dragon",
+          "detail": "Defeat the boss in floor 98",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/5B2FE01C3F3A555AAC7EF9E0E4AD3F535E695912.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-28T04:01:21Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Rulers of Hades",
+          "detail": "Defeat the boss in floor 99",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/286AC3DD8EB42810DAB3354A1E712A28BF7BFB90.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-29T16:28:07Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Congratulations, Kirito",
+          "detail": "Defeat the final boss in floor 100",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/774B585664FDAB7FDD5B7B51792EA483FE018CCD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-29T17:10:11Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "silver",
+          "name": "Beta Tester",
+          "detail": "Get every Last Attacking Bonus",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/714EAD59DEAB8AD0AEA59EAC8E293A97B9367050.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-29T16:28:08Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "Not on my watch!",
+          "detail": "Complete the game without any one of the Assault Team dying",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/F6E4987E855338E0607CBE0C1480A70A69967983.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-29T17:24:30Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "gold",
+          "name": "Absolute Sword",
+          "detail": "Defeat Yuuki",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/6F86F0F69289ACE0806DCD76A1BEC99E73D1117F.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-10-29T17:14:55Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Defeat the boss of the Sea of Trees Area",
+          "detail": "Defeat the boss of the Sea of Trees Area",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/B36CCDE3690A904D7A7F27AB4262B9AC20DB4ECC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-15T18:34:56Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Defeat the boss of the Floating Ruins Area",
+          "detail": "Defeat the boss of the Floating Ruins Area",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/70BA645901A04169972A61D96E66EBB03021112E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-20T03:04:41Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Defeat the boss of the Cove Area",
+          "detail": "Defeat the boss of the Cove Area",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/C2381CA1D046F1F859EC0265B2F092FB0E08897C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-21T01:57:56Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Defeat the boss of the Great Void Area",
+          "detail": "Defeat the boss of the Great Void Area",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/22644F6C7801647F3CA2C497BFE6750BFEA423F1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-22T02:49:21Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Defeat the boss of the Otherworld Area",
+          "detail": "Defeat the boss of the Otherworld Area",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/6E1F795D81F3B956B19226130B65E7371A0522BF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-21T00:17:16Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Defeat the boss of the Control Area",
+          "detail": "Defeat the boss of the Control Area",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/F668D73BA7F44F597D30B35918EBCEE39514C953.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-22T19:33:28Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Wow...",
+          "detail": "Defeat PoH",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/411A73BAB767C03124FBAC672182812117836BCA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-22T02:19:55Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Shadow",
+          "detail": "Defeat Hollow Kirito",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/B0DC845E336A94D56D723A79EC1C691DD9B640F8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-22T19:40:05Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 15
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "silver",
+          "name": "Complete debug",
+          "detail": "Complete more Hollow Missions than required",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/4A53B7B8116FAEB035D4B0306C5EDE950182ABD0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "silver",
+          "name": "High-rank test player",
+          "detail": "Complete more Implement Element Researches than required",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/107A18500D4238EDD43E5628360305B47DBC45B7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Lisbeth Smith Shop's most loyal customer!",
+          "detail": "Upgrade weapons 200 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/C081C723C72E4DB7E7B4181D4FB0F68B0E8678E9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-16T02:50:42Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Flash",
+          "detail": "Raise your bond with Asuna to the max level",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/1322FF76E9E6C58D6B7098E590FD89A59E3F00A9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-17T02:31:05Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Beast Tamer",
+          "detail": "Raise your bond with Silica to the max level",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/D7FFE1E663A32402C9FD775778FA7327F20018E8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-17T21:17:30Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Master Macer",
+          "detail": "Raise your bond with Lisbeth to the max level",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/B098C51A5AC614280826499FD0C4CE981D518872.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-18T00:45:37Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Fairy",
+          "detail": "Raise your bond with Leafa to the max level",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/492345206C2D201FE44582B985A455D868E7EE15.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-18T02:42:34Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Sniper",
+          "detail": "Raise your bond with Sinon to the max level",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/8314658EB559C578439BD48E2253B6FB46089107.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-18T23:36:17Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Treasure Hunter ",
+          "detail": "Raise your bond with Philia to the max level",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/D9E75534CCBA10B0B6D13123275599B46482B607.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-17T01:22:11Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "silver",
+          "name": "Don't cheat, daddy",
+          "detail": "Raise your bond with all heroines to the max level",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/5188A1B94C1BA359D847DB1B26CB7B144B01C07C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-19T18:45:57Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "silver",
+          "name": "Memories",
+          "detail": "Find all collectibles for the gallery",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/DFBB80B6ACE67AA3EBE91003CFE38C8844F5BD5F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-29T21:06:43Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "silver",
+          "name": "MMOs that use a level system are unfair that way",
+          "detail": "Kirito reaches at least level 150",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/4F90AA38EEF65F679799C126C4A18D1FBB29366A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-29T14:26:16Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "Billionaire",
+          "detail": "Save 100 million Col",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/0E0840325D465CA1C2A6CBF22A9533F4BE7D0B81.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-29T15:56:19Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "Thank you for playing",
+          "detail": "Complete the game after 100 hours of playing time",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/FFCFE5C61FC7804B7A002B38A8E39DFE033D0E5A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-29T17:24:29Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "Teaming up is not that bad",
+          "detail": "Total multiplayer time exceeds 20 hours",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/42A6312895D48D319B6235F52DE2C918EDD471EA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-30T17:48:39Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "gold",
+          "name": "This game is not for fun",
+          "detail": "In a multiplayer game, defeat at least 100 level HNM creatures",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR07179_00_001EADF75EF134529572C60B645DE799909B37F04E/35BA83D6946ACE3A90534E9BB43CE045686B0FBA.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

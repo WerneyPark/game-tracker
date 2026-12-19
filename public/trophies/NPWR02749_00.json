@@ -1,0 +1,2042 @@
+{
+  "generatedAt": "2026-12-19T15:42:10.809Z",
+  "npCommunicationId": "NPWR02749_00",
+  "npServiceName": "trophy",
+  "titleName": "Sound Shapes",
+  "platform": "PSVITA",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/A6B70D0E19541443B15D2913853CEB33E1DD1861.PNG",
+  "definedTrophies": {
+    "bronze": 0,
+    "silver": 87,
+    "gold": 1,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 0,
+    "silver": 87,
+    "gold": 1,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Sound Shapes",
+      "detail": "Sound Shapes Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/A6B70D0E19541443B15D2913853CEB33E1DD1861.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 32,
+        "gold": 1,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 32,
+        "gold": 1,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "You've Gone Platinum",
+          "detail": "Complete all Death Mode and Beat School levels.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/49CF7386DACF6A83A628987C6324530849179C07.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-21T02:54:31Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "gold",
+          "name": "Campaign Complete",
+          "detail": "Complete all Campaign levels.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/66319F103338C848BDF866E55A45D4DCCE483A05.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T18:48:55Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Death Mode: Hills n' Spills",
+          "detail": "Complete the Death Mode level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/B11EF985B8B795A5B6AD5D41FF9A7848E11029AF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T21:29:14Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "Death Mode: Sparkle Darkle",
+          "detail": "Complete the Death Mode level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/6EA0E184210C920D7CF3685FA3AA934248BE0AA7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T21:32:15Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "Death Mode: Sneak n' Deke",
+          "detail": "Complete the Death Mode level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/866CD1C26AE8A2C55C9116E94B1847E437950234.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T21:50:45Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Death Mode: Rowdy Cloudy",
+          "detail": "Complete the Death Mode level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/6A8F48E88EF34A6829B416B1DA359320975B1E5D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T21:58:09Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "Death Mode: Thermogenica #1",
+          "detail": "Complete the Death Mode level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/1235AB34662604D51D8B45E572B3680859FCF7D9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-08T00:38:24Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "Death Mode: Thermogenica #2",
+          "detail": "Complete the Death Mode level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/94621899439BC5BF29D9A8E8CF45C79D2F30960A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-08T00:57:29Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "Death Mode: Mechanica",
+          "detail": "Complete the Death Mode level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/BF2F3EFDA8FA04096486A395C17B753FED1C8FB4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-27T23:28:07Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "Death Mode: Aquatica",
+          "detail": "Complete the Death Mode level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/AFF156F0434C4658A4E5BD1AD66A01F88885136B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-27T23:40:13Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "Death Mode: Extraterrestria",
+          "detail": "Complete the Death Mode level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/ABEE8E803F35A473A8D5800C67A87EDB960DE205.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-09T00:48:04Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Death Mode: Disasteroids",
+          "detail": "Complete the Death Mode level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/1444E7E53ACCB8E17D7401AB514D19486E9DCE18.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-27T23:57:24Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Death Mode: Galaxanoids",
+          "detail": "Complete the Death Mode level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/394899F8825EE8AE1C4D06CFDC2ADED43658F30C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-21T02:54:30Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "Death Mode: Invaderoids",
+          "detail": "Complete the Death Mode level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/B3734FA2A20DE2E9C350E45BC718E509290AEE3D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-21T02:54:31Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Death Mode: Break-a-noids",
+          "detail": "Complete the Death Mode level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/24E0AE6A8F2E3CC2E7BFCFB9AFA27359FAEBC206.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-17T17:10:42Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "Death Mode: Purgatory #1",
+          "detail": "Complete the Death Mode level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/60EE9E492B0DF07362474BA73F5A128E1DEB8AC3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T22:02:21Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "Death Mode: Purgatory #2",
+          "detail": "Complete the Death Mode level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/E310F973CD10482B668F71932F78CEED7B98F600.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T22:15:49Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "Death Mode: Event Horizon #1",
+          "detail": "Complete the Death Mode level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/A8E053C9028E49F65CE87127DA58B299ED9FD0E7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T23:42:25Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "silver",
+          "name": "Death Mode: Event Horizon #2",
+          "detail": "Complete the Death Mode level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/F68970621E28BA565FC3E2C3017B8978339CDB6E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-08T00:29:57Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "silver",
+          "name": "Death Mode: Cities",
+          "detail": "Complete the Death Mode level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/5D6CD93004B220BD694BFF1DD47F386306A9BD91.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-18T04:02:56Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "silver",
+          "name": "Death Mode: Touch The People",
+          "detail": "Complete the Death Mode level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/48020FC2B042B9A6CD906B6467793450A82F7174.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-18T03:31:10Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "Death Mode: Spiral Staircase",
+          "detail": "Complete the Death Mode level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/D359FD3B983DFAC0860A1847EDB2128CAE67175F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-12-09T01:10:51Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "Beat School: Straight Up",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/120902C3081E6939CCA0F1AF9215D708EA76C56F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T19:17:43Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "Beat School: Tiny Groove",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/FB7B02D6AB3BD52C3B64FB95AA191638B3E05FF1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T19:22:51Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "Beat School: Hi-Hat Spice (not very spicy)",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/C1E72D346E0D6B2186F564FE0A00BF95AC424B34.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T19:36:16Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "Beat School: Lullaby",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/BB2F627D26D46DE9C4601632A3A8CFCC76663413.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T19:37:55Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "silver",
+          "name": "Beat School: Chord Tweak",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/9FA174EE730CCDC04ABC33C4A398A5470DD84F2D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T19:38:59Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "silver",
+          "name": "Beat School: Chordaby",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/B3AFD08D3219C53D2A680265B93362965D19EC20.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T19:41:07Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "Beat School: A Rolling Frolic",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/D083452F204FE484FD6D89E1FAE1C47DBD517753.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T19:42:43Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "Beat School: It's Getting Tense In Here",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/1F159E9B93D7DA425571519EA54F48285211E2EA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T19:43:57Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "Beat School: Uh Oh",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/D76F1C2D06A07066B4B176DAFF45FB0E66C11A89.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T19:44:45Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "silver",
+          "name": "Beat School: Roll The Bass Dice",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/43DEB82D9044CA5E5C65506C026C80A5EAB5A46C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T19:45:33Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "silver",
+          "name": "Beat School: Cuts, Scrapes and Scratches",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/99ED79C17758AC5A19028E83A2B215BAA8EE3196.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T19:46:34Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "silver",
+          "name": "Beat School: Muting Technique",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/94FD1B6016EAB884D08DA47EB69C921FCB44958E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T19:48:57Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Acoustic Sound Pack",
+      "detail": "Sound Shapes Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/731D591687671C642600EE08510154078430A956.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 5,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 5,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 34,
+          "type": "silver",
+          "name": "Beat School: Guitar Serenity 1",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/54BB60068775AF1AFA1265188BDBADC45BA8AF11.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T19:53:03Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "silver",
+          "name": "Beat School: Guitar Serenity 2",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/8B48126DDBFBC1407736A0B3A4198B8A0128F8D5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T19:54:04Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "silver",
+          "name": "Beat School: Kalimba Magic",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/C00FF0EEA87BAD6FEAF77530A4B001BCEB402F6C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T19:54:46Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "silver",
+          "name": "Beat School: Piano? PiaYES!",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/C181F807CD004FB3AFFF4F6DF59600F99201BB93.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T19:55:39Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "silver",
+          "name": "Beat School: Harmony Helper",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/1B9681F18AEDB14C527C7FF1D8E994903BFC1358.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T19:56:36Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "Drum Kits Sound Pack",
+      "detail": "Sound Shapes Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/10E079B41CBA5057D1F6524D8CDF68BD92DB6823.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 5,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 5,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 39,
+          "type": "silver",
+          "name": "Beat School: Basic Rock Beat",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/B5DA737D6D86460C36B1821AE326FD0AC0FEA69A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T19:57:59Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "silver",
+          "name": "Beat School: Groovology 101",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/4D1E5AFD4A721B783491EBDF1602C884E77D8D65.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T19:59:06Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "silver",
+          "name": "Beat School: Lazy Day Beat",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/EC060C7AABEFCFDD2207331DDCD510CEE8C90F4F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:00:51Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "silver",
+          "name": "Beat School: Robot Invasion",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/E2FBDB11FA09B70505644FBDEC2270186975169E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:01:50Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "silver",
+          "name": "Beat School: In The Club",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/D00A9DDB36D4F770B5058DA97A1DC06B7C5B39C5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:03:15Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "name": "8-Bit Sound Pack",
+      "detail": "Sound Shapes Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/3F10CD0DCEC8315145C40BE7619DBADE86E73AE2.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 5,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 5,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 44,
+          "type": "silver",
+          "name": "Beat School: 8-Bit Melody",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/80F98F00EBF700BE6199AB018DFD9DB1CA779436.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:04:07Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "silver",
+          "name": "Beat School: Danger! Danger!",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/E96190156864BC5F2CC9FE26A3C509CE110A8BA3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:05:04Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "silver",
+          "name": "Beat School: Bass Boss",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/75441057D6742B1195FC0C2572AB0AB8437438C8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:05:47Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "silver",
+          "name": "Beat School: Underworld",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/2E94B582B89BC1FC4C54F9B1F42B9BDC0CC17486.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:06:33Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "silver",
+          "name": "Beat School: Insert Coin",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/E2A7AAC11250C4B822504C25AA995E5DCAD1FEB3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:07:15Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "name": "Do You Wheelie Want to Hurt Me",
+      "detail": "Sound Shapes Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/8A8A502E6AB83D1494AFF2DECFBE3ABD7FA6375E.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 5,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 5,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 49,
+          "type": "silver",
+          "name": "Beat School: Synth Madness 1",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/DC42A3D4019495E78F42F0FC164810FB956F942D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:08:00Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "silver",
+          "name": "Beat School: Synth Madness 2",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/1A0EE79B6899BDE34B560D8305FA390D98105BCC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:09:11Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "silver",
+          "name": "Beat School: Badd Syntax",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/FAA7C57BB98CBCB362CEAFF78366CD46F5903D4D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:09:56Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "silver",
+          "name": "Beat School: Pedal to the Metal",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/5AC5EBFC8E6C9E3C7DAE30374262769892C183C7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:10:38Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "silver",
+          "name": "Beat School: Axe Grinder",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/D8EFF6EA88CCEF03BFF5DC0684D31292841BE9E0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:11:30Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "005",
+      "name": "80s Sound Pack",
+      "detail": "Sound Shapes Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/255DFF0C2E0CFBCE75EC0D443D406C409E52337F.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 5,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 5,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 54,
+          "type": "silver",
+          "name": "Beat School: Big Hair Beat",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/1A320386097FCD74B3DED9D3B797F910CABD7EFE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:12:36Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "silver",
+          "name": "Beat School: Shoulder Pads",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/035B3BF2A6EF04EA27A07E102B29418C7353003A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:13:14Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "silver",
+          "name": "Beat School: Driving the Autobahn",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/9A836771C1584CB58942E33065F49A64993001C0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:14:15Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "silver",
+          "name": "Beat School: Fast Times",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/341415F0A6B735E7D6DD2C8461CA540A312E3B9B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:15:03Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "silver",
+          "name": "Beat School: Hollywood Cop",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/AD4ED9133E42484950B57E8A0FC79CD715B4906D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:16:02Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "006",
+      "name": "Dubstep Sound Pack",
+      "detail": "Sound Shapes Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/53CC44ACA9DE15A0385019B01F8FAFA59472C0F4.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 5,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 5,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 59,
+          "type": "silver",
+          "name": "Beat School: Dubstep Drum Practice",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/E4106542F82FD6D174724FCA66D9BB54A2E765ED.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:18:14Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "silver",
+          "name": "Beat School: Synth Grime",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/2006A4D720E28C7330CD1AED9E798B827EF1273A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:18:58Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 61,
+          "type": "silver",
+          "name": "Beat School: Filthy Bass Monster",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/A43D6681F911C490F1DC363D332837D2F4017DE8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:19:44Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "silver",
+          "name": "Beat School: Half-Time Drum Loops",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/5967571F297AA6EECED444F97A17991B94C08F7E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:20:29Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 63,
+          "type": "silver",
+          "name": "Beat School: All You Need is Wub",
+          "detail": "Complete the Beat School level.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/6FADD65F13279FD5E987C1ED080DF40C654CBA40.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:21:12Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "007",
+      "name": "Old School Sound Pack",
+      "detail": "Sound Shapes Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/E0725C4FB2BA41F07636BBDD09EBECC02E302F64.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 5,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 5,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 64,
+          "type": "silver",
+          "name": "Beat School: A Funky Introduction",
+          "detail": "Get started with this simple bass loop!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/01AE97AC367A4C915713F2238F5151489E6AE247.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:22:03Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 65,
+          "type": "silver",
+          "name": "Beat School: The Five Elements",
+          "detail": "Who got the jazz? Add some horns to your beat!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/7497D4CEFDFFE114C641E4ED16865CCB64E3B88E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:23:01Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 66,
+          "type": "silver",
+          "name": "Beat School: On the One's and Two's",
+          "detail": "Checka-checka-check out the scratch routine!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/F75D01046FF06E5378491F5B7C2BD69354C197B1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:23:51Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 67,
+          "type": "silver",
+          "name": "Beat School: The Drummer Gets Wicked",
+          "detail": "Cut and paste drums to make your own breakbeat!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/EDB893223FBB8930A48B3F7FE0994F56B851525A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:24:34Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 68,
+          "type": "silver",
+          "name": "Beat School: Loop Jugglin'",
+          "detail": "Ultimate hip hop loop builder - word to your moms!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/1A3CBC2EFE16A0F9A7143F84C7F41B599EDB63A2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:25:22Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "008",
+      "name": "Vocoder Sound Pack",
+      "detail": "Sound Shapes Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/CEB1109E404F1329D34B320956DB849B43D27EA1.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 5,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 5,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 69,
+          "type": "silver",
+          "name": "Beat School: Does Not Compute",
+          "detail": "Start with the basics, countdown like a robot!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/B266F488371646B2F8B610846E1D276D3EF08328.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:26:15Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 70,
+          "type": "silver",
+          "name": "Beat School: Artificial Ah Yeah!",
+          "detail": "Robot feels good!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/998AFCF5DDCBDFB20C2AA8E69E1A9412D0A10829.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:27:06Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 71,
+          "type": "silver",
+          "name": "Beat School: Word to Your Motherboard",
+          "detail": "Dance, funk, rock and house. You will master all the robotic styles.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/16E411852D765763D8A89A664BEA58B2804CF8BD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:27:41Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 72,
+          "type": "silver",
+          "name": "Beat School: Text to Speech",
+          "detail": "How could we resist? Shout out Sound Shapes with this unique beat.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/B2C18F15B3429CF06D713B3B1F6C9B592286B70D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:28:16Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 73,
+          "type": "silver",
+          "name": "Beat School: Machine Language",
+          "detail": "Twist synthetic singing around to make your own vocal line!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/4879791F43BE51D769ABE129FD5EBB3CAA9E164A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:28:52Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "009",
+      "name": "Brass Sound Pack",
+      "detail": "Sound Shapes Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/0A913E5B7908DB4FC45DF552A7E5019F7C9ADB03.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 5,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 5,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 74,
+          "type": "silver",
+          "name": "Beat School: Blow Your Own Horn",
+          "detail": "Learn the brass basics by constructing this simple trumpet loop.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/A6572E43FA0F786EDAE7BEBB4C8F48D285B9D13A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:29:43Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 75,
+          "type": "silver",
+          "name": "Beat School: Battle of the Saxes",
+          "detail": "Practice your sax skills by creating this cool phrase.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/772F2A3D15C119E08A7844A4C8C20614BFD4FAA8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:30:23Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 76,
+          "type": "silver",
+          "name": "Beat School: Triumph Horns",
+          "detail": "A few notes with a huge result!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/3FA79CF75F46FC3707360FDA5F4676EB42A607CE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:31:00Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 77,
+          "type": "silver",
+          "name": "Beat School: Jazz Hands",
+          "detail": "Swing to the beat of the cool jazzy brass riff!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/8BD9B3B1FC1962B4AB98BDB5B300BC4361B416F3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:31:36Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 78,
+          "type": "silver",
+          "name": "Beat School: Brass Knuckles",
+          "detail": "Put up yer dukes, and make a funky horn loop!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/F1BB0F9F61C5AA1BBC8E35F0EF4BE20537BD7CAA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:32:08Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "010",
+      "name": "Hohokum Art and Sound Pack",
+      "detail": "Sound Shapes Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/8383455F250AFC61ED57DABAE8E87F0EE85B5748.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 5,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 5,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 79,
+          "type": "silver",
+          "name": "Hohokum Remix: Bass",
+          "detail": "Build your own bassline from this pulse.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/7A0C697309FA7884A7561383C0BFA575B73E8F66.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:33:25Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 80,
+          "type": "silver",
+          "name": "Hohokum Remix: Drum Kit",
+          "detail": "Can you use these dreamy drums to make a beat?",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/86B7339FA3D30B7E0DF74C62330549C32CBB391A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:34:42Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 81,
+          "type": "silver",
+          "name": "Hohokum Remix: Drum Loops",
+          "detail": "Rearrange the drum loops to make something fresh!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/823258AA63842786AD042A306D90C200BD5A0425.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:35:22Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 82,
+          "type": "silver",
+          "name": "Hohokum Remix: Guitar Loops",
+          "detail": "Sculpt these ethereal guitar and bass melodies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/013943FBE100F43B96A514C8B5C331F0B831E6E8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:35:57Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 83,
+          "type": "silver",
+          "name": "Hohokum Remix: Synth Loops",
+          "detail": "Complete the mix with a splash of analog electronics.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/E2A7F3D92AD4C53E79F8088E4B4C44B6FD13FB9D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:36:34Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "011",
+      "name": "Future Funk 3000 Sound Pack",
+      "detail": "Sound Shapes Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/8A29F52A84CB2D14D632D2C67641F08835245282.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 5,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 5,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 84,
+          "type": "silver",
+          "name": "Beat School: 3001 A Bass Odyssey",
+          "detail": "Take this bassline for a spin around the galaxy!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/F804CD86172B191714329ED4DB475E965CA54E79.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:37:14Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 85,
+          "type": "silver",
+          "name": "Beat School: Interstellar Funkonauts",
+          "detail": "May the funk be with you.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/1A8B30E28388AD983DF2E41786C5BF702F792CAF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:37:46Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 86,
+          "type": "silver",
+          "name": "Beat School: Something Smells Funky in Here!",
+          "detail": "Time to do the funky laundry!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/B9B8FDB4B453F575EFF9B054798B11CABBF062F1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:38:29Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 87,
+          "type": "silver",
+          "name": "Beat School: Mission to Planet Drums",
+          "detail": "3, 2, 1... funk off!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/6C154F1C6F761B0DACE58F59006369F4FFD5A916.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:39:39Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 88,
+          "type": "silver",
+          "name": "Beat School: Set Phasers to 'Funk'",
+          "detail": "When the mothership is under attack, fight back with a funky loop.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02749_00_00EF1E70F2C585F2208EB026958859E657A37DFE86/160A2E24918C97F0FC94711FD6994B0661C8DFC2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-07T20:41:24Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

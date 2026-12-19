@@ -1,0 +1,1042 @@
+{
+  "generatedAt": "2026-12-19T15:41:51.556Z",
+  "npCommunicationId": "NPWR03267_00",
+  "npServiceName": "trophy",
+  "titleName": "The Walking Dead",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/3D9A794003EA37BC8EFE198E341A0CD36A4CD87E.PNG",
+  "definedTrophies": {
+    "bronze": 37,
+    "silver": 5,
+    "gold": 6,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 4,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "The Walking Dead",
+      "detail": "The Walking Dead",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/3D9A794003EA37BC8EFE198E341A0CD36A4CD87E.PNG",
+      "definedTrophies": {
+        "bronze": 30,
+        "silver": 5,
+        "gold": 5,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 4,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "The Walking Dead",
+          "detail": "Earn all trophies in: \"The Walking Dead\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/E08198256A5EDF653ECABF6A3B1FB70A8A9C11F6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Out of the Frying Pan",
+          "detail": "Complete chapter 1 of episode 1.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/BA34C3FEA85110EE1B16D016CE389AEECBB5B5DB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-09T04:15:42Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 83.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Adventures in Babysitting",
+          "detail": "Complete chapter 2 of episode 1.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/9C8D9D6035B4AD21C4E0521AE28C56611EF8C95C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-09T04:25:14Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 78.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "In Your Charge",
+          "detail": "Complete chapter 3 of episode 1.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/2DD271483CB2C985BB141BCE565F396C1BE81A21.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-09T04:30:03Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 77.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Rock and a Hard Place",
+          "detail": "Complete chapter 4 of episode 1.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/062AA350C859BA057B7331F9043CEAD53B0325D9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-10-09T04:48:56Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 70
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "It's Just One Bullet",
+          "detail": "Complete chapter 5 of episode 1.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/45D845161FD73C3B958B6418067BBC3E49E141BC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 58.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Hey, Bud",
+          "detail": "Complete chapter 6 of episode 1.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/156BC65DDA6220E04C5875D2E77202F5D33BB491.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "Two Enter, One Leaves",
+          "detail": "Complete chapter 7 of episode 1.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/A156B2F6B0DD1FE5C1098EC80CB9D0818DA372AF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "gold",
+          "name": "Everything's Going to be Okay",
+          "detail": "Complete Episode 1: \"A New Day\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/14F512A99B249EBFE948D2E307BB6D3F27B317B9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 54.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Going Hungry",
+          "detail": "Complete chapter 1 of episode 2.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/7E2163687FE6B152EA11E70164AACAEF2447B36F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Conversation Killer",
+          "detail": "Complete chapter 2 of episode 2.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/E4555FD42284440683BB045CD0E9E41A8301442A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Thank you for shopping at Save Lots!",
+          "detail": "Complete chapter 3 of episode 2.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/E15E41C2E12053AF4FC523909D709ABF6B5B60FB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Guess Who's Coming to Dinner",
+          "detail": "Complete chapter 4 of episode 2.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/274E832B386714EA66FD14B06F983A4ECBB44F63.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "Too Much Salt Will Kill You",
+          "detail": "Complete chapter 5 of episode 2.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/B23DC10C2F9998080079E4985FBF822C1362DE3A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Taking Charlotte",
+          "detail": "Complete chapter 6 of episode 2.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/7748D44CA78386D822AEEDE9E439984ABEC79F61.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "You Fight Like A Dairy Farmer",
+          "detail": "Complete chapter 7 of episode 2.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/0A31FD88D7CE06DA9D13DC855ACD3AA06A760B47.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "gold",
+          "name": "It's Not Stealing If You Need It",
+          "detail": "Complete Episode 2: \"Starved For Help\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/E1D6DBC3486D88C6409A3DDE1569CEDED446A005.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Goodbye, She Quietly Says",
+          "detail": "Complete chapter 1 of episode 3.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/9E4D142ABEA67010812D75F67F0D517B94DB36F9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Bad Blood",
+          "detail": "Complete chapter 2 of episode 3.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/645971E238BEA78F66CADBBB70D4A546EC578D10.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Hit The Road",
+          "detail": "Complete chapter 3 of episode 3.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/A2982A566FCA64ACF4265ECCD752A75C4E9973BA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "What now?",
+          "detail": "Complete chapter 4 of episode 3.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/86CFE08B4AC191225687EAC9BB947127D469328E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Handle It",
+          "detail": "Complete chapter 5 of episode 3.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/E6F9832EFD71F81AF28ED5119395EFCDBAE2691C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "Unexpected Delay",
+          "detail": "Complete chapter 6 of episode 3.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/ADC4884D767DF63A17DC92D6F75EDDFAB3FB5852.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Look Behind You",
+          "detail": "Complete chapter 7 of episode 3.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/7D4EF6945B93F1AF1B5E61F0934E7A945358F4A9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "gold",
+          "name": "Lend Me Your Ears",
+          "detail": "Complete Episode 3: \"Long Road Ahead\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/C6B56D77DCA68476C4A26D1DDA6E2D3DE2215AC0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 29.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Georgia's First City",
+          "detail": "Complete chapter 1 of episode 4.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/6CD508F63C91E9E5F43E5DA188CA5FBDF13BB056.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Down By The River",
+          "detail": "Complete chapter 2 of episode 4.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/8EFD9CA570C50EA3BC387868FB5EB438D83139C4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Support Group",
+          "detail": "Complete chapter 3 of episode 4.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/C91A3E3B999034303311CCA5E942E4A44FEF840B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Bedside Manor",
+          "detail": "Complete chapter 4 of episode 4.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/0111488BA76FEB277A55EB68AF15054FA58200C3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "Georgia's Last City",
+          "detail": "Complete chapter 5 of episode 4.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/28F6EEC3A2F859ABAD05106E4767C7ABB0880BCD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "For Whom The Bell Tolls",
+          "detail": "Complete chapter 6 of episode 4.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/C52AB0049A79ED041688A56B6480780353436204.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "The Morning After",
+          "detail": "Complete chapter 7 of episode 4.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/C2994CC488B866778DCE557E32DC4E867EAA0E3F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "gold",
+          "name": "Penultimate",
+          "detail": "Complete Episode 4: \"Around Every Corner\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/3B0B84EF955F821F2CF899BE5B99F42626516C7B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Into The Fire",
+          "detail": "Complete chapter 1 of episode 5.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/4DB4EFAA087340F543B463500A51F300549E8694.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Twice Shy",
+          "detail": "Complete chapter 2 of episode 5.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/F09ED3D0406A353454051377A390EB42DB2497F6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "There Ain't No Way",
+          "detail": "Complete chapter 3 of episode 5.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/7CB961F7E9B70453C36D5C89A4E0F1FF4B8B823F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Mercy",
+          "detail": "Complete chapter 4 of episode 5.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/DC4F2FB1688DF86D2E4B1B45277082C9873B75A5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "The Marsh House",
+          "detail": "Complete chapter 5 of episode 5.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/4310937D75E6E47D267243ACADC909F6E1686B81.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "What's in the bag?",
+          "detail": "Complete chapter 6 of episode 5.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/91D950401BA417A373ED5AB039D7953DDC79DCEA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "silver",
+          "name": "Stay Close To Me",
+          "detail": "Complete chapter 7 of episode 5.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/2D3C7D9A6EE0DEFF7888C609C993A7E056F363B1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "gold",
+          "name": "What Remains",
+          "detail": "Complete Episode 5: \"No Time Left\"",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/2400B0D28E665BF12C9554E5A7DEB6466D7609E1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "400 Days",
+      "detail": "400 Days",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/8ACCCD853A3CCA7BF95CD67AFF95CC71F6E704BF.PNG",
+      "definedTrophies": {
+        "bronze": 7,
+        "silver": 0,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Chain Gang",
+          "detail": "Completed Vince's Chapter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/ACF7BB9995E270840131A38606E778E4A7A15EEE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Abandoner",
+          "detail": "Completed Wyatt's Chapter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/24EEE8A0A8C1B211C147D6351B56F35EA0120F85.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Friends Like These",
+          "detail": "Completed Russell's Chapter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/DEF64494B7E6B7678A9166BD79A4BAF52538A084.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Who Goes There?",
+          "detail": "Completed Bonnie's Chapter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/2F23A78727C7685C927DF81A8521B5C6C4E81571.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Paradise Lost",
+          "detail": "Completed Shel's Chapter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/7D39DD673EC1818D2B7A35626A7B9B47FEFFE04C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "gold",
+          "name": "Loose Ends",
+          "detail": "Completed the Epilogue.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/DE594DD633BC10F4CAA54928776467F899CA0352.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Two out of Three",
+          "detail": "Won a game of Rock/Paper/Scissors.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/4BB1FE82951F6162690613823B2F81888CF6CF2D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "Reunited",
+          "detail": "Found an old friend.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03267_00_007FE16D7FFD3645788A29594335E3DDEBDC6E1BAD/4F7D3857D1D5B9CF0F041F544F62A753C2D2B1D1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

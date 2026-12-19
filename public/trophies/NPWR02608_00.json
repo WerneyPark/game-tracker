@@ -1,0 +1,242 @@
+{
+  "generatedAt": "2026-12-19T15:42:33.027Z",
+  "npCommunicationId": "NPWR02608_00",
+  "npServiceName": "trophy",
+  "titleName": "Datura",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02608_00_0065FA4665BE77C83A4FCFDF4B1E53031E28A16480/4822B98B909E3434459F59948649E0C06931E337.PNG",
+  "definedTrophies": {
+    "bronze": 7,
+    "silver": 1,
+    "gold": 2,
+    "platinum": 0
+  },
+  "earnedTrophies": {
+    "bronze": 7,
+    "silver": 1,
+    "gold": 2,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Datura",
+      "detail": "Datura trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02608_00_0065FA4665BE77C83A4FCFDF4B1E53031E28A16480/4822B98B909E3434459F59948649E0C06931E337.PNG",
+      "definedTrophies": {
+        "bronze": 7,
+        "silver": 1,
+        "gold": 2,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 7,
+        "silver": 1,
+        "gold": 2,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "bronze",
+          "name": "First Gate",
+          "detail": "Open the gate and enter the forest",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02608_00_0065FA4665BE77C83A4FCFDF4B1E53031E28A16480/B585E6078F2E719094F67002C577D0B8ABAD127D.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-09-07T14:30:50Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 85.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Greed",
+          "detail": "Get rich while ice picking",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02608_00_0065FA4665BE77C83A4FCFDF4B1E53031E28A16480/9A99242D899439B5E80568E4018430D8682EA030.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-09-07T15:10:32Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "The Maze",
+          "detail": "Travel into four rooms to open the maze gate",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02608_00_0065FA4665BE77C83A4FCFDF4B1E53031E28A16480/03AF4EF853B6E95064749264FE43CA2BB153DA2B.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-09-07T15:38:28Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "gold",
+          "name": "Return To Forest",
+          "detail": "Reach the final scene and finish the game",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02608_00_0065FA4665BE77C83A4FCFDF4B1E53031E28A16480/57C5DF2ADE9D29F9C915580420B67CB752CF44FE.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-09-07T16:10:00Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "gold",
+          "name": "Complete Map",
+          "detail": "Draw the entire map by touching all white trees in the forest",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02608_00_0065FA4665BE77C83A4FCFDF4B1E53031E28A16480/BE9C1602A3F998F82BF6F20420C08B53EE0C8ECF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-07T16:02:48Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Marksmanship",
+          "detail": "Throw a stone into the bucket, in the well",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02608_00_0065FA4665BE77C83A4FCFDF4B1E53031E28A16480/327472CEDFA996D3782D50F03AC2C299FAC6157A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-07T15:40:34Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Rogue throw",
+          "detail": "Throw a ball out the window, at the shooting gallery",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02608_00_0065FA4665BE77C83A4FCFDF4B1E53031E28A16480/0DFFA45D6E3A31C1C25F02EA188175F724DEE44D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-07T16:17:30Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Hands clean",
+          "detail": "Approach the fountain without a bottle and touch the fluid",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02608_00_0065FA4665BE77C83A4FCFDF4B1E53031E28A16480/CF7441E84032B0C979E15C67EDC90C82418A8BCE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-07T14:31:23Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Gramophone",
+          "detail": "Listen to a jolly good record",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02608_00_0065FA4665BE77C83A4FCFDF4B1E53031E28A16480/2FA891A4236B41DCC2D1BF5B2D1DCA12FBE7E0E6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-07T15:26:11Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Improvisation",
+          "detail": "Play your favorite tune on the xylophone (ignoring the hints).",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02608_00_0065FA4665BE77C83A4FCFDF4B1E53031E28A16480/B7954483061631ED478B77FCAFF73094529691BA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-09-07T15:56:27Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

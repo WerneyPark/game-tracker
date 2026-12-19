@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-17T23:41:08.099Z",
+  "generatedAt": "2026-12-19T15:43:01.763Z",
   "totals": {
     "games": 521,
     "platinums": 173,
     "gold": 1279,
     "silver": 2095,
-    "bronze": 5665,
-    "trophies": 9212,
+    "bronze": 5669,
+    "trophies": 9216,
     "psn100": 27,
-    "points": 314835,
+    "points": 314895,
     "averageProgress": 48.7,
-    "hoursPlayed": 8728.4,
+    "hoursPlayed": 8735.8,
     "backlog": 0
   },
   "playing": [],
@@ -22,9 +22,9 @@
       "platform": "PS5",
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202602/1717/8f0f71c70c42a9dca275596dd6ce61124eccfa54538d60e4.png",
       "status": null,
-      "progress": 76,
+      "progress": 81,
       "trophies": {
-        "bronze": 40,
+        "bronze": 44,
         "silver": 9,
         "gold": 2,
         "platinum": 1
@@ -35,13 +35,13 @@
         "gold": 3,
         "platinum": 1
       },
-      "trophiesEarned": 52,
+      "trophiesEarned": 56,
       "trophiesTotal": 67,
-      "hoursPlayed": 97.8,
-      "plays": 44,
+      "hoursPlayed": 105.2,
+      "plays": 48,
       "rating": null,
       "firstPlayed": "2026-06-17",
-      "lastPlayed": "2026-12-14",
+      "lastPlayed": "2026-12-19",
       "hasTrophyDetails": true,
       "isPsn100": false
     },
@@ -258,6 +258,36 @@
   ],
   "recentlyPlayed": [
     {
+      "id": "NPWR43915_00",
+      "npCommunicationId": "NPWR43915_00",
+      "name": "Echoes of Aincrad",
+      "platform": "PS5",
+      "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202602/1717/8f0f71c70c42a9dca275596dd6ce61124eccfa54538d60e4.png",
+      "status": null,
+      "progress": 81,
+      "trophies": {
+        "bronze": 44,
+        "silver": 9,
+        "gold": 2,
+        "platinum": 1
+      },
+      "definedTrophies": {
+        "bronze": 53,
+        "silver": 10,
+        "gold": 3,
+        "platinum": 1
+      },
+      "trophiesEarned": 56,
+      "trophiesTotal": 67,
+      "hoursPlayed": 105.2,
+      "plays": 48,
+      "rating": null,
+      "firstPlayed": "2026-06-17",
+      "lastPlayed": "2026-12-19",
+      "hasTrophyDetails": true,
+      "isPsn100": false
+    },
+    {
       "id": "NPWR44616_00",
       "npCommunicationId": "NPWR44616_00",
       "name": "Path of Exile 2",
@@ -283,36 +313,6 @@
       "plays": 64,
       "rating": null,
       "firstPlayed": "2024-12-07",
-      "lastPlayed": "2026-12-14",
-      "hasTrophyDetails": true,
-      "isPsn100": false
-    },
-    {
-      "id": "NPWR43915_00",
-      "npCommunicationId": "NPWR43915_00",
-      "name": "Echoes of Aincrad",
-      "platform": "PS5",
-      "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202602/1717/8f0f71c70c42a9dca275596dd6ce61124eccfa54538d60e4.png",
-      "status": null,
-      "progress": 76,
-      "trophies": {
-        "bronze": 40,
-        "silver": 9,
-        "gold": 2,
-        "platinum": 1
-      },
-      "definedTrophies": {
-        "bronze": 53,
-        "silver": 10,
-        "gold": 3,
-        "platinum": 1
-      },
-      "trophiesEarned": 52,
-      "trophiesTotal": 67,
-      "hoursPlayed": 97.8,
-      "plays": 44,
-      "rating": null,
-      "firstPlayed": "2026-06-17",
       "lastPlayed": "2026-12-14",
       "hasTrophyDetails": true,
       "isPsn100": false
@@ -500,6 +500,36 @@
   ],
   "games": [
     {
+      "id": "NPWR43915_00",
+      "npCommunicationId": "NPWR43915_00",
+      "name": "Echoes of Aincrad",
+      "platform": "PS5",
+      "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202602/1717/8f0f71c70c42a9dca275596dd6ce61124eccfa54538d60e4.png",
+      "status": null,
+      "progress": 81,
+      "trophies": {
+        "bronze": 44,
+        "silver": 9,
+        "gold": 2,
+        "platinum": 1
+      },
+      "definedTrophies": {
+        "bronze": 53,
+        "silver": 10,
+        "gold": 3,
+        "platinum": 1
+      },
+      "trophiesEarned": 56,
+      "trophiesTotal": 67,
+      "hoursPlayed": 105.2,
+      "plays": 48,
+      "rating": null,
+      "firstPlayed": "2026-06-17",
+      "lastPlayed": "2026-12-19",
+      "hasTrophyDetails": true,
+      "isPsn100": false
+    },
+    {
       "id": "NPWR44616_00",
       "npCommunicationId": "NPWR44616_00",
       "name": "Path of Exile 2",
@@ -525,36 +555,6 @@
       "plays": 64,
       "rating": null,
       "firstPlayed": "2024-12-07",
-      "lastPlayed": "2026-12-14",
-      "hasTrophyDetails": true,
-      "isPsn100": false
-    },
-    {
-      "id": "NPWR43915_00",
-      "npCommunicationId": "NPWR43915_00",
-      "name": "Echoes of Aincrad",
-      "platform": "PS5",
-      "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202602/1717/8f0f71c70c42a9dca275596dd6ce61124eccfa54538d60e4.png",
-      "status": null,
-      "progress": 76,
-      "trophies": {
-        "bronze": 40,
-        "silver": 9,
-        "gold": 2,
-        "platinum": 1
-      },
-      "definedTrophies": {
-        "bronze": 53,
-        "silver": 10,
-        "gold": 3,
-        "platinum": 1
-      },
-      "trophiesEarned": 52,
-      "trophiesTotal": 67,
-      "hoursPlayed": 97.8,
-      "plays": 44,
-      "rating": null,
-      "firstPlayed": "2026-06-17",
       "lastPlayed": "2026-12-14",
       "hasTrophyDetails": true,
       "isPsn100": false
@@ -3292,7 +3292,7 @@
     {
       "id": "NPWR18488_00",
       "npCommunicationId": "NPWR18488_00",
-      "name": "Immortals Fenyx Rising™",
+      "name": "IMMORTALS FENYX RISING",
       "platform": "PS4",
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202008/1708/IU319rd7ohrXUZTCQt5OWdct.png",
       "status": null,
@@ -3802,7 +3802,7 @@
     {
       "id": "NPWR15597_00",
       "npCommunicationId": "NPWR15597_00",
-      "name": "LEGO® DC Super-Vilões",
+      "name": "LEGO® DC Super-Villains",
       "platform": "PS4",
       "cover": "https://image.api.playstation.com/cdn/UP1018/CUSA11542_00/qkfR8v6usmIEgaceIetxC3tIgM7Zh5vZ.png",
       "status": null,
@@ -4584,7 +4584,7 @@
       "npCommunicationId": "NPWR11262_00",
       "name": "Anthem",
       "platform": "PS4",
-      "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA05359_00/2/i_658ac5ac754c398a7db9ebf5a29dd692df5d21430bcc1fc82e91ac29b50c8f85/i/icon0.png",
+      "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA05359_00/2/i_658ac5ac754c398a7db9ebf5a29dd692df5d21430bcc1fc82e91ac29b50c8f85/i/icon0_01.png",
       "status": null,
       "progress": 2,
       "trophies": {
@@ -4644,7 +4644,7 @@
       "npCommunicationId": "NPWR23866_00",
       "name": "Hunter's Arena: Legends",
       "platform": "PS4",
-      "cover": "https://image.api.playstation.com/vulcan/img/rnd/202107/1607/0cYDFU0prFKc5908199lgzDN.png",
+      "cover": "https://image.api.playstation.com/vulcan/img/rnd/202107/1908/6fTogT8tX2cN24RmNjliuKXE.png",
       "status": null,
       "progress": 6,
       "trophies": {
@@ -4764,7 +4764,7 @@
       "npCommunicationId": "NPWR09014_00",
       "name": "Sword Art Online Re: Hollow Fragment",
       "platform": "PS4",
-      "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA02607_00/2/i_7b668becc80f6f5603a10fbba2998e0f6e679cf67f2438d00cefd9d455a98d6e/i/icon0.png",
+      "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA02607_00/2/i_7b668becc80f6f5603a10fbba2998e0f6e679cf67f2438d00cefd9d455a98d6e/i/icon0_01.png",
       "status": null,
       "progress": 100,
       "trophies": {
@@ -5424,7 +5424,7 @@
       "npCommunicationId": "NPWR14858_00",
       "name": "Ni no Kuni™ II: Revenant Kingdom",
       "platform": "PS4",
-      "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA09243_00/3/i_308c9470d03aee1bb516e9198dccf31f836dd1e4d6b38c8cde5832a30e8505e9/i/icon0.png",
+      "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA09243_00/3/i_308c9470d03aee1bb516e9198dccf31f836dd1e4d6b38c8cde5832a30e8505e9/i/icon0_01.png",
       "status": null,
       "progress": 5,
       "trophies": {
@@ -5634,7 +5634,7 @@
       "npCommunicationId": "NPWR13408_00",
       "name": "Uncharted: The Lost Legacy™",
       "platform": "PS4",
-      "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202111/2000/PV9y7Xq2mcDcx2PtpM8GYYO0.png",
+      "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202111/2000/gTUWTlvPHzxFJ2JAxtDyI2eS.png",
       "status": null,
       "progress": 50,
       "trophies": {
@@ -6114,7 +6114,7 @@
       "npCommunicationId": "NPWR05671_00",
       "name": "Dragon Age™: Inquisition",
       "platform": "PS4",
-      "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA00503_00/4/i_791823c1be7770e0bc047a48df694a714bf2b5fbae9777fc24cc64a94ba947eb/i/icon0.png",
+      "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA00503_00/4/i_791823c1be7770e0bc047a48df694a714bf2b5fbae9777fc24cc64a94ba947eb/i/icon0_01.png",
       "status": null,
       "progress": 23,
       "trophies": {
@@ -6234,7 +6234,7 @@
       "npCommunicationId": "NPWR18482_00",
       "name": "ASTRONEER",
       "platform": "PS4",
-      "cover": "https://image.api.playstation.com/vulcan/img/rnd/202112/2003/nbujA0GRPoK5H6SXWKVuPMsQ.png",
+      "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1618/31321e6a70e76a1ad0071f869211b722467c7c953ed4bba5.png",
       "status": null,
       "progress": 10,
       "trophies": {
@@ -6594,7 +6594,7 @@
       "npCommunicationId": "NPWR14732_00",
       "name": "MUSYNX",
       "platform": "PS4",
-      "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA10277_00/3/i_762badfd1e99db95fd64fe81cad15a94d8eb6f7a644d07cec80fadbd5c97e254/i/icon0.png",
+      "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA09356_00/8/i_39e6f5a52b553d62b74c80b73f1a79047f20575b5d91786f3a12fca6df802ead/i/icon0.png",
       "status": null,
       "progress": 16,
       "trophies": {
@@ -7524,7 +7524,7 @@
       "npCommunicationId": "NPWR09685_00",
       "name": "FIFA 17",
       "platform": "PS4",
-      "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA03214_00/3/i_cd00abb73fe3462759baa4e79ed52d7f4c7f4940ef53c2e1f3a74adb66af71c7/i/icon0.png",
+      "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA03214_00/3/i_cd00abb73fe3462759baa4e79ed52d7f4c7f4940ef53c2e1f3a74adb66af71c7/i/icon0_01.png",
       "status": null,
       "progress": 17,
       "trophies": {
@@ -7734,7 +7734,7 @@
       "npCommunicationId": "NPWR06258_00",
       "name": "PvZ Garden Warfare",
       "platform": "PS4",
-      "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA00485_00/4/i_8becb980569367338130d8de90a075abb364afe8b1262a4fd87fca3fef69cec5/i/icon0.png",
+      "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA00485_00/4/i_8becb980569367338130d8de90a075abb364afe8b1262a4fd87fca3fef69cec5/i/icon0_01.png",
       "status": null,
       "progress": 6,
       "trophies": {
@@ -8364,7 +8364,7 @@
       "npCommunicationId": "NPWR08193_00",
       "name": "Mirror's Edge™ Catalyst",
       "platform": "PS4",
-      "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA01499_00/5/i_16dbe91c60d409ba8a64dee1367b780f6cae3e0e3825dbd86ffb0b15a08769e1/i/icon0.png",
+      "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA01499_00/5/i_16dbe91c60d409ba8a64dee1367b780f6cae3e0e3825dbd86ffb0b15a08769e1/i/icon0_01.png",
       "status": null,
       "progress": 5,
       "trophies": {
@@ -8632,7 +8632,7 @@
     {
       "id": "NPWR09965_00",
       "npCommunicationId": "NPWR09965_00",
-      "name": "ARCADE GAME SERIES: Ms.PAC-MAN",
+      "name": "ARCADE GAME SERIES: Ms. PAC-MAN",
       "platform": "PS4",
       "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA03864_00/1/i_91d63661f046f1169a04ddcb279d7864d258025879abf5e16bb5e313a8cbe7cd/i/icon0.png",
       "status": null,
@@ -8964,7 +8964,7 @@
       "npCommunicationId": "NPWR08152_00",
       "name": "Tina's Toy Factory",
       "platform": "PS4",
-      "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA01658_00/2/i_4e09504b9fa267ca2e73254284ee7a9e3f421936ddaa97fa2b5156f82eb3684c/i/icon0.png",
+      "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA07608_00/4/i_30762670d9a06656d0833e0283340a620c599a8947423155b28e9740bf7c5ba1/i/icon0.png",
       "status": null,
       "progress": 100,
       "trophies": {
@@ -9202,7 +9202,7 @@
     {
       "id": "NPWR10116_00",
       "npCommunicationId": "NPWR10116_00",
-      "name": "Stories: The Path of Destinies",
+      "name": "Stories:The Path of Destinies",
       "platform": "PS4",
       "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA04104_00/2/i_e9f43b97d299800cc6418bf93181c6f8773c5bd0a59484349a78623ab342e520/i/icon0.png",
       "status": null,
@@ -9496,7 +9496,7 @@
       "rating": null,
       "firstPlayed": "2016-11-15",
       "lastPlayed": "2016-11-15",
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -9526,7 +9526,7 @@
       "rating": null,
       "firstPlayed": "2016-11-15",
       "lastPlayed": "2016-11-15",
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -9556,7 +9556,7 @@
       "rating": null,
       "firstPlayed": "2016-11-15",
       "lastPlayed": "2016-11-15",
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -9586,7 +9586,7 @@
       "rating": null,
       "firstPlayed": "2016-11-06",
       "lastPlayed": "2016-11-06",
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -9616,7 +9616,7 @@
       "rating": null,
       "firstPlayed": "2016-11-02",
       "lastPlayed": "2016-11-05",
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -9646,7 +9646,7 @@
       "rating": null,
       "firstPlayed": "2016-11-01",
       "lastPlayed": "2016-11-01",
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -12676,7 +12676,7 @@
       "rating": null,
       "firstPlayed": null,
       "lastPlayed": null,
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -12706,7 +12706,7 @@
       "rating": null,
       "firstPlayed": null,
       "lastPlayed": null,
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -12736,7 +12736,7 @@
       "rating": null,
       "firstPlayed": null,
       "lastPlayed": null,
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -12766,7 +12766,7 @@
       "rating": null,
       "firstPlayed": null,
       "lastPlayed": null,
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -12796,7 +12796,7 @@
       "rating": null,
       "firstPlayed": null,
       "lastPlayed": null,
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -12826,7 +12826,7 @@
       "rating": null,
       "firstPlayed": null,
       "lastPlayed": null,
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": true
     },
     {
@@ -12856,7 +12856,7 @@
       "rating": null,
       "firstPlayed": null,
       "lastPlayed": null,
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -12886,7 +12886,7 @@
       "rating": null,
       "firstPlayed": null,
       "lastPlayed": null,
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -12916,7 +12916,7 @@
       "rating": null,
       "firstPlayed": null,
       "lastPlayed": null,
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -12946,7 +12946,7 @@
       "rating": null,
       "firstPlayed": null,
       "lastPlayed": null,
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -12976,7 +12976,7 @@
       "rating": null,
       "firstPlayed": null,
       "lastPlayed": null,
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -13006,7 +13006,7 @@
       "rating": null,
       "firstPlayed": null,
       "lastPlayed": null,
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -13036,7 +13036,7 @@
       "rating": null,
       "firstPlayed": null,
       "lastPlayed": null,
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -13066,7 +13066,7 @@
       "rating": null,
       "firstPlayed": null,
       "lastPlayed": null,
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -13096,7 +13096,7 @@
       "rating": null,
       "firstPlayed": null,
       "lastPlayed": null,
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -13126,7 +13126,7 @@
       "rating": null,
       "firstPlayed": null,
       "lastPlayed": null,
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -13156,7 +13156,7 @@
       "rating": null,
       "firstPlayed": null,
       "lastPlayed": null,
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -13186,7 +13186,7 @@
       "rating": null,
       "firstPlayed": null,
       "lastPlayed": null,
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": true
     },
     {
@@ -13216,7 +13216,7 @@
       "rating": null,
       "firstPlayed": null,
       "lastPlayed": null,
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -13246,7 +13246,7 @@
       "rating": null,
       "firstPlayed": null,
       "lastPlayed": null,
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -13276,7 +13276,7 @@
       "rating": null,
       "firstPlayed": null,
       "lastPlayed": null,
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -13306,7 +13306,7 @@
       "rating": null,
       "firstPlayed": null,
       "lastPlayed": null,
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -13336,7 +13336,7 @@
       "rating": null,
       "firstPlayed": null,
       "lastPlayed": null,
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -13366,7 +13366,7 @@
       "rating": null,
       "firstPlayed": null,
       "lastPlayed": null,
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -13396,7 +13396,7 @@
       "rating": null,
       "firstPlayed": null,
       "lastPlayed": null,
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -13426,7 +13426,7 @@
       "rating": null,
       "firstPlayed": null,
       "lastPlayed": null,
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -13456,7 +13456,7 @@
       "rating": null,
       "firstPlayed": null,
       "lastPlayed": null,
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {
@@ -13486,7 +13486,7 @@
       "rating": null,
       "firstPlayed": null,
       "lastPlayed": null,
-      "hasTrophyDetails": false,
+      "hasTrophyDetails": true,
       "isPsn100": false
     },
     {

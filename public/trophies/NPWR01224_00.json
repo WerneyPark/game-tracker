@@ -1,0 +1,1022 @@
+{
+  "generatedAt": "2026-12-19T15:43:01.412Z",
+  "npCommunicationId": "NPWR01224_00",
+  "npServiceName": "trophy",
+  "titleName": "Virtua Tennis 4",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/B07EB62E7BEB8DC097D5BFE598085AF4AD75CC6C.PNG",
+  "definedTrophies": {
+    "bronze": 38,
+    "silver": 7,
+    "gold": 3,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 34,
+    "silver": 4,
+    "gold": 2,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Virtua Tennis 4",
+      "detail": "Virtua Tennis 4 Trophy Set",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/B07EB62E7BEB8DC097D5BFE598085AF4AD75CC6C.PNG",
+      "definedTrophies": {
+        "bronze": 38,
+        "silver": 7,
+        "gold": 3,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 34,
+        "silver": 4,
+        "gold": 2,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Tennis God",
+          "detail": "Collect every trophy",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/34586BFA85B6B379B99744BA6C15CC2EB8F3C0AE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Arcade Beginner",
+          "detail": "Clear a stage in Arcade Mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/2AF27DFED4D786C33C8D1EED38BDBF5EB69A7456.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-02-17T21:29:15Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Doubles Beginner",
+          "detail": "Clear a stage in Arcade Mode Doubles",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/48452EA404FD79D2FC9BEFC00E64CA31AF98EBF3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-01T03:01:58Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Grand Slammer",
+          "detail": "Clear Singles Mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/AEF22C87D7EE23939D13FCDE7F39D23880AFEC2C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-09-30T00:21:16Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Doubles Grand Slammer",
+          "detail": "Clear Doubles Mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/ABF5B2EDE40BE6DED2663BA3E81FC94248053E32.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-01T03:18:22Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Great King",
+          "detail": "Defeat the King in Arcade Mode Singles",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/645507D37DFD38C04EA9468BDF1747B54BC70788.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Arcade Star",
+          "detail": "Achieve a player score of 5,000,000 points",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/48FCAF0B45FA04CFE2D0CDA486D4A9A977D3D892.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-09-30T00:15:16Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Arcade Hero",
+          "detail": "Achieve a player score of 7,770,000 points",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/8A5F98C1577A99A99D5375F23FC3B9A92C5CAE44.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-07T03:20:51Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Medal Collector",
+          "detail": "Earn three Points Won medals",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/C65BB058A2CDFEFB3404416B48A2BF1738846650.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-02-17T21:33:46Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Balloon Popper",
+          "detail": "Pop 30 balloons in Practice Mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/DD8AC60E19C300845F6E4D84D2682A6C1E5E0BCE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-09-07T23:52:33Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Exhibitionist",
+          "detail": "Play 10 Exhibition Matches",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/0151CA04BD69D945CC6F2E6DF4BC4778FB9649A8.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-05T23:44:43Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Great Sniper",
+          "detail": "Achieve a 5x Combo in Clay Shooting",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/A6F7963E9E1C8F8423A8FDABCDAE34CA21D7A117.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-02-15T00:41:14Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Mother Hen",
+          "detail": "Deliver at least 10 chicks simultaneously to their mother in Egg Collector",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/30951EC94A2778274B5EA59F3F33CDF0CB55F948.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-02-13T13:40:22Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Hat Tricker",
+          "detail": "Score 3 goals in a row in Ace Striker",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/6DCFD866F95080729C7B75E3678930E44B97DB1E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-02-13T18:18:35Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Poker Face",
+          "detail": "Get 10 royal straight flushes in Royal Poker",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/ACFAF647CF4DCC401247572EA0B10EEAF49B0CA7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Bomb Fiend",
+          "detail": "Detonate 20 bombs in the opponent's court in Bomb Match",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/621962787FD2BE3739276C60586BF340D261AEA2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-02-15T03:18:06Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "Moneybags",
+          "detail": "Collect 1000 coins in Coin Match",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/E680206AE1660F70591AE99A654A0E88CC53F446.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-06T00:27:05Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Wind Master",
+          "detail": "Pop 3 balloons in one Wind Match",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/F4D11097AD323914F4131BF77C85EE9BF504F122.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-02-13T13:04:58Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 56.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Wall Whiz",
+          "detail": "Hit a wall 5 times with the ball in one Wall Match",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/9B45B5DE6B33D6171C8C29C579FC0AA8E3283800.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-05T23:51:58Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "World Debut",
+          "detail": "Participate in the World Tour",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/0559366E2C566A0CE5B301CE2FBDC1C11CD0F36B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-02-13T12:57:08Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 68.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "World Tour Cleared!",
+          "detail": "Clear the game",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/5182419B31B88DABEBB93FD87F1FD5D1A9F6349F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-05-23T15:56:52Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Famous",
+          "detail": "Become: Famous",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/18AE091745984954B1567D5946645B45BB080759.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-02-15T03:42:33Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "Accomplished",
+          "detail": "Become: Accomplished",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/EE1D349C957A80E57DBED22E787D2E251AC42F3E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-03-01T22:17:50Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "gold",
+          "name": "Ultimate Star",
+          "detail": "Become: Ultimate Star",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/A1EB8346A7486254B36C6E7A29ACAB60FDCDD71F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-05-30T15:19:08Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Good Partner",
+          "detail": "Acquire 3 doubles partners",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/D072B68ABE02D1D462C5E7FD4D50742CC3D46246.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "My Style",
+          "detail": "Acquire a play style",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/F1099EE2B0ABE00FD8AF320C710D7B5615341471.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-02-13T19:59:14Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "100 Stars!",
+          "detail": "Earn 100 stars",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/F75BB0CAEFB96CCCD21287D026F5A43766907071.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-02-13T18:31:24Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "20 Awards!",
+          "detail": "Earn 20 awards",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/9FB725002510832E1171546FAD8A6ACC78CE4792.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-05-30T14:33:14Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Tycoon",
+          "detail": "Earn 1,000,000 in total prize money",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/03AA26B8B41BB06D12B0271433F715867B5AFFEA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Shopaholic",
+          "detail": "Purchase 50 types of items in the Kit Catalogue",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/642AF4FB644256559CA6EF6AA441DEED133C545E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-05-30T15:27:11Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Online Debut",
+          "detail": "Play online with a customised character",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/D118CEEEE9E39D375680E67F767C0F4ADC9F054E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-09-08T00:47:25Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "First Online Victory",
+          "detail": "Win a Ranked Match",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/60E5335EA19A479CECDF3DCA8048AB8F84D654C6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-09-28T01:57:25Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Online Streak",
+          "detail": "Win three consecutive Ranked Matches",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/8A8A40F24F4FDC0887D17ECA8BD6463178CADC7E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "silver",
+          "name": "Online Veteran",
+          "detail": "Log 10 hours of online play time",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/81A1042C837E19A37E2E7B9A462B0F3EE9627BC6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-07T02:47:32Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "gold",
+          "name": "Online Master",
+          "detail": "Reach Rank A",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/3B51AD1A6C0751CC4284824907AFC5AA6E735CFF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-17T02:04:46Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "10 Wins!",
+          "detail": "Win 10 matches",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/2951836CDA5E1EAC8950E407323CFB4B09D95FED.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-02-13T14:12:48Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 54
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Loving It!",
+          "detail": "Win 10 Love games",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/B7240E1CF0F0834D52142817162C038693E9732E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-02-13T18:59:57Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 50.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "silver",
+          "name": "Big Hitter",
+          "detail": "Hit 250 MAX Serves",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/293D49DD62B210A7DB4794CA61216E1BA4233D8E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Pushing it to the MAX!",
+          "detail": "Hit four consecutive MAX serves",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/EB9AF963B2DFFB0320CA37EB687F9E28E0F68A74.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "gold",
+          "name": "Power Smash!",
+          "detail": "Hit 250 smashes",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/402E701A1AEEF9D3346A23CE6E362A8CEF0A4163.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Endless Rally!",
+          "detail": "Sustain a rally for 30 shots",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/7D3179F3386D17CF7D48C11718A0D66BD3F7AECB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-02-13T14:12:52Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "silver",
+          "name": "Super Player",
+          "detail": "Hit 100 super shots",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/938AA195B19CD67BB0516ED24AB7586EC85AEBC3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-07T00:16:54Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Crowd Pleaser",
+          "detail": "Hit a running shot",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/2CE84DA85E49167C396E8F1E4715F6C142284082.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-02-15T02:25:08Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 61.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "All-Out Player",
+          "detail": "Hit a diving shot",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/190E63E36D6A79FC3AFE608563B186F34C5F69E7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-02-17T21:28:54Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 54.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Rocket Server",
+          "detail": "Hit a serve at 200km/h (124.3mph) or faster",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/77E55E468FD681CD92B6C32DB53F1532266401F4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-02-13T20:16:29Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 64
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Marathon Runner",
+          "detail": "Run 42km (26mi)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/93EE4F5C73EA7516D7D51F8A3B5B3462A09C6EEA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-07T00:16:58Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Swing Machine",
+          "detail": "Swing 5000 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/00897B7FB3CF1FFB4257B9653233758A69E5DB88.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-01T00:11:14Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Best Stroker",
+          "detail": "Win 100 points with ground strokes",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/33F8133070FB64362B381871C2A4B5B623735D4A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-02-13T19:37:42Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "Volley Master",
+          "detail": "Win 100 points with volleys",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01224_00_00550C7E815905AF788523255448831788EAF32265/01D05A4237ABF964FDCC72C64D0D2D22709952C0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-02T00:10:28Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}
