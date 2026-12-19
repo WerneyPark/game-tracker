@@ -1,0 +1,302 @@
+{
+  "generatedAt": "2026-12-19T16:43:19.293Z",
+  "npCommunicationId": "NPWR02044_00",
+  "npServiceName": "trophy",
+  "titleName": "Trine 2",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02044_00_00D175D7B8BE795207C9CBBD46A45F6491E01BC8E9/C3704726A3165AE97E338B3D3517757D684CDF87.PNG",
+  "definedTrophies": {
+    "bronze": 0,
+    "silver": 1,
+    "gold": 11,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 0,
+    "silver": 0,
+    "gold": 2,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Trine 2",
+      "detail": "Trine 2 Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02044_00_00D175D7B8BE795207C9CBBD46A45F6491E01BC8E9/C3704726A3165AE97E338B3D3517757D684CDF87.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 1,
+        "gold": 11,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 2,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Trine 2 hard",
+          "detail": "Earn all Trophies in Trine 2",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02044_00_00D175D7B8BE795207C9CBBD46A45F6491E01BC8E9/EDAB455085ED6196FC1DD1FB70C6B0F5DA773026.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "gold",
+          "name": "Surfboard Master",
+          "detail": "Stand on a plank floating on a single airflow for four seconds",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02044_00_00D175D7B8BE795207C9CBBD46A45F6491E01BC8E9/DAAE51267FB9BC9C378CBC52A59985DD67BD7EF0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "gold",
+          "name": "I Didn't Do It ",
+          "detail": "Make goblins die of three different environmental hazards in a single level",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02044_00_00D175D7B8BE795207C9CBBD46A45F6491E01BC8E9/9D7682F57A84ACA1B1481E32C0CE355D07FA6ED3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "gold",
+          "name": "Flying Solo",
+          "detail": "Complete a whole level playing one character only",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02044_00_00D175D7B8BE795207C9CBBD46A45F6491E01BC8E9/A630DA9C629B367BDEBBEC89854086C4824AE30E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "gold",
+          "name": "A Floral Feast",
+          "detail": "Feed carnivorous plants with three or more different kinds of treats",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02044_00_00D175D7B8BE795207C9CBBD46A45F6491E01BC8E9/65C01DA07C7E04D1FBCF868A304F16575DA97E7C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "gold",
+          "name": "Icebreaker",
+          "detail": "Shatter three frozen enemies within one second",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02044_00_00D175D7B8BE795207C9CBBD46A45F6491E01BC8E9/47039CF3C9BF149168BF8A3EF123DD2455DECF33.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "gold",
+          "name": "Hammer Havoc",
+          "detail": "Kill an enemy with a thrown hammer bouncing at least once before kill",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02044_00_00D175D7B8BE795207C9CBBD46A45F6491E01BC8E9/F926B8F27B10E99548CBDD6299A57726BB39635E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "gold",
+          "name": "Dirty Tactics",
+          "detail": "Get at least 10 enemies killed by other enemies' actions in a single level",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02044_00_00D175D7B8BE795207C9CBBD46A45F6491E01BC8E9/0EFC6046EACB151CDC737C655512D8349581390F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "gold",
+          "name": "Bouncy Bouncy",
+          "detail": "Stand on a conjured box bouncing on any bouncy surface for 10 seconds",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02044_00_00D175D7B8BE795207C9CBBD46A45F6491E01BC8E9/67C2A3EA4127B70AA55B004BB0C763C4906850E9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-26T02:58:12Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "gold",
+          "name": "A Hail of Arrows",
+          "detail": "Shoot 3 arrows in the air and catch them all with the Knight's shield",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02044_00_00D175D7B8BE795207C9CBBD46A45F6491E01BC8E9/A9848BE89DF1F3880E39FE39FDF0E85A0C5128C3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-12-01T23:46:25Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "gold",
+          "name": "High Rise",
+          "detail": "Construct a tower made of eight objects and stand on top of it",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02044_00_00D175D7B8BE795207C9CBBD46A45F6491E01BC8E9/6D15ECBDFBEDB05AD7DEEFD07B4526C021F75D19.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "gold",
+          "name": "Cirque de Zoya",
+          "detail": "Using grapple, swing around an object and reattach grapple again without touching any surface",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02044_00_00D175D7B8BE795207C9CBBD46A45F6491E01BC8E9/40CAD7B9ED30B81243DAD9B25829F06B1B32466C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "This Wasn't the Plan",
+          "detail": "Make a bubble sink for three seconds",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02044_00_00D175D7B8BE795207C9CBBD46A45F6491E01BC8E9/96C92F120195180503A2A75674D0A34C047D333C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

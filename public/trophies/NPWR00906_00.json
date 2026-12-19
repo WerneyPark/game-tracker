@@ -1,0 +1,1042 @@
+{
+  "generatedAt": "2026-12-19T16:42:46.819Z",
+  "npCommunicationId": "NPWR00906_00",
+  "npServiceName": "trophy",
+  "titleName": "CATHERINE Trophy",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/F30256E9FEC43CC5756D167F44C49856C14A6415.PNG",
+  "definedTrophies": {
+    "bronze": 40,
+    "silver": 6,
+    "gold": 3,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 7,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "CATHERINE Trophy",
+      "detail": "CATHERINE Trophy Set",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/F30256E9FEC43CC5756D167F44C49856C14A6415.PNG",
+      "definedTrophies": {
+        "bronze": 40,
+        "silver": 6,
+        "gold": 3,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 7,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "最高の夜に乾杯！",
+          "detail": "トロフィーを全て取得。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/CA74142924FF30835447813D5D371714D952E878.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "始まりの悪夢",
+          "detail": "ステージ１をクリアした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/E7408A4B604E4050160CECB3D921A1D57EA0FCFB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-03-20T13:56:33Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 85.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "“罪人監獄”脱出！",
+          "detail": "ステージ２をクリアした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/56D21658A6CEF323F699984C01D2C1F165AF403B.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-03-20T14:44:02Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 67.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "“拷問刑場”突破！",
+          "detail": "ステージ３をクリアした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/C887B34A9774AE649978AA9A51C0570F0E50A2D4.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-03-27T15:01:09Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 56.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "“審問法廷”通過！",
+          "detail": "ステージ４をクリアした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/F281935B258A4765500BDBC3586D4B032D740691.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-03-27T15:58:29Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "“暴風の中庭”横断！",
+          "detail": "ステージ５をクリアした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/953153606DEFF3A69EC852055352D3AFDFCF99B5.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2016-04-04T20:31:19Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "“時計塔”攻略！",
+          "detail": "ステージ６をクリアした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/75ADD1886B29B907D8D5E1EBBCD6A7F2B895F53C.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "“祭壇への路”踏破！",
+          "detail": "ステージ７をクリアした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/77D3E36B741154E9BBFDF4E9B49BD0B00D4BC7C6.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "伝説の達成！",
+          "detail": "ステージ８をクリアした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/B00F21CCA8508341259D5072C590C2F964055A0C.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "真なる自由へ！",
+          "detail": "ステージ９をクリアした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/094E116E73F5559B468543545CBD3DCC85B379DA.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "グッドナイトベイビー",
+          "detail": "恋人に振られるエンド（恋人バッド）を見た。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/54989ABB94202B784878F17092B981E18AC68A61.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "不死身の男",
+          "detail": "浮気相手に振られるエンド（浮気バッド）を見た。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/0ED1DB479CEADEC7AFD0D76F0D6E14181985F070.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "あの頃のままで",
+          "detail": "恋人との復縁エンド（恋人ノーマル）を見た。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/94B1F967B0B81302837FE28DC89CFDC043C9C8CF.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "眠らない夜",
+          "detail": "浮気相手との復縁エンド（浮気ノーマル）を見た。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/9BC06779B26CCAF2EB64E9E482B96ECCE85EC84E.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "いい日旅立ち",
+          "detail": "恋人との結婚エンド（恋人トゥルー）を見た。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/6A28CCFA7257E84AC6E543A1ACAAC03E6E67CB56.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "夜の帝王",
+          "detail": "浮気相手との結婚エンド（浮気トゥルー）を見た。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/9CB32CA0552BC808B32311533D83158D9850267D.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "勝手にしやがれ",
+          "detail": "あえて一人を選ぶエンドを見た（自由ノーマル）。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/B9A130F2F3316E94B8F8A99AED77586F2D837B24.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "終わりなき旅",
+          "detail": "旅立ちエンドを見た（自由トゥルー）。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/153DA3BCFA1394D8285B2884E0324EB8503AE516.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "gold",
+          "name": "全ての夢を手にいれた男",
+          "detail": "全てのエンディングを見た。\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/F6AD4A1698B39A09A0C2E229B1F25224614FFB15.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "ジャーナリストの決意",
+          "detail": "ジャスティンの悩みを解決した。\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/BB49DB62EA0BE3F39055A2CE130DAC726771BF7E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "支配からの卒業",
+          "detail": "トッドの悩みを解決した。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/A24F1F0311304D8578803FD8795C4C8B16FAEF73.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "愛の矯正",
+          "detail": "アーチーの悩みを解決した。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/94B9A122A2B40BE21872E016307FE5006270C3EA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "愛こそがすべて",
+          "detail": "ダニエルの悩みを解決した。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/9927A99430C35D3FA3F0954A6284B922761612F9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "最後の酒",
+          "detail": "モーガンの悩みを解決した。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/818FDED94EA89CEC3882EBC5703ABFE034695CE2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "名もなき英雄",
+          "detail": "全員の悩みを解決した。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/C2069D13E071BE27B4202614AC80BCA145D260C1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "今夜はあの曲を",
+          "detail": "ラウンジのジュークボックスで曲を変更した。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/778BAEFB4729A60D17171593FD782BD9693599DD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-03-20T14:50:55Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 55.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "マメールな男",
+          "detail": "メールの返信を合計２０件以上行い、最終日のバーを出た。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/6EBC2CDDCA9BD981793F6DC3BA557720CCAAFE6A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "コロシアムモード解禁！",
+          "detail": "シナリオモードをクリアした。\nコロシアムモードが解禁されました。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/141ADDF36806B546241ABE201887225A9C3637D7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "まとめ押す男",
+          "detail": "石を５個まとめて押した（Golden Theaterプレイ）。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/2B9781344CB27A1922FDD5FD5CE0E2F6A65F4465.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-03-27T15:56:34Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 58
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "滑らせる男",
+          "detail": "「氷の石」を石５個分以上滑らせた（Golden Theaterプレイ）。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/646B34954A6DB314FBCCC447C136502C7F57E7BA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "爆風でスランプ",
+          "detail": "石を１５個以上巻き込んで爆発した（Golden Theaterプレイ）。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/6D6E3777FDDFFC5CEF03BF24B24DB0FAD03B94ED.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "silver",
+          "name": "鳥人",
+          "detail": "「ジャンプの石」で三回連続ジャンプした（Golden Theaterプレイ）。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/3ADB9A142D8509170B4D14EF31AC054FD5B847CC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "silver",
+          "name": "急がば回れ",
+          "detail": "「黒い石」を１０回連続で動かした（Golden Theaterプレイ）。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/D7C9E23C8703C94EE8E44EB5FDAC8BABA9171740.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "日本酒博士",
+          "detail": "日本酒の豆知識をすべて聞いた。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/FADA0B70F6C06C6BD92B2C1BB9FBE829BCAB7FF5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "ビール博士",
+          "detail": "ビールの豆知識をすべて聞いた。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/59B543A911B22408AAA4C96BAA7C1554D284CD32.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "カクテル博士",
+          "detail": "カクテルの豆知識をすべて聞いた。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/2E7D9A49667C3B833042088EB9B2CC57FC30B152.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "ウィスキー博士",
+          "detail": "ウィスキーの豆知識をすべて聞いた。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/F4F06F20C4771767BB6EFB552A1886BB59FC495C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "そして誰もいなくなった",
+          "detail": "バーで客が全員帰るまで居続けた。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/52ABF812CB68CCE0995ED4AE068A87CD185E6056.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "バベルへの誘い",
+          "detail": "ゴールドプライズをNormal以上で初めて取得。\nバベル・Stage1挑戦に必要なプライズを取得。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/10A10988925A09282E6ED5200F8D6A83C4164478.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "アルター征服！",
+          "detail": "バベル１、「アルター」をクリアした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/4D477E0D8432F1F0B7A4B68459936AFDC17E5B82.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "三ツ星の男",
+          "detail": "ゴールドプライズをNormal以上で３ステージ取得。\nバベル・Stage2挑戦に必要なプライズを取得。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/C075D6ECC89DAC6512B16F24857EEB50F2E8FD46.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "メンヒル征服！",
+          "detail": "バベル２、「メンヒル」をクリアした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/425797C84386EDD8FB69CCA25D273484324B4D05.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "五ツ星の男",
+          "detail": "ゴールドプライズをNormal以上で５ステージ取得。\nバベル・Stage3挑戦に必要なプライズを取得。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/E83ACA0E0C18B6BA7D7891F8A6DF0FB51AC3C93B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "オベリスク征服！",
+          "detail": "バベル３、「オベリスク」をクリアした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/EE01DE4EB92D9BE8DD40FE763E447E764B7F861C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "silver",
+          "name": "神へ挑むべき男",
+          "detail": "ゴールドプライズをNormal以上で全ステージ取得。\nバベル・Stage4挑戦に必要なプライズを取得。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/BFD0C09FFA3457D0CCA1D6C371B526F30FCDF47B.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "gold",
+          "name": "現人神の誕生！",
+          "detail": "バベル・ファイナル「アクシス・ムンディ」をクリアした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/4793E1D8632976F0CDD7E0B0E15AFFFE2F35312B.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "gold",
+          "name": "金色に輝ける男",
+          "detail": "ゴールドプライズをHardで全ステージ取得した。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/23085C318819694029D01D7ADF45412C41659104.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "謎の一山を超えて",
+          "detail": "ラプンツェルのステージ６４をクリアした。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/BF34B52032DA3BEB270C4B3597A41DC3EC6942F6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "謎から出た謎",
+          "detail": "隠されたラプンツェルを見た。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/F21C3F5463E17BD81F575C99FA38D8717B27AEFD.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "silver",
+          "name": "伝説のプリンス",
+          "detail": "ラプンツェルの真実を見た。",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/405CFBC8D713DB73F6316122552A7F9810FD68AE.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

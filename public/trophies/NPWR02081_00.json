@@ -1,0 +1,302 @@
+{
+  "generatedAt": "2026-12-19T16:42:49.035Z",
+  "npCommunicationId": "NPWR02081_00",
+  "npServiceName": "trophy",
+  "titleName": "Limbo",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02081_00_00D3AC0DE6DCA9E1D80F000A98F6121B840655072D/2CB50E883F6149368E7170A6F2D736763CFB6AE9.PNG",
+  "definedTrophies": {
+    "bronze": 9,
+    "silver": 3,
+    "gold": 1,
+    "platinum": 0
+  },
+  "earnedTrophies": {
+    "bronze": 3,
+    "silver": 1,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Limbo",
+      "detail": "Trophy Set for Limbo",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02081_00_00D3AC0DE6DCA9E1D80F000A98F6121B840655072D/2CB50E883F6149368E7170A6F2D736763CFB6AE9.PNG",
+      "definedTrophies": {
+        "bronze": 9,
+        "silver": 3,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 3,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "bronze",
+          "name": "Wrong Way",
+          "detail": "That's not right",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02081_00_00D3AC0DE6DCA9E1D80F000A98F6121B840655072D/93C87E41C8540F5C2A7949D536B18170F945E416.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Altitude is Attitude",
+          "detail": "Exploration off the ground",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02081_00_00D3AC0DE6DCA9E1D80F000A98F6121B840655072D/5A0820EDA7AB49C193EBD65FD1FCA21041160028.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-01-30T22:28:39Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "It's Stuck",
+          "detail": "Prepare a dry landing",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02081_00_00D3AC0DE6DCA9E1D80F000A98F6121B840655072D/3CDE9CD92C2A00FCC9943B8491DC927F7D8A3EC7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Urban Exploration",
+          "detail": "Involves heavy lifting",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02081_00_00D3AC0DE6DCA9E1D80F000A98F6121B840655072D/F75126800ED37691351457F0537D0289199374A6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-02-08T16:09:01Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Alone in the Dark",
+          "detail": "Beneath the arthropod",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02081_00_00D3AC0DE6DCA9E1D80F000A98F6121B840655072D/FCF47444A225C064DE512E29C41D433A904F4206.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Climbing the Cog",
+          "detail": "Don't pull the lever just because you can",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02081_00_00D3AC0DE6DCA9E1D80F000A98F6121B840655072D/23D0160B5578CB75D17EB5372D5BF373B53FDC7B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Backtracking",
+          "detail": "Ride the crates",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02081_00_00D3AC0DE6DCA9E1D80F000A98F6121B840655072D/3328273B4566B208AE2073AD779A6B28AD6929E9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Guided by Sparks",
+          "detail": "The crate is key",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02081_00_00D3AC0DE6DCA9E1D80F000A98F6121B840655072D/BA6D3F5255A3C299752BACD84018B754D89AC640.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-02-08T17:27:36Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Under Ground",
+          "detail": "Vertical passageway",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02081_00_00D3AC0DE6DCA9E1D80F000A98F6121B840655072D/E0ED51D5096C58CE8C16EAD39D34A02F78D21E24.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "Going Up",
+          "detail": "Don't let gravity keep you down",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02081_00_00D3AC0DE6DCA9E1D80F000A98F6121B840655072D/CF01EFE44B548D4E923F8F993C1D2D895CEDD66B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "Where Credit is Due",
+          "detail": "Perseverance has its own reward",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02081_00_00D3AC0DE6DCA9E1D80F000A98F6121B840655072D/47383E1CC15F1489203A936DC01F72F28B4EC99F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2016-02-28T16:45:34Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "No Point in Dying",
+          "detail": "Complete the game in one sitting with five or less deaths",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02081_00_00D3AC0DE6DCA9E1D80F000A98F6121B840655072D/C085067F45E2AC90752DCF7CF4F452D072C3FC53.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "gold",
+          "name": "DING!",
+          "detail": "Running off will get you nowhere",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02081_00_00D3AC0DE6DCA9E1D80F000A98F6121B840655072D/73761B6AC07F3E5BC4251AE6FADBE25C4835F4C0.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

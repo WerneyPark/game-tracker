@@ -1,0 +1,282 @@
+{
+  "generatedAt": "2026-12-19T16:43:37.451Z",
+  "npCommunicationId": "NPWR04043_00",
+  "npServiceName": "trophy",
+  "titleName": "Spartacus Legends Trophies",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04043_00_00C4B692312156FC275F5951B19855D676B12457AD/54BCD8AF2347ED9CAF63D5E9E5066089BD002269.PNG",
+  "definedTrophies": {
+    "bronze": 8,
+    "silver": 3,
+    "gold": 1,
+    "platinum": 0
+  },
+  "earnedTrophies": {
+    "bronze": 4,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Spartacus Legends Trophies",
+      "detail": "Spartacus Legends",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04043_00_00C4B692312156FC275F5951B19855D676B12457AD/54BCD8AF2347ED9CAF63D5E9E5066089BD002269.PNG",
+      "definedTrophies": {
+        "bronze": 8,
+        "silver": 3,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 4,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "bronze",
+          "name": "Well-Versed in Weaponry",
+          "detail": "Win at least 1 match with each style (including unarmed).",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04043_00_00C4B692312156FC275F5951B19855D676B12457AD/164AC6B4C18D047BA6AADD97159C63603E5BD5B7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Hardened for Battle",
+          "detail": "Defeat an Opponent of Threat 100 or higher.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04043_00_00C4B692312156FC275F5951B19855D676B12457AD/40490D8D13A5F62BBC5EB4750B37F87D5CC24787.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-11T01:44:05Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Beat Strong, Bloody Heart",
+          "detail": "Win 5 consecutive fights in the Insulae district.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04043_00_00C4B692312156FC275F5951B19855D676B12457AD/02C9A7DD2C2DDF049008DB241338DE8E671D78F5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Rejected by Hell",
+          "detail": "Revive a dead Gladiator for the first time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04043_00_00C4B692312156FC275F5951B19855D676B12457AD/2EF4E9D37B8CF98FE9E1EC4927B89B86F8FB5F46.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Vidi, Vici, Veni",
+          "detail": "Drive the crowd into a frenzy and win a fight by executing your opponent with a finishing move.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04043_00_00C4B692312156FC275F5951B19855D676B12457AD/375E56FC2FF7C0880CD2D5D0593A10E694225813.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Without Mercy",
+          "detail": "Perform 25 executions or slaughters.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04043_00_00C4B692312156FC275F5951B19855D676B12457AD/5F609648D3F041F916E33D10F59AB4DDD6F14B42.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Legendary Victory",
+          "detail": "Defeat a legendary gladiator.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04043_00_00C4B692312156FC275F5951B19855D676B12457AD/DB2C3E63418A482F9A5437997864984AECA5A2BC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-11T01:44:19Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "An Educated Lanista",
+          "detail": "Complete the Tutorial.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04043_00_00C4B692312156FC275F5951B19855D676B12457AD/F3F9D53FC4CD5C3E5069715FBF4258E66B4EDA43.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-10T02:20:57Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 78.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Opened Gates, Bloodied Sands",
+          "detail": "Unlock all arenas and fight in all arenas at least once in Legends Mode.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04043_00_00C4B692312156FC275F5951B19855D676B12457AD/4670E9935F323619EA0F8F8542933CCD4986C6ED.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "gold",
+          "name": "Rich and Famous",
+          "detail": "Reach Level 50 Fame.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04043_00_00C4B692312156FC275F5951B19855D676B12457AD/225400A1F86E609B5836CC23FE298960A95F891C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "The First of Many Conquests",
+          "detail": "Conquer your first district.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04043_00_00C4B692312156FC275F5951B19855D676B12457AD/89A4FA634CBC3164C88C4170DE2DD7E13D227912.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-11T01:44:25Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "The Champion of Capua",
+          "detail": "Conquer all districts.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04043_00_00C4B692312156FC275F5951B19855D676B12457AD/55128E147EEE4EE8EDEB252D47F5D722C0690C98.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

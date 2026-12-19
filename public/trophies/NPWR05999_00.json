@@ -1,0 +1,322 @@
+{
+  "generatedAt": "2026-12-19T16:43:43.826Z",
+  "npCommunicationId": "NPWR05999_00",
+  "npServiceName": "trophy",
+  "titleName": "Entwined™",
+  "platform": "PS3,PSVITA,PS4",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05999_00_003EFCC4C7B047DAED6F22A3E6CF41465040095474/57D6836C40EDBD8CD9ED5C21078249E4A3912A13.PNG",
+  "definedTrophies": {
+    "bronze": 11,
+    "silver": 2,
+    "gold": 1,
+    "platinum": 0
+  },
+  "earnedTrophies": {
+    "bronze": 5,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Entwined™",
+      "detail": "Always Together, Forever Apart.",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05999_00_003EFCC4C7B047DAED6F22A3E6CF41465040095474/57D6836C40EDBD8CD9ED5C21078249E4A3912A13.PNG",
+      "definedTrophies": {
+        "bronze": 11,
+        "silver": 2,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 5,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "gold",
+          "name": "Entwined",
+          "detail": "Collect all the other trophies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05999_00_003EFCC4C7B047DAED6F22A3E6CF41465040095474/31C32428E6ACA8787BE98A24EABBCD8BCFFCC79E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Innocence",
+          "detail": "Finish the First Lifetime",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05999_00_003EFCC4C7B047DAED6F22A3E6CF41465040095474/8CF840FCBED942E11F2BBFB4D6609D11B02DABC0.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-07-19T17:55:22Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 70.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Liveliness",
+          "detail": "Finish the Second Lifetime",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05999_00_003EFCC4C7B047DAED6F22A3E6CF41465040095474/FF6A2A62BAFDB37A59A9371AC5180EFEFC36DFFD.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-07-19T18:01:03Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Loneliness ",
+          "detail": "Finish the Third Lifetime",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05999_00_003EFCC4C7B047DAED6F22A3E6CF41465040095474/5C93A4E422C5CE7371C80C5CC526BC72899044A4.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-07-19T18:07:01Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Ambition ",
+          "detail": "Finish the Fourth Lifetime",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05999_00_003EFCC4C7B047DAED6F22A3E6CF41465040095474/BBB8700066C592FF3FCF12254E58364682306518.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-11-06T01:44:43Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Anxiety ",
+          "detail": "Finish the Fifth Lifetime",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05999_00_003EFCC4C7B047DAED6F22A3E6CF41465040095474/68B2B86CF025B5BABA9D4A53E51F1F1D86043011.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Exploration ",
+          "detail": "Finish the Sixth Lifetime",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05999_00_003EFCC4C7B047DAED6F22A3E6CF41465040095474/0FDE3E311E3586BD261BAA20D4814DCE22979458.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Enlightenment ",
+          "detail": "Finish the Seventh Lifetime",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05999_00_003EFCC4C7B047DAED6F22A3E6CF41465040095474/3E5FB7461272D17BBD4FE2312B5202D96F40719B.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Freedom ",
+          "detail": "Finish the Eighth Lifetime",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05999_00_003EFCC4C7B047DAED6F22A3E6CF41465040095474/9B63EB67A416F719C2E3DB1308B59AD453BBCD9B.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "Eternity ",
+          "detail": "Finish the Story Mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05999_00_003EFCC4C7B047DAED6F22A3E6CF41465040095474/3CB48C83C335CBC024A7FE37E871056770EF1DAA.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Love",
+          "detail": "Fish and Bird meet in the middle 200 times",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05999_00_003EFCC4C7B047DAED6F22A3E6CF41465040095474/6B88EFCCE7B7ABA8F480B3F94A541E2005568908.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-11-06T00:51:35Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Resolution",
+          "detail": "Finish all the Lifetimes as the evolved Dragon",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05999_00_003EFCC4C7B047DAED6F22A3E6CF41465040095474/EB6B2B545454070B92A4A51B610C9027ECA7287D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Courage",
+          "detail": "Unlock all five elements in Challenge Mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05999_00_003EFCC4C7B047DAED6F22A3E6CF41465040095474/D33995662CC4C2441C90FECEE8CC0A731AF5C333.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Persistence ",
+          "detail": "Get a high score of 300 in any elemental level of Challenge Mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05999_00_003EFCC4C7B047DAED6F22A3E6CF41465040095474/FE1E5B6EA118FE111C3CBC7C5F6385BF39FEBDE8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

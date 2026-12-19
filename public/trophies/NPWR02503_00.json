@@ -1,0 +1,782 @@
+{
+  "generatedAt": "2026-12-19T16:43:00.475Z",
+  "npCommunicationId": "NPWR02503_00",
+  "npServiceName": "trophy",
+  "titleName": "SSX TROPHY SET",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/3D5D028E69246B35F116E8BF6268FF5971C147D8.PNG",
+  "definedTrophies": {
+    "bronze": 14,
+    "silver": 19,
+    "gold": 3,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 2,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "SSX TROPHY SET",
+      "detail": "SSX TROPHIES",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/3D5D028E69246B35F116E8BF6268FF5971C147D8.PNG",
+      "definedTrophies": {
+        "bronze": 14,
+        "silver": 19,
+        "gold": 3,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 2,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "The SSX Standard",
+          "detail": "Earn All Trophies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/B04213F621DA0F9D8A2949EE0B39012CECBF95FE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "silver",
+          "name": "Gear Pack",
+          "detail": "Collect all Gear Badges",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/FD440D6BAF553EBCEF6FD24049F56D8209E25A3C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "gold",
+          "name": "The Golden Campaign",
+          "detail": "Collect all World Tour Badges",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/98BC938705A6006F3C00FFC1B19CA6CD8D381EE1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "gold",
+          "name": "The Gold Miner",
+          "detail": "Collect all Explore Badges",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/206DFB1F582C9BF67FBDF954FF3E44A82F7D62B7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "gold",
+          "name": "The Gold Spender",
+          "detail": "Collect all Global Events Badges",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/CB7D9FE098F5FEAAD060D15C6B2DBB16D76B6C1F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "The Tricker",
+          "detail": "Collect all Tricky Badges",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/D90DABC95A25467FD7EED6C4D0652833C0198E1A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "The Finish Line",
+          "detail": "Collect all Race Badges",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/16AB6A01D8225D0B64D1FE3C04B318E78472D175.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "Survival Guide",
+          "detail": "Collect all Survive Badges",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/AB74555D981D0BDA8DD8C67D3722A8B887BAB937.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Team SSX",
+          "detail": "Unlock every member of Team SSX through World Tour (or purchase in Explore or Global Events)\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/0AC56F7D407AA32207A2E499D22CFA3AC8D7BDDE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "Tree Hugger",
+          "detail": "Survive Trees Deadly Descent without equipping armor (in World Tour)\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/99C74A5CA958AD5369BB54B8CC1A4050B9451A62.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "The Apple Theory",
+          "detail": "Survive Gravity Deadly Descent without equipping a wingsuit (in World Tour)\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/922EE53E9EC3B61ED6B88EA900B152ECBAB646FA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "Do You See What I See",
+          "detail": "Survive Darkness Deadly Descent without equipping a headlamp or pulse goggles (in World Tour)\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/160CE37ADAF3D0AC045156D13AFE14F8A153EE66.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "silver",
+          "name": "Ice To See You",
+          "detail": "Survive Ice Deadly Descent without equipping ice axes (in World Tour)\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/93FC3BD714BC153B12FC284F863310F93B8CA62D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "Buried Alive",
+          "detail": "Survive Avalanche Deadly Descent without equipping armor (in World Tour)\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/0FB9E1A2DC36DD9713E119A5493163A6A80176E3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "silver",
+          "name": "Playing Favorites",
+          "detail": "Reach level 10 with any character",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/52A2D50C7DC20845C4FCBFB3476567F9A6D598BC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "It's Cold Out Here",
+          "detail": "Survive Cold Deadly Descent without equipping a solar panel (in World Tour)\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/BC09650555FA1958372CF9B33AFBD47BABAF2DAA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "Rocky Road",
+          "detail": "Survive Rock Deadly Descent without equipping armor (in World Tour)\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/F861A0A42A0713D4DF14DD61CFA387DB4CDA6D90.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "Caution Low Visibility",
+          "detail": "Survive Whiteout Deadly Descent without equipping pulse goggles (in World Tour)\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/D4F1518D89FFD96AC9DAB9ADAD2BDE06B76DC851.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "That Was Easy",
+          "detail": "Unlock all Game Modes",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/77D3A5CF580C817E1DF0F871F9A87AFE1AE8BD6D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-12-20T03:08:45Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "I Am A Ghost",
+          "detail": "Upload your first personal ghost",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/C82A5983163A6B3DDA61CDABF9BC1B07659E920B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Grindage",
+          "detail": "Grind your first rail (not achievable in Tutorial)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/2CE9BC75C717FB7A013F7444BB7B8BBFF5E78E23.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-12-20T03:12:55Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 87.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Around The World",
+          "detail": "Ride with all three Pilots with each member of Team SSX",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/D5CFED541C6356B43566D06693EC955D910D63DA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "I Ain't Afraid of Snow Ghost",
+          "detail": "Beat a Friend's Rival Ghost in every Range (in Explore)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/26EBD18BDF065EB0FFA6FE1784284C3B12A79B17.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "The Golden Trick IT",
+          "detail": "Earn your 1st Gold in a Trick Event (in Explore)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/D0D9FC97A8D60821A860FDD31C476C8FC05DABCE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "The Gold Standard",
+          "detail": "Earn your 1st Gold in a Race Event (in Explore)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/5E759FC74724942E0B390445051E829C0F446867.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "Heart Of Gold",
+          "detail": "Earn your 1st Gold in a Survive Event (in Explore)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/405C43702C1D24E8FF7A9182EF16C5A11F38AD2D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Peak-A-Boo",
+          "detail": "Participate in a Global Event in every Peak",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/E0F435A402C6475B78EF3F6E6449AE0F11833F63.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Tag Team",
+          "detail": "Earn a Bronze in a Trick Event with every member of Team SSX (in Explore)\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/5C82D123F3047B62DE0ABB52ED38A4563C7EB321.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Pass The Baton",
+          "detail": "Earn a Bronze in a Race Event with every member of Team SSX (in Explore)\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/4E65F31D94465D5A02A8849468E616485FBC5075.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Leave No One Behind",
+          "detail": "Earn a Bronze in a Survive Event with every member of Team SSX (in Explore)\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/DB18D8CE12F82F089E6A81C9E5896D4F7C6424D6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "Uberlesscious",
+          "detail": "Earn a Bronze Medal on a Trick Event in Explore without landing any Super Übers",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/05C8525233556CAA0CD0BF59A4EC37B600672F74.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "silver",
+          "name": "Who Needs Boost",
+          "detail": "Earn a Bronze Medal on a Race Event in Explore without using any boost",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/57967E411674F677223519F4768B4690EAC53CE2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "I'm Alive!",
+          "detail": "Rewind out of Death for the First Time (not achievable in Tutorial)\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/37E60190F3ECE504B289DBB53F9CF66FC37FBAD4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 59.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "I'm Flying!",
+          "detail": "Deploy your wingsuit for the first time (not achievable in Tutorial)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/0C31CE31B9A3C7CAB11F400EE7B5B7EA98F84600.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Gear Up!",
+          "detail": "Make your first Gear Purchase",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/C3297F07C0E61C39F794A366AEB17FB5A8C3625C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 62.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Pass The Board Wax",
+          "detail": "Make your first Board Purchase",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/E7F01F28B8AC3F5C350346366A8977E7C4FB517B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 64.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "I Need A Boost",
+          "detail": "Make your first Mod Purchase",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02503_00_005BB7130DDF85D3D9CF8063CAE9314B3ED2165AE3/1BFC0087B47FD35EAC299D1AE0BFC6A9326A24E9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

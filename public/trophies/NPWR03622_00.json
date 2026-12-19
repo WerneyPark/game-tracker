@@ -1,0 +1,1062 @@
+{
+  "generatedAt": "2026-12-19T16:43:23.766Z",
+  "npCommunicationId": "NPWR03622_00",
+  "npServiceName": "trophy",
+  "titleName": "Medal of Honor™ Warfighter Trophies",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/9F759E5598BA9AC21683AE700F646FA9CCD8B834.PNG",
+  "definedTrophies": {
+    "bronze": 38,
+    "silver": 10,
+    "gold": 2,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 9,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Medal of Honor™ Warfighter Trophies",
+      "detail": "The Trophy collection for Medal of Honor™ Warfighter.",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/9F759E5598BA9AC21683AE700F646FA9CCD8B834.PNG",
+      "definedTrophies": {
+        "bronze": 38,
+        "silver": 10,
+        "gold": 2,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 9,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "For Honor For Country",
+          "detail": "Collected all other Medal of Honor™ Warfighter Trophies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/4713535C6667E0A5DB317736344DBB74382AEA9D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "silver",
+          "name": "Warfighter",
+          "detail": "Completed the campaign",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/D2FEC9FFF5A4CBE22E5625AA79A705C140355D3A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Tier 1",
+          "detail": "Completed the campaign on Tier 1 difficulty",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/E8CB7BB6B772A607526D51C1A39FF77C36407FF1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Rain of Terror",
+          "detail": "Completed Changing Tides",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/95C8BAFBEB4F9BBF896D13EB6C0BE4042AEB6F4E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-24T00:56:29Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Monsoon Lagoon",
+          "detail": "Completed Rip Current",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/B914CB256D7E9BA67D132EE5A9DDA976D4F33CC2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Unexpected Cargo",
+          "detail": "Completed Unintended Consequences",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/2EBCCFCBB7182FC57CF12DAAB48FB04949E3A834.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-04-18T14:00:43Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 86.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "One Shot, Three Kills",
+          "detail": "Completed Hat Trick",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/EBC3BC896C6EA248F3DCB4DB313331A65E4F3F62.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Hit the Beach",
+          "detail": "Completed Shore Leave",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/B01FB55103115A9206CF9AF81E34E46832A3A4E6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-09-13T19:56:52Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 56.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Know the Enemy",
+          "detail": "Completed Through the Eyes of Evil",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/6CBCBB55865F07BD33E72DEE8065B87BB8E3B893.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-04-18T14:08:13Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 82.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Non-Official Cover",
+          "detail": "Completed Finding Faraz",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/8BDF859D0FD6D5A46A2D65A9071B5D5D82A169D3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Class Dismissed",
+          "detail": "Completed Connect the Dots",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/DD147C4AE6A8D31B2D56929DEB92B45548323488.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Pedal to the Medal",
+          "detail": "Completed Hello and Dubai",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/29C4067E0188EF99CE13AA3D8884627B11EFEDD5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Closing Ceremony",
+          "detail": "Completed Old Friends",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/7EE25486808A7FE4CB78BAA5BB19A35926410164.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "One Man Mutiny",
+          "detail": "Completed Bump in the Night",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/42F22925350EDBBE33C027DDA2A32C46089FCAE3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Pit and Pin",
+          "detail": "Completed Hot Pursuit",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/BB12F793BD9063305F675B60B815D0A0FCBE6276.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-09-13T20:09:27Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 53.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Let Him Rot",
+          "detail": "Completed Shut It Down",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/B8D2F62CBFEEE5C74B5C66362FB146B68E6E8C0D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "Preacher's Path",
+          "detail": "Finished all the Preacher Missions",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/3C1E1206E56D95BDC4DD6F58AE68071C079F2211.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "Stump's No Chump",
+          "detail": "Finished all the Stump Missions",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/C4CF2EE03B330823C48F655493843FFF2BAB0B25.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Double Header",
+          "detail": "Killed two enemies with one bullet in the Changing Tides mission",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/8FA6E9464FF2BEF84267D6C87DF6E3CB4032B7A8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Release the Kraken!",
+          "detail": "Killed 20 enemies during the boat exfil in Rip Current",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/3F5438B0F564C3CDA2AFC54D03607BE2AB692375.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "gold",
+          "name": "Hardcore",
+          "detail": "Completed the campaign on Hardcore difficulty",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/36DE636D20C8F90ED5EC739BF92877A25677320C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Tag, You're It",
+          "detail": "Caught Faraz within 15 minutes in Finding Faraz",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/C1B192A42B946A9DADBF6CD691927DF4745ECDE3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Leftover Lead",
+          "detail": "Completed the sniping section in Shore Leave without missing a shot",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/E68630711245A8F30202E343ADD31A57FE609E59.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "On the Clock",
+          "detail": "Completed the training in Through the Eyes of Evil in under 18 seconds",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/CCD0A06CFB2277045C52A6BEFACB6FDCED08FD7E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Target Practice",
+          "detail": "Shot down the targets in the training camp caves in Connect the Dots",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/844F2CA7889FFC8EEDE8738577778E4B684A1B0C.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Storm Watch",
+          "detail": "Got through the sandstorm without hitting any vehicles in Hello and Dubai",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/BA8B34CA61A81648F9ACD88A8B59E0B418532E06.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Vender Bender",
+          "detail": "Destroyed 90 market stalls in Hot Pursuit",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/EDA802814ECCA846DEADAD46F8EA0F63D8B19D86.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Dirty Laundry",
+          "detail": "Found the grenades in the laundry room in Bump in the Night",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/C499B875D3103FF707E9608FD2A915A42B21C68F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Room Service",
+          "detail": "Unlocked all door breach options",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/FB1892466F0B9F74F07CE19711502528DF339FD3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Master Locksmith",
+          "detail": "Used each breaching option at least once",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/78D070BF73B1E944EEE6D33979584C5DB0C56805.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Extreme Realism",
+          "detail": "Recovered from near-death 5 times without dying",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/4FE8351BFA5932052BE43BC86024F51E1F45DD8F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Tier 1 Imports",
+          "detail": "Got 50 kills while holding enemy weapons",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/086D0AE1E49D03F5E9559A064917796FE0DC1385.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Peek-a-Boo",
+          "detail": "Killed an enemy while using peek and lean in the Campaign",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/422F5AF153097FAEFAAAD7ECE1558363A9B7868A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Lean With It",
+          "detail": "Killed 25 enemies while using peek and lean during the Campaign",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/5F911F13CECE52EF491E679F9BF1048E475A369D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "It's Dangerous to go Alone!",
+          "detail": "Requested ammo from an Ally in the Campaign",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/47085811BB355A9A9A37C9B7D9142FAC26CF57BF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-04-18T14:16:49Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 81.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Lead Farmer",
+          "detail": "Requested ammo from an Ally 25 times in Campaign",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/92375544F95AF93C2A3840611A382BE7C4A2FAE8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Tactical Toggler",
+          "detail": "Killed 25 enemies while using Combat Toggle",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/9A3F4EB8D76FE10A6EAFB25E4D0436887F36D4BD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-04-18T14:29:24Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "silver",
+          "name": "Unstoppable",
+          "detail": "Completed Shore Leave on Hardcore difficulty",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/B210A34C6CCAD4F5C08A8E603D2C8F9852C10818.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "The Axeman",
+          "detail": "Killed 25 enemies with melee during the Campaign",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/F58AF7CD1295EBD396D9401DA9828A024EF8411C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "silver",
+          "name": "MVP",
+          "detail": "Finished in first place in any online match",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/AB079D73F83A90F17972D3A4ED8B1B652A88808E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "silver",
+          "name": "All In",
+          "detail": "Called in Apache support",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/A688063D8AECD4231284179311D82A6CA9B7B7D9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "There IS an I in Fire Team",
+          "detail": "Finished a round as part of the top Fire Team",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/1C2B7D3F84328D71F1555A5F522F3DFC3BA0A328.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Brothers in Arms",
+          "detail": "Won a round with a Friend as a Fire Team Buddy",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/03945D58F914EA3AD32F2A40F21FA7BD2C8A5F9E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "silver",
+          "name": "Warchief",
+          "detail": "Unlocked all soldiers in multiplayer",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/7336258E7D73611764CA016675768556FC264CC2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "silver",
+          "name": "Jack of all Guns",
+          "detail": "Earned the Marksman Pin for all Weapons",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/3E751F7F7C8F23CFE3AB4087D2271412D4416911.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "gold",
+          "name": "Back in the Fight",
+          "detail": "Completed one tour with all classes.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/F1F043005B9AD20A422A892A0346C5D218D4D948.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Honey Badger",
+          "detail": "Used your Fire Team buddy to re-arm or heal",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/A479D15C1D3907EA62F8BEA3C4EB4F3FBF367B39.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-05-09T03:08:41Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Squad Leader",
+          "detail": "Unlocked a soldier of each class",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/7B0251FE46254FC8F537C3F3E74E05C3F322AB79.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "Downrange",
+          "detail": "Played online for 15 minutes",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/364478094D4522F327DC27DFB762E878BDF1D5AA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-05-09T03:24:22Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "Job done",
+          "detail": "Complete 3 Combat Mission objectives",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/89F56072E906492A552CCEF5C66B1AAABAB94660.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "silver",
+          "name": "Global Warfighters",
+          "detail": "Unlocked a soldier from each unit",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR03622_00_0057305FCA03C536440F45703B19D67B5B02119591/E56E836335F1F1B7D32A26709D1B2295B68E6931.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

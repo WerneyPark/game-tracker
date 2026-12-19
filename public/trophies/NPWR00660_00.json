@@ -1,0 +1,1042 @@
+{
+  "generatedAt": "2026-12-19T16:43:14.642Z",
+  "npCommunicationId": "NPWR00660_00",
+  "npServiceName": "trophy",
+  "titleName": "inFamous",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/707A365EC53D59D4AE9F9C7B55CE6AFBBDE09960.PNG",
+  "definedTrophies": {
+    "bronze": 37,
+    "silver": 11,
+    "gold": 1,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 7,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "inFamous",
+      "detail": "Trophy set for inFamous.",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/707A365EC53D59D4AE9F9C7B55CE6AFBBDE09960.PNG",
+      "definedTrophies": {
+        "bronze": 37,
+        "silver": 11,
+        "gold": 1,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 7,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "inFamous Platinum Trophy",
+          "detail": "Collect all other inFamous trophies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/B39537FAA52DF301B7CA1FCFEC26F3CF2D87BA3E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "silver",
+          "name": "Good Finish",
+          "detail": "Beat the game as a Hero.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/EFFFAECB2063F326D67B5AF87C4550C61021B432.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Evil Finish",
+          "detail": "Beat the game while Infamous.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/58BC52198706AE4C181E2986469757E88F2D2C40.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "gold",
+          "name": "Hard Finish",
+          "detail": "Finish story mode on Hard, without changing the difficulty setting.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/65D2BC4B3E840F3A53CD06E9E240A55D61945971.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "Community Organizer",
+          "detail": "Take over all territory in the Neon District.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/FD45C61DEFFE6EFAC0FF67F632AC11CD0401E05E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Civic Leader",
+          "detail": "Take over all territory in the Warren.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/1ADDB9822C96681FA199AC676DD35152667B1BE9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "silver",
+          "name": "Urban Designer",
+          "detail": "Take over all territory in the Historic District.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/30B45942FECD003CBFC2D901741D4DCE42426214.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Just Scratched the Surface",
+          "detail": "Collect all Dead Drops in the Neon District.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/4E583896B82A062E8F24137E792B76D25953763F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Further Down the Rabbit Hole",
+          "detail": "Collect all Dead Drops in the Warren.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/C9AB3CA85B796648277019358344D0216B695090.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "You're so Sly",
+          "detail": "Collect all Dead Drops in the Historic District.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/225DA2F3884D91A41491976CD3AD24CB4741161B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Junior Geologist",
+          "detail": "Find 25% of the Shards.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/3D19AB3DAB73D289E8E054A1F80F9FF9A8EA0CF3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-01T20:05:56Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Member of the Mineral Club",
+          "detail": "Find 50% of the Shards.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/E4F09589C8E3C3BE91B8454EBEB45D49567E8AD8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Rockhound",
+          "detail": "Find 100% of the Shards.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/491C046E16123F7759E0A6E3F2E2BDC74A4DC75A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Frequent Flyer",
+          "detail": "Travel 5 kilometers using Static Thrusters.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/ED5809BB75EB5D108C715043C2607497368D494A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Hotfoot",
+          "detail": "Travel 25 kilometers while riding the rails.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/1AB6019A6A68B09FB39C77A20E10FA86CB7A818F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Electric Hobo",
+          "detail": "Ride the train for 2 kilometers.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/E50815AA7263D13B0A78F15482A971C7C0C45301.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "Evil to the Core",
+          "detail": "Purchase every negative Karma upgrade for each power.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/48315D4032FC31B3143FE54498B35C58FEEA5266.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "silver",
+          "name": "True Hero",
+          "detail": "Purchase every positive Karma upgrade for each power.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/BA731D43CA60D19F4FD294E99C4B61C1B24B4CA8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Casey Jones",
+          "detail": "Take down 25 enemies while riding on a moving train.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/C4F3226A7ABF9F15DCBE7E069C2CEA5835FFCF26.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Road Kill",
+          "detail": "Take down 25 enemies while riding on the roof of a moving vehicle.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/25CA87E5913598440997B692A372A8450BD85157.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Drop Everything",
+          "detail": "Thunder Drop for a total distance of at least 500 meters.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/026B1BB5C8647B235934D6AD335A6F495CF6C8A0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-12-13T00:21:02Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "AC/DC",
+          "detail": "Drain 750 megawatts of power from Empire City.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/49861BC789905D811B76B7F142E3A8C38D6642DB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Get Off My Cloud",
+          "detail": "Get 100 High Fall take downs.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/7AF42DEB53C932259843082493D2E0D5162E1046.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Red Baron",
+          "detail": "Take down 100 enemies while they are airborne.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/E2BB378F6716D82DA754A2622B2EAB76BEAD2C97.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Fish in a Barrel",
+          "detail": "Kill 50 enemies by using water.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/C59DC9FD47F35C53C0E807463AE8CA9D87127CE7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "True Potential",
+          "detail": "Purchase every upgrade for a single power.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/C44ACA325C50F4BCD056EE9E07BAD218F9F6A702.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Oh, You've Done This Before",
+          "detail": "Take down 50 enemies by sticking them with a grenade.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/4979F39E5CF332029B022102F15491B39E57C1B6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "The Hunger",
+          "detail": "Bio Leech 100 enemies.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/45FC5A0CF6D6B6C5F0F5D9D1D2765868FBD01220.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Doctor Cole",
+          "detail": "Heal 250 pedestrians.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/808EC16FCA6D3598FCFE791B79240E38D17667E5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "Goody Two Shoes",
+          "detail": "Reach full positive Karma.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/91F109AB3010344368CC23FE27EF87DB5D0837AB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "Truly Infamous",
+          "detail": "Reach full negative Karma.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/930882CCE5C60C5C073DD888DDE1BA00C1272E32.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 15
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Good Eats",
+          "detail": "Good guys feed the needy.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/2142D952E5223A4FAA651C4D012003F9E892AD51.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Evil Eats",
+          "detail": "Bad guys never share their food.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/6A45C85B1F1FD346CD4F4B1D06FEEF217B05D2CF.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-09-25T23:22:25Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Good Riot",
+          "detail": "Good guys stand up and take the heat.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/6A93DDA90C36E9B17B8F8AEFA92B94DF380877DD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 69.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Evil Riot",
+          "detail": "Bad guys love starting riots.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/E3D3A2713AB1F732DA0BB82F9C2FC17BFED19A2F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-09-25T23:32:04Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Good Train",
+          "detail": "Good guys proactively facilitate transportation solutions.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/044C08DD16C56778621D8BEAF5CAA11925E7C6A4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Evil Train",
+          "detail": "Bad guys make it clear who the boss is.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/5BCFA36179B851D550ED67978F24D6D27354978C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-12-13T00:51:35Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Good Exposure",
+          "detail": "Good guys are heroes to others.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/7ACE05EA338C17A6EE4FFC6351CEACC7301E7750.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Evil Exposure",
+          "detail": "Bad guys love to be seen.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/083262EFD727FE2A3D9E1BA4A2866FD535E0B949.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Good Sphere",
+          "detail": "Good guys put a stop to the madness.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/E0C1B5389E861C253E570A26D504905DA8A23716.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Evil Sphere",
+          "detail": "Bad guys always want more power.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/54D936A5B1F30EDB54CA8A7AA08B0F79C1EB776A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Good Intentions",
+          "detail": "Good guys work for the greater good.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/AFC364E74D2035621E9BBC0930774B6EC5008184.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Evil Intentions",
+          "detail": "Bad guys can't say goodbye.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/318C753CAA696537A55B690F7FA26AC0C5CB7DFA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Back With Trish",
+          "detail": "Reconciled with Trish.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/69BFB4ACB610642C1D6C92C78778B51A99D25E2D.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Confirmed Bachelor",
+          "detail": "Trish Hates You.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/CC72D8AD267787EA43EA0DB1F8607C040EAF8D9F.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "silver",
+          "name": "Clean Up Your Act",
+          "detail": "Defeat Sasha.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/8C4A04ADC5B1E8F842B4FE1B41C847538625545A.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Taking Out The Trash",
+          "detail": "Defeat Alden.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/6557E0A93BF62D3B740A79B3343BC865E820962F.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Stunt Man",
+          "detail": "Complete any one stunt from the stunt list.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/D1B6ED2D96475E08D511743BA4A479E3AB257423.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-09-25T23:32:18Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 84
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "Stunt Coordinator",
+          "detail": "Complete 10 of the stunts on the stunt list.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/690EFA519B7254F1AA6DB6F88C288FCC15B0F687.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-12-13T00:46:38Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 42
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "silver",
+          "name": "Stunt Master",
+          "detail": "Complete all of the stunts on the stunt list.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00660_00_003CC702A6A6E46ED00BFC61BD5F289C414DCC7C25/C6B0F0AE2314B07C239B642699DA1CFB453166E2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1502 @@
+{
+  "generatedAt": "2026-12-19T16:43:53.801Z",
+  "npCommunicationId": "NPWR04738_00",
+  "npServiceName": "trophy",
+  "titleName": "Saints Row IV",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/88607D2E7BE01693A1F38159B3EA16B2EB445C53.PNG",
+  "definedTrophies": {
+    "bronze": 56,
+    "silver": 11,
+    "gold": 3,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 56,
+    "silver": 11,
+    "gold": 3,
+    "platinum": 1
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Saints Row IV",
+      "detail": "Saints Row IV",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/88607D2E7BE01693A1F38159B3EA16B2EB445C53.PNG",
+      "definedTrophies": {
+        "bronze": 42,
+        "silver": 5,
+        "gold": 3,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 42,
+        "silver": 5,
+        "gold": 3,
+        "platinum": 1
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Kingpin",
+          "detail": "Unlock all Trophies in Saints Row IV.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/589926A16EBBC2ED1F876C6B58E8A8C862441022.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-28T09:54:11Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Zero Saints Thirty",
+          "detail": "Complete 'Zero Saints Thirty'.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/372072C43DF7C6813120D8F48BACEB893FC45947.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-11-19T00:30:03Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 86.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Destroyer-In-Chief",
+          "detail": "Complete 'The Saints Wing'.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/ED08160622E5272DADDA1C2A468E69E248897604.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-11-19T01:04:13Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 82
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "There Is No Pancakes",
+          "detail": "Complete 'A Pleasant Day'.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/4D36FE1A4EEFFA75F9E5D248A6F23DE7F5AEE615.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-11-19T01:16:03Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 79.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Woah.",
+          "detail": "Get your first Super Powers.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/BEB552E9128DFC36B630F67F00F194FCE8A8CF34.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-11-19T02:08:44Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 56.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Don't Panic",
+          "detail": "Complete 'The Real World'.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/30B93DD7F7E46207FF8E7A0CB4F3288199C0DC8B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-07-06T01:39:09Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 47.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Ghost in the Machine",
+          "detail": "Download a new ally into a robotic body.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/E12A6B3F02753399D2A117EAF041587B297979AB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-02T20:01:29Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Didn't Need to See Him Naked",
+          "detail": "Complete 'Matt's Back'.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/5D1E791D55C7B97C1CFD78D91996D4D479F62CEB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-11T02:14:07Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Blast from the Past",
+          "detail": "Complete 'A Game of Clones'.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/1BACF6700138E1BCC02511561D1646EC5EB689FE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-15T16:21:12Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "About Time!",
+          "detail": "Complete 'Welcome Back'.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/43B4BCE50D73E724969B116CBE84EB9BCD6D4AD0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-15T17:08:28Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Betrayed",
+          "detail": "Complete 'All Hands On Deck'.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/8E68320512CE294367041E33D8BC24772E7AB28D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-15T18:36:14Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Poodle Skirt",
+          "detail": "Complete 'Hello Teacup'.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/3867B2EB276373C080DE47B2255205A77D1F41ED.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-15T19:09:57Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Keymaster",
+          "detail": "Complete 'Batteries Not Included'.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/F83A83E8B14A48B11D8F6262791125FCBF92A07A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-15T19:47:40Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "silver",
+          "name": "Imperator",
+          "detail": "Complete 'Grand Finale'.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/ECAE2176265017E860B5CE8F234B558A6377B3B0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-15T21:50:43Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "gold",
+          "name": "Saints & Sensibility",
+          "detail": "Complete 'Grand Finale' after completing all Homie missions.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/E8BCD023142CCDA07CB12C8115E2683C697DAB44.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-15T21:50:10Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "silver",
+          "name": "Half Way Home",
+          "detail": "Complete all open world gameplay in two districts of the Simulated city of Steelport.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/BEC7D88D180137FBA3719E988A895847B799FF1E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-15T17:28:43Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "gold",
+          "name": "How It Should Be",
+          "detail": "Complete all open world gameplay in the entire Simulated city of Steelport.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/ADF1A086C173333CA929CFF6DF739FEC1DD48D16.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-15T17:37:41Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "The Full Kinzie",
+          "detail": "Do everything you can for Kinzie -- Quests, Loyalty Missions... everything.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/E7EA1651CDC02754EC0ECAAFBC6272C8626A4130.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-15T19:16:52Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Paranormal Bromance",
+          "detail": "Do everything you can for Matt -- Quests, Loyalty Missions... everything.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/880B46BBCBE16AB2535B3692551C9A77DA2453F6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-11T03:03:00Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "The Face of the Saints",
+          "detail": "Do everything you can for Pierce -- Quests, Loyalty Missions... everything.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/B5B5CD7FDC46A97F6E318B08A232265EB671B0B7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-14T01:09:19Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "The Two Shaundis",
+          "detail": "Do everything you can for Shaundi -- Quests, Loyalty Missions... everything.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/72876BE663C99A73B5D762A83D60345A7BBEA055.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-13T01:10:25Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Machine Man",
+          "detail": "Do everything you can for CID -- Quests and... everything.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/5B839EF6027A267BC80E9D709757E724D0A417D2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-09T20:38:19Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "On Her Saint's Secret Service",
+          "detail": "Do everything you can for Asha -- Quests, Loyalty Missions... everything.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/18C5A445AC687BD8528AE37F88099EFCA6CA7FF4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-14T02:55:01Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Benjamin [CENSORED] King",
+          "detail": "Do everything you can for Ben -- Quests, Loyalty Missions... everything.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/142DF1648CE6E9403630EB0DCCAB13EB95EC2635.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-15T16:39:10Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Actor-Turned-Politician",
+          "detail": "Do everything you can for your Veep -- Quests, Loyalty Missions… everything.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/63BA50380552D3F852AEC821126D6FC391D1DD30.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-02T19:04:46Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "Bouncin' with an Old Friend",
+          "detail": "Do everything you can for an old friend -- Quests, Loyalty Missions… everything.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/2922A5A8D8F937D4EB45632158FA858187062349.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-08-15T17:56:28Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "And I Ran…",
+          "detail": "Super Sprint for 250,000 meters.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/C43216E5C1B4BB3E317B8B21854BACB22C35AEEA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-15T17:56:55Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Don't Look Down",
+          "detail": "Be airborne during Super Jumps for a combined 10 minutes of gameplay.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/984E31A73EC4C76076B2F984C0A29F574E0F1ECE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-12-13T18:17:17Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 49.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Chill Out",
+          "detail": "Freeze and Shatter Kill 100 Aliens with the Freeze Blast Super Power.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/F0E4A2D53CCC08A21B64A5BC35BE7A4EA8739881.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-07-05T23:39:04Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Pounding the Pavement",
+          "detail": "Kill 150 Aliens with the Stomp Super Power.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/0D3FC928DC88165EA7A977F26C3FE3BBB83FBD99.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-23T01:55:46Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Here! Catch!",
+          "detail": "Kill 100 Aliens with the Telekinesis Super Power.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/DF89BF7EDDC981FAA434B54EC6EF6F00BB7AA03D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-23T01:56:56Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Bringin' the Heat",
+          "detail": "Kill 100 Aliens using the Fire Buff Super Power.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/FC99F84A6DED64C396105A6E264A4B8EF6B01EC7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-23T02:17:05Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Fist Meet Ground",
+          "detail": "Kill 100 Aliens with the Death From Above Super Power.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/6C7181C21DC1C0208B2B0294A9D16623BCCF0F75.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-22T15:42:56Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Experimental Tech",
+          "detail": "Kill 25 Aliens with each: Dubstep, InflatoRay, Bounce Gun, Disintegrator, Abduction, and Black Hole.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/0AD8BB9381735764A07FF02796183C2BD1BCFA50.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-22T23:15:34Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Maximum Stopping Power",
+          "detail": "Upgrade one weapon to the max.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/EA9567C7B0BC577530DEA206561D1C9E7CB3F2D3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-09T19:47:56Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Where's My Cape?",
+          "detail": "Purchase all Super Power upgrades.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/1B5701217619251F3553BF5269A36D93F3E815E0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-16T19:36:40Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "I Am Become Death",
+          "detail": "Kill 1000 Aliens with any combination of Super Powers.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/59E4021C08D2017E877C73729D414DA59906D0B3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-23T01:48:04Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "silver",
+          "name": "The Challenge King",
+          "detail": "Complete ALL of the Challenges.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/65AC550612D531B52C6F377E0091C52BB02108B1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-23T00:48:49Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "The Whole Story",
+          "detail": "Find ALL Audio Logs.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/123B4DD8A48ECFECB3AAF61915D258E0B912AEF6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-21T23:28:08Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Better This Way",
+          "detail": "Customize the style of all the weapons on your radial.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/F00378D48E4B59E85A615BBF1449559FDD91ED07.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-15T18:10:03Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Back in the Day",
+          "detail": "Spend 2 hours outside of missions with past Saints Row characters as your homies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/DA0CB28C7CA57A57ED04DA6FFD267A51A4752498.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-28T03:37:48Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Switch Hitter",
+          "detail": "Play for at least 2 hours as a male character AND 2 hours as a female character.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/5281A5D0A4618FAF579C3AEDD6F97089487B2EFD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-28T03:22:24Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "First of Many",
+          "detail": "Buy your first Upgrade from the Upgrade Store.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/504EAE175916EF0AB3F4C404F8C70D07DB6B9ED0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-12-13T18:14:01Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 58.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Zoo Keeper",
+          "detail": "Kill 25 Wardens.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/78A77CDB49C16EA7A68061D51746155475A827E3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-22T18:05:33Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "You Chose... Poorly",
+          "detail": "Surrender when given the chance.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/772DCC6679F92BA08FD03E76C86A60835BCF8B86.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-08-11T00:47:32Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Ooo A Piece of Candy!",
+          "detail": "Find 100 Data Clusters.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/29012ED931F8A4A69BA306839FBB895A33DD3BBB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-12-13T18:57:36Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "silver",
+          "name": "A Real Cluster….",
+          "detail": "Find 100% of all Data Clusters.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/D7CA952F0C4F42D0230061D9978B26A9A3692DE4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-21T23:27:17Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Elementary",
+          "detail": "Choose a new element for all of your superpowers.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/EABBB4BB06E02C175E8419B16799E5A8C6405838.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-22T16:30:09Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "Epic Jump Quest",
+          "detail": "Jump from the roof of 3 Count to the Nuke Plant, without touching the ground or other rooftops.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/15D1F1D3E784E9E7AF87D453F5BB63A0FAB3611B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-22T16:13:05Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "gold",
+          "name": "Fourth and Forty",
+          "detail": "Spend over 40 hours in the Simulation.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/E77A053F16BF2D6AA4597D5605070A2C8B6C21C7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-28T09:54:10Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "Saintified",
+          "detail": "Create and share a character online.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/EB9D6F067FC6DC11CE157873133E74DE1999755F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-09T19:32:43Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Enter the Dominatrix",
+      "detail": "Enter the Dominatrix",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/5C0596929E8BC8440446282B8C156D7C3864233A.PNG",
+      "definedTrophies": {
+        "bronze": 7,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 7,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "All Too Easy",
+          "detail": "Kill Zinyak in less than 5 minutes in 'Save the Planet'.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/DC21978C8559D7A5227DAFFC813784F6A8529230.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-03T21:23:02Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "Indomitable",
+          "detail": "Complete 'Meet the Dominatrix' without dying.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/A46152B6B90221B5E691185210BFD81702F25B61.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-03T21:45:07Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "Rigging the Race",
+          "detail": "Destroy all the rival pony carts in 'At the Races'.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/C8B177EEEBA574F84E14BC9A654AE996FC79609F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-03T23:43:09Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "silver",
+          "name": "Health Inspector",
+          "detail": "Destroy all the green polyps inside Paul in 'Pop His Top'.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/D795AC8492880C1B6091A1798AE8C9A3818B4E4A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-03T23:06:33Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "silver",
+          "name": "Bow to the Boss!",
+          "detail": "Kill the Dominatrix in 'Escape the Dominatrix'.\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/B87FAAA5DB858E3098FC90E68B642F5E9DEE1067.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-03T22:18:31Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "silver",
+          "name": "Friend of the Raptors",
+          "detail": "Complete all five missions.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/BD43CBB1A0D872B4CB88AEA0D6C689EC74B0346D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-03T22:24:03Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "bronze",
+          "name": "Hello Little Friend",
+          "detail": "Get 250 kills with the Minigun.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/6340CDDB3537A853CDA6B1C5BE6167D904266686.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-04T00:35:02Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "bronze",
+          "name": "OMGWTFBBQ",
+          "detail": "Get 100 kills with the Flamethrower.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/D499E17A7814F2B048A95DC4B59743BF7B5AA335.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-04T00:46:52Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 59,
+          "type": "bronze",
+          "name": "Ultimate Hot Potato",
+          "detail": "Get 100 kills with the Grenade Launcher.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/C8A2241E711B057089C0DAA18D1CA53E5916E1A0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-04T00:52:58Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "bronze",
+          "name": "Walking the Dinosaur",
+          "detail": "Spend 30 minutes with Raptor Ned as your homie.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/FDD8287F6369C152ADC3DB7F6A35B7951CF3D731.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-10-04T01:32:29Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "How the Saints Save Christmas",
+      "detail": "How the Saints Save Christmas",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/59D3886237A5DCF6E578A66C70E8E54E04EE3FEF.PNG",
+      "definedTrophies": {
+        "bronze": 7,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 7,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 61,
+          "type": "bronze",
+          "name": "...A Saint Gets a Gun",
+          "detail": "Ring all the bells in town in 'Miracle on 3rd Street'.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/C9A4AE693F99F0A67EB07D9D5E9F8F0253866521.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-04T01:45:26Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "silver",
+          "name": "Minty Fresh!",
+          "detail": "Lick the candy cane barricade all the way through in 'The Fight Before Christmas'.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/2FD2A0D16FF55311D1DCEA99FCC6514A88049147.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-04T02:16:38Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 63,
+          "type": "bronze",
+          "name": "Get that Kid to a Psychologist",
+          "detail": "Find all the snowmen vignettes in the North Pole.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/15B0FC09B6AC03EFD8DD46B422D3BEA1D41C0EDE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-04T02:27:27Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 64,
+          "type": "bronze",
+          "name": "He's Still on the Naughty List",
+          "detail": "Deliver a present to Zinyak in 'The Santa Clawz'.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/9161C7CACDE96871A0DDD82503D46C9A2375069C.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-10-04T02:55:06Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 65,
+          "type": "silver",
+          "name": "*BEEP* YOU, CLAWZ!",
+          "detail": "Complete all three missions.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/DB640D601F55AB0FBB23D212FA9E447F421E9BDC.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-10-04T20:05:35Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 66,
+          "type": "silver",
+          "name": "Our Gift to You",
+          "detail": "Find the present in a holiday mission.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/F1657731154597FBE0E09FFC8D32F36CDE5F1728.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-10-04T01:56:56Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 67,
+          "type": "bronze",
+          "name": "Dear Santa",
+          "detail": "Find all the letters to Santa in the holiday missions.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/EEA5F64273FF9AC436F5F0588298C51201B77261.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-04T21:36:59Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 68,
+          "type": "bronze",
+          "name": "A World Without Christmas",
+          "detail": "Complete the holiday text adventure.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/9B14B59CCE088ADE05554098278E79C2E757D8A3.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-10-04T21:42:39Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 69,
+          "type": "bronze",
+          "name": "A Very Genki Holiday",
+          "detail": "Complete all instances of Genki Holiday.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/FBEE710CEBC5A7462FE88808B55D24616E7F4D39.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-04T20:49:58Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 70,
+          "type": "bronze",
+          "name": "Make a List, Check it Twice",
+          "detail": "Complete all instances of Naughty and Nice.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04738_00_007D679EADB9E64468407DD2DEE733EB95D5EB5AF1/7E0F635F9B00C642794EA3CED8C1680130BB6F9E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-10-04T20:32:11Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

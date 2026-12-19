@@ -1,0 +1,302 @@
+{
+  "generatedAt": "2026-12-19T16:43:46.089Z",
+  "npCommunicationId": "NPWR02174_00",
+  "npServiceName": "trophy",
+  "titleName": "Welcome Park",
+  "platform": "PSVITA",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02174_00_001C1AC4389BB1DF58F019A5DBCDF346DCE872D726/AC69A21401BAE912BA25653CC95531159D5D6FDB.PNG",
+  "definedTrophies": {
+    "bronze": 11,
+    "silver": 1,
+    "gold": 1,
+    "platinum": 0
+  },
+  "earnedTrophies": {
+    "bronze": 11,
+    "silver": 1,
+    "gold": 1,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Welcome Park",
+      "detail": "Why not give it a try?",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02174_00_001C1AC4389BB1DF58F019A5DBCDF346DCE872D726/AC69A21401BAE912BA25653CC95531159D5D6FDB.PNG",
+      "definedTrophies": {
+        "bronze": 11,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 11,
+        "silver": 1,
+        "gold": 1,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "gold",
+          "name": "Welcome Park Master!",
+          "detail": "Collect all trophies in Welcome Park.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02174_00_001C1AC4389BB1DF58F019A5DBCDF346DCE872D726/9668AC2F314066EDA0B9CD4729BD9045787A8530.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-05T02:14:03Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "silver",
+          "name": "Welcome Park Prize",
+          "detail": "Try all the tutorials in Welcome Park.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02174_00_001C1AC4389BB1DF58F019A5DBCDF346DCE872D726/FD67FE9B06E28671C08C4E313D9B30E041D48FDE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-05T01:35:07Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Digit Chase Prize",
+          "detail": "Complete Digit Chase in 1 minute or under.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02174_00_001C1AC4389BB1DF58F019A5DBCDF346DCE872D726/2AA602A1121B0F28D0C6963A722C2A267DF1DDC6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-05T01:06:33Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Digit Chase Tap Prize",
+          "detail": "Complete Digit Chase Tap Stage in 30 seconds or under.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02174_00_001C1AC4389BB1DF58F019A5DBCDF346DCE872D726/1A993B57856C3DF5CE305B282F97E1DDBFA0D091.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-04T20:34:43Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Digit Chase Flick and Drag Prize",
+          "detail": "Complete Digit Chase Flick and Drag Stage 20 seconds or under.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02174_00_001C1AC4389BB1DF58F019A5DBCDF346DCE872D726/F0D6FAC5323EBB809293C6F42C2CDBE77DCFA68F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-05T00:50:47Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Digit Chase Rear Touch Panel Prize",
+          "detail": "Complete Digit Chase Rear Touch Panel Stage in 20 seconds or under.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02174_00_001C1AC4389BB1DF58F019A5DBCDF346DCE872D726/9016CE7B0570A8EDBEC5BA735E8E1836C608905B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-05T00:51:51Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 26.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Snap + Slide 15 Piece Prize",
+          "detail": "Complete a Snap + Slide puzzle with 15 pieces in 50 seconds or under.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02174_00_001C1AC4389BB1DF58F019A5DBCDF346DCE872D726/2A61F01EE549FCBFB03DFC89564E3F448117BA7E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-05T02:06:12Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Snap + Slide 14 Piece Prize",
+          "detail": "Complete a Snap + Slide puzzle with 14 pieces in 40 seconds or under.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02174_00_001C1AC4389BB1DF58F019A5DBCDF346DCE872D726/2EEFD2DAADC499E28251B16288E5A2AE378E6277.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-05T02:10:45Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Snap + Slide 8 Piece Prize",
+          "detail": "Complete a Snap + Slide puzzle with 8 pieces in 30 seconds or under.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02174_00_001C1AC4389BB1DF58F019A5DBCDF346DCE872D726/55BE5519750F54EDAC9EFA08C7781A8E3D39418A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-05T02:14:03Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Snap + Slide 7 Piece Prize",
+          "detail": "Complete a Snap + Slide puzzle with 7 pieces in 20 seconds or under.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02174_00_001C1AC4389BB1DF58F019A5DBCDF346DCE872D726/E2EC965F14D17131F836D637A1FBECA78713A08F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-05T01:34:04Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Skate Axis Prize",
+          "detail": "Get 500 points in Skate Axis.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02174_00_001C1AC4389BB1DF58F019A5DBCDF346DCE872D726/C2FEF1ACCB3A0D09D9F2D6B8825C8925E72C86F7.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-05T01:11:23Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 51.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Sound Loop Prize",
+          "detail": "Create 20 Sound Balls in Sound Loop.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02174_00_001C1AC4389BB1DF58F019A5DBCDF346DCE872D726/A40C96CE17D81250BAA6517A64AD24D2AA0A3ABB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-05T01:13:40Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Hello Face Prize",
+          "detail": "Use Hello Face to bring 3 faces to life.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR02174_00_001C1AC4389BB1DF58F019A5DBCDF346DCE872D726/6ECC0DA3D6942C0C3BE792AED6303CB874197CD0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-05T01:20:33Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

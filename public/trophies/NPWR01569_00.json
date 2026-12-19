@@ -1,0 +1,1682 @@
+{
+  "generatedAt": "2026-12-19T16:43:12.377Z",
+  "npCommunicationId": "NPWR01569_00",
+  "npServiceName": "trophy",
+  "titleName": "Killzone 3",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/D491F79AF9DF6ED5DCA2F95AE7B48B2D9CC9A2B8.PNG",
+  "definedTrophies": {
+    "bronze": 59,
+    "silver": 16,
+    "gold": 3,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 5,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Killzone 3",
+      "detail": "Killzone 3 trophy set",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/D491F79AF9DF6ED5DCA2F95AE7B48B2D9CC9A2B8.PNG",
+      "definedTrophies": {
+        "bronze": 44,
+        "silver": 4,
+        "gold": 3,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 5,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Platinum",
+          "detail": "Collect all Killzone 3 trophies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/EF3FC1552708E8786CC288C37EAD5257504215DE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Ready For Battle - Complete weapons training",
+          "detail": "Completed weapons training in Prologue",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/072B46C67F8232B6B907679DE5C88AA8DD321CE1.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-12-12T22:17:57Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 85.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "In Your Face - First Brutal Melee",
+          "detail": "Performed first Brutal Melee move",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/D557D7BBA0D95340FEAC65B0954D5DDD129FE18F.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-12-12T22:25:33Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 77.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Time For A Dip - Reach the river",
+          "detail": "Reached the Corinth River with the convoy",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/8FD9043950A1CB47D2567B786E88EF8F831C9D44.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-12-12T22:57:12Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 66.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "No Witnesses - Destroy all dropships on the Highway",
+          "detail": "Destroyed all dropships on the Highway",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/CD90315C62FB3AC159A3306DD1F11024B46D753F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Mopping Up - Kill 40 Helghast foot soldiers",
+          "detail": "Killed 40 or more Helghast foot soldiers on the beach",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/688314ED7DAA3F5B95FA0067E331453FBEAAC03A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Sawn Off - Destroy all chasing APCs",
+          "detail": "Destroyed all chasing SawBlade APCs in the Senlin Beach section",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/A47AD81586F7D9D49F49907C4EFCDD6FAF5DA35B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Smoking Wrecks - Destroy all Tanks on Senlin Beach",
+          "detail": "Destroyed all the Helghast Tanks in the Senlin Beach section",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/8579651BB09858C434BB033CB5135018BA0E28CB.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-12-12T23:05:20Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 65.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Save The Intruders - Arc APCs destroyed",
+          "detail": "Successfully assisted with defeating the Arc APCs",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/3203ABB8C81A5E09F24BDAB8C941B5392DD7B19C.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-12-12T23:13:51Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 63.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Turn The Tables - Melee Kill a Capture Trooper",
+          "detail": "Killed a Capture Trooper using melee",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/0BF0A0DC91EC6F4D511C3864E1A6513016DF400A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Spiky Personality - Kill a Helghast using a Burster",
+          "detail": "Killed a Helghast by shooting a Burster plant",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/C1851C6DF02DF0CCF60185D26E92CFF6A3F39FAD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 54.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Never There - Sneak past Helghast",
+          "detail": "Sneaked past all Helghast in the Jungle without alerting any of them",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/9C15937E4D4EF519876F17EBA7FCBD4EA424B770.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "ISA TV - Establish communications",
+          "detail": "Made contact with Earth",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/B4871CAC09D0E7A3C642F6D86494312D86F23CE7.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 52.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Minigunned - Destroy all targets",
+          "detail": "Destroyed everything while using the Minigun on the Intruder",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/49789D9387F4B86A311AE7191068D02631F2BC87.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Aerial Superiority - Kill 5 Helghast while in the air",
+          "detail": "Killed 5 Helghast while airborne using the Jetpack",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/65E461F9EC693D720ACB60C93415D1D3B638EE80.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Quick Exit - Escape the Oil Rig quickly",
+          "detail": "Got off the 2nd Rig within 2 minutes.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/339FFE9565B567B92C0335235573546FB43FF34F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 27.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Into The Lair - Reach the cable car",
+          "detail": "Reached the cable car and gained access to Stahl Arms South",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/90CC5E14DE87D25B7F4AB4C4101A77D548DBB122.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Jail Break - Liberate Narville",
+          "detail": "Liberated Narville from Stahl Arms South",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/FC658EE06D120BA57E554E713C93B6ADC165C2B6.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 45.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Go Down And Stay Down - Destroy the ATAC",
+          "detail": "Defeated the ATAC outside the Stahl Arms facility",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/473F57C383B343F3111EBB81963B6F8BB51C9E62.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Shattered - Destroy all glass in the Labs",
+          "detail": "Destroyed all glass panes in the Stahl Arms South laboratories",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/6C86B0EFF96996B3EE07670DF4978240A094832D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Iced - Destroy all Ice-Saws and Dropships",
+          "detail": "Destroyed all 4 Helghast Ice-Saws and all 6 Dropships",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/ECD97E33FA02935D6CC742EAEDF2431A9B915EFF.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Pinpoint - Kill the Heavy with an StA-14",
+          "detail": "Killed the Heavy using the StA-14 rifle",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/D10E07484FE414C85F2ED1D63C96049A3574AD7F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "You Drive - Drive the Mobile Factory",
+          "detail": "Took over the controls of the Mobile Factory",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/7C07E8306E66FAE3F4B5DBCCF7005BFBA3DA7E51.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Bring It Down - Defeat the MAWLR",
+          "detail": "Defeated the MAWLR defending the Space Elevator",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/414F652EC306D092CAA298C603BD8CF1AE4E6E23.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 39.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Completist - Destroy everything on the MAWLR",
+          "detail": "Destroyed every destructible weapon on the MAWLR while on foot and on the Intruder",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/41BDC746BA88AE704C8DB890BECE3AFDF6FE88C8.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "gold",
+          "name": "Let's Go Home - Destroy Stahl's Cruiser",
+          "detail": "Destroyed Stahl's Cruiser and left the planet on any difficulty",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/8FA4ABE6E74C522F53B9C9D4250495B3E16F0F97.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "gold",
+          "name": "Victory - Complete Campaign on Elite",
+          "detail": "Completed every mission on Elite difficulty",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/4699C81FA170067A430094B2B1E5A2D91ECDFA88.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Evening The Odds - Kill 500 Helghast",
+          "detail": "Killed 500 Helghast",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/C6A4673B577B49D1BD06974B4EA3BAB3257613EF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 40.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "Now It's Personal - Kill 1000 Helghast",
+          "detail": "Killed 1000 Helghast",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/7F3AC0C314DCEF3F7AAAAC34D1F3E422A14D12D2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "Fight To The Last - Kill 1500 Helghast",
+          "detail": "Killed 1500 Helghast",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/3352FCA9E0E1ADE8F726093CFA311D3206EB724C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Cagefighter - Kill 10 Helghast using Brutal Melee",
+          "detail": "Killed 10 Helghast using Brutal Melee",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/1FEB6EA2EA1872FEFE87154D825E3DF4F90BF6C9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "silver",
+          "name": "Close Quarters Killer - Kill 25 Helghast using Brutal Melee",
+          "detail": "Killed 25 Helghast using Brutal Melee",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/375CF9B825D05FB2A6C67307BAC5C09C98EB310C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 23.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "silver",
+          "name": "Hand To Hand Master - Kill 50 Helghast using Brutal Melee",
+          "detail": "Killed 50 Helghast using Brutal Melee",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/3B8413F1BBB7CB7BCE2A693C793CDE1D8F9305A7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Frag Out - Kill 3 Helghast with 1 Frag Grenade",
+          "detail": "Killed 3 Helghast using 1 fragmentation grenade",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/FD58E8F76757971213002D35B764C98051C61D18.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "One Each - Kill 3 Helghast with Shotgun Pistol, no reloads",
+          "detail": "Shot and killed 3 Helghast using the Shotgun Pistol without reloading or switching weapons",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/E8A5527CF55F48D078D64F1F568D09E85DD4C608.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Eagle Eye - Every Sniper Rifle bullet is a kill",
+          "detail": "Shot and killed 6 Helghast using the Sniper Rifle without reloading or switching weapons",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/4BE0842D3D58E94C6B20932C8ADC66346C49AC13.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Frazzle Dazzle - Kill 3 Helghast with one shot from the StA5X Arc Cannon",
+          "detail": "Used the StA5X Arc Cannon to kill 3 Helghast with one shot",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/BEBF19FCC7C080DCD1694C2A24DD8E9D82515D75.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Power Spike - Nail a Helghast to an exploding object",
+          "detail": "Used the Boltgun to nail a Helghast to an exploding object",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/0E03F615E3E86F0B28D75823AF3421CBDE519C04.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Excessive Force - Kill a lone Helghast with the WASP secondary fire",
+          "detail": "Used the secondary fire function of the WASP launcher to kill a single Helghast",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/72A2A42F845254F846D5726C7ED5E250F68E141A.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Spread The Love - Kill 5 Helghast at once using the WASP's secondary fire",
+          "detail": "Killed 5 Helghast at once using the secondary fire mode of the WASP launcher",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/DB4524A5285049F83937BE57A4285AC64F02B008.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Double Trouble - Reach the river in Co-op",
+          "detail": "Made it to the Corinth River in Co-op mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/0A9AF0DA69B36FF001C6A142CEB18A8DD29C749B.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "Stranded Together - Reach the Extraction Point in Co-op",
+          "detail": "Made it to the Extraction Point in Co-op mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/CCA1E64308535FB3395BB6D7C3724DD946C713DB.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Up Close & Personal - Brutal Melee another player",
+          "detail": "Used the Brutal Melee move against another player",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/7B4F919FF54799AE4DBB6BA2743F36AF02DDC1AE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Team Player - Play a match as part of a squad",
+          "detail": "Joined and completed a match as part of a squad",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/32B9BDFAB4EA37FD3D625A40BCB13BFCD6DF34E7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "gold",
+          "name": "Grand Slam - Win a match in 3 multiplayer modes",
+          "detail": "Won a match in Operations, Warzone & Guerrilla Warfare modes",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/6C40A5984F1EBA411B1DDB5CD672745E9553C0CA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Pilot's Wings - Mid-air kill",
+          "detail": "Got a mid-air kill using the Jet Pack in any multiplayer mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/2BF73BC5F32C54D6BC47AA03A56305F8DBEFA9C4.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Iron Man - Get a kill with the Exo",
+          "detail": "Killed a player using the Exo in any multiplayer mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/6AAEDDB7D5B74DE867A23197E48E38DC63F201BD.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Medic! - Revive another player",
+          "detail": "Revived a friendly player for the first time",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/8A1D9E1C256F72D50DF8DA5CE5CD982C5A60EAEA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "Handy Man - Repair an object",
+          "detail": "Repaired an object for the first time",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/222B3A221F5601EC88D64368F14E3F3163C4E2E8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 21.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "Now You See Me - Kill using Cloak",
+          "detail": "Killed another player while cloaked",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/FB3F089486650240486F2EA2A87322191229BDFC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "Spy Game - Kill using Disguise",
+          "detail": "Killed another player while disguised",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/B410E4E588B7F6B8496CAE8DF5A1AE83A902336F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 14.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "Turf War - Capture a Tactical Spawn Area",
+          "detail": "Captured a Tactical Spawn Area for the first time",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/6B3CE8706E425A2C1C89F5BDCC125AA279B89794.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Reclaimed Territory DLC",
+      "detail": "Trophies obtainable in Killzone 3 from the Reclaimed Territory DLC",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/50E7E11202120254D10701D631BDF55FF85FAFC9.PNG",
+      "definedTrophies": {
+        "bronze": 1,
+        "silver": 6,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 52,
+          "type": "silver",
+          "name": "Demolitionist – Destroy objectives",
+          "detail": "Demolish both buildings by winning Search & Destroy as ISA and Helghast in Salamun Market",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/C3706BB4D9F4A2601595BE8E1686CBED95692F29.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "silver",
+          "name": "Tactical Mastery – Help capture Tactical Spawn Areas",
+          "detail": "Be playing at the moment your faction secures all four Tactical Spawn Areas simultaneously in Salamun Market",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/4B70368703D7141FCA7B1465BEBDC49D4A1E574A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "silver",
+          "name": "Death By Proxies – Proximity Mine kills",
+          "detail": "Using Proximity Mines, kill two enemies within one minute in Blood Gracht",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/D805EE9B5330EA70791106CCB5356D47D426D31D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "silver",
+          "name": "Blood Streak – Kill streak ",
+          "detail": "Get a 5 kill streak in Blood Gracht",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/98F7C37DEAF3227507556DB0D754ACB82F55AF40.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "Brutal Footsteps - Silent killing",
+          "detail": "With the Silent Footsteps skill active, Brutal Melee an enemy player",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/C4DAE296E28388A8E48F85C74B163ADE4D1BE9E6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "silver",
+          "name": "Little Big Weapons – Kill with secondary weapons",
+          "detail": "Get 15 kills using secondary weapons in a single match",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/53F4850DDA6834E893275324F0D71B0F0773BD46.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "silver",
+          "name": "Automata For The People – Automata destruction",
+          "detail": "Destroy an enemy Sentry Turret, Sentry Drone and Medi-Droid in the same match",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/1AE0AE4FCC4FEB875DFECFDAB4973EFE094BFE13.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "Steel Rain DLC",
+      "detail": "Trophies obtainable in Killzone 3 from the Steel Rain DLC",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/944945CD2043936E1DDC46DF5F12C853954631A4.PNG",
+      "definedTrophies": {
+        "bronze": 1,
+        "silver": 6,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 59,
+          "type": "silver",
+          "name": "Jetpack on Exo Action – Destroy Exoskeleton",
+          "detail": "Destroy an enemy Exoskeleton with your Jetpack while in flight in The Junkyard ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/D587F1D1D3906F469AB862182A660FE555C15F00.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "silver",
+          "name": "Exo on Jetpack Action – Kill a Jetpack",
+          "detail": "Kill a flying enemy Jetpack with an Exoskeleton in The Junkyard ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/45F409C62EFECF0170422CC6DD861010C990C1ED.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 61,
+          "type": "silver",
+          "name": "Deadly Threesome – Triple Kill ",
+          "detail": "Get a triple kill while playing in Stahl Arms",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/C393099804B7D4487F683950AD399A70F71964CF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "silver",
+          "name": "I See You – Minigun a Marksman ",
+          "detail": "Kill a Marksman with the Mounted Minigun in Stahl Arms",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/765C9B1FE645A8DD2A2061D53C0F5B7733B3EFD3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 63,
+          "type": "bronze",
+          "name": "Highly Decorated – Unlock Ribbons",
+          "detail": "Unlock all Ribbons in a single match while playing Operations or Warzone",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/1369834715CFB18ACC8C68FA9190682D4896FA2F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 64,
+          "type": "silver",
+          "name": "5 for 5 – Lots of guns",
+          "detail": "Kill 5 enemies with 5 different primary, secondary or explosive weapons in a single match ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/21A75DE3E100CE6E0723E32F6D4D22A5ECA60885.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 65,
+          "type": "silver",
+          "name": "Jack of All Trades – Kill all careers",
+          "detail": "Kill one enemy of each career type in a single match",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/6A910EDB93707D06F6B405A15C20C5A0A2AB90B0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "name": "From The Ashes DLC",
+      "detail": "Trophies obtainable in Killzone 3 from the From The Ashes DLC",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/19D2D3AB71986B7737E95E83C358C438E07696EC.PNG",
+      "definedTrophies": {
+        "bronze": 13,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 66,
+          "type": "bronze",
+          "name": "No Go For Launch – Deactivate missile launch",
+          "detail": "Deactivate the missile launch while playing in Lente Missile Base ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/89B0BC628EAB4054020705F79EAC66CBE01F26F0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 67,
+          "type": "bronze",
+          "name": "Exhausted  - Get killed by missiles",
+          "detail": "Get killed by the exhaust from the missile launch while playing in Lente Missile Base",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/4BBBB21D9B3E5357072D81BE94335DEFB0D01C92.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 68,
+          "type": "bronze",
+          "name": "Bullet Spam – Kill with the Minigun pickup ",
+          "detail": "Get 5 kills with the Minigun pickup in a single match while playing in Mobile Factory",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/509B0D89389A3DD8D480DADC9B90CEFD67B03525.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 69,
+          "type": "bronze",
+          "name": "Mini-Gone  - Kill a player with the Minigun ",
+          "detail": "Kill any player that is using the Minigun pickup in Mobile factory",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/67CA8BBF4E5C442145C05795D37D1F09CD9E2BF5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 70,
+          "type": "bronze",
+          "name": "Radec's Revenge – Kill the ISA",
+          "detail": "Kill 5 different ISA players in a single match while playing in Radec Academy",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/24CBF623C57825026AFC3316F968627A1D57D93C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 71,
+          "type": "bronze",
+          "name": "Turn Back Time  - VC9 Missile Launcher kill ",
+          "detail": "Get a single VC9 Missile Launcher kill in Radec Academy",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/D465DBF13AEB75DB1B282B5820A10FE89B89A874.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 72,
+          "type": "bronze",
+          "name": "Jetpack on Jetpack Action – Jetpack killer",
+          "detail": "While flying in mid-air, shoot down and kill another flying Jetpack player in Tharsis Depot",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/4A7E279B82727D48E2E8FFDA81F93B9E1E2D7754.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 73,
+          "type": "bronze",
+          "name": "Frequent Flyer – Fly for 60 seconds",
+          "detail": "With a Jetpack equipped, fly for 60 seconds or more in Tharsis Depot",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/5B278DAC3D005CD689712EBF88853866DEE21095.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 74,
+          "type": "bronze",
+          "name": "Hacker – Hack turrets",
+          "detail": "As an Engineer, successfully hack 3 enemy turrets in a single match ",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/74E5283900B39DF985DCAAE17653168B59182E3E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 75,
+          "type": "bronze",
+          "name": "Tag. You're It.  – Kill using the Recon ability",
+          "detail": "Kill 3 enemies within a single activation of the Recon ability while playing as a Tactician",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/D48539CD4E62219D9E6920B0D7E7215281FC0AEC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 76,
+          "type": "bronze",
+          "name": "Cloak and Fragger – Kill Marksmen ",
+          "detail": "While playing as a Marksman, kill 5 enemy Marksmen in a single match",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/FFA0FDF398742E369F501D8D5BA6B0A8B79DC4CC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 77,
+          "type": "bronze",
+          "name": "Taken From Behind – Brutal Melee from behind",
+          "detail": "Brutal Melee 3 enemy players from behind while disguised in a single match while playing as an Infiltrator",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/AE76CF461429FFAC62997B6585A7A973932DEB86.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 78,
+          "type": "bronze",
+          "name": "Immortal  - Survive bleedout",
+          "detail": "With the Field Medic Triage ++ ability active, survive bleedout 5 times in a single match",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR01569_00_0067015A3EE4202AB58C5806B0AC5F75782BF7A378/54541457946FE3901DC3CDCFC1A12BF2EB1610B0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

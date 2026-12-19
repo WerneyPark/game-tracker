@@ -1,0 +1,382 @@
+{
+  "generatedAt": "2026-12-19T16:43:35.259Z",
+  "npCommunicationId": "NPWR04573_00",
+  "npServiceName": "trophy",
+  "titleName": "Kung Fu Rabbit",
+  "platform": "PSVITA",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04573_00_00F6CEA022E5D758A7C81FBCC3DFFD8D763747C21B/D54779C67FEF8BFDA43B6A74EF38F9A6232DF577.PNG",
+  "definedTrophies": {
+    "bronze": 15,
+    "silver": 2,
+    "gold": 0,
+    "platinum": 0
+  },
+  "earnedTrophies": {
+    "bronze": 15,
+    "silver": 2,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Kung Fu Rabbit",
+      "detail": "Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04573_00_00F6CEA022E5D758A7C81FBCC3DFFD8D763747C21B/D54779C67FEF8BFDA43B6A74EF38F9A6232DF577.PNG",
+      "definedTrophies": {
+        "bronze": 15,
+        "silver": 2,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 15,
+        "silver": 2,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "bronze",
+          "name": "BIENVENIDO, GRINGO!",
+          "detail": "Finish a level with the Mexican Avenger.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04573_00_00F6CEA022E5D758A7C81FBCC3DFFD8D763747C21B/A57E9C3776B26E87F16970E9EBCB5F76C020B975.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-12T22:52:42Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "I LOVE CARROTS",
+          "detail": "Pick up a carrot. Use your carrots in the Dojo to purchase new equipment!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04573_00_00F6CEA022E5D758A7C81FBCC3DFFD8D763747C21B/403F23DA047894CE5AF8972AA37AD659934B5B2E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-08T21:49:06Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 96.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "THE BIG FAT CARROT",
+          "detail": "Pick up a gold carrot. These carrots are worth more than ordinary carrots, and reappear at the end of a level. Play levels over to collect the carrots.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04573_00_00F6CEA022E5D758A7C81FBCC3DFFD8D763747C21B/469FE8F504A168199DD683A40BFB680248227429.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-08T21:49:31Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 91.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "GOURMET ENDING",
+          "detail": "Collect 15 carrots. Now go to the Dojo to purchase a Power Aura.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04573_00_00F6CEA022E5D758A7C81FBCC3DFFD8D763747C21B/9AE1F2D5542DBF88F288E3F6D6378F813D64E3A0.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-08T21:55:54Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 74
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "BULIMIA",
+          "detail": "Collect 60 carrots. You can now go to the Dojo to train in the following technique: Death from the sky.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04573_00_00F6CEA022E5D758A7C81FBCC3DFFD8D763747C21B/44B86EAC502F0A91AE1B8A3F4BECC66D213BF21E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-08T22:16:07Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "KAMIKAZE",
+          "detail": "Kill an enemy after you die. Banzai!!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04573_00_00F6CEA022E5D758A7C81FBCC3DFFD8D763747C21B/BA2D2DC72FF452E4E7A4AD58E4C374201D76CA59.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-11T23:58:31Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "RABBIT AVENGER",
+          "detail": "Kill more than 100 enemies during your journey. It's absolute slaughter.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04573_00_00F6CEA022E5D758A7C81FBCC3DFFD8D763747C21B/37D2E9F7E665E694C47D68EE98739C01883BCB7D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-09T22:24:29Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "WHAT POWER!",
+          "detail": "Show you've got lots of vigour by using a Power Aura.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04573_00_00F6CEA022E5D758A7C81FBCC3DFFD8D763747C21B/B22F4188D5C7C70032C8DD771AE7DA3CCCEF140E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-08T22:31:58Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "TWO WITH ONE BLOW",
+          "detail": "Kill two enemies with one blow. That's what you call economising.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04573_00_00F6CEA022E5D758A7C81FBCC3DFFD8D763747C21B/0FBDBEBDE476D6BA7F20566745241B69F445C4FA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-08T22:35:25Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "BREAKNECK",
+          "detail": "Get killed in less than 2 seconds. This feat will remain written in the annals for centuries and centuries.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04573_00_00F6CEA022E5D758A7C81FBCC3DFFD8D763747C21B/EF8774FB581F4BD911E88C6FA56AD0DE814F32F3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-11T22:41:15Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "INITIATE OF THE SECRETS",
+          "detail": "Finish a secret level. The secret levels contain harder and harder challenges.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04573_00_00F6CEA022E5D758A7C81FBCC3DFFD8D763747C21B/65DE995E62CCB30B3C2D44C1BDDCBC87DC8D88E3.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-12T22:25:07Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 41.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "silver",
+          "name": "MASTER OF THE SECRETS",
+          "detail": "Finish the bonus levels to become a real Master of the Secrets.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04573_00_00F6CEA022E5D758A7C81FBCC3DFFD8D763747C21B/E8B87ACF463A0D068BEBEC40B31C00D2B6940825.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-12T22:50:19Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "STRAIGHT TO THE WALL",
+          "detail": "Stay on one of these ghost walls when it appears to get yourself walled in alive!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04573_00_00F6CEA022E5D758A7C81FBCC3DFFD8D763747C21B/7993240F8087ADBF70CEABC22A19CD17DE5EA72D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-12T22:32:35Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 34
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "PERSISTENT",
+          "detail": "You have died over 100 times and you're still here!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04573_00_00F6CEA022E5D758A7C81FBCC3DFFD8D763747C21B/B5E48D900AEFB1A1E05518B0C360809FE905828D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-09T22:29:27Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "WRONG SETTINGS",
+          "detail": "You died over 20 times in the same level!",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04573_00_00F6CEA022E5D758A7C81FBCC3DFFD8D763747C21B/6C9FA281BFDB02BBEE7D6B62648105F5460FD134.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-12T23:24:19Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 38
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "BACK WITH A VENGEANCE",
+          "detail": "Finish all three worlds. The enemies are coming back in strength. More, stronger, uglier! Finally a bit of fun…",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04573_00_00F6CEA022E5D758A7C81FBCC3DFFD8D763747C21B/220AD24D8C9E1955865AF6F2C74FC54DF9BE0B1D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-11T23:56:19Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "silver",
+          "name": "GRAND DRAGON",
+          "detail": "You finally won. They're erecting statues in your honour and fans are throwing flower petals before you. You're pure class.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04573_00_00F6CEA022E5D758A7C81FBCC3DFFD8D763747C21B/412C57CD77969A42917257D6E177EC15B386251C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-11-12T23:20:51Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

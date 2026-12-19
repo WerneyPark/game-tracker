@@ -1,0 +1,282 @@
+{
+  "generatedAt": "2026-12-19T16:44:00.228Z",
+  "npCommunicationId": "NPWR05555_00",
+  "npServiceName": "trophy",
+  "titleName": "Treasures of Montezuma Arena",
+  "platform": "PS3,PSVITA",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05555_00_00327E41272E49C5B23746C1BBED55D968169E2741/C75F108245FDCF1CFAB6672BD5710E1F554A9B48.PNG",
+  "definedTrophies": {
+    "bronze": 7,
+    "silver": 4,
+    "gold": 1,
+    "platinum": 0
+  },
+  "earnedTrophies": {
+    "bronze": 7,
+    "silver": 3,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Treasures of Montezuma Arena",
+      "detail": "Treasures of Montezuma Arena",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05555_00_00327E41272E49C5B23746C1BBED55D968169E2741/C75F108245FDCF1CFAB6672BD5710E1F554A9B48.PNG",
+      "definedTrophies": {
+        "bronze": 7,
+        "silver": 4,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 7,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "bronze",
+          "name": "The last effort",
+          "detail": "Defeat the enemy with 5 lives or less",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05555_00_00327E41272E49C5B23746C1BBED55D968169E2741/9E0A2B4579714F91651FC5A5E0B33BA8F97DD4B5.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-05-31T23:37:22Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 59
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Flawless victory",
+          "detail": "Finish the fight with full HP",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05555_00_00327E41272E49C5B23746C1BBED55D968169E2741/74FC6CC2A0989CBCC392F03ED7EFED6E95106E69.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-15T00:35:22Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 50.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Death bringer",
+          "detail": "Defeat the enemy using skull attacks only",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05555_00_00327E41272E49C5B23746C1BBED55D968169E2741/D3BF3C3355D4FE8C43F25C003E193BE941C0AA25.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-15T00:35:26Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 48.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Immortal",
+          "detail": "Revive twice for one battle",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05555_00_00327E41272E49C5B23746C1BBED55D968169E2741/1C0C1B5E784ADA66388FD026843A992FE6627072.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-20T03:27:14Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Lingering death",
+          "detail": "Kill your enemy with poison",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05555_00_00327E41272E49C5B23746C1BBED55D968169E2741/63E42BF6BEB93805F66A9DD82EC405CDD26053BA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-19T02:25:41Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "First challenge",
+          "detail": "Defeat any player",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05555_00_00327E41272E49C5B23746C1BBED55D968169E2741/4AF04278CB91F3E5F9ABD58303C6DE6159388777.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-07-01T02:17:47Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Lethal weapon",
+          "detail": "Deal a fatal blow using a bonus",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05555_00_00327E41272E49C5B23746C1BBED55D968169E2741/5953DA92ECF97601E12B0D6D632E0549166CB239.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-21T02:52:07Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "silver",
+          "name": "Unconquerable",
+          "detail": "Defeat 5 players in a row",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05555_00_00327E41272E49C5B23746C1BBED55D968169E2741/70AC48FFF135C497BB2B376C52154847CC571220.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-15T03:09:43Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "silver",
+          "name": "Armory",
+          "detail": "Acquire all the in-game items",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05555_00_00327E41272E49C5B23746C1BBED55D968169E2741/AA029821381AECFA646231E911E4B7B2334148D9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "silver",
+          "name": "Experienced",
+          "detail": "Defeat 100 players",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05555_00_00327E41272E49C5B23746C1BBED55D968169E2741/C143EB60514EBE13A95A64103F08AF4DCB1E018C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-08-22T03:02:57Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "silver",
+          "name": "Point of honor",
+          "detail": "Earn 10,000 honor points",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05555_00_00327E41272E49C5B23746C1BBED55D968169E2741/DA3AF077A2A4811C19C18978814C084A1B4B23E2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-09-08T12:05:41Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "gold",
+          "name": "Elite",
+          "detail": "To participate in 100 elite tournaments",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05555_00_00327E41272E49C5B23746C1BBED55D968169E2741/AB90F2FE3A5C3C67EF95BED4DE071A0129D168B0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}
