@@ -1,0 +1,762 @@
+{
+  "generatedAt": "2026-12-19T20:00:21.990Z",
+  "npCommunicationId": "NPWR00801_00",
+  "npServiceName": "trophy",
+  "titleName": "God of War® III",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/76940BA9595F5BF61D68E5231FB888ED72227382.PNG",
+  "definedTrophies": {
+    "bronze": 20,
+    "silver": 10,
+    "gold": 5,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 15,
+    "silver": 7,
+    "gold": 1,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "God of War® III",
+      "detail": "The God of War® III Trophy Set",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/76940BA9595F5BF61D68E5231FB888ED72227382.PNG",
+      "definedTrophies": {
+        "bronze": 20,
+        "silver": 10,
+        "gold": 5,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 15,
+        "silver": 7,
+        "gold": 1,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "King of the Hill",
+          "detail": "Unlock all trophies - WWW.SPARTANSSTANDTALL.COM",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/62E444C49684A66DD9DA49B80006C06CC289E2B7.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Releasing the Floodgates",
+          "detail": "Kill Poseidon",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/CF2C761C8EB39955A8227A3741019E6C1A46469F.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-07-03T03:32:41Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 84.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Burnt to a Crisp",
+          "detail": "Acquire the Bow of Apollo",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/A901A1D29156CE7CDA369EF336BB3C3A9B381194.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-07-13T17:53:57Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 79.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Mr. Hand",
+          "detail": "Discover the secret 'Hades Arm' room",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/E0620919436906A70CC81CCA54118A72C4A00E8D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-07-26T03:02:16Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 71.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "Shine Lord",
+          "detail": "Kill Helios",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/86E0A03A6B9EFFC8B2C88EF572611E2AE22D4A26.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-08-02T20:28:09Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 68.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Shoe Delivery",
+          "detail": "Kill Hermes and acquire his Boots",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/D6CC7E6824C40C1957BD2F1EF9514BC1B750F95A.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-08-24T14:12:54Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 63.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "I didn’t do it... But I wish I did!",
+          "detail": "Kill the Poseidon Princess",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/BFB134891F49441E5EEBE3412261AB10357BEA7D.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-08-24T15:18:57Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 61.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Ladies Man",
+          "detail": "Successfully entertain Aphrodite",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/25F8749610EE48A2A9AB54253AA8205084480F3B.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-08-24T15:28:12Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 58.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Handy Man",
+          "detail": "Sever Gaia’s hand",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/367B2DDFEEA23036EFD0431B13A96CE47E1C5692.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-08-02T19:52:41Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 69.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Open Sesame",
+          "detail": "Open the Gates of Tisiphone",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/4A3FC7CBFE5BF9F053BA4C95A1B65043EE1100C6.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-08-24T15:44:24Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 60.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Rescue Me",
+          "detail": "Save Pandora",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/BAE28D36E3FAEBB19F8839215BF5B7051E205FC7.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-01-10T21:04:28Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 54.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Three Wise Men",
+          "detail": "Solve the Three Judges",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/D6A537F6E8A3402AA90B626F8091469CDFFA0C1B.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-01-10T21:44:30Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 52.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Hit Man",
+          "detail": "Perform a 1000-hit combo",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/8D3EE1FFB47E18C41B66A17B828D31FD1789833F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Rip One!",
+          "detail": "Rip apart 1 Olympus Sentry",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/599DE2DA5AD76B70EF61A35FED63DD9AC5D7F774.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-10-26T14:10:06Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 69.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Nice Tan",
+          "detail": "Blind 100 enemies with the Head of Helios",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/0D329C17991929756FC7AF2720E45529D43E0BA4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Obedience School",
+          "detail": "Deliver 50 kicks to Hounds",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/567484C05A88ADACD2E2ABFF7B3481056E72696A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "It’s getting hot in here...",
+          "detail": "Burn 100 enemies with the Bow of Apollo",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/DE417F909380507AC9A6F5DBE576EB01BAA3C010.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "Souled Out",
+          "detail": "Summon every Soul with the Claws of Hades",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/9F193C08303403349927DEE37547B25DA29BE41B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Bloody Hell",
+          "detail": "Cover Kratos in 500 buckets of blood by killing the enemies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/EFD5E719A8862C0072F8D9C7AAB254A52A066E0A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-08-24T02:18:49Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 69.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "No Guts, No Glory",
+          "detail": "Gut 3 Centaur Generals",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/45B47F44E2E201BCD65488D17E292DF551867BDC.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-08-24T15:37:11Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 52.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Hitting Your Stride",
+          "detail": "Upgrade any weapon to the next level",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/1988E02E8903EDBA1AAE3794CC1FD6BB63DA3D3B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-07-26T02:53:59Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 74.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "silver",
+          "name": "Sibling Rivalry",
+          "detail": "Kill Hercules",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/2AEB2F344A8BCB945E384479A9EFC24A8467C292.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-08-24T15:01:47Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 62
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "silver",
+          "name": "Titan Slayer",
+          "detail": "Kill Cronos",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/CFCDEF5F146852A9405D5FA83944BFAC9A62369B.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-08-24T16:07:58Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 59.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "silver",
+          "name": "Retribution",
+          "detail": "Kill Zeus",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/984BEF54BD62F4ECF7163A9B0D92237D759FE575.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2015-01-10T22:26:43Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 50.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "silver",
+          "name": "Hooker",
+          "detail": "Kill Hades",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/1E7D2B8910813EA551C6E146B97F67EA3539A9EE.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-07-26T04:01:33Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 70.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "Freezer Burn",
+          "detail": "Acquire the Boreas Icestorm",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/91890448C239E9D511CAB58F539D287951A2A581.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-09-08T17:16:35Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 56.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "silver",
+          "name": "Seeing things from a different perspective",
+          "detail": "Solve Hera's Gardens",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/415486794C4AAB1F289B4724AC17AA827B5C1779.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-08-24T17:31:59Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 57.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "silver",
+          "name": "Eye Candy",
+          "detail": "Collect all of the Gorgon Eyes",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/BDAD848A8F9A3D3489FE06FF15AEB2AB3575B3C3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "silver",
+          "name": "Feather Plucker",
+          "detail": "Collect all of the Phoenix Feathers",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/942C7B7511194DCAF543964E69BA59535AB1471B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "silver",
+          "name": "Are You Horny to Win?",
+          "detail": "Collect all of the Minotaur Horns",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/D0E89AFD349759BFA8622D9F03D3FB0FBAC9AFED.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "silver",
+          "name": "Maxed Out!",
+          "detail": "Completely upgrade all weapons",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/CF892EEA472D2C0FF3F55C722730EF8A83542F30.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-01-10T21:02:55Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "gold",
+          "name": "Vengeance Complete",
+          "detail": "Beat the game",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/466274DECC08F44C2B1FCE60324FEA5229BB9984.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-01-10T22:43:36Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 46
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "gold",
+          "name": "Up to the Challenge",
+          "detail": "Beat the Challenge of Olympus",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/FC84348BEFBB0B1D4D7BD194715736CC2752DFAF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "gold",
+          "name": "Unhuman",
+          "detail": "Beat Titan Mode",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/18538463EE74802D05DD146015A7F957DF4E8A0E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "gold",
+          "name": "Priceless",
+          "detail": "Collect all of the ‘Godly Possessions’",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/E7EA2BD12789F60BA33082E3EF50F4AA9BF37EB4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "gold",
+          "name": "aMAZEd",
+          "detail": "Beat the Labyrinth without dying or failing",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00801_00_007CA5B0A11275E93A3609C24E5F5B12C07A205CE0/B71AA6DC39E6FB0E9374FDFED15BAE21D02C670D.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

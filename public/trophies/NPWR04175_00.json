@@ -1,0 +1,1642 @@
+{
+  "generatedAt": "2026-12-19T20:00:29.623Z",
+  "npCommunicationId": "NPWR04175_00",
+  "npServiceName": "trophy",
+  "titleName": "Defiance",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/499D8FF3465FA1BA796CFD0C7A5BCF647E62FB7B.PNG",
+  "definedTrophies": {
+    "bronze": 52,
+    "silver": 16,
+    "gold": 6,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 8,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Defiance",
+      "detail": "The trophy set of Defiance",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/499D8FF3465FA1BA796CFD0C7A5BCF647E62FB7B.PNG",
+      "definedTrophies": {
+        "bronze": 40,
+        "silver": 6,
+        "gold": 3,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 8,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Legend of Defiance",
+          "detail": "Complete all other trophies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/AF780A2304699BB51BFB14F94F9A25F88C9970A0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "bronze",
+          "name": "Holy Shtako!",
+          "detail": "Complete the tutorial",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/7A84836EF4EC859A4C92B3254479BF446A15B9C2.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-12-07T21:53:36Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 37.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "bronze",
+          "name": "Skruggin' Ark Core",
+          "detail": "Complete Act 1",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/3E618691563F4AD484478191F6E56B5B88C6A6D4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-01-04T22:43:48Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "bronze",
+          "name": "Wrong Hands",
+          "detail": "Complete Act 2",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/78A31726C3042A4227E73195F35FC32203322391.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "bronze",
+          "name": "That Hagisi Lied",
+          "detail": "Complete Act 3",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/099B8017FD4B6A37F61DF969F6978A45728F092C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "bronze",
+          "name": "Everyone Will Die",
+          "detail": "Complete Act 4",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/CE5677614DA3B98D827B5D5191F1950D57628282.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Who...  Are You?",
+          "detail": "Complete Act 5",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/1C54D51819A5DCB43F07F6E3D09DA9CE4014FFE9.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Overdosing",
+          "detail": "Complete the Liberate the Lost co-op map",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/7C0DBE1BC67145A08A76855BEE430B183BD5D6A3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Broom Closet",
+          "detail": "Complete the Soleptor Excavation co-op map",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/8E93F295D47F6A1BCFF431C39D7637D615B0E1D6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Save Your Ganchis",
+          "detail": "Complete the Explosions 101 co-op map",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/8652A33B529C1E7CA23E14104B0E254E64076513.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Call Me Psycho",
+          "detail": "Complete the Island of Lost Soldiers co-op map",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/B7B20E790B2A605EBF8BFE3951BFC9826D35D1BC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Ha! Ha! Ha! Ha! Ha!",
+          "detail": "Complete the Motherlode co-op map",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/A4AC31EDF37EB47D785893FF31513154F3A729D7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Not Bad at All",
+          "detail": "Complete the Commandeer Cronkhite co-op map",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/2144B8C4A0ADDAD2CB2C62DBFAA3A72E85D5990E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "Super Excited",
+          "detail": "Complete the Scrapworks Salvage co-op map",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/9ADA90E1B709F49E33F2E427BAC5D4B1F705AA55.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "Individual Pursuit",
+          "detail": "Complete your first pursuit in the Bay Area",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/75F16CEC08905CBA9156846698A6B53E7B92C0A6.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-12-07T23:55:27Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "Hot Pursuit",
+          "detail": "Complete 5 pursuits in the Bay Area",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/37379DF189F6D8D88168169A61DD8870760F31E1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "Pursuit of Happiness",
+          "detail": "Complete 10 pursuits in the Bay Area",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/793B0E523D67EFB5C54DD0DB55DD1BFD4694773B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "High Speed Pursuit",
+          "detail": "Complete 15 pursuits in the Bay Area",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/ED53898E009F4F56B3512D4E621C4D9FFB0154E2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Pursuit of Excellence",
+          "detail": "Complete 20 pursuits in the Bay Area",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/90D661351DA094CEFB92FD4AC22A7BA169B5E1A8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Executive Wash Room",
+          "detail": "Complete a daily contract for Von Bach Industries",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/71220D8377C376D3831ED3A416410107BC9D066F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Private Booth",
+          "detail": "Complete a daily contract for Soleptor Enterprises",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/A37FA96DC1A99CB15153ED090B616F94C9A73DFC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Office in Back",
+          "detail": "Complete a daily contract for Top Notch Toolworks",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/066F6DC9D7C9BC1817D344B3A60C02A80CFCFD7A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "Secure Channel",
+          "detail": "Complete a daily contract for Echelon",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/DA9666CF8E98408816ACCAE36906985764DB7ECB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Seven Days a Week",
+          "detail": "Complete 4 weekly contracts",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/A2202488D50E8D0CCF9BE98CB159F6BB659750A5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Key to Paradise",
+          "detail": "Increase reputation with Von Bach Industries, Soleptor Enterprises, Top Notch Toolworks and Echelon",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/B92A4F25A45B997E0CCFA85D1836625F9DF86AB7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "silver",
+          "name": "Widely Regarded",
+          "detail": "Get max reputation with Von Bach Industries, Soleptor Enterprises, Top Notch Toolworks and Echelon",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/922D73572E35D8C2E8CA4BF2D6E0F49222694E6D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Arkhunting",
+          "detail": "Complete your first minor arkfall",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/987B8B83DEEAF002ABB332F663D38D0A459F3A0A.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-12-07T23:12:53Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "Arkhunting Party",
+          "detail": "Complete your first major arkfall in the Bay Area",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/BC69401540251A711A3080B45CB0C04E2ADEA552.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-12-08T22:27:27Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Arkhunting Safari",
+          "detail": "Complete 10 major arkfalls in the Bay Area",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/8322C9E34A04A174EB146410F146CB555A4B33CE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Freight Magnate",
+          "detail": "Win 10 matches in Freight Yard",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/F2DD7EC118512658621A2CE2D43A5BBB8D10B5D8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Stargazer",
+          "detail": "Win 10 matches in Observatory",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/9D517BA9BC8EB076E9E5446480EC5A1BC856B6DF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Wharfie",
+          "detail": "Win 10 matches in Waterfront",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/783004521EC4DBE8AD876E61AC965E66C9C153C8.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Bit of an EGO",
+          "detail": "Earn your first perk",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/A74A9921B212A986DEE3CEC5D5BCDA891203F342.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-12-07T22:34:42Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 25.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "silver",
+          "name": "Abundance of EGO",
+          "detail": "Earn 50 perks",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/3264B1803958DFA80CF99F95FDA747FB8C3AEA99.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Stroking Your EGO",
+          "detail": "Completely upgrade a perk",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/25C3EC89350A6DE499B881A6174EE0406643C401.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-12-28T19:39:19Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "silver",
+          "name": "EGO Maniac",
+          "detail": "Completely upgrade 25 perks",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/A38AD6E76F5417D6D60D2B1ABE67FD9F2AA332D6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Powerful EGO",
+          "detail": "Completely upgrade an EGO Power",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/12D2525D5B41E05C73226C28E20692FE715C181D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "EGOtistical",
+          "detail": "Reach EGO Rating 500",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/CEB1FDA3E07D60C16A83B10954C3CD49A14AAAFB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "gold",
+          "name": "EGOcentric Arkhunter",
+          "detail": "Reach EGO Rating 2500",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/E655C6475D9E28E9D4A5C0780723FC72462BABAB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "gold",
+          "name": "Wait For It…",
+          "detail": "Equip your first legendary weapon",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/6A1A2E27C4399BBB922A464702DB6FF714709AE1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "gold",
+          "name": "Shoot to Skill",
+          "detail": "Max out one weapon skill",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/B1F5E2D94D8414DE42745E3BB93B2D82BEB08A75.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "silver",
+          "name": "Calculated Killer",
+          "detail": "Kill 10,000 enemies",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/C28E8AA692807375CF20F9852733A64F698D14D7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "A Friend in Need",
+          "detail": "Revive another player outside the tutorial",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/86F650F4806FBF3B2FDAB4EC20287ACB12A40723.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-12-08T00:21:25Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Chasing Shadows",
+          "detail": "Capture 50 points in Shadow War",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/FB14509B101D67D9498B49D8F24642B610CC60DB.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "Vehicular Manslaughter",
+          "detail": "Kill 25 players by running them over",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/F46D10F5DE8AAE0C3FE2409325E5CBD37670CD4F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Brain Surgeon",
+          "detail": "Kill 50 players with headshots",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/A510EDD61A2D4D19D7BA0DFB7AA90C4A271B64C4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Upper Echelon",
+          "detail": "Kill 100 players",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/5FEB6C488AD1E4C662F5CF6F90A7C7BF1EFC1451.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "silver",
+          "name": "Yeeeeeeehaaaaawww!",
+          "detail": "Jump a total of 5 kilometers with vehicles",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/8A82C5CFD847AF80B5A2F9A00D2F1DC0E1F76CFA.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "silver",
+          "name": "Good Cardio",
+          "detail": "Swim a total of 1 kilometer",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/AADF75E50AE27FB215A2159FE8FF1D95D7845454.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "Monolithic Landmark",
+          "detail": "Cross the Golden Gate Bridge",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/936E270553CFE67A882C1846AC63AA7A4B9A16BC.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "name": "Castithan Charge Pack",
+      "detail": "The trophy set of Defiance: Castithan Charge Pack",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/19B60B51E16CA5D2FD4208BB1D07ACDAA6F80960.PNG",
+      "definedTrophies": {
+        "bronze": 7,
+        "silver": 0,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "Thawandaye",
+          "detail": "Complete Ferick's Missions",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/4E7BEE96600E3A5859163CDEBB6F4E5656287293.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "Yukifyo",
+          "detail": "Get a gold rating in the Yuke Arena",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/3ED2FC57510045C87FBB8F2D120D15550C9F30F2.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "Rizifyo",
+          "detail": "Get a gold rating in the Rizi Arena",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/1EE78FDF4F8A95A12FA0ED921CBEEE76E17C900F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "Eminifyo",
+          "detail": "Get a gold rating in the Emine Arena",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/81CF480F2103EC0D16C8AF284E2CECA6E8BB1418.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "bronze",
+          "name": "Valáfyo",
+          "detail": "Get a gold rating in the Valáne Arena",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/3613B73E3269A8B87A1303DE98DE03BC8D23909E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "Shanjifyo",
+          "detail": "Get a gold rating in the Shanje Arena",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/05B7B634991F3389FB9D012C837498DF06FB86A1.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "gold",
+          "name": "Caste Master",
+          "detail": "Complete the Thawandaye Pursuits",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/6386520A985B0FF98AC2643C97B94140FF3817D7.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "bronze",
+          "name": "Ferick's Friend",
+          "detail": "Max out reputation with the Thorn Liro",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/7E99006AA3833EE696541F8510902416C45582E0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "name": "DLC 2 Trophies",
+      "detail": "The trophy set of DLC 2 Trophies",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/33861B804A4D951D9F1F475540227EF73E8B6309.PNG",
+      "definedTrophies": {
+        "bronze": 5,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 58,
+          "type": "bronze",
+          "name": "Acupuncture",
+          "detail": "Complete the \"Stim Connoisseur\" pursuit",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/80099005BAB7D72BD5537CE9EA63E2B1BD914F34.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 59,
+          "type": "bronze",
+          "name": "Spike in the Vein",
+          "detail": "Complete the \"Spike Driver\" pursuit",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/8751EF024FB499FC3E70CA7D62EDDC7194C32B6B.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 60,
+          "type": "bronze",
+          "name": "On Demand",
+          "detail": "Assemble an ark spike",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/67ACF037BA01E3FBAB4E95026BB0D40DDC16A2BF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 61,
+          "type": "bronze",
+          "name": "We have the technology…",
+          "detail": "Complete the Combat Tech missions",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/424000155536BF709E70B8B92A5F84542DF7EB38.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 62,
+          "type": "silver",
+          "name": "Master of War",
+          "detail": "Kill the Volge Warmaster",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/A69297CBE27535A38322C0A6E0F23F5F4DD6E02E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 63,
+          "type": "silver",
+          "name": "They formed a union?",
+          "detail": "Be in a clan that reaches rank 10 in the Arkfalls activity",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/C24D6456CEDAB7B4F78047E955F6E058D244AAC0.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 64,
+          "type": "silver",
+          "name": "Bloody Mess",
+          "detail": "Be in a clan that reaches rank 10 in the Competitive Multiplayer activity",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/DF46BF08FDA716A2238906A50FB6BF5080A9479A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 65,
+          "type": "bronze",
+          "name": "Ark-Rival",
+          "detail": "Kill a Volge Huntmaster",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/9371B39130A199560EFA011F792055713BA3A8FE.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "name": "DLC 3 Trophies",
+      "detail": "7th Legion DLC",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/6FFEC67627B6BAA8F675034B29E9C53B410E59E5.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 2,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 66,
+          "type": "silver",
+          "name": "Incursion Excursion",
+          "detail": "Complete 25 Incursion Events in Paradise\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/56F3DCEE21356E91B69B0373844F8D95BEFCC850.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 67,
+          "type": "silver",
+          "name": "Shogun Master",
+          "detail": "Complete the \"7th Legion Shogun II\" pursuit\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/A1734D3A5EF3AA2241C67FD6718FEE166CF82265.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 68,
+          "type": "gold",
+          "name": "Lucky Kitty",
+          "detail": "Find the Lucky Kitty by finishing incursions or from purchasing 7th Legion supply crates\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/4D5FFEB97B838A4F70ECBF28E3D6D8B1139F654F.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "name": "DLC 4 Trophies",
+      "detail": "Gunsligner DLC",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/10F37AD78936DDE81971806856B8F4F1990B62B4.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 2,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 69,
+          "type": "silver",
+          "name": "Golden Badge",
+          "detail": "Complete the \"Golden Badge\" pursuit\n",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/440DB5AEB0E566193C485B3EE279DA3E0B195597.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 70,
+          "type": "silver",
+          "name": "Master Gunslinger",
+          "detail": "Complete the \"Master Gunslinger III\" pursuit",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/5C9A361D28AF0330577C047C72B9614FB6CD3785.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 71,
+          "type": "gold",
+          "name": "The General",
+          "detail": "Complete the \"The General\" pursuit",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/A3D72D20269857044F5C3A78BA5EEA6ADF3BC300.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "005",
+      "name": "DLC 5 Trophies",
+      "detail": "ARKTECH REVOLUTION",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/EE6E9938630F08922DF0139AD5FA69F4C3296E10.PNG",
+      "definedTrophies": {
+        "bronze": 0,
+        "silver": 3,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTrophies": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 72,
+          "type": "silver",
+          "name": "The Lion's Claw",
+          "detail": "Complete \"The Lion's Claw II\" pursuit",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/9C31F0106588D6C489043E25537F5FDC15121597.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 73,
+          "type": "silver",
+          "name": "The Unbreakable Horn",
+          "detail": "Complete \"The Unbreakable Horn II\" pursuit",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/BF4622715230D2EDD5BF8CE8648C9D20BE4FBBC3.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 74,
+          "type": "silver",
+          "name": "The Snake's Bite",
+          "detail": "Complete \"The Snake's Bite II\" pursuit",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR04175_00_001C2FC6AFEADA86CD5639764A2ECB96F7EE337BB7/F4AE823FF07158A37E7AAC090E3C5F834B740684.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}

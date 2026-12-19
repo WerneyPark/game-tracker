@@ -1,0 +1,1222 @@
+{
+  "generatedAt": "2026-12-19T20:00:17.680Z",
+  "npCommunicationId": "NPWR00651_00",
+  "npServiceName": "trophy",
+  "titleName": "Gran Turismo 5",
+  "platform": "PS3",
+  "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/B88297CDC9E9CBC12E9E281BC8DCA2C2CE7FE6C1.PNG",
+  "definedTrophies": {
+    "bronze": 53,
+    "silver": 4,
+    "gold": 1,
+    "platinum": 1
+  },
+  "earnedTrophies": {
+    "bronze": 25,
+    "silver": 2,
+    "gold": 0,
+    "platinum": 0
+  },
+  "groups": [
+    {
+      "id": "default",
+      "name": "Gran Turismo 5",
+      "detail": "This is the trophy set for Gran Turismo 5.",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/B88297CDC9E9CBC12E9E281BC8DCA2C2CE7FE6C1.PNG",
+      "definedTrophies": {
+        "bronze": 53,
+        "silver": 4,
+        "gold": 1,
+        "platinum": 1
+      },
+      "earnedTrophies": {
+        "bronze": 25,
+        "silver": 2,
+        "gold": 0,
+        "platinum": 0
+      },
+      "trophies": [
+        {
+          "id": 0,
+          "type": "platinum",
+          "name": "Gran Turismo Platinum Trophy",
+          "detail": "Earn every single Gran Turismo 5 trophy.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/F1D482743122A5C329DC60F0E951535528B71AE4.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 1,
+          "type": "gold",
+          "name": "Gold Standard",
+          "detail": "Get a gold trophy in every race event, license test and special event.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/5FC779E930719671F3228D7B99F8F31B3B0145C6.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 2,
+          "type": "silver",
+          "name": "Excellent Driver",
+          "detail": "Reach A-Spec Level 40.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/B7830228DE475C9F9033527B22FA6BE10229AFCF.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 3,
+          "type": "silver",
+          "name": "Expert Manager",
+          "detail": "Reach B-Spec Level 40.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/F30B39510CAB8BD05B101197C84BAEB64326792E.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 4,
+          "type": "silver",
+          "name": "Finale",
+          "detail": "Reach the ending movie.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/387EAE37E177A337DB3BD022931A843C0C0DF622.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-11-13T00:55:10Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 22.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 5,
+          "type": "silver",
+          "name": "Grand Finale",
+          "detail": "Reach the long version of the ending movie.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/0221D1B214D2BEB0B734CBAB401ACA0A628F37E0.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-11-29T00:47:55Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 6,
+          "type": "bronze",
+          "name": "Endurance Series Complete",
+          "detail": "Complete the Endurance series of Race Events.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/E8EA432EAA19B2BC6134B259B4C23397CCCD20AF.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 7,
+          "type": "bronze",
+          "name": "Extreme Series Complete",
+          "detail": "Complete the Extreme series of Race Events.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/41B4A211FB89E1EBABE2E58CB037DE6FA46B4A61.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 8,
+          "type": "bronze",
+          "name": "Expert Series Complete",
+          "detail": "Complete the Expert series of Race Events.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/A71BCADA3C34AA4CD4D37F8E959D2C1847BE2DDD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2015-01-25T14:04:17Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 9,
+          "type": "bronze",
+          "name": "Professional Series Complete",
+          "detail": "Complete the Professional series of Race Events.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/99BEA507956CBD586AB510C470F83220B9B4AE66.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-12-10T00:20:15Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 16.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 10,
+          "type": "bronze",
+          "name": "Amateur Series Complete",
+          "detail": "Complete the Amateur series of Race Events.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/9EB225C39DD1576C3D920805BE195CA78127C80C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-12-24T01:23:35Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 11,
+          "type": "bronze",
+          "name": "Beginner Series Complete",
+          "detail": "Complete the Beginner series of Race Events.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/A24068CFBA689ACAE6DA7580E5C32B887B500415.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-11-22T00:46:37Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 20.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 12,
+          "type": "bronze",
+          "name": "Super License",
+          "detail": "Complete the S License.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/1265B7430BBB56A42B14806085FDBC5579BE164B.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-12-24T00:51:06Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 11.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 13,
+          "type": "bronze",
+          "name": "International A License",
+          "detail": "Complete the International A License.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/3063B540E9530C151988C1929431C74789E80081.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-12-24T00:51:02Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 14,
+          "type": "bronze",
+          "name": "International B License",
+          "detail": "Complete the International B License.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/F0A2CB184DA8B2145E14D23FF6C702C09A24DAD9.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-12-24T00:50:54Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 19.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 15,
+          "type": "bronze",
+          "name": "International C License",
+          "detail": "Complete the International C License.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/19B47262ABB1E0DCE61BB835333BF3CB1745EE0E.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-12-23T00:23:48Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 24.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 16,
+          "type": "bronze",
+          "name": "National A License",
+          "detail": "Complete the A License.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/C5F3EF0268508E02571625EA489F1FBB9C83EB34.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-12-23T00:23:39Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 32.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 17,
+          "type": "bronze",
+          "name": "National B License",
+          "detail": "Complete the B License.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/39BEF1553D7FD7029A85BEA0F50B1001EA0306DD.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-12-23T00:23:30Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 44.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 18,
+          "type": "bronze",
+          "name": "Sebastian Vettel X Challenge",
+          "detail": "Complete the \"Sebastian Vettel X Challenge\" Special Event.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/C4CF719EFC32C397B3E090AAD598DA2C30ED62F6.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 19,
+          "type": "bronze",
+          "name": "Sébastien Loeb Rally Challenge",
+          "detail": "Complete the \"Sébastien Loeb Rally Challenge\" Special Event.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/15986B0A0A6FA616416DCB200D5442CB98951288.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 20,
+          "type": "bronze",
+          "name": "Grand Tour",
+          "detail": "Complete the \"Grand Tour\" Special Event.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/3092D65E4C6711BF5A724E4581CA9ECAF4892539.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-12-25T12:48:36Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 15.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 21,
+          "type": "bronze",
+          "name": "Gran Turismo Rally",
+          "detail": "Complete the \"Gran Turismo Rally\" Special Event.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/D52CD5E964D295C64152D04B4515577BD4E60AB5.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 22,
+          "type": "bronze",
+          "name": "AMG Driving Academy",
+          "detail": "Complete the \"AMG Driving Academy\" Special Event.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/39FBE4632C0363CC4C92CC12ECBFB80B30666B08.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 23,
+          "type": "bronze",
+          "name": "Top Gear Test Track",
+          "detail": "Complete the \"Top Gear Test Track\" Special Event.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/B77A9337C62FA53798E86337688AE2FD76E11D34.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 24,
+          "type": "bronze",
+          "name": "Jeff Gordon NASCAR School",
+          "detail": "Complete the \"Jeff Gordon NASCAR School\" Special Event.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/76A2A30378711BAEBBF49787FC90CFD2A2168692.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 25,
+          "type": "bronze",
+          "name": "Gran Turismo Karting Experience",
+          "detail": "Complete the \"Gran Turismo Karting Experience\" Special Event.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/E35977E6F9D23D52E6734C960AB42A74786A8D63.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 8.3
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 26,
+          "type": "bronze",
+          "name": "Win Number One",
+          "detail": "Win your first A-Spec event race.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/8C12FAF466F373D69AC5F1D146CC6CF196B1500D.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-07-05T16:53:36Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 67
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 27,
+          "type": "bronze",
+          "name": "The Right Direction",
+          "detail": "Win your first B-Spec event race.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/41A7DB741F99C0E5CAEB1A65AB5210F6443A825C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-08-03T16:18:01Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 33.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 28,
+          "type": "bronze",
+          "name": "Proud Owner",
+          "detail": "Take and share a photo.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/0F84EFDD75D1F6E7A51FE3D5186C168E0B58C996.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 29,
+          "type": "bronze",
+          "name": "Course Designer",
+          "detail": "Create and share a track.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/05E0FB61F8B40362698DF8204CA2E79C0694EB3C.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 30,
+          "type": "bronze",
+          "name": "Loony Tune",
+          "detail": "Spend an insane amount of money on tuning a car.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/4C8E64E40650595CB8B0BD364F8456B1FC0721DE.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-12-05T20:42:40Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 30.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 31,
+          "type": "bronze",
+          "name": "Race Ready",
+          "detail": "Perform Racing Modifications on one of your cars.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/4C561DF3711F584B633564B2C932A707449AC224.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 12.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 32,
+          "type": "bronze",
+          "name": "Dream Drifter",
+          "detail": "Get 10,000 points or more in a Sector Mode Drift Trial.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/6113A027F617ABDD6A88A475821D95D0D1080124.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 33,
+          "type": "bronze",
+          "name": "Data Analyst",
+          "detail": "Analyze your performance using the Data Logger.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/E02464E19344721B4BBD07B4529D92180C663367.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-12-24T21:52:50Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 34,
+          "type": "bronze",
+          "name": "Driving Music",
+          "detail": "Use the Personal BGM function, and go for a drive while listening to your favorite songs.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/31BD9EC297A9B291B2399E3F584183F1B4CD23EA.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-12-28T13:06:54Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 6.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 35,
+          "type": "bronze",
+          "name": "Beyond the Autobahn",
+          "detail": "Drive 12,718km in total - the length of all Germany's Autobahns combined.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/330051908BBB8870E9A76A535630E35479158449.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 7.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 36,
+          "type": "bronze",
+          "name": "Car Collector",
+          "detail": "Fill your Garage with 1,000 cars.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/9C4F7CC83E5532B42EB2F24A2AAE861EF65EC90A.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 37,
+          "type": "bronze",
+          "name": "Multi-Millionaire",
+          "detail": "Possess an insane amount of money.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/EE56637F1B627A195F19914D68A2C78D8F5E062D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 9.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 38,
+          "type": "bronze",
+          "name": "Old-Timer",
+          "detail": "Acquire a car manufactured in 1959 or earlier.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/B149CEF999C01848881472D1B9186A3DEC667F81.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-11-14T21:12:59Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 31.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 39,
+          "type": "bronze",
+          "name": "Half a Century of Cars",
+          "detail": "Own at least one car each from the '60s, '70s, '80s, '90s and '00s.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/29F86CF80B8E139AAF251DE3077EAE070697A91C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-11-14T21:08:57Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 28.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 40,
+          "type": "bronze",
+          "name": "Maximum Mileage",
+          "detail": "Buy a used car with 300,000km or more travel distance.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/AAC76747356063E90E9B9BA00E100667E3892DD4.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-12-20T17:44:03Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 41,
+          "type": "bronze",
+          "name": "High Roller",
+          "detail": "Bought a seriously expensive car.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/AF7DF321DA90892D46A8E4D5464DA8A3A2387D00.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-08-17T02:20:00Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 35.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 42,
+          "type": "bronze",
+          "name": "Sky-High Roller",
+          "detail": "Buy an insanely expensive car.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/D04F24F5E9408D372BE1120D9DB69649CB32D16D.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 18.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 43,
+          "type": "bronze",
+          "name": "Speed Demon",
+          "detail": "Achieve a speed of 300km/h.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/BC800A5813763CA03D9DBB4781EADCEC90676C67.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-07-03T00:31:39Z",
+          "rarity": {
+            "code": 3,
+            "label": "Comum",
+            "percent": 69.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 44,
+          "type": "bronze",
+          "name": "111 Meters a Second",
+          "detail": "Achieve a speed of 400km/h.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/0781E2E6EF2CECB0A574D9CD5702D50304A32799.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-08-03T22:46:32Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 17
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 45,
+          "type": "bronze",
+          "name": "Within One Hundredth",
+          "detail": "Win a race by a margin of 0.01 seconds or less.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/5F3861C1D0ABB2DEC71075A984BE86031CD0BCCD.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 46,
+          "type": "bronze",
+          "name": "Arch Rivals",
+          "detail": "Achieve a one-two finish in a Mitsubishi Lancer Evolution X and a Subaru IMPREZA WRX STI.\n(Must be the Lancer Evolution X GSR P.P. '07, \nand either the IMPREZA WRX STI '07 or the IMPREZA Sedan WRX STI '10.)",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/8D90F4EFE7313D1178772D6B3A4EA24922B50125.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.5
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 47,
+          "type": "bronze",
+          "name": "Dream Race",
+          "detail": "Win the ultimate three-way showdown between a Ford Mark IV Race Car, a Ferrari 330 P4 Race Car and a Jaguar XJ13 Race Car.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/D3D15BFA9F0F9CBB02844962FFA89DAC60091279.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 48,
+          "type": "bronze",
+          "name": "GT-R Official Record",
+          "detail": "Achieve a time of 7'29.03 on the Nürburgring Nordschleife in a Nissan GT-R '07. \nThe record must be achieved in a Time Trial in the Arcade mode version of the car with tires of Sports Hard grade or lower equipped.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/A20ABC5F1B7629F3A7E30FCF22C418547E780400.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 49,
+          "type": "bronze",
+          "name": "Human Stopwatch",
+          "detail": "Complete three consecutive laps with times within 0.2 seconds of the Best Lap Time.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/F058FA07B1305D5ECF5A8D1A7A2C8BFAB332639C.PNG",
+          "hidden": false,
+          "earned": true,
+          "earnedDateTime": "2014-12-10T23:52:20Z",
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 13.9
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 50,
+          "type": "bronze",
+          "name": "A Star is Born",
+          "detail": "Train a B-Spec driver up to Class 30 or above.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/74D3F280FF541561573934426E28EB6D3AEE9C81.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 5.1
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 51,
+          "type": "bronze",
+          "name": "The Air of Experience",
+          "detail": "Raise a B-Spec driver to the peak of his career.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/BE204AF0B35F66B046781445CB1C0426C7F18971.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 0.6
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 52,
+          "type": "bronze",
+          "name": "Colorful",
+          "detail": "Collect 256 paint colors.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/9FD03C44D2AE07B5362EC0F2A46EF10709F0DE91.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 1,
+            "label": "Muito Raro",
+            "percent": 10.7
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 53,
+          "type": "bronze",
+          "name": "Penniless",
+          "detail": "Spend every last Credit you have.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/348D71832B8FA9C3AF1C5BC98087342813B41A82.PNG",
+          "hidden": false,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 4.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 54,
+          "type": "bronze",
+          "name": "Watch Out for Falling Objects",
+          "detail": "Make a part of your car fall off while driving.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/E3A4AEF210D4CCE00D34608212333E9C4B160EEB.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-11-27T00:56:09Z",
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 3.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 55,
+          "type": "bronze",
+          "name": "Rollover",
+          "detail": "Total a car by flipping it over.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/B05A2A5E7269A8C2E46104D5E21C9943CE3B93DD.PNG",
+          "hidden": true,
+          "earned": true,
+          "earnedDateTime": "2014-08-03T16:36:39Z",
+          "rarity": {
+            "code": 2,
+            "label": "Raro",
+            "percent": 36.2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 56,
+          "type": "bronze",
+          "name": "Take Your Honda Home",
+          "detail": "Take a photo of a Honda passing in front of the Honda head office on the Tokyo R246 track.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/C372FB94FC3D8A504AE3AC20B87B5222DEB5953A.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.4
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 57,
+          "type": "bronze",
+          "name": "Picture Exclusive",
+          "detail": "Take a picture of a special someone as he stands in Kyoto's Gion district.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/9DB80B5ED125C5F87DC7250123E6E0ED12C76442.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 1.8
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        },
+        {
+          "id": 58,
+          "type": "bronze",
+          "name": "Portraitist",
+          "detail": "Take a portrait of a solitary lady who appears on the Marktgasse in Bern.",
+          "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR00651_00_00A5594DB31F4D266715A922DFE16914E2D4911E0C/0C18CE3839E59E8FE69F7F68B742D2DE1A362252.PNG",
+          "hidden": true,
+          "earned": false,
+          "earnedDateTime": null,
+          "rarity": {
+            "code": 0,
+            "label": "Ultra Raro",
+            "percent": 2
+          },
+          "progress": {
+            "current": null,
+            "target": null,
+            "rate": null
+          }
+        }
+      ]
+    }
+  ]
+}
