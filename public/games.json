@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-20T14:01:39.009Z",
+  "generatedAt": "2026-12-21T17:30:10.238Z",
   "totals": {
     "games": 521,
     "platinums": 173,
     "gold": 1279,
-    "silver": 2095,
-    "bronze": 5670,
-    "trophies": 9217,
+    "silver": 2096,
+    "bronze": 5671,
+    "trophies": 9219,
     "psn100": 27,
-    "points": 314910,
-    "averageProgress": 48.7,
-    "hoursPlayed": 8740.1,
+    "points": 314955,
+    "averageProgress": 48.8,
+    "hoursPlayed": 8745,
     "backlog": 0
   },
   "playing": [],
@@ -37,8 +37,8 @@
       },
       "trophiesEarned": 57,
       "trophiesTotal": 67,
-      "hoursPlayed": 109.5,
-      "plays": 50,
+      "hoursPlayed": 110.9,
+      "plays": 52,
       "rating": null,
       "firstPlayed": "2026-06-17",
       "lastPlayed": "2026-12-20",
@@ -258,66 +258,6 @@
   ],
   "recentlyPlayed": [
     {
-      "id": "NPWR43915_00",
-      "npCommunicationId": "NPWR43915_00",
-      "name": "Echoes of Aincrad",
-      "platform": "PS5",
-      "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202602/1717/8f0f71c70c42a9dca275596dd6ce61124eccfa54538d60e4.png",
-      "status": null,
-      "progress": 82,
-      "trophies": {
-        "bronze": 45,
-        "silver": 9,
-        "gold": 2,
-        "platinum": 1
-      },
-      "definedTrophies": {
-        "bronze": 53,
-        "silver": 10,
-        "gold": 3,
-        "platinum": 1
-      },
-      "trophiesEarned": 57,
-      "trophiesTotal": 67,
-      "hoursPlayed": 109.5,
-      "plays": 50,
-      "rating": null,
-      "firstPlayed": "2026-06-17",
-      "lastPlayed": "2026-12-20",
-      "hasTrophyDetails": true,
-      "isPsn100": false
-    },
-    {
-      "id": "NPWR44616_00",
-      "npCommunicationId": "NPWR44616_00",
-      "name": "Path of Exile 2",
-      "platform": "PS5",
-      "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1900/075daf1e3c77702a390e96e410390e061bf80d92a60a3f17.png",
-      "status": null,
-      "progress": 7,
-      "trophies": {
-        "bronze": 3,
-        "silver": 1,
-        "gold": 0,
-        "platinum": 0
-      },
-      "definedTrophies": {
-        "bronze": 10,
-        "silver": 9,
-        "gold": 6,
-        "platinum": 1
-      },
-      "trophiesEarned": 4,
-      "trophiesTotal": 26,
-      "hoursPlayed": 78.5,
-      "plays": 64,
-      "rating": null,
-      "firstPlayed": "2024-12-07",
-      "lastPlayed": "2026-12-14",
-      "hasTrophyDetails": true,
-      "isPsn100": false
-    },
-    {
       "id": "NPWR21085_00",
       "npCommunicationId": "NPWR21085_00",
       "name": "Grand Theft Auto VI",
@@ -339,11 +279,71 @@
       },
       "trophiesEarned": 13,
       "trophiesTotal": 55,
-      "hoursPlayed": 105.2,
-      "plays": 16,
+      "hoursPlayed": 107.5,
+      "plays": 18,
       "rating": null,
       "firstPlayed": "2026-11-20",
-      "lastPlayed": "2026-12-09",
+      "lastPlayed": "2026-12-21",
+      "hasTrophyDetails": true,
+      "isPsn100": false
+    },
+    {
+      "id": "NPWR44616_00",
+      "npCommunicationId": "NPWR44616_00",
+      "name": "Path of Exile 2",
+      "platform": "PS5",
+      "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1900/075daf1e3c77702a390e96e410390e061bf80d92a60a3f17.png",
+      "status": null,
+      "progress": 12,
+      "trophies": {
+        "bronze": 4,
+        "silver": 2,
+        "gold": 0,
+        "platinum": 0
+      },
+      "definedTrophies": {
+        "bronze": 10,
+        "silver": 9,
+        "gold": 6,
+        "platinum": 1
+      },
+      "trophiesEarned": 6,
+      "trophiesTotal": 26,
+      "hoursPlayed": 79.7,
+      "plays": 65,
+      "rating": null,
+      "firstPlayed": "2024-12-07",
+      "lastPlayed": "2026-12-21",
+      "hasTrophyDetails": true,
+      "isPsn100": false
+    },
+    {
+      "id": "NPWR43915_00",
+      "npCommunicationId": "NPWR43915_00",
+      "name": "Echoes of Aincrad",
+      "platform": "PS5",
+      "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202602/1717/8f0f71c70c42a9dca275596dd6ce61124eccfa54538d60e4.png",
+      "status": null,
+      "progress": 82,
+      "trophies": {
+        "bronze": 45,
+        "silver": 9,
+        "gold": 2,
+        "platinum": 1
+      },
+      "definedTrophies": {
+        "bronze": 53,
+        "silver": 10,
+        "gold": 3,
+        "platinum": 1
+      },
+      "trophiesEarned": 57,
+      "trophiesTotal": 67,
+      "hoursPlayed": 110.9,
+      "plays": 52,
+      "rating": null,
+      "firstPlayed": "2026-06-17",
+      "lastPlayed": "2026-12-20",
       "hasTrophyDetails": true,
       "isPsn100": false
     },
@@ -500,66 +500,6 @@
   ],
   "games": [
     {
-      "id": "NPWR43915_00",
-      "npCommunicationId": "NPWR43915_00",
-      "name": "Echoes of Aincrad",
-      "platform": "PS5",
-      "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202602/1717/8f0f71c70c42a9dca275596dd6ce61124eccfa54538d60e4.png",
-      "status": null,
-      "progress": 82,
-      "trophies": {
-        "bronze": 45,
-        "silver": 9,
-        "gold": 2,
-        "platinum": 1
-      },
-      "definedTrophies": {
-        "bronze": 53,
-        "silver": 10,
-        "gold": 3,
-        "platinum": 1
-      },
-      "trophiesEarned": 57,
-      "trophiesTotal": 67,
-      "hoursPlayed": 109.5,
-      "plays": 50,
-      "rating": null,
-      "firstPlayed": "2026-06-17",
-      "lastPlayed": "2026-12-20",
-      "hasTrophyDetails": true,
-      "isPsn100": false
-    },
-    {
-      "id": "NPWR44616_00",
-      "npCommunicationId": "NPWR44616_00",
-      "name": "Path of Exile 2",
-      "platform": "PS5",
-      "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1900/075daf1e3c77702a390e96e410390e061bf80d92a60a3f17.png",
-      "status": null,
-      "progress": 7,
-      "trophies": {
-        "bronze": 3,
-        "silver": 1,
-        "gold": 0,
-        "platinum": 0
-      },
-      "definedTrophies": {
-        "bronze": 10,
-        "silver": 9,
-        "gold": 6,
-        "platinum": 1
-      },
-      "trophiesEarned": 4,
-      "trophiesTotal": 26,
-      "hoursPlayed": 78.5,
-      "plays": 64,
-      "rating": null,
-      "firstPlayed": "2024-12-07",
-      "lastPlayed": "2026-12-14",
-      "hasTrophyDetails": true,
-      "isPsn100": false
-    },
-    {
       "id": "NPWR21085_00",
       "npCommunicationId": "NPWR21085_00",
       "name": "Grand Theft Auto VI",
@@ -581,11 +521,71 @@
       },
       "trophiesEarned": 13,
       "trophiesTotal": 55,
-      "hoursPlayed": 105.2,
-      "plays": 16,
+      "hoursPlayed": 107.5,
+      "plays": 18,
       "rating": null,
       "firstPlayed": "2026-11-20",
-      "lastPlayed": "2026-12-09",
+      "lastPlayed": "2026-12-21",
+      "hasTrophyDetails": true,
+      "isPsn100": false
+    },
+    {
+      "id": "NPWR44616_00",
+      "npCommunicationId": "NPWR44616_00",
+      "name": "Path of Exile 2",
+      "platform": "PS5",
+      "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1900/075daf1e3c77702a390e96e410390e061bf80d92a60a3f17.png",
+      "status": null,
+      "progress": 12,
+      "trophies": {
+        "bronze": 4,
+        "silver": 2,
+        "gold": 0,
+        "platinum": 0
+      },
+      "definedTrophies": {
+        "bronze": 10,
+        "silver": 9,
+        "gold": 6,
+        "platinum": 1
+      },
+      "trophiesEarned": 6,
+      "trophiesTotal": 26,
+      "hoursPlayed": 79.7,
+      "plays": 65,
+      "rating": null,
+      "firstPlayed": "2024-12-07",
+      "lastPlayed": "2026-12-21",
+      "hasTrophyDetails": true,
+      "isPsn100": false
+    },
+    {
+      "id": "NPWR43915_00",
+      "npCommunicationId": "NPWR43915_00",
+      "name": "Echoes of Aincrad",
+      "platform": "PS5",
+      "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202602/1717/8f0f71c70c42a9dca275596dd6ce61124eccfa54538d60e4.png",
+      "status": null,
+      "progress": 82,
+      "trophies": {
+        "bronze": 45,
+        "silver": 9,
+        "gold": 2,
+        "platinum": 1
+      },
+      "definedTrophies": {
+        "bronze": 53,
+        "silver": 10,
+        "gold": 3,
+        "platinum": 1
+      },
+      "trophiesEarned": 57,
+      "trophiesTotal": 67,
+      "hoursPlayed": 110.9,
+      "plays": 52,
+      "rating": null,
+      "firstPlayed": "2026-06-17",
+      "lastPlayed": "2026-12-20",
       "hasTrophyDetails": true,
       "isPsn100": false
     },
@@ -6234,7 +6234,7 @@
       "npCommunicationId": "NPWR18482_00",
       "name": "ASTRONEER",
       "platform": "PS4",
-      "cover": "https://image.api.playstation.com/vulcan/img/rnd/202112/2003/nbujA0GRPoK5H6SXWKVuPMsQ.png",
+      "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1618/31321e6a70e76a1ad0071f869211b722467c7c953ed4bba5.png",
       "status": null,
       "progress": 10,
       "trophies": {
